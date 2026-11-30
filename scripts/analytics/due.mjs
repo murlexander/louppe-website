@@ -13,8 +13,9 @@ export const browserSources = {
   'app-store-connect': ['app-store-connect', {}],
   'ga4-traffic-last7+prev7': ['ga4', { report: 'traffic', ranges: ['last7', 'prev7'] }],
   'ga4-traffic-last28+lifetime': ['ga4', { report: 'traffic', ranges: ['last28', 'lifetime'] }],
-  'ga4-download-last7+prev7': ['ga4', { report: 'download', ranges: ['last7', 'prev7'] }],
-  'ga4-download-last28+lifetime': ['ga4', { report: 'download', ranges: ['last28', 'lifetime'] }],
+  // The download dashboard loads its custom-parameter cards slowly (two ranges took 20–30 s on 28–30 Nov).
+  'ga4-download-last7+prev7': ['ga4', { report: 'download', ranges: ['last7', 'prev7'], budgetMs: 45000 }],
+  'ga4-download-last28+lifetime': ['ga4', { report: 'download', ranges: ['last28', 'lifetime'], budgetMs: 45000 }],
   'ga4-landing-last28': ['ga4', { report: 'landing', ranges: ['last28'] }],
   'ga4-countries-last28': ['ga4', { report: 'countries', ranges: ['last28'] }],
   'ga4-events-last28': ['ga4', { report: 'events', ranges: ['last28'] }],
