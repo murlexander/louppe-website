@@ -20,6 +20,9 @@ enabled = false
 enabled = false
 invocation_logs = false
 
+[observability.traces]
+enabled = false
+
 [vars]
 # Earliest accepted cohort week: the ISO week the counting app version ships, or earlier.
 LAUNCH_WEEK = "2026-W50"

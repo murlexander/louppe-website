@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
 import { appCounts, cloudflare, countsUrl, exactCloudflareDays } from './analytics/collect.mjs';
-import { fromCsv, isoWeekEnd, merge, pickRange, summarize, toCsv } from './analytics/ingest.mjs';
+import { fromCsv, isoWeekEnd, isoWeekOf, merge, pickRange, poolWeeks, summarize, toCsv } from './analytics/ingest.mjs';
 import { normalizeStatus, writeRaw } from './analytics/lib.mjs';
 import {
   finishCloudflare, parseAppCounts,
@@ -510,6 +510,12 @@ test('isoWeekEnd gives the Sunday of an ISO week', () => {
   assert.equal(isoWeekEnd('2026-W50'), '2026-12-13');
   assert.equal(isoWeekEnd('2026-W53'), '2027-01-03');
   assert.equal(isoWeekEnd('2027-W01'), '2027-01-10');
+  assert.equal(isoWeekOf('2027-01-03'), '2026-W53');
+  assert.equal(isoWeekOf('2027-01-04'), '2027-W01');
+  // 2027-02-15 minus 31 days is 2027-01-15, inside W02 (ends 01-17), so the pool ends at W01.
+  assert.deepEqual(poolWeeks('2027-02-15'), ['2027-W01', '2026-W53', '2026-W52', '2026-W51']);
+  // 2027-02-17 minus 31 days is 2027-01-17, the last day of W02.
+  assert.deepEqual(poolWeeks('2027-02-17'), ['2027-W02', '2027-W01', '2026-W53', '2026-W52']);
 });
 
 test('summary shows activation and the 30-day repeat rate only for old enough cohorts, with numerator and denominator', () => {
@@ -529,18 +535,18 @@ test('summary shows activation and the 30-day repeat rate only for old enough co
   assert.match(md, /Participants are people who chose Share in the app, not all users/);
   assert.match(md, /\| 2027-W01 \| 5 \| 2 \| 4 \| 1 \| 2 \| 0 \|/);
   assert.match(md, /\| existing \| 0 \| 10 \| 0 \| 7 \| 0 \| 3 \|/);
-  // Activation: the 4 latest ended weeks W53, W01, W02 and W52 (W07 hasn't ended): store 14/19, direct 1/2.
-  assert.match(md, /- Activation \(first marks ÷ opt-ins\), cohort weeks 2026-W52…2027-W02 \(4 of 4\): store 14\/19 \(74%\), direct 1\/2 \(50%\), both 15\/21 \(71%\)/);
-  // Repeat: W02 is too young; the 4 latest old enough are W01, W53, W52, W51: 5/10.
-  assert.match(md, /- 30-day repeat rate \(marked again ÷ first marks\), cohort weeks 2026-W51…2027-W01 \(4 of 4\): store 5\/10 \(50%\), direct 0\/1 \(0%\), both 5\/11 \(45%\)/);
+  // Both rates pool W51…W01 (W02 is too young): activation store 10/15, direct 1/2; repeat store 5/10.
+  assert.match(md, /- Activation \(first marks ÷ opt-ins\), cohort weeks 2026-W51…2027-W01 \(4 calendar weeks; empty weeks count as zero\): store 10\/15 \(67%\), direct 1\/2 \(50%\), both 11\/17 \(65%\)/);
+  assert.match(md, /- 30-day repeat rate \(marked again ÷ first marks\), cohort weeks 2026-W51…2027-W01 \(4 calendar weeks; empty weeks count as zero\): store 5\/10 \(50%\), direct 0\/1 \(0%\), both 5\/11 \(45%\)/);
+  assert.match(md, /A mark can come before the opt-in.*weeks at the edges of the pool are approximate/);
   assert.match(md, /Existing installs .*activation store 0\/0, direct 7\/10 \(70%\); marked again ÷ first marks store 0\/0, direct 3\/7 \(43%\)/);
 });
 
 test('summary says when no cohort is old enough and when no counts exist', () => {
   const envs = [{ path: 'raw/2026-12-20/app-counts.json', env: countsEnv('2026-12-20T06:00:00.000Z', [c('opted_in', 'store', '2026-W51', 1)]) }];
   const md = summarize(parseAppCounts(envs[0].env, 'x'), envs, new Date('2026-12-20T08:00:00Z'));
-  assert.match(md, /- Activation \(first marks ÷ opt-ins\): no cohort week has ended by 2026-12-20 yet\./);
-  assert.match(md, /- 30-day repeat rate \(marked again ÷ first marks\): no cohort week ended 31 or more days before 2026-12-20 yet\./);
+  assert.match(md, /- Activation \(first marks ÷ opt-ins\): no cohort week with counts ended 31 or more days before 2026-12-20 yet\./);
+  assert.match(md, /- 30-day repeat rate \(marked again ÷ first marks\): no cohort week with counts ended 31 or more days before 2026-12-20 yet\./);
   assert.match(summarize([], [], new Date(at)), /## App usage counts\n\nNo app counts collected yet\./);
 });
 
@@ -561,4 +567,15 @@ test('GitHub downloads read per asset, so installs and Sparkle updates show apar
   assert.match(md, /\| GitHub Louppe-update.zip downloads since v1.11 \| 40 \| 2026-12-09 \|/);
   assert.match(md, /v1.15.0 Louppe-update.zip 40, Louppe.zip 6 · v1.14.1 104/);
   assert.match(md, /from v1.15.0, Sparkle auto-updates fetch Louppe-update.zip/);
+});
+
+test('pooling uses the 4 latest eligible calendar weeks, counting empty weeks as zero', () => {
+  // Rows only in W50 and W53. Read 2027-02-15: the pool is W51…W01, so W50 stays out even though it is
+  // among the 4 latest weeks with rows.
+  const counts = [c('opted_in', 'store', '2026-W50', 9), c('first_mark', 'store', '2026-W50', 9), c('second_day', 'store', '2026-W50', 9),
+    c('opted_in', 'store', '2026-W53', 4), c('first_mark', 'store', '2026-W53', 2), c('second_day', 'store', '2026-W53', 1)];
+  const envs = [{ path: 'raw/2027-02-15/app-counts.json', env: countsEnv('2027-02-15T06:00:00.000Z', counts) }];
+  const md = summarize(parseAppCounts(envs[0].env, 'x'), envs, new Date('2027-02-15T08:00:00Z'));
+  assert.match(md, /- Activation \(first marks ÷ opt-ins\), cohort weeks 2026-W51…2027-W01 [^:]*: store 2\/4 \(50%\), direct 0\/0, both 2\/4 \(50%\)/);
+  assert.match(md, /- 30-day repeat rate \(marked again ÷ first marks\), cohort weeks 2026-W51…2027-W01 [^:]*: store 1\/2 \(50%\), direct 0\/0, both 1\/2 \(50%\)/);
 });

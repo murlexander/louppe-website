@@ -113,12 +113,29 @@ export function isoWeekEnd(cohort) {
   return new Date(monday1 + ((week - 1) * 7 + 6) * 86400000).toISOString().slice(0, 10);
 }
 
+// ISO week "YYYY-Www" of a UTC date "YYYY-MM-DD".
+export function isoWeekOf(iso) {
+  const d = new Date(`${iso}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + 4 - (d.getUTCDay() || 7));
+  const year = d.getUTCFullYear();
+  return `${year}-W${String(Math.ceil(((d - Date.UTC(year, 0, 1)) / 86400000 + 1) / 7)).padStart(2, '0')}`;
+}
+
+// The 4 most recent calendar weeks whose last day is at least 31 days before `day`, newest first. Weeks
+// without rows count as zero.
+export function poolWeeks(day) {
+  const cutoff = addDays(day, -31);
+  let end = isoWeekEnd(isoWeekOf(cutoff));
+  if (end > cutoff) end = addDays(end, -7);
+  return [0, 1, 2, 3].map((k) => isoWeekOf(addDays(end, -7 * k)));
+}
+
 const ratio = (a, b) => `${a}/${b}${b ? ` (${Math.round((a / b) * 100)}%)` : ''}`;
 const isWeek = (c) => /^\d{4}-W\d{2}$/.test(c);
 
 // Activation = first_mark ÷ opted_in and 30-day repeat = second_day ÷ first_mark, each within the same cohort
-// week and channel, pooled over the latest 4 eligible weeks. Activation uses weeks that have ended; repeat
-// uses weeks whose last day is at least 31 days before the read, so every first mark had its full 30 days.
+// week and channel, pooled over the 4 most recent calendar weeks whose last day is at least 31 days before
+// the read (poolWeeks), so every first mark had its full 30 days. Empty weeks count as zero.
 function appCountsSection(rows, line) {
   const all = match(rows, { source: 'app_counts', granularity: 'snapshot', dimension: 'channel_cohort' });
   const day = all.map((r) => r.period_start).sort().at(-1);
@@ -141,15 +158,17 @@ function appCountsSection(rows, line) {
   for (const w of weeks) line(`| ${w} | ${['opted_in', 'first_mark', 'second_day'].flatMap((m) => channels.map((c) => n(m, c, w))).join(' | ')} |`);
   line(`| existing | ${['opted_in', 'first_mark', 'second_day'].flatMap((m) => channels.map((c) => n(m, c, 'existing'))).join(' | ')} |`);
   line();
-  const pooled = (label, num, den, eligible, none) => {
-    const pick = weeks.filter(eligible).slice(0, 4);
-    if (!pick.length) return line(`- ${label}: ${none}`);
+  const pick = poolWeeks(day);
+  const tooEarly = !weeks.length || pick[0] < weeks.at(-1);
+  const pooled = (label, num, den) => {
+    if (tooEarly) return line(`- ${label}: no cohort week with counts ended 31 or more days before ${day} yet.`);
     const sum = (metric, cs) => pick.reduce((t, w) => t + cs.reduce((u, c) => u + n(metric, c, w), 0), 0);
     const parts = [...channels.map((c) => `${c} ${ratio(sum(num, [c]), sum(den, [c]))}`), `both ${ratio(sum(num, channels), sum(den, channels))}`];
-    line(`- ${label}, cohort weeks ${pick.at(-1)}…${pick[0]} (${pick.length} of 4): ${parts.join(', ')}`);
+    line(`- ${label}, cohort weeks ${pick.at(-1)}…${pick[0]} (4 calendar weeks; empty weeks count as zero): ${parts.join(', ')}`);
   };
-  pooled('Activation (first marks ÷ opt-ins)', 'first_mark', 'opted_in', (w) => isoWeekEnd(w) < day, `no cohort week has ended by ${day} yet.`);
-  pooled('30-day repeat rate (marked again ÷ first marks)', 'second_day', 'first_mark', (w) => daysBetween(isoWeekEnd(w), day) >= 31, `no cohort week ended 31 or more days before ${day} yet.`);
+  pooled('Activation (first marks ÷ opt-ins)', 'first_mark', 'opted_in');
+  pooled('30-day repeat rate (marked again ÷ first marks)', 'second_day', 'first_mark');
+  line('- Both rates pool the 4 latest cohort weeks that ended 31 or more days before the read. A mark can come before the opt-in, because the app keeps it and sends it on Share, so a first mark and its opt-in can fall in different cohort weeks; weeks at the edges of the pool are approximate.');
   const ex = (num, den) => channels.map((c) => `${c} ${ratio(n(num, c, 'existing'), n(den, c, 'existing'))}`).join(', ');
   line(`- Existing installs (used Louppe before the counts; no cohort week, so not pooled with cohorts): activation ${ex('first_mark', 'opted_in')}; marked again ÷ first marks ${ex('second_day', 'first_mark')}.`);
   line();

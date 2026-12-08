@@ -22,14 +22,15 @@ export function isoWeek(date) {
 
 const weeksInYear = (year) => Number(isoWeek(new Date(Date.UTC(year, 11, 28))).slice(6));
 
-// A cohort is "existing" or a real ISO week from the launch week to the current UTC week.
+// A cohort is "existing" or a real ISO week from the launch week to the week after the current UTC week,
+// so a Mac whose clock runs a little fast at a week boundary is still counted.
 export function validCohort(cohort, launchWeek, now) {
   if (cohort === 'existing') return true;
   const m = /^(\d{4})-W(\d{2})$/.exec(cohort);
   if (!m) return false;
   const week = Number(m[2]);
   if (week < 1 || week > weeksInYear(Number(m[1]))) return false;
-  return cohort >= launchWeek && cohort <= isoWeek(now);
+  return cohort >= launchWeek && cohort <= isoWeek(new Date(now.getTime() + 7 * 86400000));
 }
 
 // Reads at most `limit` bytes; returns null when the body is longer.

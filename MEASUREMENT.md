@@ -110,14 +110,17 @@ Since the app version that ships them, Louppe sends three optional counts to the
 `louppe-counts.alex-markin.com`): `opted_in` when the user chooses Share,
 `first_mark` for the first Yes or No mark, and `second_day` for a later mark on
 another day within 30 days of the first. The app sends nothing until the user
-chooses Share and stops when they turn it off in Settings. Each install sends each
+chooses Share and nothing while the counts are off in Settings. The app keeps its
+milestones locally either way, so turning the counts on later sends what already
+happened: the first mark at any time, a repeat mark only within 30 days of the
+first. Each install sends each
 event at most once. A request holds only the event, the channel (`store` or
 `direct`), and a cohort: the UTC ISO week of the opt-in for `opted_in`, of the
 first mark for the other two, or `existing` for installs that used Louppe before
 the counting version.
 
 The Worker adds one to a running total per event, channel, and cohort in D1 and
-stores nothing else: no IP address, device ID, version, time, or request log.
+keeps those totals indefinitely. It stores nothing else: no IP address, device ID, version, time, or request log.
 Workers Logs and Logpush are off. Its README lists the deploy steps. The
 collector reads the totals through the Worker's `GET /v1/counts` with the token in
 Keychain service `louppe-counts`, account `read-token`; the Cloudflare analytics
@@ -126,12 +129,14 @@ token can't read D1.
 `summary.md` shows opt-ins, first marks, and repeat marks per channel and cohort
 week, and two rates, always with numerator and denominator:
 
-- Activation: first marks ÷ opt-ins in the same cohort week and channel, pooled
-  over the latest 4 weeks that have ended. Someone who opts in one week and marks
-  the next falls in two cohorts, so read single weeks with care.
-- 30-day repeat rate: `second_day` ÷ `first_mark`, pooled over the latest 4 cohort
-  weeks whose last day is at least 31 days before the read, so every first mark
-  had its full 30 days.
+- Activation: first marks ÷ opt-ins in the same cohort week and channel.
+- 30-day repeat rate: `second_day` ÷ `first_mark`.
+
+Both pool the 4 most recent calendar weeks whose last day is at least 31 days
+before the read, so every first mark had its full 30 days; weeks without counts
+are zero. A mark can come before the opt-in and is then sent on Share, so a first
+mark and its opt-in can fall in different cohort weeks. Weeks at the edges of the
+pool are approximate.
 
 The `existing` cohort is shown apart and never pooled. Participants are people who
 chose to share, not all users, so the counts undercount and may differ from the

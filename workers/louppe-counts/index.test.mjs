@@ -49,18 +49,27 @@ test('isoWeek follows ISO 8601 at year boundaries', () => {
   assert.equal(isoWeek(new Date('2025-12-29T00:00:00Z')), '2026-W01');
 });
 
-test('validCohort accepts existing and weeks from launch to now only', () => {
+test('validCohort accepts existing and weeks from launch to the week after now', () => {
   assert.ok(validCohort('existing', '2026-W50', now));
   assert.ok(validCohort('2026-W50', '2026-W50', now));
   assert.ok(validCohort('2026-W51', '2026-W50', now));
   assert.ok(!validCohort('2026-W49', '2026-W50', now), 'before launch');
-  assert.ok(!validCohort('2026-W52', '2026-W50', now), 'future week');
+  assert.ok(validCohort('2026-W52', '2026-W50', now), 'next week, for a fast clock');
+  assert.ok(!validCohort('2026-W53', '2026-W50', now), 'two weeks ahead');
   assert.ok(!validCohort('2026-W00', '2026-W00', now), 'week 0');
   const later = new Date('2027-02-01T00:00:00Z');
   assert.ok(validCohort('2026-W53', '2026-W50', later), '2026 has 53 ISO weeks');
   assert.ok(!validCohort('2027-W53', '2026-W50', new Date('2028-06-01T00:00:00Z')), '2027 has 52');
   assert.ok(!validCohort('2026-w51', '2026-W50', now));
   assert.ok(!validCohort('Existing', '2026-W50', now));
+});
+
+test('a Mac a minute fast at the week boundary is counted', async () => {
+  const f = fakeEnv();
+  const sundayNight = new Date('2026-12-20T23:59:30Z'); // last minute of 2026-W51 in UTC
+  const res = await handle(post({ event: 'first_mark', channel: 'direct', cohort: '2026-W52' }), f.env, sundayNight);
+  assert.equal(res.status, 204);
+  assert.deepEqual([...f.table], [['first_mark|direct|2026-W52', 1]]);
 });
 
 test('a valid count is stored as a running total and answers 204', async () => {
@@ -88,7 +97,7 @@ test('bad input answers 400 and stores nothing', async () => {
     JSON.stringify({ ...ok, event: 'opened' }),
     JSON.stringify({ ...ok, event: 'opted_out' }),
     JSON.stringify({ ...ok, channel: 'homebrew' }),
-    JSON.stringify({ ...ok, cohort: '2026-W52' }),
+    JSON.stringify({ ...ok, cohort: '2026-W53' }),
     JSON.stringify({ ...ok, cohort: '2026-W49' }),
     JSON.stringify({ ...ok, cohort: 51 }),
     JSON.stringify({ ...ok, version: '1.15' }),
