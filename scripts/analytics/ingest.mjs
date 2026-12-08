@@ -130,7 +130,7 @@ export function summarize(rows, envelopes, now = new Date()) {
   const storeEnd = (source) => lastDay(rows, { source, metric: 'units' });
   const store = (storeEnd('app_store_reports') || '') > (storeEnd('app_store') || '') ? 'app_store_reports' : 'app_store';
   const storeLabel = store === 'app_store' ? 'App Store Connect' : 'App Store Connect API';
-  // Fresh API reports cover the Store funnel; the dashboard is then needed only for referrers and campaigns.
+  // Fresh API reports cover the Store funnel; the dashboard is then optional (referrers and campaigns only).
   const apiCovers = store === 'app_store_reports' && daysBetween(storeEnd(store), localDate(now)) <= 5;
   line('# Louppe usage and discovery summary');
   line();
@@ -157,10 +157,12 @@ export function summarize(rows, envelopes, now = new Date()) {
     const oneOff = /\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}/.test(name);
     const stale = day && !oneOff && daysBetween(day, localDate(now)) > 8;
     const note = [env.error, env.remaining?.length ? `remaining: ${env.remaining.join(', ')}` : '', env.truncated ? 'truncated pages' : '', stale ? 'stale (>8 days)' : ''].filter(Boolean).join('; ');
-    const partOnly = apiCovers && env.source === 'app-store-connect';
-    if (env.status !== 'ok' || env.truncated || stale) problems.push(`${name}: ${env.status}${note ? ` (${note})` : ''}`);
-    if (env.status === 'signed_out') signedOut.add(`${signIn[env.source] || env.source}${partOnly ? ' (for Store referrers and campaigns; the API reports cover the rest)' : ''}`);
-    line(`| ${cell(name)} | ${day} | ${env.status} | ${cell(clip([note, partOnly && 'referrers and campaigns only; API reports are fresh'].filter(Boolean).join('; '), 90))} |`);
+    // While the API reports are fresh the dashboard is optional (referrers and campaigns only), so its
+    // sign-out or age is neither a problem nor a reason to ask Alex to sign in.
+    const optional = apiCovers && env.source === 'app-store-connect';
+    if (!optional && (env.status !== 'ok' || env.truncated || stale)) problems.push(`${name}: ${env.status}${note ? ` (${note})` : ''}`);
+    if (env.status === 'signed_out' && !optional) signedOut.add(signIn[env.source] || env.source);
+    line(`| ${cell(name)} | ${day} | ${env.status} | ${cell(clip([optional && 'optional: referrers and campaigns only, collected when already signed in; API reports cover the funnel', note].filter(Boolean).join('; '), 120))} |`);
   }
   line();
   if (signedOut.size) {

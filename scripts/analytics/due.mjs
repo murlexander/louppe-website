@@ -2,9 +2,10 @@
 // Lists the browser-collected sources that are missing, not ok (failed, partial, signed_out), truncated,
 // or at least --days old (default 5, in local days). The run every 48 h therefore refreshes them every
 // third run (about 6 days, never more than 7) and retries failures on the next run.
-// App Store Connect stays on this cadence even while the API reports are fresh: only its dashboard
-// breaks Store traffic down by web referrer, app referrer, and campaign (ct).
-// Usage: node scripts/analytics/due.mjs [--days 5]   → JSON {due:[{name,reason,run}], fresh:[…]}
+// Optional sources (the App Store Connect dashboard) are listed apart: try them once, and a signed_out
+// result is expected. The API reports cover the Store funnel; only the dashboard adds web referrer, app
+// referrer, and campaign (ct) breakdowns, which aren't worth a daily sign-in (Alex, 2026-12-08).
+// Usage: node scripts/analytics/due.mjs [--days 5]   → JSON {due:[{name,reason,run}], optional:[…], fresh:[…]}
 import { daysBetween, localDate } from './lib.mjs';
 import { readRaw } from './ingest.mjs';
 
@@ -28,6 +29,8 @@ export const browserSources = {
   'search-console-indexing': ['search-console', { view: 'indexing' }],
 };
 
+export const optionalSources = new Set(['app-store-connect']);
+
 export function dueSources(envelopes, today = localDate(), maxAge = 5) {
   const latest = new Map();
   for (const { env } of envelopes) {
@@ -35,15 +38,16 @@ export function dueSources(envelopes, today = localDate(), maxAge = 5) {
     const prev = latest.get(name);
     if (!prev || (env.collected_at || '') >= (prev.collected_at || '')) latest.set(name, env);
   }
-  const due = [], fresh = [];
+  const due = [], optional = [], fresh = [];
   for (const [name, [snippet, options]] of Object.entries(browserSources)) {
     const env = latest.get(name);
     const run = `node scripts/analytics/snippet.mjs ${snippet} '${JSON.stringify(options)}'`;
     const age = env?.collected_at ? daysBetween(localDate(new Date(env.collected_at)), today) : null;
     const reason = !env ? 'missing' : env.status !== 'ok' ? env.status : env.truncated ? 'truncated' : age >= maxAge ? `${age} days old` : null;
-    (reason ? due : fresh).push(reason ? { name, reason, run } : name);
+    if (!reason) fresh.push(name);
+    else (optionalSources.has(name) ? optional : due).push({ name, reason, run });
   }
-  return { today, maxAge, due, fresh };
+  return { today, maxAge, due, optional, fresh };
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

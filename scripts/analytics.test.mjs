@@ -343,14 +343,15 @@ test('due.mjs lists missing, failed, and stale browser sources', async () => {
 test('due.mjs refreshes after 5 local days and retries signed-out or truncated sources', async () => {
   const { dueSources } = await import('./analytics/due.mjs');
   const env = (name, collected_at, extra = {}) => ({ env: { name, status: 'ok', collected_at, ...extra } });
-  const { due, fresh } = dueSources([
+  const { due, optional, fresh } = dueSources([
     env('app-store-connect', '2026-11-04T23:30:00Z', { status: 'signed_out' }),
     env('ga4-landing-last28', '2026-11-04T08:00:00Z'),
     env('ga4-pages-last28', '2026-11-05T08:00:00Z', { truncated: true }),
     env('ga4-events-last28', '2026-11-05T08:00:00Z'),
   ], '2026-11-09');
-  const reasons = Object.fromEntries(due.map((d) => [d.name, d.reason]));
+  const reasons = Object.fromEntries([...due, ...optional].map((d) => [d.name, d.reason]));
   assert.equal(reasons['app-store-connect'], 'signed_out');
+  assert.deepEqual(optional.map((d) => d.name), ['app-store-connect']);
   assert.equal(reasons['ga4-landing-last28'], '5 days old');
   assert.equal(reasons['ga4-pages-last28'], 'truncated');
   assert.ok(fresh.includes('ga4-events-last28'));
@@ -453,7 +454,7 @@ test('finishStoreReports keeps the newest file per day and derives since-release
   assert.equal(range('storefront', 'Norway'), undefined);
 });
 
-test('fresh API reports narrow the App Store Connect sign-in to referrers and campaigns', async () => {
+test('fresh API reports make the App Store Connect dashboard optional: no sign-in request', async () => {
   const { dueSources } = await import('./analytics/due.mjs');
   const dashboard = parseAppStoreConnect({
     source: 'app-store-connect', collected_at: at, status: 'ok', options: { start: '2026-11-01', end: '2026-11-04' },
@@ -463,9 +464,11 @@ test('fresh API reports narrow the App Store Connect sign-in to referrers and ca
   const rows = merge(finishStoreReports(merge(dashboard, api)));
   const signedOut = [{ path: 'raw/2026-11-09/app-store-connect.json', env: { source: 'app-store-connect', name: 'app-store-connect', collected_at: '2026-11-09T08:00:00Z', status: 'signed_out' } }];
   const md = summarize(rows, signedOut, new Date('2026-11-09T12:00:00Z'));
-  assert.match(md, /\*\*Needs Alex:\*\* sign in to App Store Connect \(for Store referrers and campaigns; the API reports cover the rest\)/);
-  assert.match(md, /referrers and campaigns only; API reports are fresh/);
+  assert.doesNotMatch(md, /Needs Alex/);
+  assert.match(md, /optional: referrers and campaigns only, collected when already signed in/);
   assert.match(md, /\| Store first-time downloads, since release \| 4 \| 2026-11-02…2026-11-08 \| app_store_reports \|/);
   assert.match(md, /First-time downloads on the 1 day\(s\) both App Store sources cover: 1 \(dashboard\) and 2 \(API reports\)/);
-  assert.ok(dueSources(signedOut, '2026-11-09').due.some((d) => d.name === 'app-store-connect' && d.reason === 'signed_out'));
+  const listed = dueSources(signedOut, '2026-11-09');
+  assert.ok(listed.optional.some((d) => d.name === 'app-store-connect' && d.reason === 'signed_out'));
+  assert.ok(!listed.due.some((d) => d.name === 'app-store-connect'));
 });
