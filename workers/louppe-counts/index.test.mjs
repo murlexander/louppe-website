@@ -33,7 +33,7 @@ function fakeEnv({ allow = true } = {}) {
     },
   };
   const LIMITER = { async limit(opts) { limits.push(opts); return { success: allow }; } };
-  return { env: { DB, LIMITER, LAUNCH_WEEK: '2026-W50', READ_TOKEN: 'secret-read-token' }, table, calls, limits };
+  return { env: { DB, LIMITER, LAUNCH_WEEK: '2026-W50', READ_TOKEN_SHA256: '364c654dcb00148e3f3e82a87a1540a094e874a50ee97b9ea1f30547a8425ab9' }, table, calls, limits };
 }
 
 const post = (body, headers = {}) => new Request(`${url}/v1/count`, {
@@ -147,5 +147,5 @@ test('GET /v1/counts needs the read token and returns only the totals', async ()
 test('missing configuration fails loudly instead of rejecting every count', async () => {
   const f = fakeEnv();
   await assert.rejects(handle(post({ event: 'first_mark', channel: 'store', cohort: 'existing' }), { ...f.env, LAUNCH_WEEK: undefined }, now), /LAUNCH_WEEK/);
-  await assert.rejects(handle(new Request(`${url}/v1/counts`, { headers: { Authorization: 'Bearer x' } }), { ...f.env, READ_TOKEN: undefined }, now), /READ_TOKEN/);
+  await assert.rejects(handle(new Request(`${url}/v1/counts`, { headers: { Authorization: 'Bearer x' } }), { ...f.env, READ_TOKEN_SHA256: undefined }, now), /READ_TOKEN_SHA256/);
 });

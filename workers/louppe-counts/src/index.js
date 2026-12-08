@@ -1,7 +1,7 @@
 // Louppe usage counts: a Cloudflare Worker that keeps running totals in D1 and nothing else.
 // POST /v1/count  {"event","channel","cohort"} from the app, only after the user chose Share.
 // Events: opted_in (chose Share), first_mark (first Yes/No), second_day (marked again on a later day within 30 days).
-// GET  /v1/counts with "Authorization: Bearer <READ_TOKEN>" for the private stats collector.
+// GET  /v1/counts with "Authorization: Bearer <read token>" for the private stats collector; the Worker stores only its SHA-256.
 // The request's IP address, headers, and time are never stored; the per-IP rate limit is kept by
 // Cloudflare's rate-limiting binding, not here. See README.md.
 
@@ -77,12 +77,14 @@ export function parseCount(text, launchWeek, now) {
   return { event, channel, cohort };
 }
 
-async function sameSecret(a, b) {
-  const enc = new TextEncoder();
-  const [x, y] = await Promise.all([a, b].map((s) => crypto.subtle.digest('SHA-256', enc.encode(s))));
-  const u = new Uint8Array(x), v = new Uint8Array(y);
+// The Worker holds only the SHA-256 of the read token (var READ_TOKEN_SHA256, lowercase hex),
+// so the token itself never leaves the stats Mac. Constant-time compare of the two digests.
+async function tokenMatches(token, expectedHex) {
+  const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(token)));
+  const hex = [...digest].map((b) => b.toString(16).padStart(2, '0')).join('');
+  if (hex.length !== expectedHex.length) return false;
   let diff = 0;
-  for (let i = 0; i < u.length; i++) diff |= u[i] ^ v[i];
+  for (let i = 0; i < hex.length; i++) diff |= hex.charCodeAt(i) ^ expectedHex.charCodeAt(i);
   return diff === 0;
 }
 
@@ -118,9 +120,9 @@ export async function handle(request, env, now = new Date()) {
 
   if (pathname === '/v1/counts') {
     if (request.method !== 'GET') return empty(405, { Allow: 'GET' });
-    if (!env.READ_TOKEN) throw new Error('READ_TOKEN secret is not set');
+    if (!/^[0-9a-f]{64}$/.test(env.READ_TOKEN_SHA256 || '')) throw new Error('READ_TOKEN_SHA256 var must be 64 lowercase hex characters');
     const auth = request.headers.get('authorization') || '';
-    if (!auth.startsWith('Bearer ') || !(await sameSecret(auth.slice(7), env.READ_TOKEN))) return empty(401);
+    if (!auth.startsWith('Bearer ') || !(await tokenMatches(auth.slice(7), env.READ_TOKEN_SHA256))) return empty(401);
     const { results } = await env.DB.prepare(readSql).all();
     return new Response(JSON.stringify({ read_at: now.toISOString(), counts: results }), {
       headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' },

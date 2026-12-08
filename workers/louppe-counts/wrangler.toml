@@ -26,6 +26,8 @@ enabled = false
 [vars]
 # Earliest accepted cohort week: the ISO week the counting app version ships, or earlier.
 LAUNCH_WEEK = "2026-W50"
+# SHA-256 (hex) of the collector's read token; the token itself stays in the stats Mac's Keychain.
+READ_TOKEN_SHA256 = "REPLACE_WITH_READ_TOKEN_SHA256"
 
 [[d1_databases]]
 binding = "DB"
@@ -42,4 +44,3 @@ namespace_id = "1701"
   limit = 10
   period = 60
 
-# Secret, set with `wrangler secret put READ_TOKEN`: the bearer token for GET /v1/counts.
