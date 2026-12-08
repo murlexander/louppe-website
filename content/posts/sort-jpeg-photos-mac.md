@@ -20,11 +20,17 @@ Here, “sort photos” means choosing which pictures to keep. Changing their or
 
 Open a photo in Gallery and review the shoot one frame at a time. With the default shortcuts, press **F** for Yes and **D** for No. Use the arrow keys to revisit a frame
 
-Leave uncertain photos undecided and return to them on a second pass. Stars and color labels are optional; you can finish a whole shoot using only Yes and No
+Leave uncertain photos Unmarked and return to them on a second pass. Stars and color labels are optional; you can finish a whole shoot using only Yes and No
 
 **No never trashes a file.** It records a decision. Clean Up is a separate command that moves files to macOS Trash
 
 Louppe saves decisions in `.louppe_session.json` in the opened folder. Wait for the save status before disconnecting a drive, and keep that file if you want to resume this review
+
+## Select several photos at once
+
+In Grid, Command-click photos to add them to the selection, or Shift-click to select everything between two photos. **⌘A** selects every photo shown. Finder and Apple Photos also use Command-click to add photos to a selection
+
+With several photos selected, press **F** to mark them all Yes. If they're all Yes already, F makes them Unmarked. You can also drag the selection from Grid into a Finder folder to copy those files
 
 <!-- try-louppe -->
 

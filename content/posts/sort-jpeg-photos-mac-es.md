@@ -20,11 +20,17 @@ Aquí, «seleccionar fotos» significa elegir qué imágenes conservar. Cambiar 
 
 Abre una foto en Galería y revisa la sesión toma a toma. Con los atajos predeterminados, pulsa **F** para Sí y **D** para No. Usa las teclas de flecha para volver a una toma
 
-Deja sin decidir las fotos que te generen dudas y vuelve a ellas en una segunda pasada. Las estrellas y las etiquetas de color son opcionales; puedes terminar una sesión completa usando solo Sí y No
+Deja sin marcar las fotos que te generen dudas y vuelve a ellas en una segunda pasada. Las estrellas y las etiquetas de color son opcionales; puedes terminar una sesión completa usando solo Sí y No
 
 **Marcar No nunca envía un archivo a la Papelera**. Registra una decisión. Limpiar es un comando aparte que mueve archivos a la Papelera de macOS
 
 Louppe guarda las decisiones en `.louppe_session.json` dentro de la carpeta abierta. Espera a que el indicador de guardado confirme que ha terminado antes de desconectar un disco y conserva ese archivo si quieres retomar esta revisión
+
+## Selecciona varias fotos a la vez
+
+En la Cuadrícula, haz clic con Comando en las fotos para añadirlas a la selección, o haz clic con Mayúsculas para seleccionar todas las que hay entre dos fotos. **⌘A** selecciona todas las fotos que se muestran. El Finder y Apple Fotos también usan el clic con Comando para añadir fotos a una selección
+
+Con varias fotos seleccionadas, pulsa **F** para marcarlas todas como Sí. Si ya son todas Sí, F las deja sin marcar. También puedes arrastrar la selección desde la Cuadrícula a una carpeta del Finder para copiar esos archivos
 
 <!-- try-louppe -->
 

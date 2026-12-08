@@ -24,7 +24,7 @@ Si dependes de los mapas, la visualización de puntos de enfoque automático, o 
 
 Empieza con una copia de una sesión pequeña y guarda una copia de seguridad aparte. [Descarga Louppe](/#download), abre la carpeta, y revisa en Galería. Puedes arrastrar una carpeta al icono del Dock o a la ventana de revisión, incluso mientras hay otra carpeta abierta. Louppe guarda tus decisiones antes de cambiar y conserva el tamaño de la ventana
 
-Usa la tecla predeterminada **F** para Sí y **D** para No. Recorre las fotografías con las teclas de flecha. Deja sin decidir las fotos que te generen dudas o añade estrellas con **1–5** para otra pasada. Las estrellas y las decisiones Sí/No son independientes
+Usa la tecla predeterminada **F** para Sí y **D** para No. Recorre las fotografías con las teclas de flecha. Deja sin marcar las fotos que te generen dudas o añade estrellas con **1–5** para otra pasada. Las estrellas y las decisiones Sí/No son independientes
 
 En **Ajustes → Atajos de teclado**, selecciona una tecla en el mapa para ver sus acciones. Selecciona una tecla libre y elige **Asignar…** para vincularla a una acción. Puedes usar posiciones físicas para distribuciones como Dvorak. Las teclas de esta guía son las predeterminadas
 
@@ -71,5 +71,7 @@ Copiar solo las fotografías no transfiere las estrellas ni las etiquetas de col
 Prueba Louppe si quieres hacer tus propias selecciones, trabajar con carpetas locales, y conservar las fotografías que elijas mediante una aplicación gratuita y de código abierto
 
 Comprueba primero los requisitos: **Apple silicon y macOS 14 o posterior**. Louppe no es compatible con Macs Intel, Windows, ni iPad. No edita fotografías ni decide automáticamente qué imágenes debes conservar
+
+¿Comparas apps para seleccionar fotos? Mira cómo se compara Louppe con [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), [FastRawViewer](/blog/fastrawviewer-alternative-mac/), y [Aftershoot y Narrative](/blog/aftershoot-narrative-alternative/) (en inglés)
 
 Puedes [ver la demostración breve](/#review-demo) y después probar la misma carpeta en las dos aplicaciones. La comparación útil es si puedes hacer tu selección, volver a ella, y terminar con los archivos que querías conservar

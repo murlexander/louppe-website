@@ -33,7 +33,7 @@ O agrupamento muda como você revisa o par. O RAW e o JPEG continuam sendo arqui
 
 Às vezes o JPEG da câmera está pronto para compartilhar, enquanto vale a pena manter o RAW para editar depois. Às vezes só uma versão deve entrar na sua seleção
 
-Nesses casos, desative **Tratar RAW + JPEG correspondentes como uma única foto (Treat matching RAW + JPEG as one photo)**. Revise os arquivos separadamente e dê a cada um a decisão que quiser. Por exemplo, marque o JPEG como Sim para uma seleção imediata e deixe o RAW sem decisão para uma revisão posterior
+Nesses casos, desative **Tratar RAW + JPEG correspondentes como uma única foto (Treat matching RAW + JPEG as one photo)**. Revise os arquivos separadamente e dê a cada um a decisão que quiser. Por exemplo, marque o JPEG como Sim para uma seleção imediata e deixe o RAW sem marcação para uma revisão posterior
 
 Ativar o agrupamento novamente não apaga essas decisões separadas. Se os dois arquivos tiverem decisões diferentes, o par pode mostrar uma decisão **Misto**. Revise antes de exportar, em vez de presumir que os dois arquivos têm a mesma marca
 

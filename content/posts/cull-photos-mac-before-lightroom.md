@@ -20,7 +20,7 @@ The shortcuts in this guide are the defaults. In Settings → Keyboard shortcuts
 
 Start in Gallery and move through the shoot with the arrow keys. Press **F** for Yes when a photograph belongs in your edit, or **D** for No when it doesn't
 
-For this pass, ask whether the photograph has a reason to stay. Does the expression work? Is the subject in focus? Is there a stronger frame of the same moment? Leave uncertain photographs undecided and come back to them
+For this pass, ask whether the photograph has a reason to stay. Does the expression work? Is the subject in focus? Is there a stronger frame of the same moment? Leave uncertain photographs Unmarked and come back to them
 
 **No is a review decision. It doesn't delete or trash the photograph**
 
@@ -76,7 +76,13 @@ In **Capture One (C1)**, choose **File → Import Images…** and select the kee
 
 In darktable's lighttable view, use **add to library** to select the keepers. This adds the existing files to its library without copying or moving them. The [darktable import guide](https://docs.darktable.org/usermanual/5.6/en/overview/workflow/import-review/) explains how this differs from **copy & import**
 
-For all three editors, this workflow hands over your selection through the files you copied. Copying photographs alone doesn't transfer Louppe's stars or colour labels. Louppe also offers XMP metadata export, which is a separate handoff to check with your editor and file formats
+For all three editors, this workflow hands over your selection through the files you copied. Copying photographs alone doesn't transfer Louppe's stars or colour labels
+
+## Or hand over the selection without copying
+
+Export → **Metadata (XMP)** writes decisions, stars, and colour labels to XMP sidecars beside the originals, which stay unchanged. Choose the Lightroom Classic, Capture One, or darktable setting before writing. In Lightroom Classic, select the photos and choose **Metadata → Read Metadata from Files** to load the sidecars
+
+**File → Open With** opens the selected originals in Lightroom Classic, Capture One, Photoshop, or Preview. Louppe only hands the files over; whether they're imported or copied next is up to the editor
 
 ## Is a separate culling app useful for you?
 
@@ -87,5 +93,7 @@ Louppe is media-blind: photos, video, audio, and read-only text can share the sa
 You also get direct control over local folders: filter and select files, copy or move keepers, rename files, and organise the source folder with a preview of the new hierarchy. Export copies by default
 
 Louppe doesn't edit photographs or choose your keepers automatically. It gives you Gallery, Grid, keyboard decisions, and file export, so you can make the choice yourself
+
+Comparing culling apps? Read how Louppe compares with [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), [FastRawViewer](/blog/fastrawviewer-alternative-mac/), and [Aftershoot and Narrative](/blog/aftershoot-narrative-alternative/)
 
 You can [watch the short walkthrough](/#review-demo) before opening a shoot. If something in your workflow doesn't fit, [send me a note](mailto:a@alex-markin.com)

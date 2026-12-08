@@ -1,8 +1,131 @@
 [
   {
+    "slug": "photo-mechanic-alternative-mac",
+    "title": "Photo Mechanic alternative for Mac: free photo culling with Louppe",
+    "description": "Compare Louppe and Photo Mechanic for culling photos on Mac: price, requirements, RAW + JPEG pairs, XMP, and what Photo Mechanic still does better",
+    "file": "photo-mechanic-alternative-mac.md",
+    "status": "published",
+    "cta": {
+      "label": "Try Louppe",
+      "href": "https://apps.apple.com/app/louppe/id6820131477"
+    },
+    "date": "2026-12-08",
+    "cover": {
+      "src": "/media/2026-10-22-canada/maple-leaves-1600.webp",
+      "small": "/media/2026-10-22-canada/maple-leaves-800.webp",
+      "alt": "Maple leaves on a rain-darkened ledge",
+      "width": 1600,
+      "height": 1067,
+      "thumbnail": "/media/2026-10-22-canada/maple-leaves-400.webp"
+    },
+    "image": {
+      "src": "/media/2026-10-22-canada/maple-leaves-social.jpg",
+      "alt": "Maple leaves on a rain-darkened ledge"
+    },
+    "translations": {
+      "es": {
+        "title": "Alternativa a Photo Mechanic para Mac: selecciona fotos gratis con Louppe",
+        "description": "Compara Louppe y Photo Mechanic para seleccionar fotos en Mac: precio, requisitos, pares RAW + JPEG, XMP, y lo que Photo Mechanic sigue haciendo mejor",
+        "file": "photo-mechanic-alternative-mac-es.md"
+      },
+      "zh-Hans": {
+        "title": "Mac 上的 Photo Mechanic（PM）替代选择：用 Louppe 免费筛选照片",
+        "description": "比较 Louppe 与 Photo Mechanic 在 Mac 上的选片功能：价格、系统要求、RAW + JPEG 配对、XMP，以及 Photo Mechanic 仍然更强的地方",
+        "file": "photo-mechanic-alternative-mac-zh.md"
+      },
+      "hi": {
+        "title": "Mac पर Photo Mechanic का विकल्प: Louppe से मुफ़्त में फ़ोटो छाँटें",
+        "description": "Mac पर फ़ोटो छाँटने के लिए Louppe और Photo Mechanic की तुलना: कीमत, आवश्यकताएँ, RAW + JPEG जोड़ियाँ, XMP, और Photo Mechanic किसमें अब भी बेहतर है",
+        "file": "photo-mechanic-alternative-mac-hi.md"
+      },
+      "pt": {
+        "title": "Alternativa ao Photo Mechanic para Mac: selecione fotos grátis com o Louppe",
+        "description": "Compare o Louppe e o Photo Mechanic para selecionar fotos no Mac: preço, requisitos, pares RAW + JPEG, XMP, e o que o Photo Mechanic ainda faz melhor",
+        "file": "photo-mechanic-alternative-mac-pt.md"
+      },
+      "ar": {
+        "title": "بديل Photo Mechanic على Mac: فرز الصور مجانًا باستخدام Louppe",
+        "description": "قارن بين Louppe وPhoto Mechanic لفرز الصور على Mac: السعر، والمتطلبات، وأزواج RAW + JPEG، وXMP، وما يتفوّق فيه Photo Mechanic حتى الآن",
+        "file": "photo-mechanic-alternative-mac-ar.md"
+      }
+    }
+  },
+  {
+    "slug": "fastrawviewer-alternative-mac",
+    "title": "FastRawViewer alternative for Mac: free RAW culling with Louppe",
+    "description": "Compare Louppe and FastRawViewer for RAW culling on Mac: price, focus peaking, exposure checks, RAW + JPEG pairs, and where FastRawViewer is the better tool",
+    "file": "fastrawviewer-alternative-mac.md",
+    "status": "published",
+    "cta": {
+      "label": "Try Louppe",
+      "href": "https://apps.apple.com/app/louppe/id6820131477"
+    },
+    "date": "2026-12-08",
+    "cover": {
+      "src": "/media/2026-10-22-canada/morning-glory-1600.webp",
+      "small": "/media/2026-10-22-canada/morning-glory-800.webp",
+      "alt": "A purple morning glory against green leaves",
+      "width": 1600,
+      "height": 1067,
+      "thumbnail": "/media/2026-10-22-canada/morning-glory-400.webp"
+    },
+    "image": {
+      "src": "/media/2026-10-22-canada/morning-glory-social.jpg",
+      "alt": "A purple morning glory against green leaves"
+    },
+    "translations": {
+      "es": {
+        "title": "Alternativa a FastRawViewer para Mac: selecciona fotos RAW gratis con Louppe",
+        "description": "Compara Louppe y FastRawViewer para seleccionar fotos RAW en Mac: precio, realce de enfoque, exposición, pares RAW + JPEG, y cuándo FastRawViewer es mejor herramienta",
+        "file": "fastrawviewer-alternative-mac-es.md"
+      },
+      "zh-Hans": {
+        "title": "Mac 上的 FastRawViewer 替代选择：用 Louppe 免费筛选 RAW 照片",
+        "description": "比较 Louppe 与 FastRawViewer 在 Mac 上筛选 RAW 照片：价格、峰值对焦、曝光检查、RAW + JPEG 配对，以及 FastRawViewer 更适合的场景",
+        "file": "fastrawviewer-alternative-mac-zh.md"
+      },
+      "hi": {
+        "title": "Mac पर FastRawViewer का विकल्प: Louppe से मुफ़्त में RAW फ़ोटो छाँटें",
+        "description": "Mac पर RAW फ़ोटो छाँटने के लिए Louppe और FastRawViewer की तुलना: कीमत, फ़ोकस पीकिंग, एक्सपोज़र की जाँच, RAW + JPEG जोड़ियाँ, और FastRawViewer कब बेहतर है",
+        "file": "fastrawviewer-alternative-mac-hi.md"
+      },
+      "pt": {
+        "title": "Alternativa ao FastRawViewer para Mac: selecione fotos RAW grátis com o Louppe",
+        "description": "Compare o Louppe e o FastRawViewer para selecionar fotos RAW no Mac: preço, realce de foco, exposição, pares RAW + JPEG, e quando o FastRawViewer é a melhor ferramenta",
+        "file": "fastrawviewer-alternative-mac-pt.md"
+      },
+      "ar": {
+        "title": "بديل FastRawViewer على Mac: فرز صور RAW مجانًا باستخدام Louppe",
+        "description": "قارن بين Louppe وFastRawViewer لفرز صور RAW على Mac: السعر، وإبراز التركيز، وفحص التعريض، وأزواج RAW + JPEG، ومتى يكون FastRawViewer الأداة الأفضل",
+        "file": "fastrawviewer-alternative-mac-ar.md"
+      }
+    }
+  },
+  {
+    "slug": "aftershoot-narrative-alternative",
+    "title": "Aftershoot and Narrative Select alternative: free photo culling on Mac",
+    "description": "Compare AI culling in Aftershoot and Narrative with Louppe, a free, open-source Mac app for choosing keepers yourself: prices, platforms, and the Lightroom handoff",
+    "file": "aftershoot-narrative-alternative.md",
+    "status": "published",
+    "cta": {
+      "label": "Try Louppe",
+      "href": "https://apps.apple.com/app/louppe/id6820131477"
+    },
+    "date": "2026-12-08",
+    "cover": {
+      "src": "/media/2026-11-04/grid.webp",
+      "small": "/media/2026-11-04/grid-small.webp",
+      "alt": "Louppe Grid with landscape photos grouped by date, showing stars, color labels, and Yes/No marks on each photo",
+      "width": 1800,
+      "height": 975,
+      "caption": "Grid, captured in Louppe 1.13",
+      "thumbnail": "/media/2026-11-04/grid-400.webp"
+    }
+  },
+  {
     "slug": "sort-jpeg-photos-mac",
-    "title": "How to sort JPEG photos on Mac without importing or editing",
-    "description": "Choose your best JPEG photos on Mac with Louppe. Mark keepers, check your shortlist, and copy the original files to a separate folder",
+    "title": "How to select photos on Mac and keep only the best ones",
+    "description": "Select several JPEG photos at once on Mac, mark keepers with one key in Louppe, check the shortlist, and copy the original files to a new folder without importing or editing",
     "file": "sort-jpeg-photos-mac.md",
     "image": {
       "src": "/media/2026-10-22-interface/jpeg-grid-gallery-social.jpg",
@@ -15,28 +138,28 @@
     },
     "translations": {
       "es": {
-        "title": "Cómo seleccionar fotos JPEG en Mac sin importarlas ni editarlas",
-        "description": "Elige tus mejores fotos JPEG en Mac con Louppe. Marca las que quieras conservar, comprueba tu selección, y copia los archivos originales a otra carpeta",
+        "title": "Cómo seleccionar fotos en Mac y quedarte solo con las mejores",
+        "description": "Selecciona varias fotos a la vez en Mac, marca con una tecla las que quieres conservar en Louppe, revisa tu selección, y copia los JPEG originales a otra carpeta sin importarlos",
         "file": "sort-jpeg-photos-mac-es.md"
       },
       "zh-Hans": {
-        "title": "如何在 Mac 上筛选 JPEG 照片，无需导入或编辑",
-        "description": "用 Louppe 在 Mac 上选出最好的 JPEG 照片。标记入选照片，检查候选照片，再把原始文件复制到单独的文件夹",
+        "title": "Mac 照片筛选：选出最好的 JPEG 照片并复制到文件夹",
+        "description": "在 Mac 上一次选中多张照片，用 Louppe 按一个键标记入选照片，检查候选照片，再把原始 JPEG 文件复制到单独的文件夹，无需导入或编辑",
         "file": "sort-jpeg-photos-mac-zh.md"
       },
       "hi": {
-        "title": "Mac पर बिना इम्पोर्ट या एडिटिंग के JPEG फ़ोटो कैसे छाँटें",
-        "description": "Louppe से Mac पर अपनी सबसे अच्छी JPEG फ़ोटो चुनें। रखने वाली फ़ोटो पर निशान लगाएँ, अपना चयन जाँचें, और मूल फ़ाइलें अलग फ़ोल्डर में कॉपी करें",
+        "title": "Mac पर फ़ोटो कैसे चुनें और सिर्फ़ सबसे अच्छी रखें",
+        "description": "Mac पर एक साथ कई फ़ोटो चुनें, Louppe में एक कुंजी से रखने वाली फ़ोटो चिह्नित करें, अपना चयन जाँचें, और मूल JPEG फ़ाइलें बिना इम्पोर्ट किए अलग फ़ोल्डर में कॉपी करें",
         "file": "sort-jpeg-photos-mac-hi.md"
       },
       "pt": {
-        "title": "Como selecionar fotos JPEG no Mac sem importar nem editar",
-        "description": "Escolha suas melhores fotos JPEG no Mac com o Louppe. Marque as fotos que quer manter, confira sua seleção, e copie os arquivos originais para uma pasta separada",
+        "title": "Como selecionar fotos no Mac e ficar só com as melhores",
+        "description": "Selecione várias fotos de uma vez no Mac, marque com uma tecla as que quer manter no Louppe, confira sua seleção, e copie os JPEG originais para outra pasta sem importar",
         "file": "sort-jpeg-photos-mac-pt.md"
       },
       "ar": {
-        "title": "كيفية فرز صور JPEG على Mac دون استيراد أو تحرير",
-        "description": "اختر أفضل صور JPEG على Mac باستخدام Louppe. ضع علامة على الصور التي ستحتفظ بها، وراجع قائمتك المختارة، وانسخ الملفات الأصلية إلى مجلد منفصل",
+        "title": "كيفية اختيار الصور على Mac والاحتفاظ بأفضلها فقط",
+        "description": "حدّد عدة صور دفعة واحدة على Mac، وضع علامة على الصور التي تحتفظ بها بمفتاح واحد في Louppe، وراجع اختيارك، وانسخ ملفات JPEG الأصلية إلى مجلد منفصل دون استيراد",
         "file": "sort-jpeg-photos-mac-ar.md"
       }
     },
@@ -105,8 +228,8 @@
   },
   {
     "slug": "apolloone-alternative-mac",
-    "title": "ApolloOne alternative for Mac: view and sort photos",
-    "description": "Compare Louppe and ApolloOne for photo viewing and culling on Mac. Browse JPEG and RAW folders, choose keepers, and check the differences before switching",
+    "title": "Free ApolloOne alternative for Mac: view and sort photos with Louppe",
+    "description": "Compare Louppe and ApolloOne for viewing and culling photos on Mac: a free, open-source app for JPEG and RAW folders, keyboard decisions, and the differences to check before switching",
     "file": "apolloone-alternative-mac.md",
     "status": "published",
     "cta": {
@@ -156,8 +279,8 @@
   },
   {
     "slug": "cull-photos-mac-before-lightroom",
-    "title": "How to cull photos on Mac before importing into Lightroom",
-    "description": "Cull photos on Mac for free with Louppe. Review offline, copy your keepers, and start editing in Lightroom Classic, Capture One, or darktable",
+    "title": "How to cull photos for Lightroom on Mac before you import",
+    "description": "Cull a shoot on Mac before importing into Lightroom with free Louppe: mark keepers with one key, then copy them to a folder or write XMP ratings that Lightroom Classic can read",
     "file": "cull-photos-mac-before-lightroom.md",
     "status": "published",
     "cta": {
@@ -166,28 +289,28 @@
     },
     "translations": {
       "es": {
-        "title": "Cómo seleccionar fotos en Mac antes de importarlas en Lightroom",
-        "description": "Selecciona fotos gratis y sin conexión con Louppe en Mac. Copia las elegidas para editarlas en Lightroom Classic, Capture One, o darktable",
+        "title": "Cómo seleccionar fotos para Lightroom en Mac antes de importarlas",
+        "description": "Selecciona una sesión en Mac antes de importarla en Lightroom con Louppe, gratis: marca con una tecla las fotos elegidas y cópialas a una carpeta, o escribe valoraciones XMP que Lightroom Classic puede leer",
         "file": "cull-photos-mac-before-lightroom-es.md"
       },
       "pt": {
-        "title": "Como selecionar fotos no Mac antes de importá-las no Lightroom",
-        "description": "Selecione fotos grátis e offline com o Louppe no Mac. Copie as escolhidas para editar no Lightroom Classic, Capture One, ou darktable",
+        "title": "Como selecionar fotos para o Lightroom no Mac antes de importar",
+        "description": "Selecione um ensaio no Mac antes de importar no Lightroom com o Louppe, grátis: marque as escolhidas com uma tecla e copie-as para uma pasta, ou grave classificações XMP que o Lightroom Classic lê",
         "file": "cull-photos-mac-before-lightroom-pt.md"
       },
       "zh-Hans": {
-        "title": "在导入 Lightroom 前，先在 Mac 上筛选照片",
-        "description": "用免费的 Louppe 在 Mac 上离线筛选照片，再把入选照片复制到文件夹，导入 Lightroom Classic、Capture One 或 darktable",
+        "title": "Lightroom 前置选片：导入前先在 Mac 上筛选照片",
+        "description": "用免费的 Louppe 在导入 Lightroom 前先选片：按一个键标记入选照片，再复制到文件夹，或写入 Lightroom Classic 可读取的 XMP 评分，也适用于 Capture One 和 darktable",
         "file": "cull-photos-mac-before-lightroom-zh.md"
       },
       "hi": {
-        "title": "Lightroom में इम्पोर्ट करने से पहले Mac पर फ़ोटो छाँटें",
-        "description": "मुफ़्त Louppe से Mac पर ऑफ़लाइन फ़ोटो चुनें, उन्हें फ़ोल्डर में कॉपी करें, और Lightroom Classic, Capture One, या darktable में एडिटिंग शुरू करें",
+        "title": "Lightroom के लिए Mac पर फ़ोटो इम्पोर्ट से पहले कैसे छाँटें",
+        "description": "मुफ़्त Louppe से Lightroom में इम्पोर्ट से पहले Mac पर शूट छाँटें: एक कुंजी से रखने वाली फ़ोटो चिह्नित करें, फिर उन्हें फ़ोल्डर में कॉपी करें या Lightroom Classic के पढ़ने लायक XMP रेटिंग लिखें",
         "file": "cull-photos-mac-before-lightroom-hi.md"
       },
       "ar": {
-        "title": "فرز الصور على Mac قبل استيرادها إلى Lightroom",
-        "description": "اختر أفضل صورك على Mac باستخدام Louppe، ثم انسخ الصور المختارة إلى مجلد لتحريرها في Lightroom Classic أو Capture One أو darktable",
+        "title": "كيفية فرز الصور لـ Lightroom على Mac قبل استيرادها",
+        "description": "افرز جلسة التصوير على Mac قبل استيرادها إلى Lightroom باستخدام Louppe المجاني: حدّد الصور المختارة بمفتاح واحد، ثم انسخها إلى مجلد أو اكتب تقييمات XMP يقرؤها Lightroom Classic",
         "file": "cull-photos-mac-before-lightroom-ar.md"
       }
     },

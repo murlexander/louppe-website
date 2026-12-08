@@ -20,7 +20,7 @@ Louppe 直接查看文件原本所在的位置，不需要将它们导入单独�
 
 从图库视图开始，用方向键浏览本次拍摄的照片。如果一张照片值得进入后期，按 **F** 标记为“是”；如果不值得，按 **D** 标记为“否”
 
-这一轮，只需问自己这张照片有没有留下的理由。表情合适吗？主体对焦准确吗？同一瞬间有没有更好的一张？拿不准的照片先不做决定，稍后再看
+这一轮，只需问自己这张照片有没有留下的理由。表情合适吗？主体对焦准确吗？同一瞬间有没有更好的一张？拿不准的照片先保持“未标记”，稍后再看
 
 **“否”只是筛选决定，不会删除照片，也不会将它移到废纸篓**
 
@@ -76,7 +76,13 @@ Louppe 会自动保存决定。关闭文件夹前，等保存完成；以后重�
 
 在 darktable 的光台视图中，使用**添加到库（add to library）**选择入选照片。这样会将现有文件加入图库，不会复制或移动文件。[darktable 导入指南](https://docs.darktable.org/usermanual/5.6/en/overview/workflow/import-review/)解释了它与**复制并导入（copy & import）**的区别
 
-对于这三款编辑软件，这套流程都是通过复制出的文件来传递你的选择。单纯复制照片不会转移 Louppe 中的星级或颜色标签。Louppe 也提供 XMP 元数据导出，但那是另一种交接方式，需要结合所用编辑软件和文件格式另行检查
+对于这三款编辑软件，这套流程都是通过复制出的文件来传递你的选择。单纯复制照片不会转移 Louppe 中的星级或颜色标签
+
+## 或者不复制，直接交接筛选结果
+
+导出 → **元数据（XMP）**会把决定、星级和颜色标签写入原文件旁边的 XMP 附属文件，原文件保持不变。写入前，选择 Lightroom Classic、Capture One 或 darktable 对应的设置。在 Lightroom Classic 中，选中这些照片，再选择**元数据 → 从文件读取元数据（Metadata → Read Metadata from Files）**载入附属文件
+
+**文件 → 打开方式**可以在 Lightroom Classic、Capture One、Photoshop 或预览中打开选中的原文件。Louppe 只负责交出文件；之后是导入还是复制，由编辑软件决定
 
 ## 你是否需要单独的筛片应用？
 
@@ -87,5 +93,7 @@ Louppe 不按媒体类型区别对待：照片、视频、音频，以及只读�
 你也可以直接管理本地文件夹：筛选并选择文件、复制或移动入选文件、重命名文件，以及在预览新层级结构后整理源文件夹。导出默认使用复制
 
 Louppe 不编辑照片，也不会自动替你挑选入选照片。它提供图库、网格、键盘决定和文件导出，让你自己做选择
+
+在比较不同的选片应用？看看 Louppe 与 [Photo Mechanic](/blog/photo-mechanic-alternative-mac/)、[FastRawViewer](/blog/fastrawviewer-alternative-mac/) 以及 [Aftershoot 和 Narrative](/blog/aftershoot-narrative-alternative/)（英文）的比较
 
 打开一组照片前，可以先[观看简短演示](/#review-demo)。如果这套流程有不适合你的地方，[写信告诉我](mailto:a@alex-markin.com)

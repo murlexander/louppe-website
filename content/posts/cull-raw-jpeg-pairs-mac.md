@@ -33,7 +33,7 @@ Grouping changes how you review the pair. The RAW and JPEG remain separate files
 
 Sometimes the camera JPEG is ready to share, while the RAW is worth keeping for a later edit. Sometimes only one version belongs in your selection
 
-For those cases, turn **Treat matching RAW + JPEG as one photo** off. Review the files separately and give each the decision you want. For example, mark the JPEG Yes for an immediate selection and leave the RAW undecided for a later pass
+For those cases, turn **Treat matching RAW + JPEG as one photo** off. Review the files separately and give each the decision you want. For example, mark the JPEG Yes for an immediate selection and leave the RAW Unmarked for a later pass
 
 Turning pairing back on doesn't erase those separate decisions. If the two files disagree, the pair can show a **Mixed** decision. Review it before exporting rather than assuming both files have the same mark
 

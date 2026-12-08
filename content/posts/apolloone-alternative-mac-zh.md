@@ -24,7 +24,7 @@ ApolloOne 的信息来自[开发者的功能页面](https://anogeissus.com/apoll
 
 先从一小组已备份照片的副本开始。[下载 Louppe](/#download)，打开文件夹，在图库中查看。你可以将文件夹拖到程序坞图标或查看窗口上，即使当前已打开其他文件夹也可以。切换前，Louppe 会保存你的决定，并保留窗口大小
 
-默认按 **F** 标记为“是”，按 **D** 标记为“否”。用方向键在照片之间切换。不确定的照片可以暂不决定，也可以按 **1–5** 添加星级，留待下一轮查看。星级与“是／否”决定互不影响
+默认按 **F** 标记为“是”，按 **D** 标记为“否”。用方向键在照片之间切换。不确定的照片可以保持“未标记”，也可以按 **1–5** 添加星级，留待下一轮查看。星级与“是／否”决定互不影响
 
 在**设置 → 键盘快捷键**中，选择键盘图上的键可查看对应操作。选择未分配的键，再点**分配…**即可绑定操作。Dvorak 等布局也可使用物理按键位置。本指南使用默认按键
 
@@ -71,5 +71,7 @@ ApolloOne 的信息来自[开发者的功能页面](https://anogeissus.com/apoll
 如果你想用免费、开源的应用，在本地文件夹中自己筛选并保留想要的照片，可以试试 Louppe
 
 先确认系统要求：**Apple 芯片，以及 macOS 14 或更高版本**。Louppe 不支持 Intel Mac、Windows 或 iPad。它不会编辑照片，也不会自动决定你应该保留哪些照片
+
+在比较不同的选片应用？看看 Louppe 与 [Photo Mechanic](/blog/photo-mechanic-alternative-mac/)、[FastRawViewer](/blog/fastrawviewer-alternative-mac/) 以及 [Aftershoot 和 Narrative](/blog/aftershoot-narrative-alternative/)（英文）的比较
 
 你可以先[观看简短演示](/#review-demo)，再用同一个文件夹试试两个应用。值得比较的是：你能否完成选择，之后回来继续，并最终留下原本想保留的文件

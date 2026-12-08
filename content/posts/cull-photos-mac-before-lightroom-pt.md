@@ -20,7 +20,7 @@ Os atalhos deste guia são os padrões. Em Ajustes → Atalhos de teclado, você
 
 Comece na Galeria e percorra o ensaio com as teclas de seta. Pressione **F** para Sim quando uma fotografia deve fazer parte da sua edição, ou **D** para Não quando ela não deve entrar
 
-Nesta revisão, pergunte se há um motivo para manter a fotografia. A expressão funciona? O assunto está em foco? Existe uma foto melhor do mesmo momento? Deixe sem decisão as fotografias que gerarem dúvida e volte a elas depois
+Nesta revisão, pergunte se há um motivo para manter a fotografia. A expressão funciona? O assunto está em foco? Existe uma foto melhor do mesmo momento? Deixe sem marcação as fotografias que gerarem dúvida e volte a elas depois
 
 **“Não” é uma decisão de revisão. Não exclui a fotografia nem a envia para a Lixeira**
 
@@ -76,7 +76,13 @@ O **darktable** é um editor RAW gratuito e de código aberto com [versões para
 
 Na vista mesa de luz do darktable, use **adicionar à biblioteca (add to library)** para selecionar as fotos escolhidas. Isso adiciona os arquivos existentes à biblioteca sem copiá-los nem movê-los. O [guia de importação do darktable](https://docs.darktable.org/usermanual/5.6/en/overview/workflow/import-review/) explica como essa opção difere de **copiar e importar (copy & import)**
 
-Nos três editores, esse fluxo de trabalho entrega sua seleção por meio dos arquivos que você copiou. Copiar apenas as fotografias não transfere as estrelas nem as etiquetas de cor do Louppe. O Louppe também oferece exportação de metadados XMP, uma transferência separada que você deve conferir com seu editor e seus formatos de arquivo
+Nos três editores, esse fluxo de trabalho entrega sua seleção por meio dos arquivos que você copiou. Copiar apenas as fotografias não transfere as estrelas nem as etiquetas de cor do Louppe
+
+## Ou entregue a seleção sem copiar
+
+Exportar → **Metadados (XMP)** grava decisões, estrelas, e etiquetas de cor em arquivos XMP auxiliares ao lado dos originais, que não mudam. Escolha o ajuste de Lightroom Classic, Capture One, ou darktable antes de gravar. No Lightroom Classic, selecione as fotos e escolha **Metadados → Ler metadados dos arquivos** para carregá-los
+
+**Arquivo → Abrir com** abre os originais selecionados no Lightroom Classic, Capture One, Photoshop, ou Pré-Visualização. O Louppe só entrega os arquivos; se eles serão importados ou copiados depois depende do editor
 
 ## Um app separado para selecionar fotos é útil para você?
 
@@ -87,5 +93,7 @@ O Louppe não distingue o tipo de mídia: fotos, vídeo, áudio, e texto somente
 Você também tem controle direto sobre as pastas locais: filtre e selecione arquivos, copie ou mova as fotos escolhidas, renomeie arquivos, e organize a pasta de origem com uma prévia da nova hierarquia. Exportar copia por padrão
 
 O Louppe não edita fotografias nem escolhe automaticamente quais manter. Ele oferece Galeria, Grade, decisões pelo teclado, e exportação de arquivos para que você faça a escolha
+
+Comparando apps para selecionar fotos? Veja como o Louppe se compara com o [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), o [FastRawViewer](/blog/fastrawviewer-alternative-mac/), e o [Aftershoot e o Narrative](/blog/aftershoot-narrative-alternative/) (em inglês)
 
 Você pode [assistir à demonstração curta](/#review-demo) antes de abrir um ensaio. Se algo no seu fluxo de trabalho não se encaixar, [me escreva](mailto:a@alex-markin.com)

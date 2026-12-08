@@ -20,11 +20,17 @@ Aqui, “selecionar fotos” significa escolher quais imagens manter. Mudar a or
 
 Abra uma foto na Galeria e revise o ensaio uma imagem por vez. Com os atalhos padrão, pressione **F** para Sim e **D** para Não. Use as teclas de seta para voltar a uma imagem
 
-Deixe sem decisão as fotos que gerarem dúvida e volte a elas em uma segunda revisão. Estrelas e etiquetas de cor são opcionais; você pode terminar um ensaio inteiro usando apenas Sim e Não
+Deixe sem marcação as fotos que gerarem dúvida e volte a elas em uma segunda revisão. Estrelas e etiquetas de cor são opcionais; você pode terminar um ensaio inteiro usando apenas Sim e Não
 
 **Marcar Não nunca envia um arquivo para a Lixeira.** A marca registra uma decisão. Limpar é um comando separado que move arquivos para a Lixeira do macOS
 
 O Louppe salva as decisões em `.louppe_session.json` na pasta aberta. Espere a confirmação de salvamento antes de desconectar uma unidade e mantenha esse arquivo se quiser retomar a revisão
+
+## Selecione várias fotos de uma vez
+
+Na Grade, clique com Command nas fotos para adicioná-las à seleção, ou clique com Shift para selecionar todas as fotos entre duas. **⌘A** seleciona todas as fotos exibidas. O Finder e o Apple Fotos também usam o clique com Command para adicionar fotos a uma seleção
+
+Com várias fotos selecionadas, pressione **F** para marcar todas como Sim. Se todas já forem Sim, F as deixa sem marcação. Você também pode arrastar a seleção da Grade para uma pasta do Finder para copiar esses arquivos
 
 <!-- try-louppe -->
 

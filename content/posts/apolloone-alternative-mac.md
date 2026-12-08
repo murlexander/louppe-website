@@ -24,7 +24,7 @@ If you depend on ApolloOne's maps, autofocus-point display, or editing tools, ch
 
 Start with a backed-up copy of a small shoot. [Download Louppe](/#download), open the folder, and review in Gallery. You can drop a folder onto the Dock icon or review window, including while another folder is open. Louppe saves your decisions before switching and keeps the window size
 
-Use the default **F** key for Yes and **D** for No. Move between photographs with the arrow keys. Leave uncertain frames undecided, or add stars with **1–5** for another pass. Stars and Yes/No are independent
+Use the default **F** key for Yes and **D** for No. Move between photographs with the arrow keys. Leave uncertain frames Unmarked, or add stars with **1–5** for another pass. Stars and Yes/No are independent
 
 In **Settings → Keyboard shortcuts**, select a key on the map to see its actions. Select a free key and choose **Assign…** to bind it to an action. You can use physical key positions for layouts such as Dvorak. The keys in this guide are the defaults
 
@@ -71,5 +71,7 @@ Copying photographs alone doesn't transfer stars or colour labels. XMP metadata 
 Try Louppe if you want to make your own selections, work with local folders, and keep the photographs you choose using a free, open-source app
 
 Check the requirements first: **Apple silicon and macOS 14 or later**. Louppe doesn't support Intel Macs, Windows, or iPad. It doesn't edit photographs or automatically decide which pictures you should keep
+
+Comparing culling apps? Read how Louppe compares with [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), [FastRawViewer](/blog/fastrawviewer-alternative-mac/), and [Aftershoot and Narrative](/blog/aftershoot-narrative-alternative/)
 
 You can [watch the short walkthrough](/#review-demo), then try the same folder in both apps. The useful comparison is whether you can make your selection, return to it, and finish with the files you intended to keep

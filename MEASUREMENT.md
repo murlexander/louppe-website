@@ -171,3 +171,33 @@ and [AI search guidance](https://developers.google.com/search/docs/appearance/ai
 Google's AI features require no special optimization beyond search eligibility.
 
 Day-28 review (19 November 2026): both guides stay indexed but remain low-sample and are inconclusive, not continued. The JPEG guide drew a few dozen non-brand impressions across English and translations (average position about 8) and no organic clicks. The RAW guide drew a handful of impressions and no clicks, and neither showed article download intent. Neither threshold for a title or product-connection review was reached, and no query overlap with older guides was observed. Write no new variant of these angles yet.
+
+## 8 December 2026 comparison pages and title rewrite
+
+Search Console's first three months showed most of the site's Google impressions
+on the blog guides, while almost every click with a known query was a search for
+Louppe by name. The English JPEG guide passed 100 impressions without a click,
+which the day-28 rules above treat as a title and intent problem. China was the
+second-largest website audience and a top-three App Store country.
+
+Changes, committed locally on 8 December and published only after Alex approves:
+
+- Three comparison pages for apps people already search for when culling on a Mac:
+  `/blog/photo-mechanic-alternative-mac/` and `/blog/fastrawviewer-alternative-mac/`
+  in all six languages, and `/blog/aftershoot-narrative-alternative/` in English.
+  Competitor facts come from each vendor's own pages, checked on 8 December;
+  re-check prices before any later edit.
+- New titles and descriptions for the JPEG guide (all languages, aimed at
+  "how to select photos on Mac" searches, with a new section on selecting several
+  photos), the Lightroom guide (all languages, aimed at "cull photos for Lightroom"
+  and "Lightroom 前置选片", with the 1.15 XMP and Open With handoff), and the
+  English ApolloOne guide. URLs are unchanged.
+
+Hypotheses: people searching for an alternative to a named culling app click an
+honest comparison and try Louppe; titles that answer the shown query raise the
+click rate of the existing guides. Evaluate each new URL 14 and 28 days after
+publication with the rules above, counting searches that name Photo Mechanic,
+FastRawViewer, Aftershoot, or Narrative as relevant non-brand queries. For the
+retitled guides, compare clicks and impressions per language in the 28 days after
+publication with the 28 days before; below 100 impressions the result is
+inconclusive. Request indexing for the new URLs after publication.

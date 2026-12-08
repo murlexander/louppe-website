@@ -76,14 +76,22 @@ Website work ships independently. Claims must match the released app.
 
 - [ ] **Louppe 1.15 copy, from Alex on 18 November 2026.** Publish with the 1.15 release,
   not before: claims must match the released app.
-  - Change "undecided" to **Unmarked** in `apolloone-alternative-mac`,
+  - [x] Change "undecided" to **Unmarked** in `apolloone-alternative-mac`,
     `cull-raw-jpeg-pairs-mac` and `cull-photos-mac-before-lightroom`, all six
-    languages each, and anywhere else the site names the review states.
+    languages each, and anywhere else the site names the review states. Done
+    8 December with the JPEG guide too; publishes with the comparison pages.
   - Draft in `.drafts/` the fastest-culling article: picks only (Yes, leave the rest
     Unmarked, Clean Up), with decisions for culling and stars/labels for the
     archive. Write for search and AI parsing: question headings, the answer in the
     first sentence, numbered steps, a shortcut table, real limits. Translations
     follow Alex's approval of the English text.
+
+- [ ] **Comparison pages and guide titles, 8 December 2026.** Committed locally,
+  waiting for Alex's approval to publish. See MEASUREMENT.md. After the push:
+  set the publication date in `content/posts.json` if it differs, rebuild, request
+  indexing for the new URLs in Search Console, run `npm run indexnow`, and set the
+  due dates of the two `comparison-pages` reviews in `analytics/reviews.json`.
+  Not translated yet: `aftershoot-narrative-alternative` (five languages).
 
 - [x] **Directory listings merged and live.**
   [awesome-swift-macos-apps #203](https://github.com/jaywcjlove/awesome-swift-macos-apps/pull/203)

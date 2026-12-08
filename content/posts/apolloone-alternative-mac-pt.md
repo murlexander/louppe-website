@@ -24,7 +24,7 @@ Se você depende dos mapas, da exibição dos pontos de foco automático, ou das
 
 Comece com uma cópia de um ensaio pequeno e mantenha um backup separado. [Baixe o Louppe](/#download), abra a pasta, e revise na Galeria. Você pode arrastar uma pasta para o ícone no Dock ou para a janela de revisão, inclusive enquanto outra pasta estiver aberta. O Louppe salva suas decisões antes de trocar e mantém o tamanho da janela
 
-Use a tecla padrão **F** para Sim e **D** para Não. Percorra as fotografias com as teclas de seta. Deixe sem decisão as fotos que gerarem dúvida ou adicione estrelas com **1–5** para outra revisão. Estrelas e decisões Sim/Não são independentes
+Use a tecla padrão **F** para Sim e **D** para Não. Percorra as fotografias com as teclas de seta. Deixe sem marcação as fotos que gerarem dúvida ou adicione estrelas com **1–5** para outra revisão. Estrelas e decisões Sim/Não são independentes
 
 Em **Ajustes → Atalhos de teclado**, selecione uma tecla no mapa para ver suas ações. Selecione uma tecla livre e escolha **Atribuir…** para associá-la a uma ação. Você pode usar posições físicas para layouts como Dvorak. Os atalhos deste guia são os padrões
 
@@ -71,5 +71,7 @@ Copiar apenas as fotografias não transfere as estrelas nem as etiquetas de cor.
 Experimente o Louppe se quiser fazer suas próprias seleções, trabalhar com pastas locais, e manter as fotografias que escolher usando um aplicativo gratuito e de código aberto
 
 Confira primeiro os requisitos: **Apple silicon e macOS 14 ou posterior**. O Louppe não oferece suporte a Macs Intel, Windows, nem iPad. Ele não edita fotografias nem decide automaticamente quais imagens você deve manter
+
+Comparando apps para selecionar fotos? Veja como o Louppe se compara com o [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), o [FastRawViewer](/blog/fastrawviewer-alternative-mac/), e o [Aftershoot e o Narrative](/blog/aftershoot-narrative-alternative/) (em inglês)
 
 Você pode [assistir à demonstração curta](/#review-demo) e depois experimentar a mesma pasta nos dois aplicativos. A comparação útil é saber se você consegue fazer sua seleção, voltar a ela, e terminar com os arquivos que pretendia manter
