@@ -17,6 +17,7 @@
 - `CNAME`: domain
 - `robots.txt`, `sitemap.xml`, and `llms.txt`: crawler discovery
 - `DESIGN-SYSTEM.md`: design rules
+- `workers/louppe-counts/`: Cloudflare Worker for the app’s optional usage counts
 - [BACKLOG.md](BACKLOG.md): open work
 
 ## Navigation prefetch
@@ -46,7 +47,7 @@ are local measurements; total browser RAM and real-network times were not measur
 
 GA4 `G-9P9KKLZ5BN` loads only on HTTPS `louppe.eu` after consent. Previews and copied deployments cannot load it. The `louppe_download` key event in the `Louppe Media Culler` property measures link intent, not installation. `download_method` distinguishes `app_store`, `github`, and `homebrew`; Homebrew clicks open installation instructions.
 
-Page views use canonical paths without queries or fragments, site language, and the built-in content group. Referrers retain only their origin. `download_placement` distinguishes homepage and article buttons. `louppe_article_open` records internal article-link intent using `article_path` and `link_placement`; a page view confirms the subsequent visit. The event-scoped dimensions `page_language`, `download_placement`, `article_path`, `link_placement`, and `download_method` are configured in GA4. See [MEASUREMENT.md](MEASUREMENT.md) for comparisons and limits. Figures from GA4, Search Console, App Store Connect, Cloudflare, and GitHub are collected daily by `scripts/analytics/` into a private store outside this repository; see its "Stats collection" section.
+Page views use canonical paths without queries or fragments, site language, and the built-in content group. Referrers retain only their origin. `download_placement` distinguishes homepage and article buttons. `louppe_article_open` records internal article-link intent using `article_path` and `link_placement`; a page view confirms the subsequent visit. The event-scoped dimensions `page_language`, `download_placement`, `article_path`, `link_placement`, and `download_method` are configured in GA4. See [MEASUREMENT.md](MEASUREMENT.md) for comparisons and limits. Figures from GA4, Search Console, App Store Connect, Cloudflare, GitHub, and the app’s optional usage counts are collected daily by `scripts/analytics/` into a private store outside this repository; see its "Stats collection" section.
 
 Withdrawal, missing consent, and expiry disable collection across tabs. The script rechecks on focus, visibility, and download clicks. Run `npm run test:consent` or `npm test`.
 

@@ -304,6 +304,18 @@ export function parseGithub(env, origin) {
       rows.push(make({ ...snap, metric: 'release_downloads', value: releases.reduce((n, [, v]) => n + v, 0) }));
       for (const [tag, v] of releases) rows.push(make({ ...snap, metric: 'release_downloads', dimension: 'release', dimension_value: tag, value: v }));
     }
+    // Per asset, so installs (Louppe.zip) and Sparkle updates (Louppe-update.zip, from the release that
+    // adds it) read apart. Legacy snapshots have no asset names.
+    if (r.releases) {
+      const perAsset = new Map();
+      for (const x of r.releases) {
+        for (const a of x.assets) {
+          perAsset.set(a.name, (perAsset.get(a.name) || 0) + a.download_count);
+          rows.push(make({ ...snap, metric: 'asset_downloads', dimension: 'release_asset', dimension_value: `${x.tag} ${a.name}`, value: a.download_count }));
+        }
+      }
+      for (const [name, v] of perAsset) rows.push(make({ ...snap, metric: 'asset_downloads', dimension: 'asset', dimension_value: name, value: v }));
+    }
     for (const [key, list, count, unique] of [['views', 'views', 'views', 'unique_visitors'], ['clones', 'clones', 'clones', 'unique_cloners']]) {
       const series = r[key]?.[list] || [];
       for (const p of series) {
@@ -391,6 +403,23 @@ export function finishCloudflare(rows) {
     return { collected_at, source: 'cloudflare', granularity: 'range', period_start: start, period_end: end, metric, dimension, dimension_value, value, origin: 'derived from cloudflare day rows' };
   });
   return [...rows, ...derived];
+}
+
+// The app's optional usage counts (collect.mjs app-counts): cumulative totals at read time, one row per
+// event and "<channel> <cohort>", plus each event's total. Only people who chose Share are counted.
+export function parseAppCounts(env, origin) {
+  if (env.status !== 'ok' || !Array.isArray(env.data?.counts)) return [];
+  const make = rowMaker({ ...env, source: 'app_counts' }, origin);
+  const day = (env.data.read_at || env.collected_at).slice(0, 10);
+  const snap = { granularity: 'snapshot', period_start: day, period_end: day };
+  const rows = [];
+  const totals = new Map();
+  for (const { event, channel, cohort, n } of env.data.counts) {
+    rows.push(make({ ...snap, metric: event, dimension: 'channel_cohort', dimension_value: `${channel} ${cohort}`, value: n }));
+    totals.set(event, (totals.get(event) || 0) + n);
+  }
+  for (const [metric, value] of totals) rows.push(make({ ...snap, metric, value }));
+  return rows;
 }
 
 export function parseItunes(env, origin) {
@@ -626,6 +655,7 @@ export function parseEnvelope(env, origin) {
     case 'github': return parseGithub(env, origin);
     case 'cloudflare': return parseCloudflare(env, origin);
     case 'itunes': return parseItunes(env, origin);
+    case 'app-counts': return parseAppCounts(env, origin);
     default: return [];
   }
 }
