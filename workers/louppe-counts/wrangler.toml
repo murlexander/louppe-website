@@ -1,0 +1,42 @@
+# Louppe usage counts Worker. See README.md for deployment and what is stored.
+name = "louppe-counts"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Served only on the custom domain; no workers.dev or preview URLs.
+workers_dev = false
+preview_urls = false
+routes = [
+  { pattern = "louppe-counts.alex-markin.com", custom_domain = true }
+]
+
+# No request logs, traces, or Logpush.
+logpush = false
+
+[observability]
+enabled = false
+
+[observability.logs]
+enabled = false
+invocation_logs = false
+
+[vars]
+# Earliest accepted cohort week: the ISO week the counting app version ships, or earlier.
+LAUNCH_WEEK = "2026-W50"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "louppe-counts"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+# Per-IP limit kept in Cloudflare's memory, never written to D1. Period must be 10 or 60 seconds;
+# namespace_id is any account-unique integer string.
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1701"
+
+  [ratelimits.simple]
+  limit = 10
+  period = 60
+
+# Secret, set with `wrangler secret put READ_TOKEN`: the bearer token for GET /v1/counts.
