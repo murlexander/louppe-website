@@ -6,7 +6,7 @@ Eu faço o Louppe, então esta comparação vem de um dos lados. Os dados do Fas
 
 | | Louppe | FastRawViewer |
 | --- | --- | --- |
-| Preço | Grátis, com código-fonte sob licença MIT | US$ 23,99 em 8 de dezembro de 2026, anunciado como preço especial até esse dia. Uma licença cobre até dois computadores, com a mesma chave no Mac e no Windows, e teste completo de 30 dias |
+| Preço | Grátis, com código-fonte sob licença MIT | US$ 23,99 em 9 de dezembro de 2026. Uma licença cobre até dois computadores, com a mesma chave no Mac e no Windows, e teste completo de 30 dias |
 | Requisitos no Mac | Apple silicon e macOS 14 ou posterior | macOS 10.13 ou posterior, uma versão para Intel e Apple silicon |
 | Windows | Não | Windows 7 a 11, 64 bits |
 | O que a foto mostra | Prévias abaixo de 100%, renderização RAW da Apple em 100% ou mais | Renderiza os dados RAW; alterna entre o RAW, o JPEG embutido, e um JPEG pareado |

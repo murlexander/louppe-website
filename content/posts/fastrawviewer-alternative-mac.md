@@ -6,7 +6,7 @@ I make Louppe, so this comparison comes from one side. FastRawViewer details com
 
 | | Louppe | FastRawViewer |
 | --- | --- | --- |
-| Price | Free, with MIT-licensed source code | $23.99 on 8 December 2026, listed as a special price until that day. One licence covers up to two computers, Mac and Windows on the same key, with a 30-day fully functional trial |
+| Price | Free, with MIT-licensed source code | $23.99 on 9 December 2026. One licence covers up to two computers, Mac and Windows on the same key, with a 30-day fully functional trial |
 | Mac requirements | Apple silicon and macOS 14 or later | macOS 10.13 or later, one build for Intel and Apple silicon |
 | Windows | No | Windows 7 to 11, 64-bit |
 | What the photo shows | Previews below 100%, Apple's RAW rendering at 100% and above | Renders the RAW data; switches between the RAW, its embedded JPEG, and a paired JPEG |

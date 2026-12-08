@@ -86,12 +86,10 @@ Website work ships independently. Claims must match the released app.
     first sentence, numbered steps, a shortcut table, real limits. Translations
     follow Alex's approval of the English text.
 
-- [ ] **Comparison pages and guide titles, 8 December 2026.** Committed locally,
-  waiting for Alex's approval to publish. See MEASUREMENT.md. After the push:
-  set the publication date in `content/posts.json` if it differs, rebuild, request
-  indexing for the new URLs in Search Console, run `npm run indexnow`, and set the
-  due dates of the two `comparison-pages` reviews in `analytics/reviews.json`.
-  Not translated yet: `aftershoot-narrative-alternative` (five languages).
+- [x] **Comparison pages and guide titles, published 9 December 2026** with
+  Louppe 1.15.0 live on the App Store. See MEASUREMENT.md.
+- [ ] **Translate `aftershoot-narrative-alternative`** into the five other site
+  languages.
 
 - [x] **Directory listings merged and live.**
   [awesome-swift-macos-apps #203](https://github.com/jaywcjlove/awesome-swift-macos-apps/pull/203)
