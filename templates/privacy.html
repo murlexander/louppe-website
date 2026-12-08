@@ -32,11 +32,11 @@
       <header class="post-header">
         <h1>privacy policy</h1>
         <p class="post-deck">Louppe reviews media locally. Google Analytics on this website is optional</p>
-        <p class="article-author">updated 18 November 2026 · Alex Markin · <a href="mailto:a@alex-markin.com">a@alex-markin.com</a></p>
+        <p class="article-author">updated 8 December 2026 · Alex Markin · <a href="mailto:a@alex-markin.com">a@alex-markin.com</a></p>
       </header>
       <div class="article-body">
         <h2 id="app">the Louppe app</h2>
-        <p>Louppe works on your Mac. it has no account, ads, app analytics, or tracking. your media, review decisions, and usage history are not sent to Alex</p>
+        <p>Louppe works on your Mac. it has no account, ads, or tracking. your media and review decisions are not sent to Alex. the app sends three anonymous counts only if you choose Share</p>
 
         <div class="feature-disclosures privacy-details">
           <details>
@@ -48,6 +48,15 @@
 
               <p>session sidecars, backups, preferences, and cached previews may survive closing or uninstalling Louppe. sidecars and exports remain until you remove them. deleting local app data through macOS may erase review decisions or recovery information. Louppe prunes thumbnails and removes completed operation journals</p>
               <p>export copies files by default. moving, renaming, organizing, writing XMP, and sending files to Trash require your chosen actions. cloud or shared-folder services may sync files and sidecars under their own settings and privacy policies</p>
+            </div>
+          </details>
+          <details>
+            <summary>optional usage counts</summary>
+            <div>
+              <p>if you choose Share when Louppe asks, the app sends three counts to Alex through a Cloudflare Worker: that you chose to share, the first time you mark a photo or video Yes or No, and the first time you mark again on another day within 30 days. each count is sent at most once</p>
+              <p>each count holds the event, the app source (Mac App Store or direct download), and a week: the week you chose Share, or the week of your first mark. installs that used Louppe before the counts existed send “existing” instead of a week. the counts carry no device ID, file names, file data, or app version</p>
+              <p>Alex keeps only running totals for each event, app source, and week; nothing is stored per request. Cloudflare sees your IP address in transit. the Worker doesn’t store it, and its request logs are off. Cloudflare handles the connection under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a></p>
+              <p>nothing is sent until you choose Share. turn the counts off anytime in Settings. turning them off stops sending and discards counts not yet sent</p>
             </div>
           </details>
           <details>
@@ -63,7 +72,7 @@
             <summary>updates and Apple resources</summary>
             <div>
               <p>the direct-download app uses Sparkle to check for and download GitHub releases. the host receives connection information, including your IP address. Sparkle system profiling is disabled. turn off automatic checks in Settings → General → Updates. Mac App Store builds use Apple updates without Sparkle</p>
-              <p>in Mac App Store builds, after three successful Copies on two different days, Louppe may ask once per version for a rating with Apple’s standard prompt. the counts stay on your Mac</p>
+              <p>in Mac App Store builds, after three finished jobs on two different days, Louppe may ask for a rating with Apple’s standard prompt, at most once per version and at least 14 days apart. the job tally stays on your Mac and is never sent</p>
               <p>if a selected Apple RAW decoder needs model resources, macOS may download them from Apple. decoding stays local. Apple manages downloads under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a></p>
             </div>
           </details>

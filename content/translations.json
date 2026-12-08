@@ -2151,14 +2151,6 @@
     "pt": "Publicadora na App Store: SAMO DANNI EOOD",
     "ar": "الناشر على App Store: ⁦SAMO DANNI EOOD⁩"
   },
-  "Louppe works on your Mac. it has no account, ads, app analytics, or tracking. your media, review decisions, and usage history are not sent to Alex": {
-    "en": "Louppe works on your Mac. it has no account, ads, app analytics, or tracking. your media, review decisions, and usage history are not sent to Alex",
-    "es": "Louppe funciona en tu Mac. no tiene cuentas, anuncios, analítica de la app ni seguimiento. tus medios, decisiones de revisión e historial de uso no se envían a Alex",
-    "zh-Hans": "Louppe 在您的 Mac 上运行。无需账号，没有广告、应用分析或跟踪。您的媒体、筛选决定和使用历史不会发送给 Alex",
-    "hi": "Louppe आपके Mac पर काम करता है। इसमें खाता, विज्ञापन, ऐप एनालिटिक्स या ट्रैकिंग नहीं है। आपका मीडिया, समीक्षा निर्णय और उपयोग का इतिहास Alex को नहीं भेजा जाता",
-    "pt": "o Louppe funciona no seu Mac. não tem conta, anúncios, análise de uso do app ou rastreamento. sua mídia, decisões de revisão e histórico de uso não são enviados a Alex",
-    "ar": "يعمل Louppe على جهاز Mac الخاص بك. لا يتضمن حسابات أو إعلانات أو تحليلات للتطبيق أو تتبعًا. لا تُرسل وسائطك أو قرارات المراجعة أو سجل الاستخدام إلى Alex"
-  },
   "website data and analytics": {
     "en": "website data and analytics",
     "es": "datos y analítica del sitio",
@@ -2343,14 +2335,6 @@
     "pt": "o Louppe revisa a mídia localmente. o Google Analytics neste site é opcional",
     "ar": "يراجع Louppe الوسائط محليًا. Google Analytics على هذا الموقع اختيارية"
   },
-  "updated 18 November 2026 · Alex Markin ·": {
-    "en": "updated 18 November 2026 · Alex Markin ·",
-    "es": "actualizado el 18 de noviembre de 2026 · Alex Markin ·",
-    "zh-Hans": "更新于 2026 年 11 月 18 日 · Alex Markin ·",
-    "hi": "18 नवंबर 2026 को अपडेट किया गया · Alex Markin ·",
-    "pt": "atualizado em 18 de novembro de 2026 · Alex Markin ·",
-    "ar": "حُدّث في 18 نوفمبر 2026 · Alex Markin ·"
-  },
   "this site uses GitHub Pages and counts visits with Cloudflare Web Analytics, without cookies. Google Analytics is off unless you allow it. change your choice anytime through “analytics” in the footer": {
     "en": "this site uses GitHub Pages and counts visits with Cloudflare Web Analytics, without cookies. Google Analytics is off unless you allow it. change your choice anytime through “analytics” in the footer",
     "es": "este sitio usa GitHub Pages y cuenta las visitas con Cloudflare Web Analytics, sin cookies. Google Analytics permanece desactivado salvo que lo permitas. cambia tu elección cuando quieras en «analítica» al pie de la página",
@@ -2430,14 +2414,6 @@
     "hi": "Louppe आपकी लाइब्रेरी तभी बदलता है जब आप फ़ाइल → ऐल्बम में जोड़ें… चुनकर पुष्टि करते हैं। यह आइटम मौजूदा या नए ऐल्बम में जोड़ता है। मौजूदा ऐल्बम और मूल फ़ाइलें वैसी ही रहती हैं",
     "pt": "o Louppe só altera sua fototeca quando você escolhe Arquivo → Adicionar ao álbum… e confirma. ele adiciona itens a um álbum existente ou novo. álbuns e originais existentes ficam intactos",
     "ar": "لا يغيّر Louppe مكتبتك إلا عندما تختار ملف ← إضافة إلى ألبوم… وتؤكد. يضيف العناصر إلى ألبوم موجود أو جديد، وتبقى الألبومات والأصول الموجودة كما هي"
-  },
-  "in Mac App Store builds, after three successful Copies on two different days, Louppe may ask once per version for a rating with Apple’s standard prompt. the counts stay on your Mac": {
-    "en": "in Mac App Store builds, after three successful Copies on two different days, Louppe may ask once per version for a rating with Apple’s standard prompt. the counts stay on your Mac",
-    "es": "en las versiones de Mac App Store, tras tres copias correctas en dos días distintos, Louppe puede pedir una valoración una vez por versión con el aviso estándar de Apple. los recuentos se quedan en tu Mac",
-    "zh-Hans": "在 Mac App Store 版本中，当你在两个不同的日子成功完成三次复制后，Louppe 可能会通过 Apple 的标准提示在每个版本中请求一次评分。计数只保存在你的 Mac 上",
-    "hi": "Mac App Store संस्करणों में, दो अलग-अलग दिनों में तीन सफल कॉपी के बाद, Louppe हर संस्करण में एक बार Apple के मानक प्रॉम्प्ट से रेटिंग माँग सकता है। गिनती आपके Mac पर ही रहती है",
-    "pt": "nas versões da Mac App Store, após três cópias bem-sucedidas em dois dias diferentes, o Louppe pode pedir uma avaliação uma vez por versão com o aviso padrão da Apple. as contagens ficam no seu Mac",
-    "ar": "في إصدارات Mac App Store، بعد ثلاث عمليات نسخ ناجحة في يومين مختلفين، قد يطلب Louppe تقييمًا مرة واحدة لكل إصدار عبر نافذة Apple القياسية. تبقى الأعداد على جهاز Mac"
   },
   "Louppe Gallery with a mountain sunset, five stars, a purple label, and a Yes mark, beside camera settings and a histogram": {
     "en": "Louppe Gallery with a mountain sunset, five stars, a purple label, and a Yes mark, beside camera settings and a histogram",
@@ -2782,5 +2758,69 @@
     "hi": "फ़ोल्डर देखें और चुनें क्या रखें। संपादन, नक्शे या दो फ़ोटो की सिंक्रनाइज़्ड तुलना नहीं",
     "pt": "veja pastas e escolha o que fica. sem edição, mapas ou comparação sincronizada de duas fotos",
     "ar": "تصفّح المجلدات واختر ما تحتفظ به. بلا تحرير أو خرائط أو مقارنة متزامنة لصورتين"
+  },
+  "updated 8 December 2026 · Alex Markin ·": {
+    "en": "updated 8 December 2026 · Alex Markin ·",
+    "es": "actualizado el 8 de diciembre de 2026 · Alex Markin ·",
+    "zh-Hans": "更新于 2026 年 12 月 8 日 · Alex Markin ·",
+    "hi": "8 दिसंबर 2026 को अपडेट किया गया · Alex Markin ·",
+    "pt": "atualizado em 8 de dezembro de 2026 · Alex Markin ·",
+    "ar": "حُدّث في 8 ديسمبر 2026 · Alex Markin ·"
+  },
+  "Louppe works on your Mac. it has no account, ads, or tracking. your media and review decisions are not sent to Alex. the app sends three anonymous counts only if you choose Share": {
+    "en": "Louppe works on your Mac. it has no account, ads, or tracking. your media and review decisions are not sent to Alex. the app sends three anonymous counts only if you choose Share",
+    "es": "Louppe funciona en tu Mac. no tiene cuentas, anuncios ni seguimiento. tus medios y decisiones de revisión no se envían a Alex. la app envía tres recuentos anónimos solo si eliges Compartir",
+    "zh-Hans": "Louppe 在您的 Mac 上运行。无需账号，没有广告或跟踪。您的媒体和筛选决定不会发送给 Alex。只有在您选择“共享”时，应用才会发送三项匿名计数",
+    "hi": "Louppe आपके Mac पर काम करता है। इसमें खाता, विज्ञापन या ट्रैकिंग नहीं है। आपका मीडिया और समीक्षा निर्णय Alex को नहीं भेजे जाते। ऐप तीन गुमनाम गिनतियाँ तभी भेजता है जब आप साझा करें चुनते हैं",
+    "pt": "o Louppe funciona no seu Mac. não tem conta, anúncios ou rastreamento. sua mídia e suas decisões de revisão não são enviadas a Alex. o app envia três contagens anônimas só se você escolher Compartilhar",
+    "ar": "يعمل Louppe على جهاز Mac الخاص بك. لا يتضمن حسابات أو إعلانات أو تتبعًا. لا تُرسل وسائطك أو قرارات المراجعة إلى Alex. يرسل التطبيق ثلاثة أعداد مجهولة الهوية فقط إذا اخترت المشاركة"
+  },
+  "optional usage counts": {
+    "en": "optional usage counts",
+    "es": "recuentos de uso opcionales",
+    "zh-Hans": "可选的使用计数",
+    "hi": "वैकल्पिक उपयोग गिनतियाँ",
+    "pt": "contagens de uso opcionais",
+    "ar": "أعداد الاستخدام الاختيارية"
+  },
+  "if you choose Share when Louppe asks, the app sends three counts to Alex through a Cloudflare Worker: that you chose to share, the first time you mark a photo or video Yes or No, and the first time you mark again on another day within 30 days. each count is sent at most once": {
+    "en": "if you choose Share when Louppe asks, the app sends three counts to Alex through a Cloudflare Worker: that you chose to share, the first time you mark a photo or video Yes or No, and the first time you mark again on another day within 30 days. each count is sent at most once",
+    "es": "si eliges Compartir cuando Louppe te lo pregunta, la app envía tres recuentos a Alex mediante un Cloudflare Worker: que elegiste compartir, la primera vez que marcas una foto o un vídeo con Sí o No, y la primera vez que vuelves a marcar otro día dentro de 30 días. cada recuento se envía como máximo una vez",
+    "zh-Hans": "如果您在 Louppe 询问时选择“共享”，应用会通过 Cloudflare Worker 向 Alex 发送三项计数：您选择了共享；您第一次将照片或视频标记为“是”或“否”；您在 30 天内的另一天再次标记。每项计数最多发送一次",
+    "hi": "अगर Louppe के पूछने पर आप साझा करें चुनते हैं, तो ऐप Cloudflare Worker के ज़रिए Alex को तीन गिनतियाँ भेजता है: कि आपने साझा करना चुना, पहली बार जब आप किसी फ़ोटो या वीडियो को हाँ या नहीं चिह्नित करते हैं, और पहली बार जब आप 30 दिनों के भीतर किसी दूसरे दिन फिर से चिह्नित करते हैं। हर गिनती ज़्यादा से ज़्यादा एक बार भेजी जाती है",
+    "pt": "se você escolher Compartilhar quando o Louppe perguntar, o app envia três contagens a Alex por meio de um Cloudflare Worker: que você escolheu compartilhar, a primeira vez que você marca uma foto ou vídeo com Sim ou Não, e a primeira vez que marca de novo em outro dia dentro de 30 dias. cada contagem é enviada no máximo uma vez",
+    "ar": "إذا اخترت المشاركة عندما يسألك Louppe، يرسل التطبيق ثلاثة أعداد إلى Alex عبر Cloudflare Worker: أنك اخترت المشاركة، وأول مرة تضع فيها علامة نعم أو لا على صورة أو فيديو، وأول مرة تضع فيها علامة مجددًا في يوم آخر خلال 30 يومًا. يُرسل كل عدد مرة واحدة على الأكثر"
+  },
+  "each count holds the event, the app source (Mac App Store or direct download), and a week: the week you chose Share, or the week of your first mark. installs that used Louppe before the counts existed send “existing” instead of a week. the counts carry no device ID, file names, file data, or app version": {
+    "en": "each count holds the event, the app source (Mac App Store or direct download), and a week: the week you chose Share, or the week of your first mark. installs that used Louppe before the counts existed send “existing” instead of a week. the counts carry no device ID, file names, file data, or app version",
+    "es": "cada recuento contiene el evento, el origen de la app (Mac App Store o descarga directa) y una semana: la semana en que elegiste Compartir o la de tu primera marca. las instalaciones que usaban Louppe antes de que existieran los recuentos envían “existing” en lugar de una semana. los recuentos no incluyen ID de dispositivo, nombres ni datos de archivos, ni la versión de la app",
+    "zh-Hans": "每项计数包含事件、应用来源（Mac App Store 或直接下载）和一个周次：您选择“共享”的那一周，或您首次标记的那一周。在计数推出前已使用 Louppe 的安装会发送“existing”而不是周次。计数不包含设备 ID、文件名、文件数据或应用版本",
+    "hi": "हर गिनती में इवेंट, ऐप का स्रोत (Mac App Store या सीधा डाउनलोड) और एक सप्ताह होता है: वह सप्ताह जब आपने साझा करें चुना, या आपके पहले चिह्न का सप्ताह। गिनतियाँ शुरू होने से पहले से Louppe इस्तेमाल कर रहे इंस्टॉलेशन सप्ताह की जगह “existing” भेजते हैं। गिनतियों में कोई डिवाइस ID, फ़ाइल नाम, फ़ाइल डेटा या ऐप संस्करण नहीं होता",
+    "pt": "cada contagem traz o evento, a origem do app (Mac App Store ou download direto) e uma semana: a semana em que você escolheu Compartilhar ou a da sua primeira marcação. instalações que já usavam o Louppe antes das contagens enviam “existing” em vez de uma semana. as contagens não têm ID de dispositivo, nomes ou dados de arquivos, nem a versão do app",
+    "ar": "يتضمن كل عدد الحدث، ومصدر التطبيق (Mac App Store أو التنزيل المباشر)، وأسبوعًا: الأسبوع الذي اخترت فيه المشاركة، أو أسبوع أول علامة. التثبيتات التي استخدمت Louppe قبل وجود الأعداد ترسل “existing” بدلًا من الأسبوع. لا تحمل الأعداد معرّف جهاز أو أسماء ملفات أو بيانات ملفات أو إصدار التطبيق"
+  },
+  "Alex keeps only running totals for each event, app source, and week; nothing is stored per request. Cloudflare sees your IP address in transit. the Worker doesn’t store it, and its request logs are off. Cloudflare handles the connection under": {
+    "en": "Alex keeps only running totals for each event, app source, and week; nothing is stored per request. Cloudflare sees your IP address in transit. the Worker doesn’t store it, and its request logs are off. Cloudflare handles the connection under",
+    "es": "Alex guarda solo totales acumulados por evento, origen de la app y semana; no se guarda nada por solicitud. Cloudflare ve tu dirección IP durante la transmisión. el Worker no la guarda y sus registros de solicitudes están desactivados. Cloudflare gestiona la conexión según",
+    "zh-Hans": "Alex 只保留按事件、应用来源和周次累计的总数，不保存任何单次请求。Cloudflare 在传输过程中会看到您的 IP 地址。Worker 不会保存它，请求日志也已关闭。Cloudflare 处理该连接时适用",
+    "hi": "Alex हर इवेंट, ऐप स्रोत और सप्ताह के लिए केवल कुल योग रखते हैं; किसी एक अनुरोध का कुछ भी सहेजा नहीं जाता। ट्रांसमिशन के दौरान Cloudflare आपका IP पता देखता है। Worker उसे सहेजता नहीं है और उसके अनुरोध लॉग बंद हैं। Cloudflare यह कनेक्शन संभालता है, जिस पर लागू है",
+    "pt": "Alex guarda só totais acumulados por evento, origem do app e semana; nada é guardado por solicitação. a Cloudflare vê seu endereço IP durante a transmissão. o Worker não o guarda, e os registros de solicitações estão desativados. a Cloudflare trata a conexão conforme",
+    "ar": "يحتفظ Alex فقط بالمجاميع التراكمية لكل حدث ومصدر تطبيق وأسبوع، ولا يُحفظ أي شيء لكل طلب. ترى Cloudflare عنوان IP الخاص بك أثناء النقل. لا يحفظه Worker، وسجلات الطلبات فيه معطّلة. تعالج Cloudflare الاتصال وفق"
+  },
+  "nothing is sent until you choose Share. turn the counts off anytime in Settings. turning them off stops sending and discards counts not yet sent": {
+    "en": "nothing is sent until you choose Share. turn the counts off anytime in Settings. turning them off stops sending and discards counts not yet sent",
+    "es": "no se envía nada hasta que eliges Compartir. desactiva los recuentos cuando quieras en Ajustes. al desactivarlos se deja de enviar y se descartan los recuentos aún no enviados",
+    "zh-Hans": "在您选择“共享”之前不会发送任何内容。可随时在“设置”中关闭计数。关闭后会停止发送，并丢弃尚未发送的计数",
+    "hi": "जब तक आप साझा करें नहीं चुनते, कुछ नहीं भेजा जाता। सेटिंग्स में कभी भी गिनतियाँ बंद करें। बंद करने पर भेजना रुक जाता है और जो गिनतियाँ अभी नहीं भेजी गईं, वे हटा दी जाती हैं",
+    "pt": "nada é enviado até você escolher Compartilhar. desative as contagens quando quiser em Ajustes. ao desativá-las, o envio para e as contagens ainda não enviadas são descartadas",
+    "ar": "لا يُرسل أي شيء حتى تختار المشاركة. أوقف الأعداد في أي وقت من الإعدادات. يؤدي إيقافها إلى التوقف عن الإرسال وحذف الأعداد التي لم تُرسل بعد"
+  },
+  "in Mac App Store builds, after three finished jobs on two different days, Louppe may ask for a rating with Apple’s standard prompt, at most once per version and at least 14 days apart. the job tally stays on your Mac and is never sent": {
+    "en": "in Mac App Store builds, after three finished jobs on two different days, Louppe may ask for a rating with Apple’s standard prompt, at most once per version and at least 14 days apart. the job tally stays on your Mac and is never sent",
+    "es": "en las versiones de Mac App Store, tras tres trabajos terminados en dos días distintos, Louppe puede pedir una valoración con el aviso estándar de Apple, como máximo una vez por versión y con al menos 14 días de separación. el registro de trabajos se queda en tu Mac y nunca se envía",
+    "zh-Hans": "在 Mac App Store 版本中，当您在两个不同的日子完成三项任务后，Louppe 可能会通过 Apple 的标准提示请求评分，每个版本最多一次，且两次请求至少间隔 14 天。任务记录只保存在您的 Mac 上，从不发送",
+    "hi": "Mac App Store संस्करणों में, दो अलग-अलग दिनों में तीन काम पूरे होने के बाद, Louppe Apple के मानक प्रॉम्प्ट से रेटिंग माँग सकता है, हर संस्करण में ज़्यादा से ज़्यादा एक बार और कम से कम 14 दिनों के अंतर पर। कामों का यह हिसाब आपके Mac पर ही रहता है और कभी भेजा नहीं जाता",
+    "pt": "nas versões da Mac App Store, após três tarefas concluídas em dois dias diferentes, o Louppe pode pedir uma avaliação com o aviso padrão da Apple, no máximo uma vez por versão e com pelo menos 14 dias de intervalo. o registro de tarefas fica no seu Mac e nunca é enviado",
+    "ar": "في إصدارات Mac App Store، بعد إكمال ثلاث مهام في يومين مختلفين، قد يطلب Louppe تقييمًا عبر نافذة Apple القياسية، مرة واحدة على الأكثر لكل إصدار وبفاصل 14 يومًا على الأقل. يبقى سجل المهام على جهاز Mac ولا يُرسل أبدًا"
   }
 }
