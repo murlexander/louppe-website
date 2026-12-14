@@ -24,7 +24,8 @@ export const browserSources = {
   'ga4-search-queries-last28': ['ga4', { report: 'search-queries', ranges: ['last28'] }],
   // 60+ country rows page past 12 s, so this one runs longer than a single evaluate (see the skill).
   'search-console-performance-3m-queries-pages-countries': ['search-console', { tabs: ['QUERIES', 'PAGES', 'COUNTRIES'], budgetMs: 40000 }],
-  'search-console-performance-3m-days': ['search-console', { tabs: ['DAYS'] }],
+  // 90+ day rows page past 12 s too (truncated on 14 Dec).
+  'search-console-performance-3m-days': ['search-console', { tabs: ['DAYS'], budgetMs: 40000 }],
   'search-console-sitemaps': ['search-console', { view: 'sitemaps' }],
   'search-console-indexing': ['search-console', { view: 'indexing' }],
 };
