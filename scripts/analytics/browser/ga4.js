@@ -52,8 +52,11 @@ async (opts = {}) => {
     location.href = 'https://analytics.google.com/analytics/web/';
     return finish({ ...envelope, status: 'navigating', error: 'Opened analytics.google.com; run the snippet again.' });
   }
-  // Dashboards load the custom-parameter cards last; wait for them.
+  // Dashboards load the custom-parameter cards last; wait for them. A range with no events never shows
+  // those cards (2–8 Dec 2026), so a zero total with "No data" also counts as loaded.
   const marker = cfg.dashboard ? 'CUSTOM PARAMETER\tEVENT COUNT' : 'Empty Summary Totals cell for Index column';
+  const zero = cfg.dashboard && `\n${cfg.event}\nEvent count\n0\nTotal users\n0\n`;
+  const loaded = (t) => t.includes(marker) || (zero && t.includes(zero) && t.includes('No data'));
   // GA shows the range as "Oct 6 - Nov 3, 2026" or "Oct 21 - 27, 2026"; require the new end date.
   const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const endLabels = (end) => {
@@ -65,7 +68,7 @@ async (opts = {}) => {
     while (Date.now() - started < budget) {
       await sleep(700);
       const t = document.body.innerText;
-      if (t.includes(marker) && endLabels(end).some((l) => t.includes(l)) && t !== previous && t === last) return t;
+      if (loaded(t) && endLabels(end).some((l) => t.includes(l)) && t !== previous && t === last) return t;
       last = t;
     }
     return null;

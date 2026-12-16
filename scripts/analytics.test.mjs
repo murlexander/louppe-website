@@ -75,6 +75,13 @@ test('parseGa4EventDashboard reads totals and parameter cards', () => {
   assert.deepEqual(d.cards[1].rows, [['app_store', 4, 2], ['github', 1, 1]]);
 });
 
+test('parseGa4EventDashboard reads a range with no events as zero', () => {
+  const text = 'Add comparison\nCustom\nDec 2 - Dec 8, 2026\nlouppe_download\nEvent count\n0\nTotal users\n0\nEvent count per active user\n0\nEvent value\n0\nNo data\n';
+  const d = parseGa4EventDashboard(text);
+  assert.deepEqual(d.totals, { event_count: 0, total_users: 0 });
+  assert.deepEqual(d.cards, []);
+});
+
 test('parseSearchConsole reads totals, tables, days, sitemaps, and indexing', () => {
   const perf = {
     source: 'search-console', collected_at: at, status: 'ok', options: { view: 'performance' },
