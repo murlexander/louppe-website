@@ -61,9 +61,9 @@
               <p>a exportação copia por padrão. mover, renomear, organizar, gravar XMP e enviar à lixeira exigem ações escolhidas por você. serviços de nuvem ou pastas compartilhadas podem sincronizar arquivos e dados auxiliares conforme suas próprias configurações e políticas</p>
             </div>
           </details>
-          <details id="usage-counts">
+          <details>
             <summary>contagens de uso opcionais</summary>
-            <div>
+            <div id="usage-counts">
               <p>se você escolher Compartilhar quando o Louppe perguntar, o app envia três contagens a Alex por meio de um Cloudflare Worker: que você escolheu compartilhar, a primeira vez que você marca uma foto ou vídeo com Sim ou Não, e a primeira vez que marca de novo em outro dia dentro de 30 dias. cada contagem é enviada no máximo uma vez</p>
               <p>cada contagem traz o evento, a origem do app (Mac App Store ou download direto) e uma semana: a semana em que você escolheu Compartilhar ou a da sua primeira marcação. instalações que já usavam o Louppe antes das contagens enviam “existing” em vez de uma semana. as contagens não têm ID de dispositivo, nomes ou dados de arquivos, nem a versão do app</p>
               <p>Alex guarda só totais acumulados por evento, origem do app e semana. os totais são mantidos por tempo indeterminado, e nada é guardado por solicitação. a Cloudflare vê seu endereço IP durante a transmissão. o Worker não o guarda, e os registros de solicitações estão desativados. a Cloudflare trata a conexão conforme <a href="https://www.cloudflare.com/privacypolicy/">a política de privacidade da Cloudflare</a></p>
