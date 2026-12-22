@@ -72,6 +72,13 @@ App Store Connect one while the API reports are stale, needs Alex; the snippet t
 partial, skipped, or signed-out source is saved with its reason and reported as
 unknown, never as zero. Earlier receipts were copied in as the first data points.
 
+A collection can report ok and still be wrong, so `ingest.mjs` runs `selfcheck.mjs`.
+It marks a source suspect in `summary.md` and in its own output when the window has
+stopped advancing, every figure is a multiple of 10 (sampling), or the newest day is
+zero although zero days are rare for that source. Suspect rows stay in `metrics.csv`
+unchanged. GA4 has no daily rows, so an empty GA4 range is never suspect. To run the
+check alone, use `node scripts/analytics/selfcheck.mjs`, which writes nothing.
+
 Metric definitions:
 
 - Cloudflare: exact page loads and visits per UTC day, queried one day at a time

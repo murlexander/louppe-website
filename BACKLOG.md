@@ -64,12 +64,6 @@ Website work ships independently. Claims must match the released app.
   recapturing because a macOS screen-sharing indicator covers the traffic lights.
   Foreground capture needs Alex to hand over the unlocked Mac.
 
-## Agent tooling follow-ups (9 November 2026)
-
-- [ ] `scripts/analytics/selfcheck.mjs`, run by `ingest.mjs`, marks a source
-  suspect when its window stops advancing, its figures are all multiples of 10,
-  or its newest day is zero.
-
 ## Release and publicity follow-up
 
 - [ ] **Louppe 1.15 copy, from Alex on 18 November 2026.** Publish with the 1.15 release,

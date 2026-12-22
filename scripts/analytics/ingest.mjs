@@ -6,6 +6,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { addDays, dataDir, daysBetween, localDate, rawDir, writeAtomic } from './lib.mjs';
 import { cloudflareSince, columns, finishCloudflare, finishStoreReports, parseEnvelope } from './parsers.mjs';
+import { describeSuspect, selfcheck } from './selfcheck.mjs';
 
 export function toCsv(rows) {
   const cell = (v) => {
@@ -149,6 +150,8 @@ export function summarize(rows, envelopes, now = new Date()) {
     const prev = latest.get(name);
     if (!prev || (env.collected_at || '') >= (prev.env.collected_at || '')) latest.set(name, { path, env });
   }
+  // A suspect collection keeps its status and its rows; it only gets a note here and under Data quality.
+  const suspects = selfcheck(envelopes).filter((r) => r.reasons.length);
   const problems = [];
   const signedOut = new Set();
   for (const [name, { env }] of [...latest].sort()) {
@@ -156,13 +159,14 @@ export function summarize(rows, envelopes, now = new Date()) {
     // One-off custom-range collections (a review's dates in the name) are never refreshed, so they can't go stale.
     const oneOff = /\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2}/.test(name);
     const stale = day && !oneOff && daysBetween(day, localDate(now)) > 8;
+    const suspect = suspects.some((r) => r.name === name) ? 'suspect, see Data quality' : '';
     const note = [env.error, env.remaining?.length ? `remaining: ${env.remaining.join(', ')}` : '', env.truncated ? 'truncated pages' : '', stale ? 'stale (>8 days)' : ''].filter(Boolean).join('; ');
     // While the API reports are fresh the dashboard is optional (referrers and campaigns only), so its
     // sign-out or age is neither a problem nor a reason to ask Alex to sign in.
     const optional = apiCovers && env.source === 'app-store-connect';
     if (!optional && (env.status !== 'ok' || env.truncated || stale)) problems.push(`${name}: ${env.status}${note ? ` (${note})` : ''}`);
     if (env.status === 'signed_out' && !optional) signedOut.add(signIn[env.source] || env.source);
-    line(`| ${cell(name)} | ${day} | ${env.status} | ${cell(clip([optional && 'optional: referrers and campaigns only, collected when already signed in; API reports cover the funnel', note].filter(Boolean).join('; '), 120))} |`);
+    line(`| ${cell(name)} | ${day} | ${env.status} | ${cell(clip([suspect, optional && 'optional: referrers and campaigns only, collected when already signed in; API reports cover the funnel', note].filter(Boolean).join('; '), 120))} |`);
   }
   line();
   if (signedOut.size) {
@@ -357,6 +361,7 @@ export function summarize(rows, envelopes, now = new Date()) {
   const sitemapBad = match(rows, { source: 'search_console', metric: 'sitemap_fetch_ok', value: 0 }).sort((a, b) => a.period_start.localeCompare(b.period_start)).at(-1);
   if (sitemapBad) notes.push(`Search Console has not fetched ${sitemapBad.dimension_value} successfully (as of ${sitemapBad.period_start}).`);
   for (const p of problems) notes.push(`Collection problem — ${p}. Missing data is unknown, not zero.`);
+  for (const s of suspects) notes.push(`Suspect source — ${describeSuspect(s)}. Its figures are included as collected; check them against the service before using them.`);
   for (const n of notes) line(`- ${n}`);
   line();
   return out.join('\n');
@@ -370,4 +375,5 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   writeAtomic(join(dataDir, 'summary.md'), summarize(rows, envelopes));
   console.log(`${envelopes.length} raw files, ${rows.length} rows in ${csvPath}`);
   console.log(join(dataDir, 'summary.md'));
+  for (const r of selfcheck(envelopes)) if (r.reasons.length) console.log(`suspect: ${describeSuspect(r)}`);
 }
