@@ -48,7 +48,7 @@ Louppe 可以从 [Mac App Store](https://apps.apple.com/app/louppe/id6820131477)
 
 ## 把筛选结果交给编辑软件
 
-导出 → **元数据（XMP）**会把决定、星级和颜色标签写入 XMP 附属文件，并为 Lightroom Classic、Capture One、Adobe Bridge 和 darktable 提供对应设置。原文件保持不变。**文件 → 打开方式**可以在 Lightroom Classic、Capture One、Photoshop 或预览中打开选中的原文件
+导出 → <strong>元数据（XMP）</strong>会把决定、星级和颜色标签写入 XMP 附属文件，并为 Lightroom Classic、Capture One、Adobe Bridge 和 darktable 提供对应设置。原文件保持不变。**文件 → 打开方式**可以在 Lightroom Classic、Capture One、Photoshop 或预览中打开选中的原文件
 
 ## 实际限制
 

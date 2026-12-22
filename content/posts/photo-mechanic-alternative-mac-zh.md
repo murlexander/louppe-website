@@ -42,11 +42,11 @@ Louppe 可以从 [Mac App Store](https://apps.apple.com/app/louppe/id6820131477)
 4. 按 **P** 开启峰值对焦，无需放大就能看到焦点落在哪里；按 **X** 打开剪切叠层，查看高光和阴影剪切
 5. 按 **E** 打开导出，保持选中**复制**，检查匹配数量，再把入选照片复制到新文件夹
 
-**标记为“否”从不会把文件移到废纸篓。**清理是单独的命令，会把文件移到 macOS 废纸篓。在文件夹仍打开、文件仍在废纸篓中时，**⌘Z** 可以恢复这批文件
+<strong>标记为“否”从不会把文件移到废纸篓。</strong>清理是单独的命令，会把文件移到 macOS 废纸篓。在文件夹仍打开、文件仍在废纸篓中时，**⌘Z** 可以恢复这批文件
 
 ## 把筛选结果交给编辑软件
 
-导出 → **元数据（XMP）**会把决定、星级和颜色标签写入 XMP 附属文件，原文件保持不变。它为 Lightroom Classic、Capture One、Adobe Bridge 和 darktable 提供了对应设置。在 Lightroom Classic 中，写入后选择**从文件读取元数据（Read Metadata from Files）**
+导出 → <strong>元数据（XMP）</strong>会把决定、星级和颜色标签写入 XMP 附属文件，原文件保持不变。它为 Lightroom Classic、Capture One、Adobe Bridge 和 darktable 提供了对应设置。在 Lightroom Classic 中，写入后选择**从文件读取元数据（Read Metadata from Files）**
 
 要在编辑软件中打开选中的原文件，使用**文件 → 打开方式**。已安装的 Lightroom Classic、Capture One、Photoshop 和预览会出现在列表中。你也可以把照片从网格拖到 Finder 或其他应用中复制。[在 Lightroom 前筛片的指南](/blog/cull-photos-mac-before-lightroom/)逐步介绍了交接过程
 

@@ -36,7 +36,7 @@ Louppe 会自动保存决定。关闭文件夹前，等保存完成；以后重�
 
 按 **S** 以 100% 查看照片。如果已经缩放或平移过画面，第一次按 S 会先回到居中的 100%；再按一次则回到适应窗口。检查对这张照片重要的细节，比如人像中离镜头较近的那只眼睛
 
-对于 RAW 文件，Louppe 的**快速（Fast）**显示模式在低于 100% 时使用预览，在 100% 及以上时使用 Apple RAW 渲染。RAW 渲染的效果可能与相机 JPEG 或 Lightroom 的渲染不同，因此最终的颜色和曝光调整留给编辑软件
+对于 RAW 文件，Louppe 的<strong>快速（Fast）</strong>显示模式在低于 100% 时使用预览，在 100% 及以上时使用 Apple RAW 渲染。RAW 渲染的效果可能与相机 JPEG 或 Lightroom 的渲染不同，因此最终的颜色和曝光调整留给编辑软件
 
 星级是可选的。如果需要第二层筛选，可以按 **1–5** 为照片评分。星级与“是／否”决定彼此独立：打五星并不会同时把照片标记为“是”
 
@@ -74,13 +74,13 @@ Louppe 会自动保存决定。关闭文件夹前，等保存完成；以后重�
 
 **darktable** 是一款免费、开源的 RAW 编辑软件，提供 [macOS 版本，包括 Apple 芯片版本](https://www.darktable.org/install/)。它可以承担后期编辑这一步，让你在 Mac 上完成一套免费、开源的摄影工作流程
 
-在 darktable 的光台视图中，使用**添加到库（add to library）**选择入选照片。这样会将现有文件加入图库，不会复制或移动文件。[darktable 导入指南](https://docs.darktable.org/usermanual/5.6/en/overview/workflow/import-review/)解释了它与**复制并导入（copy & import）**的区别
+在 darktable 的光台视图中，使用<strong>添加到库（add to library）</strong>选择入选照片。这样会将现有文件加入图库，不会复制或移动文件。[darktable 导入指南](https://docs.darktable.org/usermanual/5.6/en/overview/workflow/import-review/)解释了它与<strong>复制并导入（copy &amp; import）</strong>的区别
 
 对于这三款编辑软件，这套流程都是通过复制出的文件来传递你的选择。单纯复制照片不会转移 Louppe 中的星级或颜色标签
 
 ## 或者不复制，直接交接筛选结果
 
-导出 → **元数据（XMP）**会把决定、星级和颜色标签写入原文件旁边的 XMP 附属文件，原文件保持不变。写入前，选择 Lightroom Classic、Capture One 或 darktable 对应的设置。在 Lightroom Classic 中，选中这些照片，再选择**元数据 → 从文件读取元数据（Metadata → Read Metadata from Files）**载入附属文件
+导出 → <strong>元数据（XMP）</strong>会把决定、星级和颜色标签写入原文件旁边的 XMP 附属文件，原文件保持不变。写入前，选择 Lightroom Classic、Capture One 或 darktable 对应的设置。在 Lightroom Classic 中，选中这些照片，再选择<strong>元数据 → 从文件读取元数据（Metadata → Read Metadata from Files）</strong>载入附属文件
 
 **文件 → 打开方式**可以在 Lightroom Classic、Capture One、Photoshop 或预览中打开选中的原文件。Louppe 只负责交出文件；之后是导入还是复制，由编辑软件决定
 

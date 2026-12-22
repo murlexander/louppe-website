@@ -118,3 +118,10 @@ test('draft isolation, publication, validation and withdrawal', async () => {
     await assert.rejects(load('blog/feed.xml'),{code:'ENOENT'});
   } finally { await rm(root,{recursive:true,force:true}); }
 });
+
+test('generated blog pages show no literal bold markers', async () => {
+  const site = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+  const pages = JSON.parse(await readFile(resolve(site, 'blog/generated-files.json'), 'utf8')).filter(file => file.endsWith('.html'));
+  assert.ok(pages.length > 0);
+  for (const page of pages) assert.ok(!(await readFile(resolve(site, page), 'utf8')).includes('**'), page);
+});
