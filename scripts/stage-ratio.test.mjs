@@ -105,12 +105,13 @@ async function checkStage(root) {
     const dialog = tag(html, /<img id="dialog-image"[^>]*>/, 'dialog-image');
     const link = tag(html, /<a\b[^>]*id="image-link"[^>]*>/, 'image-link');
     const video = tag(html, /<video\b[^>]*data-poster=[^>]*>/, 'Demo video');
-    const source = tag(html, /<source\b[^>]*data-src=[^>]*>/, 'Demo source');
+    const sources = (html.match(/<video\b[^>]*data-poster=[^>]*>[\s\S]*?<\/video>/)?.[0].match(/<source\b[^>]*>/g) ?? []).map(source => tag(source, /.+/s, 'Demo source'));
+    if (!sources.length) problems.push(`${page} Demo video: no source`);
     await check(`${page} #app-image`, image.src, { width: image.width, height: image.height });
     for (const { src, width } of candidates(image.srcset)) await check(`${page} #app-image srcset`, src, { width });
     await check(`${page} #image-link`, link.href, { width: dialog.width, height: dialog.height });
     await check(`${page} Demo poster`, video['data-poster'], { width: video.width, height: video.height });
-    await check(`${page} Demo video`, source['data-src'], { width: video.width, height: video.height });
+    for (const source of sources) await check(`${page} Demo video`, source['data-src'] ?? source.src, { width: video.width, height: video.height });
     // Switching views changes src and height only, so the page's width attribute stays in force.
     for (const { view, src, srcset, height, link: href, large, largeHeight } of views) {
       await check(`${page} ${view} view`, src, { width: image.width, height });
@@ -162,5 +163,12 @@ test('the stage check fails on a swapped asset or a wrong attribute', async () =
     await writeFile(join(root, 'ar/index.html'), arabic.replace(/(<img id="app-image"[^>]*height=")\d+/, '$11200'));
     const { problems } = await checkStage(root);
     assert.ok(problems.length > 0 && problems.every(problem => problem.startsWith('ar/index.html #app-image: ') && problem.endsWith('the page says 1200')), problems.join('\n'));
+    await cp(join(site, 'ar/index.html'), join(root, 'ar/index.html'));
+    // A second format for the Demo, after a correct first one.
+    await writeFile(join(root, 'media/second.mp4'), video);
+    const english = await readFile(join(root, 'index.html'), 'utf8');
+    await writeFile(join(root, 'index.html'), english.replace(/<source\b[^>]*data-src=[^>]*>/, '$&<source data-src="/media/second.mp4" type="video/mp4">'));
+    const { problems: second } = await checkStage(root);
+    assert.ok(second.every(problem => problem.startsWith('index.html Demo video: /media/second.mp4 is ')) && second.some(problem => problem.endsWith('not 24:13')), second.join('\n') || 'the second source was not checked');
   } finally { await rm(root, { recursive: true, force: true }); }
 });
