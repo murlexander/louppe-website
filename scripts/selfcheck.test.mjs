@@ -1,12 +1,12 @@
 // Synthetic data only: never paste collected figures here.
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { buildRows, fromCsv, summarize, toCsv } from './analytics/ingest.mjs';
+import { buildRows, fromCsv, toCsv } from './analytics/ingest.mjs';
 import { addDays, writeRaw } from './analytics/lib.mjs';
 import { selfcheck } from './analytics/selfcheck.mjs';
 
@@ -38,6 +38,15 @@ const ga4 = (day, ranges, name = 'ga4-download-last7+prev7') => wrap({
   source: 'ga4', name, collected_at: `${day}T06:00:00Z`, options: { report: 'download' },
   data: ranges.map(([start, end, events, users]) => ({ range: { start, end }, pages: [`Add comparison\nlouppe_download\nEvent count\n${events}\nTotal users\n${users}\n${events ? `download_method\nCUSTOM PARAMETER\tEVENT COUNT\tTOTAL USERS\n(total)\t${events}\t${users}\napp_store\t${events}\t${users}\n` : 'No data\n'}`] })),
 });
+
+// Saves the envelopes in a temporary store and hands over a way to run the analytics commands on it.
+function withStore(envelopes, use) {
+  const dir = mkdtempSync(join(tmpdir(), 'louppe-selfcheck-'));
+  try {
+    for (const { env } of envelopes) writeRaw(env, new Date(env.collected_at).toISOString().slice(0, 10), join(dir, 'raw'));
+    use(dir, (name) => spawnSync(process.execPath, [fileURLToPath(new URL(`./analytics/${name}.mjs`, import.meta.url))], { encoding: 'utf8', env: { ...process.env, LOUPPE_ANALYTICS_DIR: dir } }));
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+}
 
 const busy = [[31, 22], [28, 19], [44, 27], [35, 23], [29, 18], [41, 33], [38, 26], [27, 21], [33, 24], [36, 25], [42, 31], [39, 28]];
 
@@ -111,12 +120,9 @@ test('repositories in one file are judged apart; failed collections and one-off 
 });
 
 test('ingest reports a suspect source and keeps its status and every row', () => {
-  const good = [cloudflare('2026-12-13', '2026-12-01', busy)];
-  const envelopes = [...good, cloudflare('2026-12-14', '2026-12-13', [[0, 0]])];
-  const dir = mkdtempSync(join(tmpdir(), 'louppe-selfcheck-'));
-  try {
-    for (const { env } of envelopes) writeRaw(env, env.collected_at.slice(0, 10), join(dir, 'raw'));
-    const run = spawnSync(process.execPath, [fileURLToPath(new URL('./analytics/ingest.mjs', import.meta.url))], { encoding: 'utf8', env: { ...process.env, LOUPPE_ANALYTICS_DIR: dir } });
+  const envelopes = [cloudflare('2026-12-13', '2026-12-01', busy), cloudflare('2026-12-14', '2026-12-13', [[0, 0]])];
+  withStore(envelopes, (dir, command) => {
+    const run = command('ingest');
     assert.equal(run.status, 0, run.stderr);
     const lines = run.stdout.trim().split('\n');
     assert.match(lines[0], /^2 raw files, \d+ rows in /);
@@ -128,6 +134,37 @@ test('ingest reports a suspect source and keeps its status and every row', () =>
     const md = readFileSync(join(dir, 'summary.md'), 'utf8');
     assert.match(md, /\| cloudflare \| 2026-12-14 \| ok \| suspect, see Data quality/);
     assert.match(md, /- Suspect source — cloudflare: newest day 2026-12-13 is zero.*Its figures are included as collected/);
-  } finally { rmSync(dir, { recursive: true, force: true }); }
-  assert.doesNotMatch(summarize(buildRows(good), good, new Date('2026-12-13T12:00:00Z')), /suspect/i);
+  });
+  withStore(envelopes.slice(0, 1), (dir, command) => {
+    assert.equal(command('ingest').stdout.trim().split('\n').length, 2);
+    assert.doesNotMatch(readFileSync(join(dir, 'summary.md'), 'utf8'), /suspect|self-check/i);
+  });
+});
+
+test('the check runs on its own and writes nothing', () => {
+  withStore([cloudflare('2026-12-14', '2026-12-01', [...busy, [0, 0]]), ga4('2026-12-14', [['2026-12-07', '2026-12-13', 7, 5]])], (dir, command) => {
+    const run = command('selfcheck');
+    assert.equal(run.status, 0, run.stderr);
+    assert.equal(run.stderr, '');
+    assert.deepEqual(run.stdout.trim().split('\n'), ['suspect  cloudflare: newest day 2026-12-13 is zero, but 0 of the 12 days before were', 'pass     ga4-download-last7+prev7']);
+    assert.deepEqual(readdirSync(dir), ['raw']);
+  });
+});
+
+test('a failing check is reported and does not block the summary', () => {
+  // No parser reads this source, so only the check meets the damaged collection time.
+  const damaged = { env: { source: 'other', name: 'other', status: 'ok', collected_at: 1780000000000, data: [] } };
+  assert.throws(() => selfcheck([damaged]), TypeError);
+  withStore([cloudflare('2026-12-13', '2026-12-01', busy), damaged], (dir, command) => {
+    writeFileSync(join(dir, 'summary.md'), 'old summary');
+    const run = command('ingest');
+    assert.equal(run.status, 0, run.stderr);
+    const failure = run.stdout.trim().split('\n').slice(2);
+    assert.equal(failure.length, 1);
+    assert.match(failure[0], /^self-check failed: .+/);
+    const md = readFileSync(join(dir, 'summary.md'), 'utf8');
+    assert.match(md, /^# Louppe usage and discovery summary/);
+    assert.ok(md.includes(`- ${failure[0]}`));
+    assert.ok(fromCsv(readFileSync(join(dir, 'metrics.csv'), 'utf8')).length > 0);
+  });
 });

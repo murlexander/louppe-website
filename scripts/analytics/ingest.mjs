@@ -2,9 +2,8 @@
 // Rebuilds metrics.csv from every <analytics>/raw/<date>/*.json (see lib.mjs; deduplicated, newest
 // collection wins) and regenerates summary.md. Raw files are the record: metrics.csv is derived, so a
 // parser fix applies to all earlier collections. Usage: node scripts/analytics/ingest.mjs
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
-import { join, relative } from 'node:path';
-import { addDays, dataDir, daysBetween, localDate, rawDir, writeAtomic } from './lib.mjs';
+import { join } from 'node:path';
+import { addDays, dataDir, daysBetween, localDate, readRaw, writeAtomic } from './lib.mjs';
 import { cloudflareSince, columns, finishCloudflare, finishStoreReports, parseEnvelope } from './parsers.mjs';
 import { describeSuspect, selfcheck } from './selfcheck.mjs';
 
@@ -52,22 +51,6 @@ export function merge(...lists) {
 // All raw envelopes -> the rows of metrics.csv.
 export function buildRows(envelopes) {
   return merge(finishCloudflare(finishStoreReports(merge(envelopes.flatMap(({ path, env }) => parseEnvelope(env, path))))));
-}
-
-export function readRaw(dir = rawDir) {
-  const envelopes = [];
-  if (!existsSync(dir)) return envelopes;
-  for (const date of readdirSync(dir).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort()) {
-    for (const file of readdirSync(join(dir, date)).filter((f) => f.endsWith('.json')).sort()) {
-      const path = join(dir, date, file);
-      try {
-        envelopes.push({ path: relative(dataDir, path), env: JSON.parse(readFileSync(path, 'utf8')) });
-      } catch (error) {
-        envelopes.push({ path: relative(dataDir, path), env: { source: file, status: 'failed', error: `Unreadable JSON: ${error.message}`, collected_at: `${date}T00:00:00Z` } });
-      }
-    }
-  }
-  return envelopes;
 }
 
 // ---------- summary helpers ----------
@@ -123,7 +106,17 @@ const cell = (s) => String(s).replaceAll('|', '\\|').replaceAll('\n', ' ');
 
 const signIn = { 'app-store-connect': 'App Store Connect', ga4: 'Google Analytics', 'search-console': 'Search Console' };
 
-export function summarize(rows, envelopes, now = new Date()) {
+// The self-check only advises, so a failure in it must not stop the summary.
+function runSelfcheck(envelopes) {
+  try {
+    return { suspects: selfcheck(envelopes).filter((r) => r.reasons.length) };
+  } catch (error) {
+    return { suspects: [], error: error.message };
+  }
+}
+
+// check: what runSelfcheck returned.
+export function summarize(rows, envelopes, now = new Date(), check = { suspects: [] }) {
   const out = [];
   const line = (s = '') => out.push(s);
   // App Store figures come from the dashboard snippet (app_store) or the API reports (app_store_reports),
@@ -151,7 +144,7 @@ export function summarize(rows, envelopes, now = new Date()) {
     if (!prev || (env.collected_at || '') >= (prev.env.collected_at || '')) latest.set(name, { path, env });
   }
   // A suspect collection keeps its status and its rows; it only gets a note here and under Data quality.
-  const suspects = selfcheck(envelopes).filter((r) => r.reasons.length);
+  const { suspects } = check;
   const problems = [];
   const signedOut = new Set();
   for (const [name, { env }] of [...latest].sort()) {
@@ -362,6 +355,7 @@ export function summarize(rows, envelopes, now = new Date()) {
   if (sitemapBad) notes.push(`Search Console has not fetched ${sitemapBad.dimension_value} successfully (as of ${sitemapBad.period_start}).`);
   for (const p of problems) notes.push(`Collection problem — ${p}. Missing data is unknown, not zero.`);
   for (const s of suspects) notes.push(`Suspect source — ${describeSuspect(s)}. Its figures are included as collected; check them against the service before using them.`);
+  if (check.error) notes.push(`self-check failed: ${check.error}. No source was checked for suspect figures.`);
   for (const n of notes) line(`- ${n}`);
   line();
   return out.join('\n');
@@ -372,8 +366,10 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const rows = buildRows(envelopes);
   const csvPath = join(dataDir, 'metrics.csv');
   writeAtomic(csvPath, toCsv(rows));
-  writeAtomic(join(dataDir, 'summary.md'), summarize(rows, envelopes));
+  const check = runSelfcheck(envelopes);
+  writeAtomic(join(dataDir, 'summary.md'), summarize(rows, envelopes, new Date(), check));
   console.log(`${envelopes.length} raw files, ${rows.length} rows in ${csvPath}`);
   console.log(join(dataDir, 'summary.md'));
-  for (const r of selfcheck(envelopes)) if (r.reasons.length) console.log(`suspect: ${describeSuspect(r)}`);
+  for (const r of check.suspects) console.log(`suspect: ${describeSuspect(r)}`);
+  if (check.error) console.log(`self-check failed: ${check.error}`);
 }

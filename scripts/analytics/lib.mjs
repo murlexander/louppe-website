@@ -1,7 +1,7 @@
 // Shared paths and helpers for the private analytics store. In Alex's workspace it is
 // louppe/analytics/, beside (not inside) this public repository; set LOUPPE_ANALYTICS_DIR elsewhere.
-import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync } from 'node:fs';
+import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const siteRoot = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -68,4 +68,21 @@ export function writeRaw(payload, date = localDate(), root = rawDir) {
       return file;
     }
   }
+}
+
+// Every raw file as { path, env }, oldest day first; an unreadable file becomes a failed envelope.
+export function readRaw(dir = rawDir) {
+  const envelopes = [];
+  if (!existsSync(dir)) return envelopes;
+  for (const date of readdirSync(dir).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort()) {
+    for (const file of readdirSync(join(dir, date)).filter((f) => f.endsWith('.json')).sort()) {
+      const path = join(dir, date, file);
+      try {
+        envelopes.push({ path: relative(dataDir, path), env: JSON.parse(readFileSync(path, 'utf8')) });
+      } catch (error) {
+        envelopes.push({ path: relative(dataDir, path), env: { source: file, status: 'failed', error: `Unreadable JSON: ${error.message}`, collected_at: `${date}T00:00:00Z` } });
+      }
+    }
+  }
+  return envelopes;
 }

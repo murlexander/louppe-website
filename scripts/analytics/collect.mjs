@@ -5,8 +5,7 @@
 // ingest and the summary report it instead of treating it as zero.
 import { execFileSync } from 'node:child_process';
 import { appStoreReports, knownInstances } from './asc-reports.mjs';
-import { readRaw } from './ingest.mjs';
-import { addDays, envelope, utcDate, writeRaw } from './lib.mjs';
+import { addDays, envelope, readRaw, utcDate, writeRaw } from './lib.mjs';
 import { cloudflareSince } from './parsers.mjs';
 
 export const githubRepos = ['murlexander/louppe-media-culler', 'murlexander/louppe-website'];

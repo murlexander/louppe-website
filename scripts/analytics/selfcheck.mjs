@@ -5,7 +5,7 @@
 //   - its newest day is zero although zero days are rare for it (the day is not processed yet).
 // It only reports: no row is dropped or changed. ingest.mjs adds the result to summary.md.
 // Usage: node scripts/analytics/selfcheck.mjs   → one line per source; reads the raw files, writes nothing.
-import { daysBetween } from './lib.mjs';
+import { daysBetween, readRaw } from './lib.mjs';
 import { parseEnvelope } from './parsers.mjs';
 
 // Most days a healthy window may end before its collection date. Collections from November and December
@@ -113,6 +113,5 @@ export function selfcheck(envelopes) {
 export const describeSuspect = ({ name, source, reasons }) => `${name}${source.includes('/') ? ` (${source.split('/')[1]})` : ''}: ${reasons.join('; ')}`;
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const { readRaw } = await import('./ingest.mjs');
   for (const r of selfcheck(readRaw())) console.log(r.reasons.length ? `suspect  ${describeSuspect(r)}` : `pass     ${describeSuspect({ ...r, reasons: [] }).replace(/: $/, '')}`);
 }

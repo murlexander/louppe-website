@@ -76,7 +76,7 @@ A collection can report ok and still be wrong, so `ingest.mjs` runs `selfcheck.m
 It marks a source suspect in `summary.md` and in its own output when the window has
 stopped advancing, every figure is a multiple of 10 (sampling), or the newest day is
 zero although zero days are rare for that source. Suspect rows stay in `metrics.csv`
-unchanged. GA4 has no daily rows, so an empty GA4 range is never suspect. To run the
+unchanged. If the check itself fails, both places say so and the summary is still written. GA4 has no daily rows, so an empty GA4 range is never suspect. To run the
 check alone, use `node scripts/analytics/selfcheck.mjs`, which writes nothing.
 
 Metric definitions:
