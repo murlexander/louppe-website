@@ -47,7 +47,7 @@
       </header>
       <div class="article-body">
         <h2 id="app">Louppe 应用</h2>
-        <p>Louppe 在您的 Mac 上运行。无需账号，没有广告或跟踪。您的媒体和筛选决定不会发送给 Alex。只有在您选择“共享”时，应用才会发送三项匿名计数</p>
+        <p>Louppe 在您的 Mac 上运行。无需账号，没有广告或跟踪。您的媒体和筛选决定不会发送给 Alex。只有在您选择“共享”时，应用才会发送匿名统计数据</p>
 
         <div class="feature-disclosures privacy-details">
           <details>
@@ -62,12 +62,12 @@
             </div>
           </details>
           <details>
-            <summary>可选的使用计数</summary>
+            <summary>可选的使用统计</summary>
             <div id="usage-counts">
               <p>如果您在 Louppe 询问时选择“共享”，应用会通过 Cloudflare Worker 向 Alex 发送三项计数：您选择了共享；您第一次将照片或视频标记为“是”或“否”；您在 30 天内的另一天再次标记。每项计数最多发送一次</p>
               <p>每项计数包含事件、应用来源（Mac App Store 或直接下载）和一个周次：您选择“共享”的那一周，或您首次标记的那一周。在计数推出前已使用 Louppe 的安装会发送“existing”而不是周次。计数不包含设备 ID、文件名、文件数据或应用版本</p>
               <p>Alex 只保留按事件、应用来源和周次累计的总数。这些总数会无限期保留，不保存任何单次请求。Cloudflare 在传输过程中会看到您的 IP 地址。Worker 不会保存它，请求日志也已关闭。Cloudflare 处理该连接时适用 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 隐私政策</a></p>
-              <p>在您选择“共享”之前，以及计数关闭期间，不会发送任何内容。可随时在“设置”中关闭或开启计数。如果您之后开启，Louppe 会发送已发生事件的计数，例如您的首次标记。另一天的再次标记只有在首次标记后 30 天内发生才会发送</p>
+              <p>在您选择“共享”之前，以及共享关闭期间，不会发送任何内容。可随时在“设置”中关闭或开启“共享匿名统计数据”。如果您之后开启，Louppe 会发送已发生事件的计数，例如您的首次标记。另一天的再次标记只有在首次标记后 30 天内发生才会发送</p>
             </div>
           </details>
           <details>

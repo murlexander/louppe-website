@@ -2735,21 +2735,21 @@
     "pt": "atualizado em 22 de dezembro de 2026 · Alex Markin ·",
     "ar": "حُدّث في 22 ديسمبر 2026 · Alex Markin ·"
   },
-  "Louppe works on your Mac. it has no account, ads, or tracking. your media and review decisions are not sent to Alex. the app sends three anonymous counts only if you choose Share": {
-    "en": "Louppe works on your Mac. it has no account, ads, or tracking. your media and review decisions are not sent to Alex. the app sends three anonymous counts only if you choose Share",
-    "es": "Louppe funciona en tu Mac. no tiene cuentas, anuncios ni seguimiento. tus medios y decisiones de revisión no se envían a Alex. la app envía tres recuentos anónimos solo si eliges Compartir",
-    "zh-Hans": "Louppe 在您的 Mac 上运行。无需账号，没有广告或跟踪。您的媒体和筛选决定不会发送给 Alex。只有在您选择“共享”时，应用才会发送三项匿名计数",
-    "hi": "Louppe आपके Mac पर काम करता है। इसमें खाता, विज्ञापन या ट्रैकिंग नहीं है। आपका मीडिया और समीक्षा निर्णय Alex को नहीं भेजे जाते। ऐप तीन गुमनाम गिनतियाँ तभी भेजता है जब आप साझा करें चुनते हैं",
-    "pt": "o Louppe funciona no seu Mac. não tem conta, anúncios ou rastreamento. sua mídia e suas decisões de revisão não são enviadas a Alex. o app envia três contagens anônimas só se você escolher Compartilhar",
-    "ar": "يعمل Louppe على جهاز Mac الخاص بك. لا يتضمن حسابات أو إعلانات أو تتبعًا. لا تُرسل وسائطك أو قرارات المراجعة إلى Alex. يرسل التطبيق ثلاثة أعداد مجهولة الهوية فقط إذا اخترت المشاركة"
+  "Louppe works on your Mac. it has no account, ads, or tracking. your media and review decisions are not sent to Alex. the app sends anonymous stats only if you choose Share": {
+    "en": "Louppe works on your Mac. it has no account, ads, or tracking. your media and review decisions are not sent to Alex. the app sends anonymous stats only if you choose Share",
+    "es": "Louppe funciona en tu Mac. no tiene cuentas, anuncios ni seguimiento. tus medios y decisiones de revisión no se envían a Alex. la app envía datos anónimos solo si eliges Compartir",
+    "zh-Hans": "Louppe 在您的 Mac 上运行。无需账号，没有广告或跟踪。您的媒体和筛选决定不会发送给 Alex。只有在您选择“共享”时，应用才会发送匿名统计数据",
+    "hi": "Louppe आपके Mac पर काम करता है। इसमें खाता, विज्ञापन या ट्रैकिंग नहीं है। आपका मीडिया और समीक्षा निर्णय Alex को नहीं भेजे जाते। ऐप गुमनाम आँकड़े तभी भेजता है जब आप साझा करें चुनते हैं",
+    "pt": "o Louppe funciona no seu Mac. não tem conta, anúncios ou rastreamento. sua mídia e suas decisões de revisão não são enviadas a Alex. o app envia dados anônimos só se você escolher Compartilhar",
+    "ar": "يعمل Louppe على جهاز Mac الخاص بك. لا يتضمن حسابات أو إعلانات أو تتبعًا. لا تُرسل وسائطك أو قرارات المراجعة إلى Alex. يرسل التطبيق إحصاءات مجهولة الهوية فقط إذا اخترت المشاركة"
   },
-  "optional usage counts": {
-    "en": "optional usage counts",
-    "es": "recuentos de uso opcionales",
-    "zh-Hans": "可选的使用计数",
-    "hi": "वैकल्पिक उपयोग गिनतियाँ",
-    "pt": "contagens de uso opcionais",
-    "ar": "أعداد الاستخدام الاختيارية"
+  "optional usage stats": {
+    "en": "optional usage stats",
+    "es": "datos de uso opcionales",
+    "zh-Hans": "可选的使用统计",
+    "hi": "वैकल्पिक उपयोग आँकड़े",
+    "pt": "dados de uso opcionais",
+    "ar": "إحصاءات الاستخدام الاختيارية"
   },
   "if you choose Share when Louppe asks, the app sends three counts to Alex through a Cloudflare Worker: that you chose to share, the first time you mark a photo or video Yes or No, and the first time you mark again on another day within 30 days. each count is sent at most once": {
     "en": "if you choose Share when Louppe asks, the app sends three counts to Alex through a Cloudflare Worker: that you chose to share, the first time you mark a photo or video Yes or No, and the first time you mark again on another day within 30 days. each count is sent at most once",
@@ -2775,13 +2775,13 @@
     "pt": "nas versões da Mac App Store, após três tarefas concluídas em dois dias diferentes, o Louppe pode pedir uma avaliação com o aviso padrão da Apple, no máximo uma vez por versão e com pelo menos 14 dias de intervalo. o registro de tarefas fica no seu Mac e nunca é enviado",
     "ar": "في إصدارات Mac App Store، بعد إكمال ثلاث مهام في يومين مختلفين، قد يطلب Louppe تقييمًا عبر نافذة Apple القياسية، مرة واحدة على الأكثر لكل إصدار وبفاصل 14 يومًا على الأقل. يبقى سجل المهام على جهاز Mac ولا يُرسل أبدًا"
   },
-  "no account, ads, or tracking. anonymous counts only if you choose Share. free, MIT licensed": {
-    "en": "no account, ads, or tracking. anonymous counts only if you choose Share. free, MIT licensed",
-    "es": "sin cuenta, anuncios ni seguimiento. recuentos anónimos solo si eliges Compartir. gratis, licencia MIT",
-    "zh-Hans": "无需账号，没有广告或跟踪。只有在您选择“共享”时才发送匿名计数。免费，采用 MIT 许可证",
-    "hi": "न खाता, न विज्ञापन, न ट्रैकिंग। गुमनाम गिनतियाँ तभी, जब आप साझा करें चुनें। मुफ़्त, MIT लाइसेंस के तहत",
-    "pt": "sem conta, anúncios ou rastreamento. contagens anônimas só se você escolher Compartilhar. grátis, licença MIT",
-    "ar": "بلا حساب أو إعلانات أو تتبع. أعداد مجهولة الهوية فقط إذا اخترت المشاركة. مجاني بترخيص MIT"
+  "no account, ads, or tracking. anonymous stats only if you choose Share. free, MIT licensed": {
+    "en": "no account, ads, or tracking. anonymous stats only if you choose Share. free, MIT licensed",
+    "es": "sin cuenta, anuncios ni seguimiento. datos anónimos solo si eliges Compartir. gratis, licencia MIT",
+    "zh-Hans": "无需账号，没有广告或跟踪。只有在您选择“共享”时才发送匿名统计数据。免费，采用 MIT 许可证",
+    "hi": "न खाता, न विज्ञापन, न ट्रैकिंग। गुमनाम आँकड़े तभी, जब आप साझा करें चुनें। मुफ़्त, MIT लाइसेंस के तहत",
+    "pt": "sem conta, anúncios ou rastreamento. dados anônimos só se você escolher Compartilhar. grátis, licença MIT",
+    "ar": "بلا حساب أو إعلانات أو تتبع. إحصاءات مجهولة الهوية فقط إذا اخترت المشاركة. مجاني بترخيص MIT"
   },
   "Alex keeps only running totals for each event, app source, and week. the totals are kept indefinitely, and nothing is stored per request. Cloudflare sees your IP address in transit. the Worker doesn’t store it, and its request logs are off. Cloudflare handles the connection under": {
     "en": "Alex keeps only running totals for each event, app source, and week. the totals are kept indefinitely, and nothing is stored per request. Cloudflare sees your IP address in transit. the Worker doesn’t store it, and its request logs are off. Cloudflare handles the connection under",
@@ -2791,12 +2791,12 @@
     "pt": "Alex guarda só totais acumulados por evento, origem do app e semana. os totais são mantidos por tempo indeterminado, e nada é guardado por solicitação. a Cloudflare vê seu endereço IP durante a transmissão. o Worker não o guarda, e os registros de solicitações estão desativados. a Cloudflare trata a conexão conforme",
     "ar": "يحتفظ Alex فقط بالمجاميع التراكمية لكل حدث ومصدر تطبيق وأسبوع. تُحفظ هذه المجاميع إلى أجل غير مسمى، ولا يُحفظ أي شيء لكل طلب. ترى Cloudflare عنوان IP الخاص بك أثناء النقل. لا يحفظه Worker، وسجلات الطلبات فيه معطّلة. تعالج Cloudflare الاتصال وفق"
   },
-  "nothing is sent until you choose Share, and nothing is sent while the counts are off. turn them off or on anytime in Settings. if you turn them on later, Louppe sends the counts for things that already happened, such as your first mark. a mark on another day is sent only if it came within 30 days of your first mark": {
-    "en": "nothing is sent until you choose Share, and nothing is sent while the counts are off. turn them off or on anytime in Settings. if you turn them on later, Louppe sends the counts for things that already happened, such as your first mark. a mark on another day is sent only if it came within 30 days of your first mark",
-    "es": "no se envía nada hasta que eliges Compartir, ni mientras los recuentos estén desactivados. actívalos o desactívalos cuando quieras en Ajustes. si los activas más tarde, Louppe envía los recuentos de lo que ya ocurrió, como tu primera marca. una marca en otro día solo se envía si fue dentro de los 30 días posteriores a tu primera marca",
-    "zh-Hans": "在您选择“共享”之前，以及计数关闭期间，不会发送任何内容。可随时在“设置”中关闭或开启计数。如果您之后开启，Louppe 会发送已发生事件的计数，例如您的首次标记。另一天的再次标记只有在首次标记后 30 天内发生才会发送",
-    "hi": "जब तक आप साझा करें नहीं चुनते, और जब तक गिनतियाँ बंद हैं, कुछ नहीं भेजा जाता। सेटिंग्स में कभी भी गिनतियाँ बंद या चालू करें। अगर आप उन्हें बाद में चालू करते हैं, तो Louppe उन बातों की गिनतियाँ भेजता है जो पहले हो चुकी हैं, जैसे आपका पहला चिह्न। किसी दूसरे दिन का चिह्न तभी भेजा जाता है जब वह आपके पहले चिह्न के 30 दिनों के भीतर हुआ हो",
-    "pt": "nada é enviado até você escolher Compartilhar, nem enquanto as contagens estiverem desativadas. ative ou desative as contagens quando quiser em Ajustes. se você ativá-las depois, o Louppe envia as contagens do que já aconteceu, como sua primeira marcação. uma marcação em outro dia só é enviada se ocorreu dentro de 30 dias da sua primeira marcação",
-    "ar": "لا يُرسل أي شيء حتى تختار المشاركة، ولا أثناء إيقاف الأعداد. أوقف الأعداد أو شغّلها في أي وقت من الإعدادات. إذا شغّلتها لاحقًا، يرسل Louppe أعداد ما حدث بالفعل، مثل أول علامة. لا تُرسل علامة في يوم آخر إلا إذا جاءت خلال 30 يومًا من أول علامة"
+  "nothing is sent until you choose Share, and nothing is sent while sharing is off. turn Share anonymous stats off or on anytime in Settings. if you turn it on later, Louppe sends the counts for things that already happened, such as your first mark. a mark on another day is sent only if it came within 30 days of your first mark": {
+    "en": "nothing is sent until you choose Share, and nothing is sent while sharing is off. turn Share anonymous stats off or on anytime in Settings. if you turn it on later, Louppe sends the counts for things that already happened, such as your first mark. a mark on another day is sent only if it came within 30 days of your first mark",
+    "es": "no se envía nada hasta que eliges Compartir, ni mientras la opción esté desactivada. activa o desactiva Compartir datos anónimos cuando quieras en Ajustes. si la activas más tarde, Louppe envía los recuentos de lo que ya ocurrió, como tu primera marca. una marca en otro día solo se envía si fue dentro de los 30 días posteriores a tu primera marca",
+    "zh-Hans": "在您选择“共享”之前，以及共享关闭期间，不会发送任何内容。可随时在“设置”中关闭或开启“共享匿名统计数据”。如果您之后开启，Louppe 会发送已发生事件的计数，例如您的首次标记。另一天的再次标记只有在首次标记后 30 天内发生才会发送",
+    "hi": "जब तक आप साझा करें नहीं चुनते, और जब तक साझा करना बंद है, कुछ नहीं भेजा जाता। सेटिंग्स में कभी भी “गुमनाम आँकड़े साझा करें” बंद या चालू करें। अगर आप इसे बाद में चालू करते हैं, तो Louppe उन बातों की गिनतियाँ भेजता है जो पहले हो चुकी हैं, जैसे आपका पहला चिह्न। किसी दूसरे दिन का चिह्न तभी भेजा जाता है जब वह आपके पहले चिह्न के 30 दिनों के भीतर हुआ हो",
+    "pt": "nada é enviado até você escolher Compartilhar, nem enquanto a opção estiver desativada. ative ou desative Compartilhar dados anônimos quando quiser em Ajustes. se você ativá-la depois, o Louppe envia as contagens do que já aconteceu, como sua primeira marcação. uma marcação em outro dia só é enviada se ocorreu dentro de 30 dias da sua primeira marcação",
+    "ar": "لا يُرسل أي شيء حتى تختار المشاركة، ولا أثناء إيقاف المشاركة. أوقف «مشاركة إحصاءات مجهولة الهوية» أو شغّلها في أي وقت من الإعدادات. إذا شغّلتها لاحقًا، يرسل Louppe أعداد ما حدث بالفعل، مثل أول علامة. لا تُرسل علامة في يوم آخر إلا إذا جاءت خلال 30 يومًا من أول علامة"
   }
 }

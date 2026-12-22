@@ -36,7 +36,7 @@
       </header>
       <div class="article-body">
         <h2 id="app">the Louppe app</h2>
-        <p>Louppe works on your Mac. it has no account, ads, or tracking. your media and review decisions are not sent to Alex. the app sends three anonymous counts only if you choose Share</p>
+        <p>Louppe works on your Mac. it has no account, ads, or tracking. your media and review decisions are not sent to Alex. the app sends anonymous stats only if you choose Share</p>
 
         <div class="feature-disclosures privacy-details">
           <details>
@@ -51,12 +51,12 @@
             </div>
           </details>
           <details>
-            <summary>optional usage counts</summary>
+            <summary>optional usage stats</summary>
             <div id="usage-counts">
               <p>if you choose Share when Louppe asks, the app sends three counts to Alex through a Cloudflare Worker: that you chose to share, the first time you mark a photo or video Yes or No, and the first time you mark again on another day within 30 days. each count is sent at most once</p>
               <p>each count holds the event, the app source (Mac App Store or direct download), and a week: the week you chose Share, or the week of your first mark. installs that used Louppe before the counts existed send “existing” instead of a week. the counts carry no device ID, file names, file data, or app version</p>
               <p>Alex keeps only running totals for each event, app source, and week. the totals are kept indefinitely, and nothing is stored per request. Cloudflare sees your IP address in transit. the Worker doesn’t store it, and its request logs are off. Cloudflare handles the connection under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a></p>
-              <p>nothing is sent until you choose Share, and nothing is sent while the counts are off. turn them off or on anytime in Settings. if you turn them on later, Louppe sends the counts for things that already happened, such as your first mark. a mark on another day is sent only if it came within 30 days of your first mark</p>
+              <p>nothing is sent until you choose Share, and nothing is sent while sharing is off. turn Share anonymous stats off or on anytime in Settings. if you turn it on later, Louppe sends the counts for things that already happened, such as your first mark. a mark on another day is sent only if it came within 30 days of your first mark</p>
             </div>
           </details>
           <details>
