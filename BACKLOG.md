@@ -81,7 +81,7 @@ Website work ships independently. Claims must match the released app.
 - [x] **Comparison pages and guide titles, published 9 December 2026** with
   Louppe 1.15.0 live on the App Store. See MEASUREMENT.md.
 - [ ] **Translate `aftershoot-narrative-alternative`** into the five other site
-  languages.
+  languages: translated on branch, awaiting Alex's approval to publish.
 
 - [x] **Directory listings merged and live.**
   [awesome-swift-macos-apps #203](https://github.com/jaywcjlove/awesome-swift-macos-apps/pull/203)

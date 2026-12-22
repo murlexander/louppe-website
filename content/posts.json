@@ -120,6 +120,33 @@
       "height": 975,
       "caption": "Grid, captured in Louppe 1.13",
       "thumbnail": "/media/2026-11-04/grid-400.webp"
+    },
+    "translations": {
+      "es": {
+        "title": "Alternativa a Aftershoot y Narrative Select: selecciona fotos gratis en Mac",
+        "description": "Compara la selección con IA de Aftershoot y Narrative con Louppe, una app gratuita y de código abierto para Mac en la que eliges tú: precios, plataformas, y el paso a Lightroom",
+        "file": "aftershoot-narrative-alternative-es.md"
+      },
+      "zh-Hans": {
+        "title": "Aftershoot 和 Narrative Select 替代选择：在 Mac 上免费筛选照片",
+        "description": "比较 Aftershoot 与 Narrative 的 AI 选片和 Louppe。Louppe 是一款免费、开源的 Mac 应用，由你自己挑选照片。内容包括价格、平台，以及与 Lightroom 的交接",
+        "file": "aftershoot-narrative-alternative-zh.md"
+      },
+      "hi": {
+        "title": "Aftershoot और Narrative Select का विकल्प: Mac पर मुफ़्त में फ़ोटो छाँटें",
+        "description": "Aftershoot और Narrative की AI छँटाई की तुलना Louppe से, जो ख़ुद फ़ोटो चुनने के लिए Mac का मुफ़्त, ओपन-सोर्स ऐप है: कीमतें, प्लेटफ़ॉर्म, और Lightroom तक पहुँचाना",
+        "file": "aftershoot-narrative-alternative-hi.md"
+      },
+      "pt": {
+        "title": "Alternativa ao Aftershoot e ao Narrative Select: selecione fotos grátis no Mac",
+        "description": "Compare a seleção com IA do Aftershoot e do Narrative com o Louppe, um app gratuito e de código aberto para Mac em que você mesmo escolhe: preços, plataformas, e a entrega ao Lightroom",
+        "file": "aftershoot-narrative-alternative-pt.md"
+      },
+      "ar": {
+        "title": "بديل Aftershoot وNarrative Select: فرز الصور مجانًا على Mac",
+        "description": "قارن الفرز بالذكاء الاصطناعي في Aftershoot وNarrative مع Louppe، وهو تطبيق مجاني ومفتوح المصدر على Mac تختار فيه الصور بنفسك: الأسعار، والأنظمة، والتسليم إلى Lightroom",
+        "file": "aftershoot-narrative-alternative-ar.md"
+      }
     }
   },
   {
