@@ -94,6 +94,6 @@ Você também tem controle direto sobre as pastas locais: filtre e selecione arq
 
 O Louppe não edita fotografias nem escolhe automaticamente quais manter. Ele oferece Galeria, Grade, decisões pelo teclado, e exportação de arquivos para que você faça a escolha
 
-Comparando apps para selecionar fotos? Veja como o Louppe se compara com o [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), o [FastRawViewer](/blog/fastrawviewer-alternative-mac/), e o [Aftershoot e o Narrative](/blog/aftershoot-narrative-alternative/) (em inglês)
+Comparando apps para selecionar fotos? Veja como o Louppe se compara com o [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), o [FastRawViewer](/blog/fastrawviewer-alternative-mac/), e o [Aftershoot e o Narrative](/blog/aftershoot-narrative-alternative/)
 
 Você pode [assistir à demonstração curta](/#review-demo) antes de abrir um ensaio. Se algo no seu fluxo de trabalho não se encaixar, [me escreva](mailto:a@alex-markin.com)

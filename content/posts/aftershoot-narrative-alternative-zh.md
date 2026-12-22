@@ -1,6 +1,6 @@
 Aftershoot 和 Narrative（原名 Narrative Select）用 AI 选片。它们会标出闭眼和对焦不实的照片，把相似画面分组，并替你挑选照片或给照片排名，按月或按年付费。Louppe 是一款免费、开源的 Mac 应用，走的是另一条路。每张照片都由你自己看、自己决定，应用提供峰值对焦、重复照片和连拍分组，以及每次决定后自动前往下一张照片
 
-Louppe 是我开发的，所以这篇比较站在其中一方。Aftershoot 的信息来自其官方的[首页](https://aftershoot.com/)、[选片页面](https://aftershoot.com/selects/)、[修图页面](https://aftershoot.com/edit/)和[下载页面](https://aftershoot.com/downloads/)。Narrative 的信息来自其官方的[选片页面](https://narrative.so/select)、[价格页面](https://narrative.so/pricing)和[系统要求](https://help.narrative.so/en/articles/7337411-what-are-the-minimum-system-requirements-for-narrative)。所有信息的核对日期均为 2026 年 12 月 8 日。Louppe 的信息对应 1.15 版
+Louppe 是我开发的，所以这篇比较站在其中一方。Aftershoot 的信息来自其官方的[首页](https://aftershoot.com/)、[选片页面](https://aftershoot.com/selects/)、[编辑页面](https://aftershoot.com/edit/)和[下载页面](https://aftershoot.com/downloads/)。Narrative 的信息来自其官方的[选片页面](https://narrative.so/select)、[价格页面](https://narrative.so/pricing)和[系统要求](https://help.narrative.so/en/articles/7337411-what-are-the-minimum-system-requirements-for-narrative)。所有信息的核对日期均为 2026 年 12 月 8 日。Louppe 的信息对应 1.15 版
 
 ## Louppe、Aftershoot 与 Narrative 对比一览
 
@@ -12,7 +12,7 @@ Louppe 是我开发的，所以这篇比较站在其中一方。Aftershoot 的�
 | 由谁挑选 | 每张照片都由你标记 | AI 按目标数量挑选照片，并标出模糊、闭眼和重复的照片 | AI 检查眼睛和对焦；从 Standard 开始，还会把照片分成 Scenes，并在每个 Scene 内为照片排名 |
 | 重复照片与连拍 | 在你的 Mac 上把完全重复的照片、可能相似的照片和连拍分组；从不标记它们 | AI 将重复照片分组 | 从 Standard 开始，Scenes 把同一时刻的相似照片归为一组 |
 | 交接到 Lightroom Classic | 包含决定、星级和颜色标签的 XMP 附属文件，或使用“打开方式” | 导出入选照片，附带星级和颜色标签 | 一键把选中的照片发送到 Lightroom Classic |
-| 修图 | 不支持 | AI 修图属于单独的方案，按年付费每月 30 美元起 | Standard 及以上方案包含 AI 修图 |
+| 编辑 | 不支持 | AI 编辑属于单独的方案，按年付费每月 30 美元起 | Standard 及以上方案包含 AI 编辑 |
 | 视频 | 与照片一起筛选 | 我查看的页面中没有提到 | 支持的文件列表中没有视频格式 |
 
 两家服务都表示会在你的电脑上处理照片。在 Mac 上，Narrative 还能把照片发送到 Lightroom、Photoshop 和 Capture One。Narrative 的部分功能需要 Apple 芯片和 macOS 14
@@ -21,7 +21,7 @@ Louppe 是我开发的，所以这篇比较站在其中一方。Aftershoot 的�
 
 如果你拍婚礼或活动，一天就可能拍下几千张人物照片。在这种场合，AI 选片物有所值。它能比你更快地找出闭眼、脸部跑焦和几乎相同的画面。Louppe 没有人脸或眼睛检测，也不为照片排名
 
-两家服务也都能修图。如果你想用一份订阅在进入 Lightroom 之前完成选片并套用自己的风格，Louppe 不提供这项功能
+两家服务也都能编辑照片。如果你想用一份订阅在进入 Lightroom 之前完成选片并套用自己的风格，Louppe 不提供这项功能
 
 ## 什么情况下自己挑选更合适
 
@@ -45,7 +45,7 @@ Louppe 可以从 [Mac App Store](https://apps.apple.com/app/louppe/id6820131477)
 
 ## 把筛选结果交给编辑软件
 
-导出 → **元数据（XMP）** 会把决定、星级和颜色标签写入附属文件，供 Lightroom Classic、Capture One、Adobe Bridge 或 darktable 使用，原文件保持不变。在 Lightroom Classic 中，写入后选择**从文件读取元数据（Read Metadata from Files）**。**文件 → 打开方式**可以在 Lightroom Classic、Capture One、Photoshop 或预览中打开选中的原文件。[在 Lightroom 前筛片的指南](/blog/cull-photos-mac-before-lightroom/)逐步介绍了整个过程
+导出 → <strong>元数据（XMP）</strong>会把决定、星级和颜色标签写入附属文件，供 Lightroom Classic、Capture One、Adobe Bridge 或 darktable 使用，原文件保持不变。在 Lightroom Classic 中，写入后选择**从文件读取元数据（Read Metadata from Files）**。**文件 → 打开方式**可以在 Lightroom Classic、Capture One、Photoshop 或预览中打开选中的原文件。[在 Lightroom 前筛片的指南](/blog/cull-photos-mac-before-lightroom/)逐步介绍了整个过程
 
 ## 实际限制
 

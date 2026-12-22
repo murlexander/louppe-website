@@ -72,6 +72,6 @@ Prueba Louppe si quieres hacer tus propias selecciones, trabajar con carpetas lo
 
 Comprueba primero los requisitos: **Apple silicon y macOS 14 o posterior**. Louppe no es compatible con Macs Intel, Windows, ni iPad. No edita fotografías ni decide automáticamente qué imágenes debes conservar
 
-¿Comparas apps para seleccionar fotos? Mira cómo se compara Louppe con [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), [FastRawViewer](/blog/fastrawviewer-alternative-mac/), y [Aftershoot y Narrative](/blog/aftershoot-narrative-alternative/) (en inglés)
+¿Comparas apps para seleccionar fotos? Mira cómo se compara Louppe con [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), [FastRawViewer](/blog/fastrawviewer-alternative-mac/), y [Aftershoot y Narrative](/blog/aftershoot-narrative-alternative/)
 
 Puedes [ver la demostración breve](/#review-demo) y después probar la misma carpeta en las dos aplicaciones. La comparación útil es si puedes hacer tu selección, volver a ella, y terminar con los archivos que querías conservar

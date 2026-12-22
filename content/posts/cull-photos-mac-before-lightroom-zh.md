@@ -94,6 +94,6 @@ Louppe 不按媒体类型区别对待：照片、视频、音频，以及只读�
 
 Louppe 不编辑照片，也不会自动替你挑选入选照片。它提供图库、网格、键盘决定和文件导出，让你自己做选择
 
-在比较不同的选片应用？看看 Louppe 与 [Photo Mechanic](/blog/photo-mechanic-alternative-mac/)、[FastRawViewer](/blog/fastrawviewer-alternative-mac/) 以及 [Aftershoot 和 Narrative](/blog/aftershoot-narrative-alternative/)（英文）的比较
+在比较不同的选片应用？看看 Louppe 与 [Photo Mechanic](/blog/photo-mechanic-alternative-mac/)、[FastRawViewer](/blog/fastrawviewer-alternative-mac/) 以及 [Aftershoot 和 Narrative](/blog/aftershoot-narrative-alternative/) 的比较
 
 打开一组照片前，可以先[观看简短演示](/#review-demo)。如果这套流程有不适合你的地方，[写信告诉我](mailto:a@alex-markin.com)

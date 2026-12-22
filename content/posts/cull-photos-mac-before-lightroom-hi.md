@@ -94,6 +94,6 @@ Louppe मीडिया के प्रकार में फ़र्क �
 
 Louppe फ़ोटो एडिट नहीं करता और रखने लायक फ़ोटो अपने आप नहीं चुनता। यह गैलरी, ग्रिड, कीबोर्ड से फ़ैसले, और फ़ाइल निर्यात देता है, ताकि चुनाव आप कर सकें
 
-फ़ोटो छाँटने वाले ऐप की तुलना कर रहे हैं? देखें कि Louppe की तुलना [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), [FastRawViewer](/blog/fastrawviewer-alternative-mac/), और [Aftershoot और Narrative](/blog/aftershoot-narrative-alternative/) (अंग्रेज़ी में) से कैसी है
+फ़ोटो छाँटने वाले ऐप की तुलना कर रहे हैं? देखें कि Louppe की तुलना [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), [FastRawViewer](/blog/fastrawviewer-alternative-mac/), और [Aftershoot और Narrative](/blog/aftershoot-narrative-alternative/) से कैसी है
 
 किसी शूट को खोलने से पहले आप [छोटा वीडियो देखकर तरीका समझ सकते हैं](/#review-demo)। अगर आपके काम करने के तरीके में कुछ मेल न खाए, तो [मुझे लिखें](mailto:a@alex-markin.com)

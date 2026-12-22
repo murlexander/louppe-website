@@ -72,6 +72,6 @@ RAW फ़ाइलों के लिए तेज़ (Fast) डिस्प�
 
 पहले ज़रूरतें जाँचें: **Apple silicon और macOS 14 या बाद का संस्करण**। Louppe, Intel Mac, Windows, या iPad पर नहीं चलता। यह तस्वीरें एडिट नहीं करता और अपने आप तय नहीं करता कि आपको कौन-सी फ़ोटो रखनी चाहिए
 
-फ़ोटो छाँटने वाले ऐप की तुलना कर रहे हैं? देखें कि Louppe की तुलना [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), [FastRawViewer](/blog/fastrawviewer-alternative-mac/), और [Aftershoot और Narrative](/blog/aftershoot-narrative-alternative/) (अंग्रेज़ी में) से कैसी है
+फ़ोटो छाँटने वाले ऐप की तुलना कर रहे हैं? देखें कि Louppe की तुलना [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), [FastRawViewer](/blog/fastrawviewer-alternative-mac/), और [Aftershoot और Narrative](/blog/aftershoot-narrative-alternative/) से कैसी है
 
 आप [छोटा वीडियो देखकर तरीका समझ सकते हैं](/#review-demo), फिर एक ही फ़ोल्डर दोनों ऐप में आज़माएँ। उपयोगी तुलना यह है कि क्या आप चयन कर सकते हैं, बाद में उस पर लौट सकते हैं, और आख़िर में वही फ़ाइलें रख सकते हैं जिन्हें रखना चाहते थे

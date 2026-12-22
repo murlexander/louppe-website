@@ -72,6 +72,6 @@ ApolloOne 的信息来自[开发者的功能页面](https://anogeissus.com/apoll
 
 先确认系统要求：**Apple 芯片，以及 macOS 14 或更高版本**。Louppe 不支持 Intel Mac、Windows 或 iPad。它不会编辑照片，也不会自动决定你应该保留哪些照片
 
-在比较不同的选片应用？看看 Louppe 与 [Photo Mechanic](/blog/photo-mechanic-alternative-mac/)、[FastRawViewer](/blog/fastrawviewer-alternative-mac/) 以及 [Aftershoot 和 Narrative](/blog/aftershoot-narrative-alternative/)（英文）的比较
+在比较不同的选片应用？看看 Louppe 与 [Photo Mechanic](/blog/photo-mechanic-alternative-mac/)、[FastRawViewer](/blog/fastrawviewer-alternative-mac/) 以及 [Aftershoot 和 Narrative](/blog/aftershoot-narrative-alternative/) 的比较
 
 你可以先[观看简短演示](/#review-demo)，再用同一个文件夹试试两个应用。值得比较的是：你能否完成选择，之后回来继续，并最终留下原本想保留的文件

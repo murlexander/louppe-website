@@ -72,6 +72,6 @@ Experimente o Louppe se quiser fazer suas próprias seleções, trabalhar com pa
 
 Confira primeiro os requisitos: **Apple silicon e macOS 14 ou posterior**. O Louppe não oferece suporte a Macs Intel, Windows, nem iPad. Ele não edita fotografias nem decide automaticamente quais imagens você deve manter
 
-Comparando apps para selecionar fotos? Veja como o Louppe se compara com o [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), o [FastRawViewer](/blog/fastrawviewer-alternative-mac/), e o [Aftershoot e o Narrative](/blog/aftershoot-narrative-alternative/) (em inglês)
+Comparando apps para selecionar fotos? Veja como o Louppe se compara com o [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), o [FastRawViewer](/blog/fastrawviewer-alternative-mac/), e o [Aftershoot e o Narrative](/blog/aftershoot-narrative-alternative/)
 
 Você pode [assistir à demonstração curta](/#review-demo) e depois experimentar a mesma pasta nos dois aplicativos. A comparação útil é saber se você consegue fazer sua seleção, voltar a ela, e terminar com os arquivos que pretendia manter

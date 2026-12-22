@@ -6,7 +6,7 @@ Eu faço o Louppe, então esta comparação vem de um dos lados. Os dados do Aft
 
 | | Louppe | Aftershoot | Narrative |
 | --- | --- | --- | --- |
-| Preço da seleção | Grátis, com código-fonte sob licença MIT | US$ 10 por mês no plano anual, ou US$ 15 no mensal | A partir de US$ 10 por mês no plano anual, ou US$ 15 no mensal. Scenes e a classificação começam no plano Standard, a US$ 20 por mês no plano anual ou US$ 29 no mensal |
+| Preço da seleção | Grátis, com código-fonte sob licença MIT | US$ 10 por mês no plano anual, ou US$ 15 no mensal | A partir de US$ 10 por mês no plano anual, ou US$ 15 no mensal. Scenes e o ranking das fotos começam no plano Standard, a US$ 20 por mês no plano anual ou US$ 29 no mensal |
 | Opção gratuita | O app inteiro | Teste de 30 dias com acesso completo | Teste gratuito do plano mais alto; sem plano gratuito permanente |
 | Plataformas | Macs com Apple silicon e macOS 14 ou posterior | Mac (Intel e Apple silicon, macOS Catalina ou posterior) e Windows | macOS 12 ou posterior e Windows 11 |
 | Quem escolhe | Você marca cada foto | A IA escolhe fotos até uma quantidade definida e aponta desfoque, olhos fechados, e duplicatas | A IA verifica olhos e foco; a partir do Standard, agrupa as fotos em Scenes e classifica cada uma dentro da sua Scene |
@@ -19,7 +19,7 @@ Os dois serviços dizem que processam as fotos no seu computador. O Narrative ta
 
 ## Quando vale a pena pagar pela seleção com IA
 
-Se você fotografa casamentos ou eventos, um único dia pode render milhares de fotos de pessoas. É aí que a seleção com IA vale o preço. Ela encontra olhos fechados, rostos fora de foco, e fotos quase idênticas mais rápido do que você. O Louppe não detecta rostos nem olhos e não classifica fotos
+Se você fotografa casamentos ou eventos, um único dia pode render milhares de fotos de pessoas. É aí que a seleção com IA vale o preço. Ela encontra olhos fechados, rostos fora de foco, e fotos quase idênticas mais rápido do que você. O Louppe não detecta rostos nem olhos e não ordena as fotos da melhor para a pior
 
 Os dois serviços também editam. Se você quer uma única assinatura para selecionar e aplicar o seu estilo antes do Lightroom, o Louppe não oferece isso
 

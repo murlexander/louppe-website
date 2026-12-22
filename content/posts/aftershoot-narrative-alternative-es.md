@@ -6,7 +6,7 @@ Creo Louppe, así que esta comparación viene de una de las partes. Los datos de
 
 | | Louppe | Aftershoot | Narrative |
 | --- | --- | --- | --- |
-| Precio de la selección | Gratis, con código fuente bajo licencia MIT | 10 USD al mes con pago anual, o 15 USD con pago mensual | Desde 10 USD al mes con pago anual, o 15 USD con pago mensual. Scenes y la clasificación empiezan en el plan Standard, a 20 USD al mes con pago anual o 29 USD con pago mensual |
+| Precio de la selección | Gratis, con código fuente bajo licencia MIT | 10 USD al mes con pago anual, o 15 USD con pago mensual | Desde 10 USD al mes con pago anual, o 15 USD con pago mensual. Scenes y el ranking de fotos empiezan en el plan Standard, a 20 USD al mes con pago anual o 29 USD con pago mensual |
 | Opción gratuita | La app completa | Prueba de 30 días con acceso completo | Prueba gratuita de su plan más alto; sin plan gratuito permanente |
 | Plataformas | Mac con Apple silicon y macOS 14 o posterior | Mac (Intel y Apple silicon, macOS Catalina o posterior) y Windows | macOS 12 o posterior y Windows 11 |
 | Quién elige | Tú marcas cada foto | La IA elige fotos hasta un número objetivo y señala desenfoque, ojos cerrados, y duplicados | La IA revisa ojos y enfoque; desde Standard, agrupa las fotos en Scenes y clasifica cada una dentro de su Scene |
@@ -19,7 +19,7 @@ Los dos servicios dicen que procesan las fotos en tu ordenador. Narrative tambi�
 
 ## Cuándo merece la pena pagar por la selección con IA
 
-Si fotografías bodas o eventos, un solo día puede dejar miles de fotos de personas. Ahí la selección con IA justifica su precio. Encuentra ojos cerrados, caras fuera de foco, y tomas casi idénticas más rápido que tú. Louppe no detecta caras ni ojos y no clasifica fotos
+Si fotografías bodas o eventos, un solo día puede dejar miles de fotos de personas. Ahí la selección con IA justifica su precio. Encuentra ojos cerrados, caras fuera de foco, y tomas casi idénticas más rápido que tú. Louppe no detecta caras ni ojos y no ordena las fotos de mejor a peor
 
 Los dos servicios también editan. Si quieres una sola suscripción para seleccionar y aplicar tu estilo antes de Lightroom, Louppe no ofrece eso
 
