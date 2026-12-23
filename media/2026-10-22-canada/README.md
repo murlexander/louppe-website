@@ -18,3 +18,7 @@ hashes, delivery hashes, and crops. Selected RAFs, embedded previews, full
 capture inputs, and editable export scripts stay outside the public repository
 in `media-library/2026-10-22-canada/`. No new Canada app screenshots were
 captured: background capture failed with ScreenCaptureKit error -3811.
+
+`glass-blocks-*` (23 December 2026) is a 3:2 crop of the portrait `glass-light`
+master, made with `cwebp -q 82 -m 6`, so the cover matches the other landscapes.
+`media/2026-11-04/gallery-400.webp` was resized from `gallery.webp` the same way.

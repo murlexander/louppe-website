@@ -42,6 +42,45 @@
     "rawSha256": "4b22276dab94f242bb07c062c933cb4da9879d14c9bdbf77134973b2f9ec8af2"
   },
   {
+    "file": "glass-blocks-800.webp",
+    "source": "media-library/2026-10-22-canada/exports/glass-light/glass-light-2400.webp",
+    "crop": {
+      "x": 0,
+      "y": 540,
+      "width": 2400,
+      "height": 1600
+    },
+    "sha256": "1457cf18a4b4934a54b5c8bf5b39a4a1bd05ae6053435b6a60cdf7f3f6d40620",
+    "kind": "camera-preview derivative",
+    "rawSha256": "4b22276dab94f242bb07c062c933cb4da9879d14c9bdbf77134973b2f9ec8af2"
+  },
+  {
+    "file": "glass-blocks-1600.webp",
+    "source": "media-library/2026-10-22-canada/exports/glass-light/glass-light-2400.webp",
+    "crop": {
+      "x": 0,
+      "y": 540,
+      "width": 2400,
+      "height": 1600
+    },
+    "sha256": "fa748dbd700ed419915fb30f1ba6480df81a2f6c3aa20c5b46e8b370bb181e8e",
+    "kind": "camera-preview derivative",
+    "rawSha256": "4b22276dab94f242bb07c062c933cb4da9879d14c9bdbf77134973b2f9ec8af2"
+  },
+  {
+    "file": "glass-blocks-400.webp",
+    "source": "media-library/2026-10-22-canada/exports/glass-light/glass-light-2400.webp",
+    "crop": {
+      "x": 0,
+      "y": 540,
+      "width": 2400,
+      "height": 1600
+    },
+    "sha256": "4ec909901ec5518df3dd2cce635b3e6f936e8db50c9cc957f2cf41b9c55a6a38",
+    "kind": "camera-preview derivative",
+    "rawSha256": "4b22276dab94f242bb07c062c933cb4da9879d14c9bdbf77134973b2f9ec8af2"
+  },
+  {
     "file": "streetcar-wires-800.webp",
     "source": "media-library/2026-10-22-canada/exports/streetcar-wires/streetcar-wires-800.webp",
     "sha256": "db0dba3b4a834f1d364cf6d1c97f7e5c15ffb7923c4eb60603bf1760e494bd53",

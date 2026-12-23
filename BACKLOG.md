@@ -79,11 +79,8 @@ Website work ships independently. Claims must match the released app.
     `cull-raw-jpeg-pairs-mac` and `cull-photos-mac-before-lightroom`, all six
     languages each, and anywhere else the site names the review states. Done
     8 December with the JPEG guide too; publishes with the comparison pages.
-  - Draft in `.drafts/` the fastest-culling article: picks only (Yes, leave the rest
-    Unmarked, Clean Up), with decisions for culling and stars/labels for the
-    archive. Write for search and AI parsing: question headings, the answer in the
-    first sentence, numbered steps, a shortcut table, real limits. Translations
-    follow Alex's approval of the English text.
+  - [x] Fastest-culling article, published 23 December 2026 in six languages, with
+    the English-only guide to free culling apps. See MEASUREMENT.md.
 
 - [x] **Comparison pages and guide titles, published 9 December 2026** with
   Louppe 1.15.0 live on the App Store. See MEASUREMENT.md.
