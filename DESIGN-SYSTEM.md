@@ -35,12 +35,13 @@ Static HTML, CSS, and JavaScript; Markdown-generated blog. Approved 26 September
 - Hero: product purpose, primary Mac App Store download, and Apple-silicon/macOS requirements. Place “or: github, homebrew” directly below the button, before hardware requirements
 - One viewer with lowercase try it/Gallery/Grid/Demo controls; no autoplay
 - “Try it” is the first view: a real review of 24 photos in a 24:13 window drawn in the page. F and D mark Yes and No, the same key again unmarks, and a new mark moves on, as in the released app. Show only what the released app does
-- The session's keys sit above the photo so they are on screen before any scrolling. F and D work from anywhere on the page only while the session is on screen and nothing else has focus; arrows, Space, and G need focus inside it; Tab, Escape, and browser shortcuts stay with the browser
-- The session ends with what the visitor kept, how long it took, and the Mac App Store button. No scores, praise, or confetti
+- The session's keys sit above the photo so they are on screen before any scrolling. F and D work from anywhere on the page only while the session is on screen and focus is on the page, the session, or the view tabs; arrows, Space, and G need focus inside it; Tab, Escape, and browser shortcuts stay with the browser. Keys match by position on the keyboard, as in the app, so they work on every layout. Arrows keep their direction in Arabic, as in the app
+- The first key may scroll the session into view; a click never moves the page
+- The session ends when nothing is unmarked, or on “done”. The end shows what the visitor kept, the time spent reviewing, and the Mac App Store button. Leave the time out when nothing was done. No scores, praise, or confetti
 - Sample photos are Alex's own public photos. Say on the page which are altered copies. A visitor's own JPEGs are read in the page and never sent anywhere; keep that sentence true
 - An ordinary visit loads one photo and eight thumbnails. The session's script and the other photos wait for a pointer, touch, focus, or F or D
 - Gallery and Grid enlarge; Demo uses native controls and English captions
-- The session window, Gallery, Grid, and Demo share one 24:13 stage (the native window ratio of the stills); switching views never changes the section height. Render Demo at that ratio rather than cropping or padding it; pause it when switching views
+- The session window, Gallery, Grid, and Demo share one 24:13 stage (the native window ratio of the stills); switching views never changes the section height. On phones only, “try it” has its own height: a full-width 3:2 photo with the controls under it. Render Demo at that ratio rather than cropping or padding it; pause it when switching views
 - Preserve `#review-demo` and the written walkthrough; no video/caption download buttons
 - Three short workflow descriptions, interactive Mac keyboard, and expandable features
 - Keyboard: clickable review, Command, and Shift keys; one concise explanation, allowing longer media-dependent actions
@@ -51,7 +52,7 @@ Static HTML, CSS, and JavaScript; Markdown-generated blog. Approved 26 September
 - Preserve canonical/search/social metadata. Primary download metadata points to the Mac App Store; GitHub alternatives retain the latest-release URL
 - Translate page copy, accessible labels, and interactive descriptions. Arabic pages use right-to-left flow; the physical Mac keyboard stays left-to-right
 - Language pages have distinct URLs, self-canonicals, and reciprocal language links. App screenshots and English video captions stay as captured
-- Analytics require consent; the footer control reopens it
+- Analytics require consent; the footer control reopens it. On the homepage the banner never covers the session: from 1280px it is a card beside the headline, and below that it sits in the flow under the session
 
 ## Assets and publishing
 

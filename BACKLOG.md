@@ -22,7 +22,7 @@ Website work ships independently. Claims must match the released app.
 ## Playable session, built 23 December 2026, not published
 
 The homepage's first view is a review of 24 photos that follows Louppe 1.15.
-Checked in headless Chromium at 1440px and 390px, in English and Arabic.
+Checked in headless Chromium from 320px to 1440px wide, in English and Arabic.
 
 - [ ] Run it in Safari and Firefox, with VoiceOver, and on a real phone before publishing
 - [ ] Decide whether to count how many visitors play. The privacy policy lists
@@ -30,6 +30,15 @@ Checked in headless Chromium at 1440px and 390px, in English and Arabic.
   policy text in six languages. Today only the end screen's App Store button is
   counted: `ct=home-try` in App Store Connect and `home_try` in GA4
 - [ ] Review the session's es, zh, hi, pt, and ar strings with a native reader; an agent wrote them
+- [ ] Phones and windows narrower than 1280px meet the consent banner only after
+  scrolling past the session, so fewer visitors there will answer it. Compare the
+  consent rate by device after publishing
+- Known accessibility limit, accepted on 23 December 2026: F and D are
+  single-letter shortcuts with no off switch (WCAG 2.1.4). They act only while
+  the session is on screen and nobody is typing, and starting at once is the point
+- A visitor's file with a JPEG header that the browser cannot decode stays in
+  the set as an empty tile. Files without the header (HEIC, empty, damaged) are
+  skipped and counted
 
 ## Deferred by Alex on 6 October 2026
 

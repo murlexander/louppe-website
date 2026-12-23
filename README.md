@@ -43,9 +43,9 @@ The playable session loads one photo and eight thumbnails with the page.
 `try.js` and the other photos load on the first pointer, touch, focus, or
 F or D press. Local measurement on 23 December 2026 of a visit that does not
 play, counting HTML, CSS, JavaScript, and images with text gzipped: 106.1 KB
-before and 104.1 KB after on a 2x desktop, 57.1 KB before and 56.0 KB after on
+before and 104.9 KB after on a 2x desktop, 57.1 KB before and 56.8 KB after on
 a 2x phone, with one more request on a phone and two on a desktop. A visitor
-who plays loads 7.8 KB of script and the photos they look at, up to 1.1 MB for
+who plays loads 8.4 KB of script and the photos they look at, up to 1.1 MB for
 all 24 at full size. Real-network times were not measured. Run
 `node --test scripts/try.test.mjs` for the session rules.
 
