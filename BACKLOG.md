@@ -19,6 +19,18 @@ Website work ships independently. Claims must match the released app.
   VM tests retain quota-failure and delayed-event coverage. If both storage writes
   and removal fail, refusal lasts only for the current visit.
 
+## Playable session, built 23 December 2026, not published
+
+The homepage's first view is a review of 24 photos that follows Louppe 1.15.
+Checked in headless Chromium at 1440px and 390px, in English and Arabic.
+
+- [ ] Run it in Safari and Firefox, with VoiceOver, and on a real phone before publishing
+- [ ] Decide whether to count how many visitors play. The privacy policy lists
+  page views, article links, and download links, so a play event needs new
+  policy text in six languages. Today only the end screen's App Store button is
+  counted: `ct=home-try` in App Store Connect and `home_try` in GA4
+- [ ] Review the session's es, zh, hi, pt, and ar strings with a native reader; an agent wrote them
+
 ## Deferred by Alex on 6 October 2026
 
 - [x] Report traffic sources and landing pages leading to `louppe_download` in

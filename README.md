@@ -7,12 +7,14 @@
 - `index.html`: homepage and metadata
 - `privacy/index.html`: app and website privacy policy
 - `styles.css`: shared design and grain animation
-- `site.js`: Gallery/Grid/Demo viewer and screenshot enlargement
+- `site.js`: try it/Gallery/Grid/Demo viewer, screenshot enlargement, and the loader for `try.js`
+- `try.js`, `try.css`: the playable review session on the homepage
 - `keyboard.js`: review, Command, and Shift shortcuts
 - `analytics-consent.js`: consent and download events
 - `favicon.ico`, `favicon.png`: app artwork icons
 - `media/grain.svg`: background texture
 - `media/2026-11-04/`: 1.13 Gallery/Grid screenshots and sharing image
+- `media/2026-12-23-try/`: the session's 24 photos; its README lists sources and altered copies
 - `media/2026-09-26/`: 1.9 screenshots (used by articles) and the captioned walkthrough
 - `CNAME`: domain
 - `robots.txt`, `sitemap.xml`, and `llms.txt`: crawler discovery
@@ -36,6 +38,16 @@ removes its image source; playback pauses when offscreen or hidden. Gallery
 and Grid use responsive images, and blog entries have compact 400px candidates.
 The stepped grain animation moves a painted layer instead of repainting its
 background; reduced motion remains supported.
+
+The playable session loads one photo and eight thumbnails with the page.
+`try.js` and the other photos load on the first pointer, touch, focus, or
+F or D press. Local measurement on 23 December 2026 of a visit that does not
+play, counting HTML, CSS, JavaScript, and images with text gzipped: 106.1 KB
+before and 104.1 KB after on a 2x desktop, 57.1 KB before and 56.0 KB after on
+a 2x phone, with one more request on a phone and two on a desktop. A visitor
+who plays loads 7.8 KB of script and the photos they look at, up to 1.1 MB for
+all 24 at full size. Real-network times were not measured. Run
+`node --test scripts/try.test.mjs` for the session rules.
 
 [22 October performance checks](Docs/Archive/2026-10-22/WEBSITE_PERFORMANCE.md):
 80% fewer homepage media bytes on a phone, 73% fewer desktop blog media bytes,

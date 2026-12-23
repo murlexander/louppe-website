@@ -33,9 +33,14 @@ Static HTML, CSS, and JavaScript; Markdown-generated blog. Approved 26 September
 
 - Header: wordmark, blog, source links, and a native language picker that keeps the current page
 - Hero: product purpose, primary Mac App Store download, and Apple-silicon/macOS requirements. Place “or: github, homebrew” directly below the button, before hardware requirements
-- One viewer with lowercase Gallery/Grid/Demo controls; no autoplay
+- One viewer with lowercase try it/Gallery/Grid/Demo controls; no autoplay
+- “Try it” is the first view: a real review of 24 photos in a 24:13 window drawn in the page. F and D mark Yes and No, the same key again unmarks, and a new mark moves on, as in the released app. Show only what the released app does
+- The session's keys sit above the photo so they are on screen before any scrolling. F and D work from anywhere on the page only while the session is on screen and nothing else has focus; arrows, Space, and G need focus inside it; Tab, Escape, and browser shortcuts stay with the browser
+- The session ends with what the visitor kept, how long it took, and the Mac App Store button. No scores, praise, or confetti
+- Sample photos are Alex's own public photos. Say on the page which are altered copies. A visitor's own JPEGs are read in the page and never sent anywhere; keep that sentence true
+- An ordinary visit loads one photo and eight thumbnails. The session's script and the other photos wait for a pointer, touch, focus, or F or D
 - Gallery and Grid enlarge; Demo uses native controls and English captions
-- Gallery, Grid, and Demo share one 24:13 stage (the native window ratio of the stills); switching views never changes the section height. Render Demo at that ratio rather than cropping or padding it; pause it when switching views
+- The session window, Gallery, Grid, and Demo share one 24:13 stage (the native window ratio of the stills); switching views never changes the section height. Render Demo at that ratio rather than cropping or padding it; pause it when switching views
 - Preserve `#review-demo` and the written walkthrough; no video/caption download buttons
 - Three short workflow descriptions, interactive Mac keyboard, and expandable features
 - Keyboard: clickable review, Command, and Shift keys; one concise explanation, allowing longer media-dependent actions
