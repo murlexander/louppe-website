@@ -2782,5 +2782,365 @@
     "hi": "फ़ोल्डर देखें और चुनें क्या रखें। संपादन, नक्शे या दो फ़ोटो की सिंक्रनाइज़्ड तुलना नहीं",
     "pt": "veja pastas e escolha o que fica. sem edição, mapas ou comparação sincronizada de duas fotos",
     "ar": "تصفّح المجلدات واختر ما تحتفظ به. بلا تحرير أو خرائط أو مقارنة متزامنة لصورتين"
+  },
+  "try it": {
+    "en": "try it",
+    "es": "pruébalo",
+    "zh-Hans": "试一试",
+    "hi": "आज़माएँ",
+    "pt": "experimente",
+    "ar": "جرّبه"
+  },
+  "Review 24 sample photos": {
+    "en": "Review 24 sample photos",
+    "es": "Revisa 24 fotos de muestra",
+    "zh-Hans": "审阅 24 张示例照片",
+    "hi": "24 नमूना फ़ोटो की समीक्षा करें",
+    "pt": "Revise 24 fotos de exemplo",
+    "ar": "راجِع 24 صورة نموذجية"
+  },
+  "view": {
+    "en": "view",
+    "es": "vista",
+    "zh-Hans": "视图",
+    "hi": "दृश्य",
+    "pt": "visualização",
+    "ar": "العرض"
+  },
+  "filter by decision": {
+    "en": "filter by decision",
+    "es": "filtrar por decisión",
+    "zh-Hans": "按决定筛选",
+    "hi": "निर्णय के अनुसार फ़िल्टर करें",
+    "pt": "filtrar por decisão",
+    "ar": "تصفية حسب القرار"
+  },
+  "all": {
+    "en": "all",
+    "es": "todas",
+    "zh-Hans": "全部",
+    "hi": "सब",
+    "pt": "todas",
+    "ar": "الكل"
+  },
+  "yes": {
+    "en": "yes",
+    "es": "sí",
+    "zh-Hans": "是",
+    "hi": "हाँ",
+    "pt": "sim",
+    "ar": "نعم"
+  },
+  "no": {
+    "en": "no",
+    "es": "no",
+    "zh-Hans": "否",
+    "hi": "नहीं",
+    "pt": "não",
+    "ar": "لا"
+  },
+  "done": {
+    "en": "done",
+    "es": "listo",
+    "zh-Hans": "完成",
+    "hi": "हो गया",
+    "pt": "concluir",
+    "ar": "تم"
+  },
+  "Photos. Arrow keys move, F marks yes, D marks no, G switches Gallery and Grid": {
+    "en": "Photos. Arrow keys move, F marks yes, D marks no, G switches Gallery and Grid",
+    "es": "Fotos. Las flechas mueven, F marca sí, D marca no, G alterna entre Galería y Cuadrícula",
+    "zh-Hans": "照片。方向键移动，F 标记为是，D 标记为否，G 切换图库和网格",
+    "hi": "फ़ोटो। तीर कुंजियों से आगे-पीछे जाएँ, F से हाँ, D से नहीं, G से गैलरी और ग्रिड बदलें",
+    "pt": "Fotos. As setas movem, F marca sim, D marca não, G alterna entre Galeria e Grade",
+    "ar": "الصور. مفاتيح الأسهم للتنقل، F لتحديد نعم، D لتحديد لا، G للتبديل بين المعرض والشبكة"
+  },
+  "nothing marked yes yet": {
+    "en": "nothing marked yes yet",
+    "es": "aún no hay nada marcado con sí",
+    "zh-Hans": "还没有标记为“是”的照片",
+    "hi": "अभी कुछ भी “हाँ” चिह्नित नहीं है",
+    "pt": "nada marcado com sim ainda",
+    "ar": "لم يُحدَّد شيء بنعم بعد"
+  },
+  "keep reviewing": {
+    "en": "keep reviewing",
+    "es": "seguir revisando",
+    "zh-Hans": "继续审阅",
+    "hi": "समीक्षा जारी रखें",
+    "pt": "continuar revisando",
+    "ar": "متابعة المراجعة"
+  },
+  "start over": {
+    "en": "start over",
+    "es": "empezar de nuevo",
+    "zh-Hans": "重新开始",
+    "hi": "फिर से शुरू करें",
+    "pt": "recomeçar",
+    "ar": "البدء من جديد"
+  },
+  "open your own JPEGs": {
+    "en": "open your own JPEGs",
+    "es": "abre tus propios JPEG",
+    "zh-Hans": "打开你自己的 JPEG",
+    "hi": "अपनी JPEG फ़ाइलें खोलें",
+    "pt": "abra seus próprios JPEGs",
+    "ar": "افتح صور JPEG الخاصة بك"
+  },
+  "they stay on this device. nothing is uploaded": {
+    "en": "they stay on this device. nothing is uploaded",
+    "es": "se quedan en este dispositivo. no se sube nada",
+    "zh-Hans": "它们只留在这台设备上，不会上传",
+    "hi": "वे इसी डिवाइस पर रहती हैं। कुछ भी अपलोड नहीं होता",
+    "pt": "elas ficam neste dispositivo. nada é enviado",
+    "ar": "تبقى على هذا الجهاز. لا يُرفع أي شيء"
+  },
+  "back to the sample photos": {
+    "en": "back to the sample photos",
+    "es": "volver a las fotos de muestra",
+    "zh-Hans": "返回示例照片",
+    "hi": "नमूना फ़ोटो पर लौटें",
+    "pt": "voltar às fotos de exemplo",
+    "ar": "العودة إلى الصور النموذجية"
+  },
+  "unmarked": {
+    "en": "unmarked",
+    "es": "sin marcar",
+    "zh-Hans": "未标记",
+    "hi": "अचिह्नित",
+    "pt": "sem marcação",
+    "ar": "بلا تحديد"
+  },
+  "item {index} of {total}": {
+    "en": "item {index} of {total}",
+    "es": "elemento {index} de {total}",
+    "zh-Hans": "第 {index} 项，共 {total} 项",
+    "hi": "{total} का आइटम {index}",
+    "pt": "item {index} de {total}",
+    "ar": "العنصر {index} من {total}"
+  },
+  "{count} yes": {
+    "en": "{count} yes",
+    "es": "{count} sí",
+    "zh-Hans": "是 {count}",
+    "hi": "“हाँ” {count}",
+    "pt": "{count} sim",
+    "ar": "نعم {count}"
+  },
+  "{count} no": {
+    "en": "{count} no",
+    "es": "{count} no",
+    "zh-Hans": "否 {count}",
+    "hi": "“नहीं” {count}",
+    "pt": "{count} não",
+    "ar": "لا {count}"
+  },
+  "you kept {yes} of {total} in {time}": {
+    "en": "you kept {yes} of {total} in {time}",
+    "es": "conservaste {yes} de {total} en {time}",
+    "zh-Hans": "你在 {time} 内保留了 {total} 张中的 {yes} 张",
+    "hi": "आपने {time} में {total} में से {yes} रखीं",
+    "pt": "você manteve {yes} de {total} em {time}",
+    "ar": "احتفظت بـ {yes} من {total} في {time}"
+  },
+  "no JPEG files there": {
+    "en": "no JPEG files there",
+    "es": "no hay archivos JPEG ahí",
+    "zh-Hans": "那里没有 JPEG 文件",
+    "hi": "वहाँ कोई JPEG फ़ाइल नहीं है",
+    "pt": "não há arquivos JPEG ali",
+    "ar": "لا توجد ملفات JPEG هناك"
+  },
+  "the first {count} of {total} JPEGs": {
+    "en": "the first {count} of {total} JPEGs",
+    "es": "los primeros {count} de {total} JPEG",
+    "zh-Hans": "{total} 个 JPEG 中的前 {count} 个",
+    "hi": "{total} JPEG में से पहली {count}",
+    "pt": "os primeiros {count} de {total} JPEGs",
+    "ar": "أول {count} من أصل {total} ملف JPEG"
+  },
+  "streetcar wires over a Toronto crossing, with the CN Tower behind": {
+    "en": "streetcar wires over a Toronto crossing, with the CN Tower behind",
+    "es": "cables de tranvía sobre un cruce de Toronto, con la Torre CN al fondo",
+    "zh-Hans": "多伦多路口上方的电车线，远处是加拿大国家电视塔",
+    "hi": "टोरंटो के चौराहे के ऊपर ट्राम के तार, पीछे सीएन टावर",
+    "pt": "fios de bonde sobre um cruzamento em Toronto, com a CN Tower ao fundo",
+    "ar": "أسلاك الترام فوق تقاطع في تورنتو، وخلفها برج سي إن"
+  },
+  "people with umbrellas walking away on a wet street": {
+    "en": "people with umbrellas walking away on a wet street",
+    "es": "personas con paraguas alejándose por una calle mojada",
+    "zh-Hans": "撑伞的行人走在湿漉漉的街上，背对镜头",
+    "hi": "गीली सड़क पर छाते लिए दूर जाते लोग",
+    "pt": "pessoas com guarda-chuvas se afastando por uma rua molhada",
+    "ar": "أشخاص يحملون مظلات يبتعدون في شارع مبلل"
+  },
+  "a pale and two red maple leaves on wet black metal": {
+    "en": "a pale and two red maple leaves on wet black metal",
+    "es": "una hoja de arce pálida y dos rojas sobre metal negro mojado",
+    "zh-Hans": "湿润的黑色金属上有一片浅色和两片红色枫叶",
+    "hi": "गीली काली धातु पर एक हल्का और दो लाल मेपल के पत्ते",
+    "pt": "uma folha de bordo clara e duas vermelhas sobre metal preto molhado",
+    "ar": "ورقة قيقب باهتة وورقتان حمراوان على معدن أسود مبلل"
+  },
+  "a purple morning glory with raindrops among green leaves": {
+    "en": "a purple morning glory with raindrops among green leaves",
+    "es": "una campanilla morada con gotas de lluvia entre hojas verdes",
+    "zh-Hans": "绿叶间一朵带雨滴的紫色牵牛花",
+    "hi": "हरी पत्तियों के बीच बारिश की बूँदों वाला बैंगनी मॉर्निंग ग्लोरी फूल",
+    "pt": "uma ipomeia roxa com gotas de chuva entre folhas verdes",
+    "ar": "زهرة مجد الصباح بنفسجية عليها قطرات مطر بين أوراق خضراء"
+  },
+  "raindrops on glass with a reflected camera, black and white": {
+    "en": "raindrops on glass with a reflected camera, black and white",
+    "es": "gotas de lluvia en un cristal con el reflejo de una cámara, en blanco y negro",
+    "zh-Hans": "玻璃上的雨滴和相机的倒影，黑白",
+    "hi": "काँच पर बारिश की बूँदें और कैमरे का प्रतिबिंब, श्वेत-श्याम",
+    "pt": "gotas de chuva em um vidro com o reflexo de uma câmera, em preto e branco",
+    "ar": "قطرات مطر على زجاج مع انعكاس كاميرا، بالأبيض والأسود"
+  },
+  "a subway train arriving at St. George station, black and white": {
+    "en": "a subway train arriving at St. George station, black and white",
+    "es": "un metro llegando a la estación St. George, en blanco y negro",
+    "zh-Hans": "地铁列车驶入 St. George 站，黑白",
+    "hi": "St. George स्टेशन पर आती मेट्रो ट्रेन, श्वेत-श्याम",
+    "pt": "um trem do metrô chegando à estação St. George, em preto e branco",
+    "ar": "قطار مترو يصل إلى محطة St. George، بالأبيض والأسود"
+  },
+  "a subway train waiting at a platform, black and white": {
+    "en": "a subway train waiting at a platform, black and white",
+    "es": "un metro detenido en un andén, en blanco y negro",
+    "zh-Hans": "停靠在站台的地铁列车，黑白",
+    "hi": "प्लेटफ़ॉर्म पर खड़ी मेट्रो ट्रेन, श्वेत-श्याम",
+    "pt": "um trem do metrô parado em uma plataforma, em preto e branco",
+    "ar": "قطار مترو متوقف عند رصيف، بالأبيض والأسود"
+  },
+  "a subway train passing in a blur, black and white": {
+    "en": "a subway train passing in a blur, black and white",
+    "es": "un metro que pasa desenfocado por el movimiento, en blanco y negro",
+    "zh-Hans": "飞驰而过、拖出虚影的地铁列车，黑白",
+    "hi": "तेज़ी से गुज़रती धुँधली मेट्रो ट्रेन, श्वेत-श्याम",
+    "pt": "um trem do metrô passando como um borrão, em preto e branco",
+    "ar": "قطار مترو يمرّ مسرعًا بشكل ضبابي، بالأبيض والأسود"
+  },
+  "an empty road through a lit underpass, black and white": {
+    "en": "an empty road through a lit underpass, black and white",
+    "es": "una calzada vacía que atraviesa un paso subterráneo iluminado, en blanco y negro",
+    "zh-Hans": "穿过亮灯地下通道的空旷道路，黑白",
+    "hi": "रोशन अंडरपास से गुज़रती ख़ाली सड़क, श्वेत-श्याम",
+    "pt": "uma via vazia atravessando uma passagem subterrânea iluminada, em preto e branco",
+    "ar": "طريق خالٍ يمرّ عبر نفق مضاء، بالأبيض والأسود"
+  },
+  "a figure in silhouette beside columns and bright windows, black and white": {
+    "en": "a figure in silhouette beside columns and bright windows, black and white",
+    "es": "una figura a contraluz junto a columnas y ventanas luminosas, en blanco y negro",
+    "zh-Hans": "立柱和明亮窗户旁的人物剪影，黑白",
+    "hi": "खंभों और उजली खिड़कियों के पास एक आकृति का सिल्हूट, श्वेत-श्याम",
+    "pt": "uma figura em silhueta junto a colunas e janelas claras, em preto e branco",
+    "ar": "ظلّ شخص بجانب أعمدة ونوافذ مضيئة، بالأبيض والأسود"
+  },
+  "purple asters and red branches in low sun before dark steps": {
+    "en": "purple asters and red branches in low sun before dark steps",
+    "es": "ásteres morados y ramas rojas bajo un sol bajo, ante unos escalones oscuros",
+    "zh-Hans": "低斜阳光下的紫色紫菀和红色枝条，背景是昏暗的台阶",
+    "hi": "ढलती धूप में बैंगनी एस्टर और लाल टहनियाँ, पीछे अँधेरी सीढ़ियाँ",
+    "pt": "ásteres roxos e ramos vermelhos sob sol baixo, diante de degraus escuros",
+    "ar": "زهور نجمية بنفسجية وأغصان حمراء في ضوء شمس منخفضة أمام درج معتم"
+  },
+  "glass blocks with a red outline showing through": {
+    "en": "glass blocks with a red outline showing through",
+    "es": "bloques de vidrio tras los que se ve un contorno rojo",
+    "zh-Hans": "玻璃砖后透出红色轮廓",
+    "hi": "काँच के ब्लॉक, जिनके पार एक लाल रेखाकृति दिखती है",
+    "pt": "blocos de vidro com um contorno vermelho aparecendo por trás",
+    "ar": "طوب زجاجي يظهر من خلفه شكل أحمر"
+  },
+  "reflections on a rippled black surface, black and white": {
+    "en": "reflections on a rippled black surface, black and white",
+    "es": "reflejos sobre una superficie negra ondulada, en blanco y negro",
+    "zh-Hans": "起伏的黑色表面上的反光，黑白",
+    "hi": "लहरदार काली सतह पर प्रतिबिंब, श्वेत-श्याम",
+    "pt": "reflexos em uma superfície preta ondulada, em preto e branco",
+    "ar": "انعكاسات على سطح أسود متموّج، بالأبيض والأسود"
+  },
+  "a street lamp, a traffic light, and wires at night, black and white": {
+    "en": "a street lamp, a traffic light, and wires at night, black and white",
+    "es": "una farola, un semáforo y cables de noche, en blanco y negro",
+    "zh-Hans": "夜晚的路灯、红绿灯和电线，黑白",
+    "hi": "रात में स्ट्रीट लैंप, ट्रैफ़िक लाइट और तार, श्वेत-श्याम",
+    "pt": "um poste de luz, um semáforo e fios à noite, em preto e branco",
+    "ar": "عمود إنارة وإشارة مرور وأسلاك ليلًا، بالأبيض والأسود"
+  },
+  "wine glasses hanging above a bar, black and white": {
+    "en": "wine glasses hanging above a bar, black and white",
+    "es": "copas de vino colgadas sobre una barra, en blanco y negro",
+    "zh-Hans": "吧台上方倒挂的红酒杯，黑白",
+    "hi": "बार के ऊपर लटके वाइन ग्लास, श्वेत-श्याम",
+    "pt": "taças de vinho penduradas sobre um balcão, em preto e branco",
+    "ar": "كؤوس نبيذ معلّقة فوق منضدة حانة، بالأبيض والأسود"
+  },
+  "yellow leaves on glass before bare branches": {
+    "en": "yellow leaves on glass before bare branches",
+    "es": "hojas amarillas sobre un cristal, ante ramas desnudas",
+    "zh-Hans": "玻璃上的黄叶，后面是光秃的树枝",
+    "hi": "काँच पर पीले पत्ते, पीछे नंगी टहनियाँ",
+    "pt": "folhas amarelas sobre um vidro, diante de galhos nus",
+    "ar": "أوراق صفراء على زجاج أمام أغصان عارية"
+  },
+  "tighter crop": {
+    "en": "tighter crop",
+    "es": "recorte más cerrado",
+    "zh-Hans": "裁剪更紧",
+    "hi": "ज़्यादा कसा क्रॉप",
+    "pt": "recorte mais fechado",
+    "ar": "قصّ أضيق"
+  },
+  "sideways blur": {
+    "en": "sideways blur",
+    "es": "desenfoque lateral",
+    "zh-Hans": "横向模糊",
+    "hi": "आड़ा धुँधलापन",
+    "pt": "borrão lateral",
+    "ar": "ضبابية أفقية"
+  },
+  "out of focus": {
+    "en": "out of focus",
+    "es": "desenfocada",
+    "zh-Hans": "失焦",
+    "hi": "फ़ोकस से बाहर",
+    "pt": "fora de foco",
+    "ar": "خارج التركيز"
+  },
+  "overexposed": {
+    "en": "overexposed",
+    "es": "sobreexpuesta",
+    "zh-Hans": "过曝",
+    "hi": "ओवरएक्सपोज़्ड",
+    "pt": "superexposta",
+    "ar": "تعريض زائد"
+  },
+  "underexposed": {
+    "en": "underexposed",
+    "es": "subexpuesta",
+    "zh-Hans": "欠曝",
+    "hi": "अंडरएक्सपोज़्ड",
+    "pt": "subexposta",
+    "ar": "تعريض ناقص"
+  },
+  "photos by Alex Markin. eight are altered copies: cropped, blurred, darker, or brighter": {
+    "en": "photos by Alex Markin. eight are altered copies: cropped, blurred, darker, or brighter",
+    "es": "fotos de Alex Markin. ocho son copias alteradas: recortadas, desenfocadas, más oscuras, o más claras",
+    "zh-Hans": "照片由 Alex Markin 拍摄。其中八张是修改过的副本：裁剪、模糊、调暗或调亮",
+    "hi": "फ़ोटो Alex Markin की हैं। इनमें से आठ बदली हुई कॉपी हैं: क्रॉप की हुई, धुँधली, गहरी या हल्की",
+    "pt": "fotos de Alex Markin. oito são cópias alteradas: recortadas, desfocadas, mais escuras, ou mais claras",
+    "ar": "الصور بعدسة Alex Markin. ثمانٍ منها نسخ معدَّلة: مقصوصة أو ضبابية أو أغمق أو أفتح"
+  },
+  "item 1 of 24 · 0 yes": {
+    "en": "item 1 of 24 · 0 yes",
+    "es": "elemento 1 de 24 · 0 sí",
+    "zh-Hans": "第 1 项，共 24 项 · 是 0",
+    "hi": "24 का आइटम 1 · “हाँ” 0",
+    "pt": "item 1 de 24 · 0 sim",
+    "ar": "العنصر 1 من 24 · نعم 0"
   }
 }

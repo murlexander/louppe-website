@@ -37,23 +37,32 @@ function setup(hash = '') {
     querySelectorAll() { return media; },
   });
   const demoPanel = element({hidden: true, scrolls: 0, querySelector: () => video, scrollIntoView() { this.scrolls++; }});
-  const buttons = ['gallery', 'grid', 'demo'].map(view => element({dataset: {view}}));
-  const elements = {'app-image': appImage, 'image-link': imageLink, 'image-dialog': imageDialog, 'dialog-image': dialogImage, 'image-panel': imagePanel, 'review-demo': demoPanel};
+  const buttons = ['try', 'gallery', 'grid', 'demo'].map(view => element({dataset: {view}}));
+  // The playable session: shown first, with the stills hidden until chosen.
+  const tryPanel = element({hidden: false});
+  const trySession = element({dataset: {}, bounds: {top: 300, bottom: 800}, contains: target => target?.inSession === true});
+  trySession.getBoundingClientRect = () => trySession.bounds;
+  const elements = {'app-image': appImage, 'image-link': imageLink, 'image-dialog': imageDialog, 'dialog-image': dialogImage, 'image-panel': imagePanel, 'review-demo': demoPanel, 'try-panel': tryPanel, 'try-session': trySession};
+  const scripts = [];
+  const body = {style: {setProperty(name, value) { this[name] = value; }}};
   const document = element({
     hidden: false,
     getElementById: id => elements[id],
     querySelectorAll: selector => selector === 'dialog' ? [imageDialog] : buttons,
-    body: {style: {setProperty(name, value) { this[name] = value; }}},
+    createElement: () => ({}),
+    head: {append: script => scripts.push(script)},
+    body,
+    activeElement: body,
   });
   let intersection;
-  const window = element({IntersectionObserver: true});
+  const window = element({IntersectionObserver: true, innerHeight: 800});
   const context = {document, window, location: {hash}, IntersectionObserver: class {
     constructor(callback) { intersection = callback; }
     observe() {}
   }};
   vm.runInNewContext(source, context);
   const select = view => buttons.find(button => button.dataset.view === view).fire('click');
-  return {appImage, dialogImage, imageLink, imageDialog, imagePanel, demoPanel, video, media, buttons, document, window, select, intersect: visible => intersection([{isIntersecting: visible}])};
+  return {appImage, dialogImage, imageLink, imageDialog, imagePanel, demoPanel, tryPanel, trySession, scripts, video, media, buttons, document, window, select, intersect: visible => intersection([{isIntersecting: visible}])};
 }
 
 test('ordinary visits leave demo media and full-size enlargement unloaded', () => {
@@ -145,4 +154,88 @@ test('leaving the viewport or page pauses playback; returning never resumes it',
   assert.equal(page.document.body.style['--grain-play-state'], 'running');
   page.window.fire('pagehide');
   assert.equal(page.video.pauses, 3);
+});
+
+test('the playable session shares the stage with the stills and the Demo', () => {
+  const page = setup();
+  assert.equal(page.appImage.src, undefined, 'no still is requested while the session is shown');
+  page.select('grid');
+  assert.equal(page.tryPanel.hidden, true);
+  assert.equal(page.tryPanel.inert, true);
+  assert.equal(page.imagePanel.hidden, false);
+  assert.ok(page.appImage.src.endsWith('/grid.webp'));
+  page.select('try');
+  assert.equal(page.tryPanel.hidden, false);
+  assert.equal(page.tryPanel.inert, false);
+  assert.equal(page.imagePanel.hidden, true);
+  assert.equal(page.imagePanel.inert, true);
+  assert.equal(page.demoPanel.hidden, true);
+  assert.equal(page.buttons.find(button => button.dataset.view === 'try')['aria-pressed'], 'true');
+  page.select('demo');
+  assert.equal(page.tryPanel.hidden, true);
+  assert.equal(page.video.loads, 1);
+});
+
+test('the session script waits for a sign of interest and is requested once', () => {
+  for (const sign of ['pointerenter', 'touchstart', 'focusin', 'dragenter']) {
+    const page = setup();
+    assert.equal(page.scripts.length, 0);
+    page.trySession.fire(sign);
+    page.trySession.fire(sign);
+    assert.equal(page.scripts.length, 1, sign);
+    assert.match(page.scripts[0].src, /^\/try\.js\?v=\d{8}-\d+$/);
+    assert.equal(page.window.louppeTryPending, undefined);
+  }
+  // A control pressed before the script arrives is kept for it to replay.
+  const page = setup();
+  const control = {};
+  page.trySession.fire('click', {target: {closest: () => control}});
+  assert.equal(page.scripts.length, 1);
+  assert.equal(page.window.louppeTryPending.click, control);
+  page.trySession.fire('click', {target: {closest: () => null}});
+  assert.equal(page.window.louppeTryPending.click, control);
+});
+
+test('F and D start the session only where it cannot take a key from anything else', () => {
+  const press = (page, event = {}) => {
+    let prevented = false;
+    page.document.fire('keydown', {key: 'f', preventDefault() { prevented = true; }, ...event});
+    return prevented;
+  };
+  let page = setup();
+  assert.equal(press(page), true);
+  assert.equal(page.scripts.length, 1);
+  assert.equal(page.window.louppeTryPending.key, 'f');
+  assert.equal(press(page, {key: 'D'}), true);
+  assert.equal(page.window.louppeTryPending.key, 'd');
+  assert.equal(page.scripts.length, 1);
+  // Once the session runs, it handles its own keys.
+  page.trySession.dataset.ready = 'true';
+  assert.equal(press(page), false);
+
+  const ignored = [
+    ['another key', page => press(page, {key: 'g'})],
+    ['an arrow', page => press(page, {key: 'ArrowRight'})],
+    ['Space', page => press(page, {key: ' '})],
+    ['Command', page => press(page, {metaKey: true})],
+    ['Control', page => press(page, {ctrlKey: true})],
+    ['Option', page => press(page, {altKey: true})],
+    ['Shift', page => press(page, {shiftKey: true})],
+    ['a held key', page => press(page, {repeat: true})],
+    ['a key another script handled', page => press(page, {defaultPrevented: true})],
+    ['another view', page => { page.select('gallery'); return press(page); }],
+    ['focus elsewhere on the page', page => { page.document.activeElement = {inSession: false}; return press(page); }],
+    ['the session below the screen', page => { page.trySession.bounds = {top: 700, bottom: 1200}; return press(page); }],
+    ['the session above the screen', page => { page.trySession.bounds = {top: -600, bottom: 100}; return press(page); }],
+  ];
+  for (const [name, attempt] of ignored) {
+    page = setup();
+    assert.equal(attempt(page), false, name);
+    assert.equal(page.scripts.length, 0, name);
+    assert.equal(page.window.louppeTryPending, undefined, name);
+  }
+  // Focus inside the session counts as the session.
+  page = setup();
+  page.document.activeElement = {inSession: true};
+  assert.equal(press(page), true);
 });

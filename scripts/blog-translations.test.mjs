@@ -13,7 +13,7 @@ const origin = 'https://louppe.eu';
 test('complete Markdown translations preserve draft privacy and published search discovery', async () => {
   const root = await mkdtemp(resolve(tmpdir(), 'louppe-translated-blog-'));
   try {
-    for (const name of ['scripts','templates','content','media','privacy','index.html','styles.css','prefetch.js','site.js','keyboard.js','analytics-consent.js','blog.css','favicon.ico','favicon.png']) await cp(resolve(source,name),resolve(root,name),{recursive:true});
+    for (const name of ['scripts','templates','content','media','privacy','index.html','styles.css','try.css','prefetch.js','site.js','try.js','keyboard.js','analytics-consent.js','blog.css','favicon.ico','favicon.png']) await cp(resolve(source,name),resolve(root,name),{recursive:true});
     await mkdir(resolve(root,'.drafts'));
     await symlink(resolve(source,'node_modules'),resolve(root,'node_modules'),'dir');
     const save = (name,value) => writeFile(resolve(root,name),value);

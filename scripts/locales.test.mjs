@@ -21,7 +21,7 @@ const isLocalized = route => {
 test('static language pages, crawl discovery, links, and withdrawal remain consistent', async () => {
   const root = await mkdtemp(resolve(tmpdir(), 'louppe-locales-'));
   try {
-    for (const name of ['scripts','templates','content','media','privacy','index.html','styles.css','prefetch.js','site.js','keyboard.js','analytics-consent.js','blog.css','favicon.ico','favicon.png']) await cp(resolve(source,name),resolve(root,name),{recursive:true});
+    for (const name of ['scripts','templates','content','media','privacy','index.html','styles.css','try.css','prefetch.js','site.js','try.js','keyboard.js','analytics-consent.js','blog.css','favicon.ico','favicon.png']) await cp(resolve(source,name),resolve(root,name),{recursive:true});
     await symlink(resolve(source,'node_modules'),resolve(root,'node_modules'),'dir');
     const load = path => readFile(resolve(root,path),'utf8');
     const run = (...args) => spawnSync(process.execPath,['scripts/build-blog.mjs',...args],{cwd:root,encoding:'utf8'});
@@ -68,7 +68,7 @@ test('static language pages, crawl discovery, links, and withdrawal remain consi
         }
         if (route==='/') {
           titles.add(html.match(/<title>(.*?)<\/title>/)[1]);
-          assert.equal((html.match(/class="download-button"/g) ?? []).length,2);
+          assert.equal((html.match(/class="download-button"/g) ?? []).length,3);
           assert.match(html,/Apple silicon|Apple 芯片/);
           assert.ok(html.includes('macOS 14'));
           assert.ok(html.includes('srclang="en" label="english"'));
@@ -77,13 +77,22 @@ test('static language pages, crawl discovery, links, and withdrawal remain consi
           assert.ok(ui['Enlarge Grid screenshot']);
           assert.ok(ui['Show Command shortcuts']);
           if (language.code!=='en') assert.notEqual(ui['mark no'],'mark no');
+          // The playable session: translated labels, physical keys, and photos that wait for a sign of interest.
+          assert.ok(ui['you kept {yes} of {total} in {time}'].includes('{time}'));
+          if (language.code!=='en') assert.notEqual(ui['unmarked'],'unmarked');
+          assert.equal((html.match(/<button class="try-thumb"/g) ?? []).length,24);
+          assert.match(html,/<kbd>d<\/kbd>.*<kbd>f<\/kbd>/s);
+          assert.match(html,/<img data-try-image src="\/media\/2026-12-23-try\/01-960\.webp"[^>]*fetchpriority="high"/);
+          assert.doesNotMatch(html,/<script[^>]+src="\/try\.js/);
+          assert.doesNotMatch(html,/<img id="app-image"[^>]*\ssrc=/);
+          assert.equal((html.match(/media\/2026-12-23-try\/\d\d(?:-\d+)?\.webp/g) ?? []).every(file=>file.includes('/01')),true);
           const app = schemas.find(schema=>schema['@type']==='SoftwareApplication');
           assert.equal(app.offers.price,'0');
           assert.equal(app.aggregateRating,undefined);
           assert.equal(app.inLanguage,undefined); // Website translation does not promise a localized app.
           assert.equal(app.downloadUrl,'https://apps.apple.com/app/louppe/id6820131477');
           const primary = [...html.matchAll(/class="download-button" href="([^"]+)"/g)].map(match=>match[1]);
-          assert.deepEqual(primary,['home-hero','home-footer'].map(ct=>`${app.downloadUrl}?pt=128797295&amp;ct=${ct}&amp;mt=12`));
+          assert.deepEqual(primary,['home-hero','home-try','home-footer'].map(ct=>`${app.downloadUrl}?pt=128797295&amp;ct=${ct}&amp;mt=12`));
           assert.equal((html.match(/class="requirements download-alternatives"/g) ?? []).length,2);
           assert.equal((html.match(/href="https:\/\/github.com\/murlexander\/louppe-media-culler\/releases\/latest\/download\/Louppe.zip"/g) ?? []).length,2);
           assert.equal((html.match(/href="https:\/\/github.com\/murlexander\/louppe-media-culler\/blob\/main\/Docs\/HOMEBREW.md"/g) ?? []).length,2);

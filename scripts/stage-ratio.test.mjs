@@ -107,8 +107,9 @@ async function checkStage(root) {
     const video = tag(html, /<video\b[^>]*data-poster=[^>]*>/, 'Demo video');
     const sources = (html.match(/<video\b[^>]*data-poster=[^>]*>[\s\S]*?<\/video>/)?.[0].match(/<source\b[^>]*>/g) ?? []).map(source => tag(source, /.+/s, 'Demo source'));
     if (!sources.length) problems.push(`${page} Demo video: no source`);
-    await check(`${page} #app-image`, image.src, { width: image.width, height: image.height });
-    for (const { src, width } of candidates(image.srcset)) await check(`${page} #app-image srcset`, src, { width });
+    // The stills load when their view is chosen, so the page names them in data attributes.
+    await check(`${page} #app-image`, image['data-src'], { width: image.width, height: image.height });
+    for (const { src, width } of candidates(image['data-srcset'])) await check(`${page} #app-image srcset`, src, { width });
     await check(`${page} #image-link`, link.href, { width: dialog.width, height: dialog.height });
     await check(`${page} Demo poster`, video['data-poster'], { width: video.width, height: video.height });
     for (const source of sources) await check(`${page} Demo video`, source['data-src'] ?? source.src, { width: video.width, height: video.height });

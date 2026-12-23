@@ -66,9 +66,10 @@
 
   <meta name="color-scheme" content="dark">
   <link rel="stylesheet" href="/styles.css?v=20261105-1">
-  <script src="/site.js?v=20261105-2" defer></script>
+  <link rel="stylesheet" href="/try.css?v=20261223-1">
+  <script src="/site.js?v=20261223-1" defer></script>
   <script src="/keyboard.js?v=20261118-1" defer></script>
-  <script src="/analytics-consent.js?v=20261021-1" defer></script>
+  <script src="/analytics-consent.js?v=20261223-1" defer></script>
   <script src="/prefetch.js?v=20261008-1" defer></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f1b7eccca320482d87c3f562667caf01"}'></script>
 </head>
@@ -93,13 +94,59 @@
 
     <section class="showcase shell" aria-label="See Louppe in use">
       <div class="view-picker" role="group" aria-label="Choose an app view">
-        <button type="button" data-view="gallery" aria-pressed="true" aria-controls="image-panel">gallery</button>
+        <button type="button" data-view="try" aria-pressed="true" aria-controls="try-panel">try it</button>
+        <button type="button" data-view="gallery" aria-pressed="false" aria-controls="image-panel">gallery</button>
         <button type="button" data-view="grid" aria-pressed="false" aria-controls="image-panel">grid</button>
         <button type="button" data-view="demo" aria-pressed="false" aria-controls="review-demo">demo</button>
       </div>
-      <figure id="image-panel">
+      <div class="try-panel" id="try-panel">
+        <div class="try" id="try-session" role="group" aria-label="Review 24 sample photos" data-photos="/media/2026-12-23-try/" data-mode="gallery">
+          <div class="try-window">
+            <div class="try-bar">
+              <div class="try-tools">
+                <div class="try-segment" role="group" aria-label="view">
+                  <button type="button" data-try-view="gallery" aria-pressed="true" aria-label="gallery"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><rect x="1.7" y="3.2" width="12.6" height="9.6" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+                  <button type="button" data-try-view="grid" aria-pressed="false" aria-label="grid"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M2 2h3.2v3.2H2zM6.4 2h3.2v3.2H6.4zM10.8 2H14v3.2h-3.2zM2 6.4h3.2v3.2H2zM6.4 6.4h3.2v3.2H6.4zM10.8 6.4H14v3.2h-3.2zM2 10.8h3.2V14H2zM6.4 10.8h3.2V14H6.4zM10.8 10.8H14V14h-3.2z"/></svg></button>
+                </div>
+                <div class="try-segment" role="group" aria-label="filter by decision">
+                  <button type="button" data-try-filter="all" aria-pressed="true">all</button>
+                  <button type="button" data-try-filter="yes" aria-pressed="false">yes</button>
+                </div>
+              </div>
+              <p class="try-status" data-try-status>item 1 of 24 · 0 yes</p>
+              <button class="try-done" type="button" data-try-finish>done</button>
+            </div>
+            <div class="try-controls">
+              <button class="try-key" type="button" data-try-step="-1" aria-label="previous item"><kbd>←</kbd></button>
+              <button class="try-key" type="button" data-try-rate="no" aria-pressed="false"><kbd>d</kbd><span class="try-badge" data-mark="no" aria-hidden="true"></span><span>no</span></button>
+              <button class="try-key" type="button" data-try-rate="yes" aria-pressed="false"><kbd>f</kbd><span class="try-badge" data-mark="yes" aria-hidden="true"></span><span>yes</span></button>
+              <button class="try-key" type="button" data-try-step="1" aria-label="next item"><kbd>→</kbd></button>
+            </div>
+            <div class="try-view" tabindex="0" role="group" aria-label="Photos. Arrow keys move, F marks yes, D marks no, G switches Gallery and Grid">
+              <div class="try-strip"><button class="try-thumb" type="button" tabindex="-1" data-index="0" data-sheet="1" style="--x:0;--y:0" aria-current="true"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="1" data-sheet="1" style="--x:1;--y:0"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="2" data-sheet="1" style="--x:2;--y:0"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="3" data-sheet="1" style="--x:3;--y:0"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="4" data-sheet="1" style="--x:4;--y:0"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="5" data-sheet="1" style="--x:5;--y:0"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="6" data-sheet="1" style="--x:6;--y:0"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="7" data-sheet="1" style="--x:7;--y:0"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="8" data-sheet="2" style="--x:0;--y:0"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="9" data-sheet="2" style="--x:1;--y:0"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="10" data-sheet="2" style="--x:2;--y:0"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="11" data-sheet="2" style="--x:3;--y:0"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="12" data-sheet="2" style="--x:4;--y:0"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="13" data-sheet="2" style="--x:5;--y:0"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="14" data-sheet="2" style="--x:6;--y:0"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="15" data-sheet="2" style="--x:7;--y:0"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="16" data-sheet="2" style="--x:0;--y:1"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="17" data-sheet="2" style="--x:1;--y:1"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="18" data-sheet="2" style="--x:2;--y:1"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="19" data-sheet="2" style="--x:3;--y:1"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="20" data-sheet="2" style="--x:4;--y:1"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="21" data-sheet="2" style="--x:5;--y:1"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="22" data-sheet="2" style="--x:6;--y:1"><span class="try-badge" data-mark="null"></span></button><button class="try-thumb" type="button" tabindex="-1" data-index="23" data-sheet="2" style="--x:7;--y:1"><span class="try-badge" data-mark="null"></span></button></div>
+              <figure class="try-photo"><img data-try-image src="/media/2026-12-23-try/01-960.webp" srcset="/media/2026-12-23-try/01-640.webp 640w, /media/2026-12-23-try/01-960.webp 960w" sizes="(max-width: 680px) calc((100vw - 40px) * 0.82), 640px" width="1280" height="854" alt="streetcar wires over a Toronto crossing, with the CN Tower behind" fetchpriority="high" decoding="sync"><span class="try-mark try-badge" data-try-mark data-mark="null"></span></figure>
+              <div class="try-grid" hidden></div>
+              <p class="try-empty" data-try-empty hidden>nothing marked yes yet</p>
+            </div>
+            <div class="try-summary" data-try-summary hidden>
+              <h2 data-try-result tabindex="-1"></h2>
+              <div class="try-kept" data-try-kept></div>
+              <a class="download-button" href="https://apps.apple.com/app/louppe/id6820131477?pt=128797295&amp;ct=home-try&amp;mt=12">download in App Store</a>
+              <div class="try-after"><button class="text-button" type="button" data-try-resume>keep reviewing</button><button class="text-button" type="button" data-try-restart>start over</button></div>
+              <p class="try-credit">photos by Alex Markin. eight are altered copies: cropped, blurred, darker, or brighter</p>
+            </div>
+          </div>
+          <div class="try-note">
+            <p class="try-own"><label class="try-open"><input type="file" data-try-files accept="image/jpeg" multiple>open your own JPEGs</label> <span>they stay on this device. nothing is uploaded</span> <span data-try-own-note></span></p>
+            <p class="try-credit">photos by Alex Markin. eight are altered copies: cropped, blurred, darker, or brighter</p>
+            <button class="text-button try-samples" type="button" data-try-samples>back to the sample photos</button>
+          </div>
+          <p class="try-live" aria-live="polite" data-try-live></p>
+        </div>
+      </div>
+      <figure id="image-panel" hidden inert>
         <a class="app-image-link" id="image-link" href="media/2026-11-04/gallery.webp" aria-label="Enlarge Gallery screenshot">
-          <span class="app-image-stage"><img id="app-image" src="media/2026-11-04/gallery.webp" srcset="media/2026-11-04/gallery-small.webp 960w, media/2026-11-04/gallery.webp 1800w" sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1104px) calc(100vw - 64px), 1040px" width="1800" height="975" alt="Louppe Gallery with a mountain sunset, five stars, a purple label, and a Yes mark, beside camera settings and a histogram" fetchpriority="high" decoding="async"></span>
+          <span class="app-image-stage"><img id="app-image" data-src="media/2026-11-04/gallery.webp" data-srcset="media/2026-11-04/gallery-small.webp 960w, media/2026-11-04/gallery.webp 1800w" sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1104px) calc(100vw - 64px), 1040px" width="1800" height="975" alt="Louppe Gallery with a mountain sunset, five stars, a purple label, and a Yes mark, beside camera settings and a histogram" decoding="async"></span>
         </a>
       </figure>
       <div class="demo-panel" id="review-demo" hidden inert>

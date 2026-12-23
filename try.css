@@ -1,0 +1,123 @@
+/* The playable review session in the homepage stage. Desktop: one 24:13 window. Phones: the photo area keeps 24:13 and the controls sit below it. */
+.showcase>.try-panel{grid-row:2;grid-column:1;min-width:0}
+.try{--try-yes:#30b855;--try-no:#e5484d;--try-window:#1c1c1c;--try-raised:#2c2c2c;--try-strip:100px;--try-controls:56px}
+.try-window{position:relative;display:grid;grid-template-rows:44px minmax(0,1fr);aspect-ratio:24/13;border-radius:12px;background:var(--try-window);overflow:hidden}
+.try button{-webkit-tap-highlight-color:transparent}
+
+.try-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding-inline:10px;min-width:0}
+.try-tools{display:flex;align-items:center;gap:8px;min-width:0}
+.try-segment{display:flex;flex:none;padding:2px;border-radius:999px;background:var(--try-raised)}
+.try-segment button{display:grid;place-items:center;min-width:34px;min-height:26px;padding:0 10px;border:0;border-radius:999px;background:none;color:var(--muted);font-size:13px;line-height:1}
+.try-segment button[aria-pressed=true]{background:#4a4a4a;color:var(--ink)}
+.try-segment button:focus-visible,.try-done:focus-visible{outline-offset:2px}
+.try-status{font-size:13px;line-height:1.3;color:var(--muted);font-variant-numeric:tabular-nums;text-align:center;white-space:nowrap}
+.try-done{justify-self:end;min-height:30px;padding:0 14px;border:0;border-radius:999px;background:var(--try-raised);color:var(--ink);font-size:13px;line-height:1}
+.try-done:hover{background:#4a4a4a}
+
+.try-view{position:relative;display:grid;grid-template-columns:var(--try-strip) minmax(0,1fr);min-height:0;padding-top:var(--try-controls);border-radius:0 0 12px 12px}
+.try-view:focus-visible{outline:1px solid var(--purple-text);outline-offset:-1px}
+.try-strip{display:flex;flex-direction:column;gap:8px;padding:2px 8px 8px;margin-top:calc(var(--try-controls)*-1);overflow-y:auto;scrollbar-width:none}
+.try-strip::-webkit-scrollbar{display:none}
+.try-thumb{position:relative;flex:none;display:block;width:84px;aspect-ratio:3/2;padding:0;border:0;border-radius:4px;background:#111 no-repeat}
+/* Eight thumbnails come with the page; the sheet for the rest waits for the session's script. */
+.try-thumb[data-sheet="1"]{background-image:url("/media/2026-12-23-try/thumbs-1.webp");background-position:calc(var(--x,0)*14.2857%) 0;background-size:800% 100%}
+.try[data-ready] .try-thumb[data-sheet="2"]{background-image:url("/media/2026-12-23-try/thumbs-2.webp");background-position:calc(var(--x,0)*14.2857%) calc(var(--y,0)*100%);background-size:800% 200%}
+.try-thumb.is-own{background:#111 center/cover no-repeat}
+button.try-thumb[aria-current=true],.try-tile[aria-current=true]{outline:2px solid var(--purple-text);outline-offset:1px}
+.try-photo{position:relative;min-width:0;min-height:0}
+.try-photo img{position:absolute;inset:0 12px 12px;width:calc(100% - 24px);max-width:none;height:calc(100% - 12px);object-fit:contain}
+
+/* Yes, No, and Unmarked, as on Louppe's thumbnails. */
+.try-badge{position:absolute;top:4px;inset-inline-end:4px;width:16px;height:16px;border-radius:50%;border:1.5px solid #fffd;background:center/100% no-repeat;box-shadow:0 0 0 .5px #0008,inset 0 0 0 .5px #0008}
+.try-badge[data-mark=yes]{border-color:var(--try-yes);background-color:var(--try-yes);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.3 8.3l2.5 2.5 4.9-5.4' fill='none' stroke='%23fff' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.try-badge[data-mark=no]{border-color:var(--try-no);background-color:var(--try-no);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5.2 5.2l5.6 5.6M10.8 5.2l-5.6 5.6' fill='none' stroke='%23fff' stroke-width='1.9' stroke-linecap='round'/%3E%3C/svg%3E")}
+.try-mark{display:none}
+
+.try-grid{--gap:8px;--pad:12px;grid-column:1/-1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));gap:var(--gap);padding:0 var(--pad) var(--pad);min-height:0}
+/* Four rows fill the window; a visitor's longer set scrolls inside it. */
+@supports (height:1cqh){
+ .try-view{container-type:size}
+ .try-grid{grid-template-rows:none;grid-auto-rows:calc((100cqh - var(--pad) - 3*var(--gap))/4);align-content:start;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}
+ .try-grid::-webkit-scrollbar{display:none}
+}
+.try-tile{position:relative;display:block;min-width:0;min-height:0;padding:0;border:0;border-radius:4px;background:#141414;overflow:hidden}
+.try-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.try-tile .try-badge{width:18px;height:18px;cursor:pointer}
+.try[data-mode=grid] .try-strip,.try[data-mode=grid] .try-photo{display:none}
+.try-empty{grid-column:1/-1;align-self:center;text-align:center;font-size:14px;color:var(--muted)}
+
+/* Above the photo, so the keys are on screen before any scrolling. They stay in physical order in every language, like the keyboard below. */
+.try-controls{position:absolute;inset-block-start:44px;inset-inline:var(--try-strip) 0;height:var(--try-controls);display:flex;align-items:center;justify-content:center;gap:6px;direction:ltr}
+.try[data-mode=grid] .try-controls{inset-inline-start:0}
+.try-key{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 6px;border:0;border-radius:6px;background:none;color:var(--muted);font-size:14px;line-height:1}
+.try-key kbd{display:grid;place-items:center;min-width:28px;height:28px;padding:0 6px;border:1px solid #4a4a4a;border-radius:5px;color:var(--ink);font-family:inherit;font-size:14px;font-weight:500;line-height:1;transition:border-color .12s,color .12s,background-color .12s}
+.try-key span:last-child{min-width:2.2em;text-align:start}
+.try-key .try-badge{display:none}
+.try-key:hover kbd{border-color:var(--purple-text)}
+.try-key:focus-visible{outline-offset:1px}
+.try-key[data-try-rate=yes][aria-pressed=true]{color:var(--ink)}
+.try-key[data-try-rate=yes][aria-pressed=true] kbd{border-color:var(--try-yes);background:var(--try-yes);color:#fff}
+.try-key[data-try-rate=no][aria-pressed=true]{color:var(--ink)}
+.try-key[data-try-rate=no][aria-pressed=true] kbd{border-color:var(--try-no);background:var(--try-no);color:#fff}
+.try-key[aria-disabled=true]{cursor:default}
+.try-key[aria-disabled=true] kbd{border-color:#2c2c2c;color:#777}
+
+.try-summary{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;background:var(--try-window);border-radius:inherit;text-align:center}
+.try-summary h2{font-size:28px;font-weight:540;letter-spacing:-.8px;line-height:1.2;text-wrap:balance;outline:0}
+.try-kept{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;max-width:640px;max-height:112px;overflow:hidden}
+.try-kept .try-thumb{width:72px}
+.try-kept:empty{display:none}
+.try-after{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;font-size:14px;color:var(--muted)}
+.try-after .text-button{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px;min-height:30px}
+.try-summary .try-credit{display:none;max-width:520px;text-align:center}
+.try[data-own=true] .try-credit,.try:not([data-own=true]) .try-samples{display:none}
+
+.try-note{display:flex;align-items:baseline;justify-content:space-between;gap:6px 24px;margin-top:16px;min-height:37px;font-size:13px;line-height:1.6;color:var(--muted)}
+.try-own{flex:none;max-width:100%}
+.try-own>span{margin-inline-start:8px}
+.try-open{position:relative;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;cursor:pointer}
+.try-open:hover{color:var(--purple-text)}
+.try-open input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:0}
+.try-open:focus-within{outline:2px solid var(--purple-text);outline-offset:4px;border-radius:3px}
+.try-credit{font-size:13px;line-height:1.6;color:var(--quiet);text-align:end;text-wrap:balance;min-width:0}
+.try-samples{font-size:13px;text-decoration:underline;text-underline-offset:4px}
+.try-live{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+@media(max-width:860px){
+ .try{--try-strip:76px}
+ .try-thumb{width:60px}
+ .try-status{font-size:12px}
+}
+@media(max-width:680px){
+ .try{--try-strip:0px}
+ .try-window{grid-template:"view view" auto "status status" auto "controls controls" auto "tools done" auto/minmax(0,1fr) auto;aspect-ratio:auto;border-radius:0;background:none;overflow:visible}
+ .try-bar{display:contents}
+ .try-view{grid-area:view;aspect-ratio:24/13;grid-template-columns:minmax(0,1fr);padding-top:0;border-radius:7px;background:var(--try-window);overflow:hidden;touch-action:pan-y}
+ .try-strip{display:none}
+ .try-photo img{inset:0;width:100%;height:100%}
+ .try-mark:not([hidden]){display:block;top:6px;inset-inline-end:6px;width:22px;height:22px;border-width:2px}
+ .try-grid{--gap:4px;--pad:4px;padding-top:4px}
+ .try-tile{border-radius:2px}
+ .try-tile .try-badge{top:2px;inset-inline-end:2px;width:12px;height:12px;border-width:1px;pointer-events:none}
+ .try-status{grid-area:status;margin-top:8px;font-size:12px}
+ .try-controls{grid-area:controls;position:static;height:auto;margin-top:8px;gap:8px}
+ .try-key{min-height:48px;padding:0}
+ .try-key[data-try-rate]{flex:1;justify-content:center;border:1px solid #444;gap:8px;font-size:15px;color:var(--ink)}
+ .try-key[data-try-rate] kbd{display:none}
+ .try-key[data-try-rate] .try-badge{display:block;position:static;width:18px;height:18px}
+ .try-key[data-try-rate] span:last-child{min-width:0}
+ .try-key[data-try-rate=yes][aria-pressed=true]{border-color:var(--try-yes)}
+ .try-key[data-try-rate=no][aria-pressed=true]{border-color:var(--try-no)}
+ .try-key[data-try-step] kbd{min-width:48px;height:48px;border-color:#444;font-size:17px}
+ .try-tools{grid-area:tools;margin-top:10px}
+ .try-segment button{min-height:36px;min-width:42px}
+ .try-done{grid-area:done;align-self:center;min-height:40px;margin-top:10px;padding:0 18px}
+ .try-summary{border-radius:7px;gap:12px;padding:16px;background:var(--background)}
+ .try-summary h2{font-size:22px;letter-spacing:-.5px}
+ .try-kept{max-height:58px}
+ .try-kept .try-thumb{width:40px}
+ .try:not([data-own=true]) .try-summary .try-credit{display:block}
+ .try-note{display:block;margin-top:12px}
+ .try-note .try-credit{display:none}
+}
+html[lang=ar] .try-summary h2,html[lang=hi] .try-summary h2{letter-spacing:normal;line-height:1.4}

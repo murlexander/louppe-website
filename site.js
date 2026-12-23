@@ -18,6 +18,7 @@ let currentView = 'gallery';
 
 const imagePanel = document.getElementById('image-panel');
 const demoPanel = document.getElementById('review-demo');
+const tryPanel = document.getElementById('try-panel');
 const demoVideo = demoPanel.querySelector('video');
 const viewButtons = document.querySelectorAll('[data-view]');
 let demoLoaded = false;
@@ -33,17 +34,18 @@ function loadDemo() {
 }
 
 function selectView(name) {
-  if (name !== 'demo' && !views[name]) return;
   const isDemo = name === 'demo';
-  // Both panels keep their layout space (see .showcase in styles.css); inert keeps the hidden one out of focus.
-  imagePanel.hidden = isDemo;
-  imagePanel.inert = isDemo;
-  demoPanel.hidden = !isDemo;
-  demoPanel.inert = !isDemo;
-  if (isDemo) {
-    loadDemo();
-  } else {
-    demoVideo.pause();
+  const isTry = name === 'try' && Boolean(tryPanel);
+  if (!isDemo && !isTry && !views[name]) return;
+  // Every panel keeps its layout space (see .showcase in styles.css); inert keeps the hidden ones out of focus.
+  for (const [panel, shown] of [[imagePanel, !isDemo && !isTry], [demoPanel, isDemo], [tryPanel, isTry]]) {
+    if (!panel) continue;
+    panel.hidden = !shown;
+    panel.inert = !shown;
+  }
+  if (isDemo) loadDemo();
+  else demoVideo.pause();
+  if (views[name]) {
     currentView = name;
     const view = views[name];
     appImage.srcset = `/media/2026-11-04/${view.file}-small.webp 960w, /media/2026-11-04/${view.file}.webp 1800w`;
@@ -97,6 +99,39 @@ if ('IntersectionObserver' in window) {
     if (!entries[0].isIntersecting) demoVideo.pause();
   });
   observer.observe(demoVideo);
+}
+
+// The playable session's code and its other 23 photos load on the first sign of interest.
+const trySession = document.getElementById('try-session');
+if (trySession) {
+  let requested = false;
+  const loadTry = pending => {
+    if (trySession.dataset.ready) return;
+    if (pending) window.louppeTryPending = pending;
+    if (requested) return;
+    requested = true;
+    const script = document.createElement('script');
+    script.src = '/try.js?v=20261223-1';
+    document.head.append(script);
+  };
+  for (const type of ['pointerenter', 'touchstart', 'focusin', 'dragenter']) trySession.addEventListener(type, () => loadTry(), { once: true, passive: true });
+  trySession.addEventListener('click', event => {
+    const control = event.target.closest('button');
+    if (control) loadTry({ click: control });
+  });
+  // F and D start the session while it is on screen and nothing else has focus; try.js takes over once loaded.
+  document.addEventListener('keydown', event => {
+    if (trySession.dataset.ready || event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || event.repeat) return;
+    const key = event.key.toLowerCase();
+    if ((key !== 'f' && key !== 'd') || tryPanel.hidden) return;
+    const focused = document.activeElement;
+    if (focused && focused !== document.body && focused !== document.documentElement && !trySession.contains(focused)) return;
+    const bounds = trySession.getBoundingClientRect();
+    const height = window.innerHeight;
+    if (bounds.top > height * 0.75 || bounds.bottom < height * 0.25) return;
+    event.preventDefault();
+    loadTry({ key });
+  });
 }
 
 document.querySelectorAll('dialog').forEach(dialog => {
