@@ -310,6 +310,7 @@ test('download placement distinguishes home and article calls to action without 
   const store = 'https://apps.apple.com/app/louppe/id6820131477?private=value#private';
   for (const [within, placement] of [
     [['.hero'], 'home_hero'],
+    [['.try'], 'home_try'],
     [['.get-section'], 'home_footer'],
     [['.site-footer'], 'home_footer'],
     [['.article-body', '.article-cta'], 'article_body'],

@@ -54,6 +54,7 @@
 
   function placement(link) {
     if (link.closest(".hero")) return "home_hero";
+    if (link.closest(".try")) return "home_try";
     if (link.closest(".get-section, .site-footer")) return "home_footer";
     if (link.closest(".article-body")) return "article_body";
     if (link.closest(".article-cta")) return "article_end";

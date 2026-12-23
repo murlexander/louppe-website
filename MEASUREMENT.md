@@ -12,7 +12,7 @@ Use GA4 **Louppe Media Culler**, property `555464552`, measurement ID `G-9P9KKLZ
 | Download-link intent | `louppe_download`, `download_method`, `download_placement` |
 | Internal article-link intent | `louppe_article_open`, `article_path`, `link_placement` |
 
-`download_method` is `app_store`, `github`, or `homebrew`. Placements distinguish homepage hero/footer, article body/end, blog index, navigation, and other links. Query strings and fragments are excluded from configured page locations; referrers retain only their origin. Custom labels use bounded public paths or fixed values, never arbitrary link text.
+`download_method` is `app_store`, `github`, or `homebrew`. Placements distinguish homepage hero/footer, the end of the homepage's playable session (`home_try`), article body/end, blog index, navigation, and other links. Query strings and fragments are excluded from configured page locations; referrers retain only their origin. Custom labels use bounded public paths or fixed values, never arbitrary link text.
 
 Event-scoped custom dimensions are configured for `page_language`, `download_method`, `download_placement`, `article_path`, and `link_placement`. Page path, landing page, source/medium, and content group use GA4's built-in dimensions. New custom dimensions are not retrospective and can take 24 to 48 hours to appear in reports. See [GA4 custom dimensions](https://support.google.com/analytics/answer/14240153) and [page views](https://developers.google.com/analytics/devguides/collection/ga4/views).
 
@@ -30,8 +30,8 @@ which reads the read-only API token and site tag from Keychain service
 ## App Store campaigns
 
 Since 4 November 2026, website App Store links carry Apple campaign tokens
-(`pt=128797295`, provider SAMO DANNI EOOD). `ct` is `home-hero`, `home-footer`, or
-`blog-<slug>` for every link in that article; language comes from GA4. App Store
+(`pt=128797295`, provider SAMO DANNI EOOD). `ct` is `home-hero`, `home-try` (the
+button at the end of the playable session), `home-footer`, or `blog-<slug>` for every link in that article; language comes from GA4. App Store
 Connect → Analytics → Campaigns reports page views and first-time downloads per
 token, with no consent dependency, so these are the install figures; GA4 click
 counts remain intent. Structured data and `llms.txt` keep the plain Store URL.
