@@ -19,10 +19,10 @@ const key = (name, fields = {}) => ({ key: name, ...fields });
 
 test('a new mark moves to the next photo and stops at the last one', () => {
   const session = createSession(3);
-  assert.deepEqual(plain(session.rate('yes', 100)), { marked: true, moved: true, last: false });
+  assert.deepEqual(plain(session.rate('yes', 100)), { marked: true, moved: true, complete: false });
   assert.equal(session.state.current, 1);
   session.rate('no', 200);
-  assert.deepEqual(plain(session.rate('yes', 300)), { marked: true, moved: false, last: true });
+  assert.deepEqual(plain(session.rate('yes', 300)), { marked: true, moved: false, complete: true });
   assert.equal(session.state.current, 2, 'never wraps to the first photo');
   assert.deepEqual([...session.state.ratings], ['yes', 'no', 'yes']);
   assert.deepEqual(plain(session.counts()), { yes: 2, no: 1, unmarked: 0, total: 3 });
@@ -32,12 +32,12 @@ test('the same key again unmarks and stays; the other key changes the mark and m
   const session = createSession(4);
   session.rate('yes', 0);
   session.step(-1, 0);
-  assert.deepEqual(plain(session.rate('yes', 0)), { marked: false, moved: false });
+  assert.deepEqual(plain(session.rate('yes', 0)), { marked: false, moved: false, complete: false });
   assert.equal(session.state.ratings[0], null);
   assert.equal(session.state.current, 0);
   session.rate('no', 0);
   session.step(-1, 0);
-  assert.deepEqual(plain(session.rate('yes', 0)), { marked: true, moved: true, last: false });
+  assert.deepEqual(plain(session.rate('yes', 0)), { marked: true, moved: true, complete: false });
   assert.equal(session.state.ratings[0], 'yes');
   assert.equal(session.state.current, 1);
 });
@@ -62,10 +62,10 @@ test('the Yes filter hides other photos and a decision that hides the current on
   session.select(2, 0);
   assert.deepEqual(plain(session.position()), { index: 2, of: 4 });
   // No on a Yes photo: it leaves the filter and the next Yes takes its place.
-  assert.deepEqual(plain(session.rate('no', 0)), { marked: true, moved: true, last: false });
+  assert.deepEqual(plain(session.rate('no', 0)), { marked: true, moved: true, complete: false });
   assert.equal(session.state.current, 3);
   // F again on a Yes photo unmarks it, so it leaves the filter too.
-  assert.deepEqual(plain(session.rate('yes', 0)), { marked: false, moved: true });
+  assert.deepEqual(plain(session.rate('yes', 0)), { marked: false, moved: true, complete: false });
   assert.equal(session.state.current, 5);
   // Hidden at the end: fall back to the nearest photo before it.
   session.rate('no', 0);
@@ -73,7 +73,7 @@ test('the Yes filter hides other photos and a decision that hides the current on
   session.rate('yes', 0);
   assert.equal(session.state.current, -1, 'nothing is left to show');
   assert.deepEqual(plain(session.position()), { index: 0, of: 0 });
-  assert.deepEqual(plain(session.rate('yes', 0)), { marked: false, moved: false });
+  assert.deepEqual(plain(session.rate('yes', 0)), { marked: false, moved: false, complete: false });
   session.step(1, 0);
   assert.equal(session.state.current, -1);
   session.setFilter('all');
@@ -133,27 +133,56 @@ test('a Grid mark cycles Unmarked, Yes, No without moving on', () => {
   assert.equal(session.state.current, -1, 'the only Yes photo left the filter');
 });
 
-test('the clock runs from the first action to the end and stops while the result is shown', () => {
+test('the pass ends with the mark that leaves nothing unmarked, not with a mark on the last photo', () => {
+  const session = createSession(3);
+  session.select(2, 0);
+  assert.equal(session.rate('yes', 0).complete, false, 'the last photo, with two still unmarked');
+  session.select(0, 0);
+  assert.equal(session.rate('no', 0).complete, false);
+  assert.equal(session.rate('yes', 0).complete, true, 'the middle photo was the last unmarked one');
+  // Changing or clearing a mark afterwards does not end the pass again.
+  assert.equal(session.rate('no', 0).complete, false);
+  assert.equal(session.rate('no', 0).complete, false);
+  assert.equal(session.rate('no', 0).complete, true, 'marking the cleared photo completes it once more');
+  // A Grid mark completes the pass the same way.
+  const grid = createSession(2);
+  assert.equal(grid.cycle(0, 0), false);
+  assert.equal(grid.cycle(1, 0), true);
+  assert.equal(grid.cycle(1, 0), false, 'yes to no leaves it complete, without a second ending');
+});
+
+test('review time starts with the first action and skips every pause', () => {
   const session = createSession(2);
   session.setFilter('yes');
   session.setFilter('all');
   session.setView('grid');
-  assert.equal(session.state.startedAt, null, 'looking at the controls does not start it');
-  assert.equal(session.finish(5000).ms, 0);
+  session.pause(5000);
   session.resume(9000);
-  assert.equal(session.state.startedAt, null);
+  assert.equal(session.elapsed(9000), null, 'looking at the controls does not start it, so there is no time to show');
   session.step(1, 10000);
   session.rate('yes', 12000);
-  assert.deepEqual(plain(session.finish(58000)), { yes: 1, no: 0, unmarked: 1, total: 2, ms: 48000 });
+  assert.equal(session.elapsed(58000), 48000);
+  // Hidden tab, another view, or the result on screen: the time stands still, however often it is paused.
+  session.pause(58000);
+  session.pause(60000);
+  assert.equal(session.elapsed(68000), 48000);
   session.resume(68000);
-  assert.equal(session.state.finishedAt, null);
-  assert.equal(session.finish(70000).ms, 50000, 'the ten seconds on the result do not count');
+  session.resume(69000);
+  assert.equal(session.elapsed(70000), 50000);
 });
 
 test('keys: review keys only, never browser shortcuts, Tab, or a held F or D', () => {
   assert.deepEqual(keyAction(key('f'), 'gallery'), { type: 'rate', rating: 'yes' });
   assert.deepEqual(keyAction(key('D'), 'gallery'), { type: 'rate', rating: 'no' });
   assert.deepEqual(keyAction(key('f', { repeat: true }), 'gallery'), { type: 'none' });
+  // By position, as Louppe 1.15 does by default: the F and D positions work on every layout, whatever letter they type.
+  assert.deepEqual(keyAction(key('а', { code: 'KeyF' }), 'gallery'), { type: 'rate', rating: 'yes' });
+  assert.deepEqual(keyAction(key('ب', { code: 'KeyF' }), 'gallery'), { type: 'rate', rating: 'yes' });
+  assert.deepEqual(keyAction(key('क', { code: 'KeyD' }), 'gallery'), { type: 'rate', rating: 'no' });
+  assert.deepEqual(keyAction(key('u', { code: 'KeyF' }), 'gallery'), { type: 'rate', rating: 'yes' }, 'Dvorak: the key in the F position');
+  assert.equal(keyAction(key('f', { code: 'KeyY' }), 'gallery'), null, 'Dvorak: the letter f sits elsewhere');
+  assert.deepEqual(keyAction(key('п', { code: 'KeyG' }), 'gallery'), { type: 'view' });
+  assert.deepEqual(keyAction(key('ArrowLeft', { code: 'ArrowLeft' }), 'gallery'), { type: 'step', delta: -1 });
   assert.deepEqual(keyAction(key('ArrowLeft'), 'grid'), { type: 'step', delta: -1 });
   assert.deepEqual(keyAction(key('ArrowRight'), 'grid'), { type: 'step', delta: 1 });
   assert.deepEqual(keyAction(key('j'), 'gallery'), { type: 'step', delta: -1 });
@@ -180,6 +209,7 @@ test('durations read naturally in every site language, with Western digits', () 
     assert.match(text, /5\D+12/, language.code);
     assert.doesNotMatch(text, /[\u0660-\u0669\u0966-\u096f]/, language.code);
   }
+  assert.equal(formatDuration(72000, 'ar'), 'دقيقة و12 ثانية');
   assert.equal(formatDuration(72000, 'not a language tag'), '1:12');
 });
 

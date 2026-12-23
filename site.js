@@ -104,33 +104,43 @@ if ('IntersectionObserver' in window) {
 // The playable session's code and its other 23 photos load on the first sign of interest.
 const trySession = document.getElementById('try-session');
 if (trySession) {
+  // What the visitor does before try.js arrives, in order. try.js empties the list.
+  const early = window.louppeTryEarly = [];
   let requested = false;
-  const loadTry = pending => {
-    if (trySession.dataset.ready) return;
-    if (pending) window.louppeTryPending = pending;
-    if (requested) return;
+  const loadTry = () => {
+    if (requested || trySession.dataset.ready) return;
     requested = true;
     const script = document.createElement('script');
-    script.src = '/try.js?v=20261223-1';
+    script.src = '/try.js?v=20261223-2';
+    // A failed load is tried again on the next sign of interest.
+    script.onerror = () => {
+      requested = false;
+      script.remove();
+    };
     document.head.append(script);
   };
-  for (const type of ['pointerenter', 'touchstart', 'focusin', 'dragenter']) trySession.addEventListener(type, () => loadTry(), { once: true, passive: true });
+  for (const type of ['pointerenter', 'touchstart', 'focusin', 'dragenter']) trySession.addEventListener(type, loadTry, { passive: true });
   trySession.addEventListener('click', event => {
     const control = event.target.closest('button');
-    if (control) loadTry({ click: control });
+    if (!control || trySession.dataset.ready) return;
+    early.push({ click: control });
+    loadTry();
   });
-  // F and D start the session while it is on screen and nothing else has focus; try.js takes over once loaded.
+  // F and D mark the current photo from anywhere on the page while the session is on screen and focus is
+  // on nothing else: the page itself, the session, or the view tabs above it. Keys by position, as in try.js.
   document.addEventListener('keydown', event => {
-    if (trySession.dataset.ready || event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || event.repeat) return;
-    const key = event.key.toLowerCase();
-    if ((key !== 'f' && key !== 'd') || tryPanel.hidden) return;
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || event.repeat) return;
+    const rating = { KeyF: 'yes', KeyD: 'no' }[/^Key[A-Z]$/.test(event.code) ? event.code : `Key${event.key.toUpperCase()}`];
+    if (!rating || tryPanel.hidden) return;
     const focused = document.activeElement;
-    if (focused && focused !== document.body && focused !== document.documentElement && !trySession.contains(focused)) return;
+    if (focused && focused !== document.body && focused !== document.documentElement && !trySession.contains(focused) && !focused.closest?.('.view-picker')) return;
     const bounds = trySession.getBoundingClientRect();
     const height = window.innerHeight;
     if (bounds.top > height * 0.75 || bounds.bottom < height * 0.25) return;
     event.preventDefault();
-    loadTry({ key });
+    early.push({ rating });
+    if (trySession.dataset.ready) window.LouppeTry.replay();
+    else loadTry();
   });
 }
 

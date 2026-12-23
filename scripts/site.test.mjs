@@ -49,7 +49,7 @@ function setup(hash = '') {
     hidden: false,
     getElementById: id => elements[id],
     querySelectorAll: selector => selector === 'dialog' ? [imageDialog] : buttons,
-    createElement: () => ({}),
+    createElement: () => ({remove() {}}),
     head: {append: script => scripts.push(script)},
     body,
     activeElement: body,
@@ -184,16 +184,26 @@ test('the session script waits for a sign of interest and is requested once', ()
     page.trySession.fire(sign);
     assert.equal(page.scripts.length, 1, sign);
     assert.match(page.scripts[0].src, /^\/try\.js\?v=\d{8}-\d+$/);
-    assert.equal(page.window.louppeTryPending, undefined);
+    assert.equal(page.window.louppeTryEarly.length, 0);
   }
-  // A control pressed before the script arrives is kept for it to replay.
+  // Controls pressed before the script arrives are kept, in order, for it to replay.
   const page = setup();
-  const control = {};
-  page.trySession.fire('click', {target: {closest: () => control}});
-  assert.equal(page.scripts.length, 1);
-  assert.equal(page.window.louppeTryPending.click, control);
+  const [first, second] = [{}, {}];
+  page.trySession.fire('click', {target: {closest: () => first}});
   page.trySession.fire('click', {target: {closest: () => null}});
-  assert.equal(page.window.louppeTryPending.click, control);
+  page.trySession.fire('click', {target: {closest: () => second}});
+  assert.equal(page.scripts.length, 1);
+  assert.equal(page.window.louppeTryEarly.length, 2);
+  assert.equal(page.window.louppeTryEarly[0].click, first);
+  assert.equal(page.window.louppeTryEarly[1].click, second);
+  // A failed load is tried again on the next sign of interest.
+  page.scripts[0].onerror();
+  page.trySession.fire('pointerenter');
+  assert.equal(page.scripts.length, 2);
+  // Once the session runs it handles its own clicks.
+  page.trySession.dataset.ready = 'true';
+  page.trySession.fire('click', {target: {closest: () => first}});
+  assert.equal(page.window.louppeTryEarly.length, 2);
 });
 
 test('F and D start the session only where it cannot take a key from anything else', () => {
@@ -205,13 +215,28 @@ test('F and D start the session only where it cannot take a key from anything el
   let page = setup();
   assert.equal(press(page), true);
   assert.equal(page.scripts.length, 1);
-  assert.equal(page.window.louppeTryPending.key, 'f');
   assert.equal(press(page, {key: 'D'}), true);
-  assert.equal(page.window.louppeTryPending.key, 'd');
+  // By position on other layouts: Russian, Arabic and Dvorak type other letters with the F and D keys.
+  assert.equal(press(page, {key: 'а', code: 'KeyF'}), true);
+  assert.equal(press(page, {key: 'ي', code: 'KeyD'}), true);
+  assert.equal(press(page, {key: 'u', code: 'KeyF'}), true);
+  assert.equal(page.window.louppeTryEarly.map(entry => entry.rating).join(' '), 'yes no yes no yes', 'every early key is kept, in order');
   assert.equal(page.scripts.length, 1);
-  // Once the session runs, it handles its own keys.
+  // Once the session runs, the same test still decides, and the session takes the queue.
+  let replays = 0;
   page.trySession.dataset.ready = 'true';
-  assert.equal(press(page), false);
+  page.window.LouppeTry = {replay() { replays++; }};
+  assert.equal(press(page), true);
+  assert.equal(replays, 1);
+  // A view tab above the session may hold focus, as after choosing "try it".
+  page.document.activeElement = {closest: selector => selector === '.view-picker' ? {} : null};
+  assert.equal(press(page), true);
+  assert.equal(replays, 2);
+  // A short window: the session's top edge is in the lower half and most of it is below the screen.
+  page = setup();
+  page.window.innerHeight = 700;
+  page.trySession.bounds = {top: 520, bottom: 1083};
+  assert.equal(press(page), true);
 
   const ignored = [
     ['another key', page => press(page, {key: 'g'})],
@@ -224,7 +249,8 @@ test('F and D start the session only where it cannot take a key from anything el
     ['a held key', page => press(page, {repeat: true})],
     ['a key another script handled', page => press(page, {defaultPrevented: true})],
     ['another view', page => { page.select('gallery'); return press(page); }],
-    ['focus elsewhere on the page', page => { page.document.activeElement = {inSession: false}; return press(page); }],
+    ['the letter f on Dvorak, which is another key', page => press(page, {key: 'f', code: 'KeyY'})],
+    ['focus elsewhere on the page', page => { page.document.activeElement = {inSession: false, closest: () => null}; return press(page); }],
     ['the session below the screen', page => { page.trySession.bounds = {top: 700, bottom: 1200}; return press(page); }],
     ['the session above the screen', page => { page.trySession.bounds = {top: -600, bottom: 100}; return press(page); }],
   ];
@@ -232,7 +258,7 @@ test('F and D start the session only where it cannot take a key from anything el
     page = setup();
     assert.equal(attempt(page), false, name);
     assert.equal(page.scripts.length, 0, name);
-    assert.equal(page.window.louppeTryPending, undefined, name);
+    assert.equal(page.window.louppeTryEarly.length, 0, name);
   }
   // Focus inside the session counts as the session.
   page = setup();

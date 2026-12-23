@@ -19,10 +19,11 @@ function browser(initial = null) {
     let nextTimer = 0;
     let reloads = 0;
     const banner = { hidden: true };
-    const settings = { focus() {}, addEventListener(type, fn) { handlers.set('settings:' + type, fn); } };
+    const moves = [];
+    const settings = { focus() { moves.push('footer'); }, addEventListener(type, fn) { handlers.set('settings:' + type, fn); } };
     const choices = ['rejected', 'accepted'].map(value => ({ focus() {}, getAttribute() { return value; }, addEventListener(type, fn) { handlers.set(value + ':' + type, fn); } }));
     const document = {
-      cookie: '', visibilityState: 'visible', referrer,
+      cookie: '', visibilityState: 'visible', referrer, activeElement: { blur() { moves.push('released'); } },
       getElementById() { return banner; },
       querySelector(selector) {
         if (selector === 'link[rel="canonical"]') return canonical === null ? null : { getAttribute() { return canonical ?? protocol + '//' + hostname + pathname; } };
@@ -48,7 +49,8 @@ function browser(initial = null) {
     context.window = context;
     vm.runInNewContext(source, context, { filename: 'analytics-consent.js' });
     const tab = {
-      context, scripts, banner, timers,
+      context, scripts, banner, timers, moves,
+      reopen() { handlers.get('settings:click')(); },
       get reloads() { return reloads; },
       choose(value) { handlers.get(value + ':click')(); },
       event(type, event = {}) { handlers.get(type)?.(event); },
@@ -89,6 +91,23 @@ test('no analytics request before opt-in or from copied deployments', () => {
     preview.choose('accepted');
     assert.equal(preview.scripts.length, 0);
     assert.equal(preview.context[disableKey], true);
+  }
+});
+
+test('a first answer releases focus where the page is; only a reopened banner returns it to the footer', () => {
+  for (const value of ['rejected', 'accepted']) {
+    const tab = browser().page();
+    tab.choose(value);
+    assert.equal(tab.banner.hidden, true);
+    assert.deepEqual(tab.moves, ['released'], value);
+    tab.reopen();
+    assert.equal(tab.banner.hidden, false);
+    tab.moves.length = 0;
+    tab.choose(value);
+    assert.deepEqual(tab.moves, ['footer'], value);
+    tab.moves.length = 0;
+    tab.event('window:storage', { key });
+    assert.deepEqual(tab.moves, [], 'nothing moves focus without a choice');
   }
 });
 

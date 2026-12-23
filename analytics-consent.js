@@ -12,6 +12,7 @@
   var visitOnlyChoice = null;
   var choiceExpiresAt = null;
   var expiryTimer = null;
+  var reopened = false;
   window["ga-disable-" + measurementId] = true;
   if (!banner || !settings || choices.length !== 2) return;
 
@@ -168,7 +169,11 @@
   function choose(value) {
     remember(value);
     banner.hidden = true;
-    settings.focus();
+    // Focus returns to the footer control only when the banner was opened from it.
+    // A first answer leaves the page where it is, with focus on nothing.
+    if (reopened) settings.focus();
+    else if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+    reopened = false;
     reconcileChoice();
   }
 
@@ -190,6 +195,7 @@
     });
   });
   settings.addEventListener("click", function () {
+    reopened = true;
     banner.hidden = false;
     choices[0].focus();
   });

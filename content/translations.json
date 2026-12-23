@@ -2943,6 +2943,14 @@
     "pt": "você manteve {yes} de {total} em {time}",
     "ar": "احتفظت بـ {yes} من {total} في {time}"
   },
+  "you kept {yes} of {total}": {
+    "en": "you kept {yes} of {total}",
+    "es": "conservaste {yes} de {total}",
+    "zh-Hans": "你保留了 {total} 张中的 {yes} 张",
+    "hi": "आपने {total} में से {yes} रखीं",
+    "pt": "você manteve {yes} de {total}",
+    "ar": "احتفظت بـ {yes} من {total}"
+  },
   "no JPEG files there": {
     "en": "no JPEG files there",
     "es": "no hay archivos JPEG ahí",
@@ -2958,6 +2966,14 @@
     "hi": "{total} JPEG में से पहली {count}",
     "pt": "os primeiros {count} de {total} JPEGs",
     "ar": "أول {count} من أصل {total} ملف JPEG"
+  },
+  "skipped, not JPEG: {count}": {
+    "en": "skipped, not JPEG: {count}",
+    "es": "omitidos por no ser JPEG: {count}",
+    "zh-Hans": "已跳过非 JPEG 文件：{count} 个",
+    "hi": "छोड़ी गईं, JPEG नहीं: {count}",
+    "pt": "ignorados, não são JPEG: {count}",
+    "ar": "تم تخطي ملفات ليست JPEG: {count}"
   },
   "streetcar wires over a Toronto crossing, with the CN Tower behind": {
     "en": "streetcar wires over a Toronto crossing, with the CN Tower behind",
@@ -3017,7 +3033,7 @@
   },
   "a subway train passing in a blur, black and white": {
     "en": "a subway train passing in a blur, black and white",
-    "es": "un metro que pasa desenfocado por el movimiento, en blanco y negro",
+    "es": "un metro que pasa movido, en blanco y negro",
     "zh-Hans": "飞驰而过、拖出虚影的地铁列车，黑白",
     "hi": "तेज़ी से गुज़रती धुँधली मेट्रो ट्रेन, श्वेत-श्याम",
     "pt": "um trem do metrô passando como um borrão, em preto e branco",
@@ -3037,7 +3053,7 @@
     "zh-Hans": "立柱和明亮窗户旁的人物剪影，黑白",
     "hi": "खंभों और उजली खिड़कियों के पास एक आकृति का सिल्हूट, श्वेत-श्याम",
     "pt": "uma figura em silhueta junto a colunas e janelas claras, em preto e branco",
-    "ar": "ظلّ شخص بجانب أعمدة ونوافذ مضيئة، بالأبيض والأسود"
+    "ar": "صورة ظلية لشخص بجانب أعمدة ونوافذ مضيئة، بالأبيض والأسود"
   },
   "purple asters and red branches in low sun before dark steps": {
     "en": "purple asters and red branches in low sun before dark steps",
@@ -3109,7 +3125,7 @@
     "zh-Hans": "失焦",
     "hi": "फ़ोकस से बाहर",
     "pt": "fora de foco",
-    "ar": "خارج التركيز"
+    "ar": "غير واضحة"
   },
   "overexposed": {
     "en": "overexposed",

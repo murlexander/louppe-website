@@ -3,7 +3,7 @@
 (() => {
   // Session state without any page access, so the rules can be tested on their own.
   function createSession(total) {
-    const state = { total, ratings: new Array(total).fill(null), current: total ? 0 : -1, filter: 'all', view: 'gallery', startedAt: null, finishedAt: null };
+    const state = { total, ratings: new Array(total).fill(null), current: total ? 0 : -1, filter: 'all', view: 'gallery', startedAt: null, pausedAt: null };
     const passes = index => state.filter === 'all' || state.ratings[index] === state.filter;
     const visible = () => state.ratings.map((_, index) => index).filter(passes);
     const touch = now => { if (state.startedAt === null) state.startedAt = now; };
@@ -15,7 +15,7 @@
       visible,
       // F or D. A new mark moves to the next photo and stops at the last one; the same key again unmarks and stays.
       rate(rating, now) {
-        if (state.current < 0) return { marked: false, moved: false };
+        if (state.current < 0) return { marked: false, moved: false, complete: false };
         touch(now);
         const order = visible();
         const position = order.indexOf(state.current);
@@ -23,19 +23,24 @@
         if (state.ratings[from] === rating) {
           state.ratings[from] = null;
           if (!passes(from)) state.current = nearest(order, position);
-          return { marked: false, moved: state.current !== from };
+          return { marked: false, moved: state.current !== from, complete: false };
         }
+        const fresh = state.ratings[from] === null;
         state.ratings[from] = rating;
         state.current = order.slice(position + 1).find(passes) ?? nearest(order, position);
-        return { marked: true, moved: state.current !== from, last: position === order.length - 1 };
+        // The pass is complete when a mark leaves nothing unmarked, wherever that photo is.
+        return { marked: true, moved: state.current !== from, complete: fresh && !state.ratings.includes(null) };
       },
       // A click on a Grid photo's mark: unmarked, yes, no, unmarked. It selects that photo and never moves on.
+      // Returns whether it completed the pass.
       cycle(index, now) {
-        if (!passes(index)) return;
+        if (!passes(index)) return false;
         touch(now);
         const order = visible();
+        const fresh = state.ratings[index] === null;
         state.ratings[index] = { null: 'yes', yes: 'no', no: null }[state.ratings[index]];
         state.current = passes(index) ? index : nearest(order, order.indexOf(index));
+        return fresh && !state.ratings.includes(null);
       },
       select(index, now) {
         if (!passes(index)) return;
@@ -76,15 +81,14 @@
         const order = visible();
         return { index: order.indexOf(state.current) + 1, of: order.length };
       },
-      finish(now) {
-        state.finishedAt = now;
-        return { ...this.counts(), ms: now - (state.startedAt ?? now) };
-      },
-      // Time spent looking at the result is not review time.
+      // Review time: from the first action, not counting pauses. Null when nothing was done.
+      pause(now) { if (state.startedAt !== null && state.pausedAt === null) state.pausedAt = now; },
       resume(now) {
-        if (state.startedAt !== null && state.finishedAt !== null) state.startedAt += now - state.finishedAt;
-        state.finishedAt = null;
+        if (state.pausedAt === null) return;
+        state.startedAt += now - state.pausedAt;
+        state.pausedAt = null;
       },
+      elapsed(now) { return state.startedAt === null ? null : (state.pausedAt ?? now) - state.startedAt; },
     };
   }
 
@@ -95,7 +99,9 @@
     const rest = seconds % 60;
     try {
       const unit = (value, name) => new Intl.NumberFormat(language, { style: 'unit', unit: name, unitDisplay: 'long', numberingSystem: 'latn' }).format(value);
-      return minutes ? (rest ? `${unit(minutes, 'minute')} ${unit(rest, 'second')}` : unit(minutes, 'minute')) : unit(seconds, 'second');
+      // The language joins the two parts its own way: a space in English, "و" in Arabic.
+      const parts = minutes ? (rest ? [unit(minutes, 'minute'), unit(rest, 'second')] : [unit(minutes, 'minute')]) : [unit(seconds, 'second')];
+      return new Intl.ListFormat(language, { style: 'narrow', type: 'unit' }).format(parts);
     } catch (_) {
       return minutes ? `${minutes}:${String(rest).padStart(2, '0')}` : `${seconds} s`;
     }
@@ -104,7 +110,10 @@
   // Which review key a keydown means. Browser shortcuts, Tab, and held F or D are never taken.
   function keyAction(event, view) {
     if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return null;
-    const key = event.key.length === 1 ? event.key.toLowerCase() : event.key;
+    // Louppe matches review keys by their position on the keyboard, so they stay put on every layout.
+    // The letter counts only when the browser gives no position.
+    const position = /^Key([A-Z])$/.exec(event.code || '');
+    const key = position ? position[1].toLowerCase() : event.key.length === 1 ? event.key.toLowerCase() : event.key;
     if (key === 'f' || key === 'd') return event.repeat ? { type: 'none' } : { type: 'rate', rating: key === 'f' ? 'yes' : 'no' };
     if (key === 'ArrowLeft' || key === 'j') return { type: 'step', delta: -1 };
     if (key === 'ArrowRight' || key === 'l' || key === ' ') return { type: 'step', delta: 1 };
@@ -218,7 +227,9 @@
       picture.alt = '';
       picture.decoding = 'async';
       picture.loading = 'lazy';
-      picture.dataset.src = photo.thumb || (photo.srcset ? photo.srcset.split(' ')[0] : photo.src);
+      // A visitor's photo stays an empty tile until its small copy exists; the original is never used here.
+      const small = photo.thumb || (own ? '' : photo.srcset ? photo.srcset.split(' ')[0] : photo.src);
+      if (small) picture.dataset.src = small;
       button.append(picture, Object.assign(document.createElement('span'), { className: 'try-badge' }));
       return button;
     }));
@@ -317,8 +328,11 @@
 
   function showSummary() {
     clearTimeout(summaryTimer);
-    const totals = session.finish(now());
-    result.textContent = t('you kept {yes} of {total} in {time}', { yes: totals.yes, total: totals.total, time: formatDuration(totals.ms, language) });
+    summary.hidden = false;
+    clock();
+    const { yes, total } = session.counts();
+    const ms = session.elapsed(now());
+    result.textContent = ms === null ? t('you kept {yes} of {total}', { yes, total }) : t('you kept {yes} of {total} in {time}', { yes, total, time: formatDuration(ms, language) });
     kept.replaceChildren(...session.state.ratings.flatMap((rating, index) => {
       if (rating !== 'yes') return [];
       const item = document.createElement('span');
@@ -328,8 +342,15 @@
       thumbnail(item, photos[index]);
       return [item];
     }));
+    // As many kept photos as fit in two rows, then how many more.
+    if (kept.scrollHeight > kept.clientHeight + 1) {
+      const more = kept.appendChild(Object.assign(document.createElement('span'), { className: 'try-more' }));
+      for (let extra = 1; kept.scrollHeight > kept.clientHeight + 1 && more.previousSibling; extra++) {
+        more.previousSibling.remove();
+        more.textContent = `+${extra}`;
+      }
+    }
     root.dataset.own = String(own);
-    summary.hidden = false;
     for (const part of [$('.try-bar'), view, $('.try-controls')]) part.inert = true;
     result.focus({ preventScroll: true });
   }
@@ -337,11 +358,20 @@
   function hideSummary() {
     summary.hidden = true;
     for (const part of [$('.try-bar'), view, $('.try-controls')]) part.inert = false;
-    session.resume(now());
+    clock();
     view.focus({ preventScroll: true });
   }
 
-  function restart(list, isOwn) {
+  // Review time runs only while the session is in view and no result is shown.
+  const panel = root.closest('.try-panel');
+  function clock() {
+    if (document.hidden || panel?.hidden || !summary.hidden) session.pause(now());
+    else session.resume(now());
+  }
+  document.addEventListener('visibilitychange', clock);
+  if (panel) new MutationObserver(clock).observe(panel, { attributes: true, attributeFilter: ['hidden'] });
+
+  function restart(list, isOwn, announce = false) {
     clearTimeout(summaryTimer);
     if (own && list !== photos) {
       for (const photo of photos) {
@@ -358,31 +388,38 @@
     root.dataset.own = String(own);
     build();
     if (!summary.hidden) hideSummary();
-    render(false);
+    live.textContent = '';
+    render(announce);
     if (own) makeThumbnails(thumbnailJob);
   }
 
+  // Returns whether this action started the session.
   function act(action) {
-    if (!action || !summary.hidden) return;
+    if (!action || action.type === 'none' || !summary.hidden) return false;
     const wasStarted = session.state.startedAt !== null;
     let said = '';
-    clearTimeout(summaryTimer);
+    let complete = false;
     if (action.type === 'rate') {
       const outcome = session.rate(action.rating, now());
       said = session.state.current < 0 ? '' : labels[outcome.marked ? action.rating : null];
-      // The last photo has nowhere to move on to, so its mark ends the pass.
-      if (outcome.marked && outcome.last && session.state.filter === 'all') summaryTimer = setTimeout(showSummary, 450);
+      complete = outcome.complete;
     } else if (action.type === 'step') session.step(action.delta, now());
     else if (action.type === 'row') session.row(action.delta, columns, now());
     else if (action.type === 'select') session.select(action.index, now());
-    else if (action.type === 'cycle') session.cycle(action.index, now());
+    else if (action.type === 'cycle') complete = session.cycle(action.index, now());
     else if (action.type === 'view') session.setView(action.view || (session.state.view === 'gallery' ? 'grid' : 'gallery'));
     else if (action.type === 'filter') session.setFilter(action.filter);
-    render(action.type === 'none' ? false : said);
-    if (!wasStarted && session.state.startedAt !== null) reveal();
+    render(said);
+    // The mark that leaves nothing unmarked ends the pass, after a moment to see it land.
+    if (complete) summaryTimer = setTimeout(showSummary, 450);
+    return !wasStarted && session.state.startedAt !== null;
   }
 
-  // The first action brings the rest of the window on screen, without pushing its top edge off.
+  // A key acts, and the first one brings the rest of the window on screen without pushing its top edge off.
+  // A click never moves the page from under the pointer.
+  function keyed(action) {
+    if (act(action)) reveal();
+  }
   function reveal() {
     const box = $('.try-window').getBoundingClientRect();
     const top = Math.min(box.bottom + 16 - window.innerHeight, box.top - 16);
@@ -423,23 +460,8 @@
     const action = keyAction(event, session.state.view);
     if (!action) return;
     event.preventDefault();
-    act(action);
+    keyed(action);
   });
-
-  // F and D also start the session from anywhere on the page while it is on screen and nothing else has focus.
-  let onScreen = false;
-  if ('IntersectionObserver' in window) new IntersectionObserver(entries => { onScreen = entries.at(-1).isIntersecting; }, { threshold: 0.5 }).observe(view);
-  function pageKey(event) {
-    if (event.defaultPrevented || !onScreen || root.closest('[hidden]')) return;
-    const focused = document.activeElement;
-    if (focused && focused !== document.body && focused !== document.documentElement) return;
-    const action = keyAction(event, session.state.view);
-    if (action?.type !== 'rate') return;
-    event.preventDefault();
-    view.focus({ preventScroll: true });
-    act(action);
-  }
-  document.addEventListener('keydown', pageKey);
 
   // Touch: swipe sideways on the photo.
   let swipe = null;
@@ -458,16 +480,22 @@
   view.addEventListener('pointercancel', () => { swipe = null; });
 
   // The visitor's own JPEGs: read in this page only, never sent anywhere.
-  function open(files) {
-    const list = [...files].filter(file => file.type === 'image/jpeg' || /\.jpe?g$/i.test(file.name))
+  async function open(files) {
+    const all = [...files];
+    // A JPEG starts with FF D8 FF. That leaves out HEIC, other formats, and empty or damaged files.
+    const starts = await Promise.all(all.map(file => file.slice(0, 3).arrayBuffer().then(bytes => new Uint8Array(bytes), () => [])));
+    const list = all.filter((_, index) => starts[index][0] === 0xff && starts[index][1] === 0xd8 && starts[index][2] === 0xff)
       .sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
-    const note = $('[data-try-own-note]');
+    const said = [];
+    if (!list.length) said.push(t('no JPEG files there'));
+    if (list.length > ownLimit) said.push(t('the first {count} of {total} JPEGs', { count: ownLimit, total: list.length }));
+    if (list.length && list.length < all.length) said.push(t('skipped, not JPEG: {count}', { count: all.length - list.length }));
+    const note = $('[data-try-own-note]').textContent = said.join('. ');
     if (!list.length) {
-      note.textContent = t('no JPEG files there');
+      live.textContent = note;
       return;
     }
-    note.textContent = list.length > ownLimit ? t('the first {count} of {total} JPEGs', { count: ownLimit, total: list.length }) : '';
-    restart(list.slice(0, ownLimit).map(file => ({ file, alt: file.name, src: URL.createObjectURL(file), srcset: '' })), true);
+    restart(list.slice(0, ownLimit).map(file => ({ file, alt: file.name, src: URL.createObjectURL(file), srcset: '' })), true, note);
     view.focus({ preventScroll: true });
   }
 
@@ -486,13 +514,11 @@
         if (job !== thumbnailJob) return;
         photo.thumb = URL.createObjectURL(blob);
       } catch (_) {
-        photo.thumb = photo.src;
+        continue;
       }
+      // Only this photo's thumbnail and tile change, so a scrolled Grid stays where it is.
       thumbnail(strip.children[index], photo);
-      const picture = grid.children[index].firstChild;
-      if (picture.dataset.src !== undefined) picture.dataset.src = photo.thumb;
-      else picture.src = photo.thumb;
-      if (session.state.view === 'grid') render(false);
+      grid.children[index].firstChild.src = photo.thumb;
     }
   }
 
@@ -513,13 +539,21 @@
   render(false);
   root.dataset.ready = 'true';
 
-  // Replay what the visitor did while this file was loading.
-  const pending = window.louppeTryPending;
-  window.louppeTryPending = null;
-  if (pending?.key) { view.focus({ preventScroll: true }); act(keyAction({ key: pending.key }, 'gallery')); }
-  else if (pending?.click && root.contains(pending.click)) pending.click.click();
-  // The page's own thumbnails were rebuilt above, so a click on one is replayed by its number.
-  else if (pending?.click?.dataset.index !== undefined) { view.focus({ preventScroll: true }); act({ type: 'select', index: Number(pending.click.dataset.index) }); }
+  // site.js lists what the visitor did before this file arrived, and F and D pressed outside the session.
+  window.LouppeTry.replay = () => {
+    for (const { rating, click } of (window.louppeTryEarly || []).splice(0)) {
+      if (rating) {
+        if (summary.hidden) view.focus({ preventScroll: true });
+        keyed({ type: 'rate', rating });
+      } else if (root.contains(click)) click.click();
+      // The page's own thumbnails were rebuilt above, so a click on one is replayed by its number.
+      else if (click.dataset.index !== undefined) {
+        view.focus({ preventScroll: true });
+        act({ type: 'select', index: Number(click.dataset.index) });
+      }
+    }
+  };
+  window.LouppeTry.replay();
   // Files chosen before this file arrived.
   if (picker.files.length) { open(picker.files); picker.value = ''; }
 })();
