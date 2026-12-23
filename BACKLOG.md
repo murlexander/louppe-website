@@ -66,6 +66,13 @@ Website work ships independently. Claims must match the released app.
 
 ## Release and publicity follow-up
 
+- [ ] **MacNative badge.** Louppe was submitted to
+  [MacNative](https://macnative.io/) on 23 December 2026 on the free plan
+  (listing 10042). The badge code unlocks at
+  `macnative.io/profile/apps/10042/badge` after approval, and a free listing goes
+  live only once the badge is on louppe.eu. Alex approved a small badge in the
+  footer and publishing it. Self-host the image if their terms allow it, so visitors’
+  browsers don’t contact MacNative, and check 1440 and 390 px widths first.
 - [ ] **Louppe 1.15 copy, from Alex on 18 November 2026.** Publish with the 1.15 release,
   not before: claims must match the released app.
   - [x] Change "undecided" to **Unmarked** in `apolloone-alternative-mac`,
