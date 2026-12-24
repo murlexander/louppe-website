@@ -42,6 +42,8 @@ function setup(hash = '') {
   const tryPanel = element({hidden: false});
   const trySession = element({dataset: {}, bounds: {top: 300, bottom: 800}, contains: target => target?.inSession === true});
   trySession.getBoundingClientRect = () => trySession.bounds;
+  // The keys' row ends 100px below the session's top edge.
+  trySession.querySelector = () => ({getBoundingClientRect: () => ({bottom: trySession.bounds.top + 100})});
   const elements = {'app-image': appImage, 'image-link': imageLink, 'image-dialog': imageDialog, 'dialog-image': dialogImage, 'image-panel': imagePanel, 'review-demo': demoPanel, 'try-panel': tryPanel, 'try-session': trySession};
   const scripts = [];
   const body = {style: {setProperty(name, value) { this[name] = value; }}};
@@ -237,6 +239,11 @@ test('F and D start the session only where it cannot take a key from anything el
   page.window.innerHeight = 700;
   page.trySession.bounds = {top: 520, bottom: 1083};
   assert.equal(press(page), true);
+  // Shorter still: only the top bar and the keys fit on screen.
+  page = setup();
+  page.window.innerHeight = 620;
+  page.trySession.bounds = {top: 520, bottom: 1083};
+  assert.equal(press(page), true);
 
   const ignored = [
     ['another key', page => press(page, {key: 'g'})],
@@ -251,7 +258,7 @@ test('F and D start the session only where it cannot take a key from anything el
     ['another view', page => { page.select('gallery'); return press(page); }],
     ['the letter f on Dvorak, which is another key', page => press(page, {key: 'f', code: 'KeyY'})],
     ['focus elsewhere on the page', page => { page.document.activeElement = {inSession: false, closest: () => null}; return press(page); }],
-    ['the session below the screen', page => { page.trySession.bounds = {top: 700, bottom: 1200}; return press(page); }],
+    ['the session below the screen', page => { page.trySession.bounds = {top: 701, bottom: 1200}; return press(page); }],
     ['the session above the screen', page => { page.trySession.bounds = {top: -600, bottom: 100}; return press(page); }],
   ];
   for (const [name, attempt] of ignored) {

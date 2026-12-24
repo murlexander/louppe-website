@@ -106,6 +106,7 @@ const trySession = document.getElementById('try-session');
 if (trySession) {
   // What the visitor does before try.js arrives, in order. try.js empties the list.
   const early = window.louppeTryEarly = [];
+  const tryControls = trySession.querySelector('.try-controls');
   let requested = false;
   const loadTry = () => {
     if (requested || trySession.dataset.ready) return;
@@ -136,7 +137,9 @@ if (trySession) {
     if (focused && focused !== document.body && focused !== document.documentElement && !trySession.contains(focused) && !focused.closest?.('.view-picker')) return;
     const bounds = trySession.getBoundingClientRect();
     const height = window.innerHeight;
-    if (bounds.top > height * 0.75 || bounds.bottom < height * 0.25) return;
+    // On screen: the top edge is in the upper three quarters or, in a short window, the F and D keys are fully shown.
+    const keysShown = tryControls.getBoundingClientRect().bottom <= height;
+    if ((bounds.top > height * 0.75 && !keysShown) || bounds.bottom < height * 0.25) return;
     event.preventDefault();
     early.push({ rating });
     if (trySession.dataset.ready) window.LouppeTry.replay();
