@@ -72,14 +72,18 @@ test('static language pages, crawl discovery, links, and withdrawal remain consi
           assert.match(html,/Apple silicon|Apple 芯片/);
           assert.ok(html.includes('macOS 14'));
           assert.ok(html.includes('srclang="en" label="english"'));
-          const ui = JSON.parse(html.match(/<script id="site-translations" type="application\/json">(.*?)<\/script>/s)[1]);
-          assert.ok(ui['mark no']);
-          assert.ok(ui['Enlarge Grid screenshot']);
-          assert.ok(ui['Show Command shortcuts']);
-          if (language.code!=='en') assert.notEqual(ui['mark no'],'mark no');
+          // Scripts show their own English phrases; other languages send a translation for each.
+          const table = html.match(/<script id="site-translations" type="application\/json">(.*?)<\/script>/s)?.[1];
+          if (language.code==='en') assert.equal(table,undefined);
+          else {
+            const ui = JSON.parse(table);
+            assert.ok(ui['Enlarge Grid screenshot']);
+            assert.ok(ui['Show Command shortcuts']);
+            assert.notEqual(ui['mark no'],'mark no');
+            assert.ok(ui['you kept {yes} of {total} in {time}'].includes('{time}'));
+            assert.notEqual(ui['unmarked'],'unmarked');
+          }
           // The playable session: translated labels, physical keys, and photos that wait for a sign of interest.
-          assert.ok(ui['you kept {yes} of {total} in {time}'].includes('{time}'));
-          if (language.code!=='en') assert.notEqual(ui['unmarked'],'unmarked');
           assert.equal((html.match(/<button class="try-thumb"/g) ?? []).length,24);
           assert.match(html,/<kbd>d<\/kbd>.*<kbd>f<\/kbd>/s);
           assert.match(html,/<img data-try-image src="\/media\/2026-12-23-try\/01-960\.webp"[^>]*fetchpriority="high"/);
