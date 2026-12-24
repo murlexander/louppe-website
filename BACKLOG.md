@@ -87,17 +87,21 @@ Checked in headless Chromium from 320px to 1440px wide, in English and Arabic.
 
 ## Release and publicity follow-up
 
+- [ ] **MacNative badge.** Louppe was submitted to
+  [MacNative](https://macnative.io/) on 23 December 2026 on the free plan
+  (listing 10042). The badge code unlocks at
+  `macnative.io/profile/apps/10042/badge` after approval, and a free listing goes
+  live only once the badge is on louppe.eu. Alex approved a small badge in the
+  footer and publishing it. Self-host the image if their terms allow it, so visitors’
+  browsers don’t contact MacNative, and check 1440 and 390 px widths first.
 - [ ] **Louppe 1.15 copy, from Alex on 18 November 2026.** Publish with the 1.15 release,
   not before: claims must match the released app.
   - [x] Change "undecided" to **Unmarked** in `apolloone-alternative-mac`,
     `cull-raw-jpeg-pairs-mac` and `cull-photos-mac-before-lightroom`, all six
     languages each, and anywhere else the site names the review states. Done
     8 December with the JPEG guide too; publishes with the comparison pages.
-  - Draft in `.drafts/` the fastest-culling article: picks only (Yes, leave the rest
-    Unmarked, Clean Up), with decisions for culling and stars/labels for the
-    archive. Write for search and AI parsing: question headings, the answer in the
-    first sentence, numbered steps, a shortcut table, real limits. Translations
-    follow Alex's approval of the English text.
+  - [x] Fastest-culling article, published 23 December 2026 in six languages, with
+    the English-only guide to free culling apps. See MEASUREMENT.md.
 
 - [x] **Comparison pages and guide titles, published 9 December 2026** with
   Louppe 1.15.0 live on the App Store. See MEASUREMENT.md.

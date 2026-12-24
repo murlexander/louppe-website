@@ -1,5 +1,81 @@
 [
   {
+    "slug": "fastest-way-to-cull-photos-mac",
+    "title": "The fastest way to cull photos on a Mac: picks only",
+    "description": "Mark only the photos you want, then let Clean Up move the rest to the Trash. A picks-only Louppe workflow with shortcuts and limits",
+    "file": "fastest-way-to-cull-photos-mac.md",
+    "status": "published",
+    "cta": {
+      "label": "Try Louppe",
+      "href": "https://apps.apple.com/app/louppe/id6820131477"
+    },
+    "date": "2026-12-23",
+    "cover": {
+      "src": "/media/2026-10-22-canada/glass-blocks-1600.webp",
+      "small": "/media/2026-10-22-canada/glass-blocks-800.webp",
+      "alt": "Colors and light distorted by glass blocks",
+      "width": 1600,
+      "height": 1067,
+      "thumbnail": "/media/2026-10-22-canada/glass-blocks-400.webp"
+    },
+    "image": {
+      "src": "/media/2026-10-22-canada/glass-light-social.jpg",
+      "alt": "Colors and light distorted by glass blocks"
+    },
+    "translations": {
+      "es": {
+        "title": "La forma más rápida de seleccionar fotos en Mac: solo las elegidas",
+        "description": "Marca solo las fotos que quieres y deja que Limpiar mueva el resto a la Papelera. Un flujo de Louppe con atajos y límites",
+        "file": "fastest-way-to-cull-photos-mac-es.md"
+      },
+      "pt": {
+        "title": "A forma mais rápida de selecionar fotos no Mac: só as escolhidas",
+        "description": "Marque só as fotos que você quer e deixe o Limpar mover o resto para a Lixeira. Um fluxo do Louppe com atalhos e limites",
+        "file": "fastest-way-to-cull-photos-mac-pt.md"
+      },
+      "zh-Hans": {
+        "title": "在 Mac 上筛选照片最快的方法：只标记入选",
+        "description": "只标记想要的照片，再让清理把其余照片移到废纸篓。一套包含快捷键和限制说明的 Louppe 筛片流程",
+        "file": "fastest-way-to-cull-photos-mac-zh.md"
+      },
+      "hi": {
+        "title": "Mac पर फ़ोटो छाँटने का सबसे तेज़ तरीका: सिर्फ़ चुनी हुई फ़ोटो",
+        "description": "सिर्फ़ मनचाही फ़ोटो चिह्नित करें, फिर सफ़ाई से बाकी को कूड़ेदान में भेजें। शॉर्टकट और सीमाओं के साथ Louppe का तरीका",
+        "file": "fastest-way-to-cull-photos-mac-hi.md"
+      },
+      "ar": {
+        "title": "أسرع طريقة لفرز الصور على Mac: الاختيار فقط",
+        "description": "حدّد الصور التي تريدها فقط، ثم دع «تنظيف» ينقل البقية إلى سلة المهملات. طريقة في Louppe مع الاختصارات والحدود",
+        "file": "fastest-way-to-cull-photos-mac-ar.md"
+      }
+    }
+  },
+  {
+    "slug": "free-photo-culling-apps-mac",
+    "title": "Free photo culling software for Mac, compared",
+    "description": "13 Mac photo culling apps compared by price, license, RAW and video support, XMP ratings, and requirements, with what each one is better at than Louppe",
+    "file": "free-photo-culling-apps-mac.md",
+    "status": "published",
+    "cta": {
+      "label": "Try Louppe",
+      "href": "https://apps.apple.com/app/louppe/id6820131477"
+    },
+    "date": "2026-12-23",
+    "cover": {
+      "src": "/media/2026-11-04/gallery.webp",
+      "small": "/media/2026-11-04/gallery-small.webp",
+      "alt": "Louppe Gallery with a mountain sunset, five stars, a purple label, and a Yes mark, beside camera settings and a histogram",
+      "width": 1800,
+      "height": 975,
+      "caption": "Gallery, captured in Louppe 1.13",
+      "thumbnail": "/media/2026-11-04/gallery-400.webp"
+    },
+    "image": {
+      "src": "/media/2026-11-04/social-preview.jpg",
+      "alt": "Louppe Gallery with a mountain sunset, five stars, a purple label, and a Yes mark, beside camera settings and a histogram"
+    }
+  },
+  {
     "slug": "photo-mechanic-alternative-mac",
     "title": "Photo Mechanic alternative for Mac: free photo culling with Louppe",
     "description": "Compare Louppe and Photo Mechanic for culling photos on Mac: price, requirements, RAW + JPEG pairs, XMP, and what Photo Mechanic still does better",

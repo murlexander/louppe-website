@@ -208,3 +208,18 @@ FastRawViewer, Aftershoot, or Narrative as relevant non-brand queries. For the
 retitled guides, compare clicks and impressions per language in the 28 days after
 publication with the 28 days before; below 100 impressions the result is
 inconclusive. Request indexing for the new URLs after publication.
+
+## 23 December 2026 culling workflow and free apps comparison
+
+Published after Alex's approval:
+
+- `/blog/fastest-way-to-cull-photos-mac/` in six languages: the picks-only workflow,
+  checked against Louppe 1.15.0
+- `/blog/free-photo-culling-apps-mac/` in English: 13 apps compared. Facts were
+  rechecked on 23 December, except Adobe Bridge (18 November)
+
+Hypotheses: people searching for how to cull faster, or for free culling software,
+have no other Louppe page that answers them, and assistants can quote the tables.
+Evaluate each URL 14 and 28 days after publication (6 and 20 January 2027) with
+the rules above. Recheck the comparison's versions and prices before any edit, and
+translate it only if the English page earns relevant non-brand impressions.

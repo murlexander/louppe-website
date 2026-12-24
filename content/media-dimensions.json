@@ -158,5 +158,25 @@
   "/media/2026-11-04/grid-small.webp": {
     "width": 960,
     "height": 520
+  },
+  "/media/2026-10-22-canada/glass-blocks-1600.webp": {
+    "width": 1600,
+    "height": 1067
+  },
+  "/media/2026-10-22-canada/glass-blocks-800.webp": {
+    "width": 800,
+    "height": 534
+  },
+  "/media/2026-10-22-canada/glass-blocks-400.webp": {
+    "width": 400,
+    "height": 267
+  },
+  "/media/2026-11-04/gallery-small.webp": {
+    "width": 960,
+    "height": 520
+  },
+  "/media/2026-11-04/gallery-400.webp": {
+    "width": 400,
+    "height": 217
   }
 }

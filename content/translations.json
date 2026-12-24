@@ -2647,13 +2647,13 @@
     "pt": "na Galeria, uma foto por vez. na Grade, uma folha de contato",
     "ar": "يعرض المعرض صورة واحدة كل مرة، وتعرض الشبكة الصور كمصغّرات"
   },
-  "RAW, JPEG, HEIC, JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together": {
-    "en": "RAW, JPEG, HEIC, JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together",
-    "es": "RAW, JPEG, HEIC, JPEG XL, TIFF, PNG, WebP, AVIF. los pares RAW+JPEG van juntos",
-    "zh-Hans": "支持 RAW、JPEG、HEIC、JPEG XL、TIFF、PNG、WebP 和 AVIF。RAW+JPEG 成对显示",
-    "hi": "RAW, JPEG, HEIC, JPEG XL, TIFF, PNG, WebP और AVIF। RAW+JPEG जोड़े साथ रहते हैं",
-    "pt": "RAW, JPEG, HEIC, JPEG XL, TIFF, PNG, WebP, AVIF. pares RAW+JPEG ficam juntos",
-    "ar": "RAW وJPEG وHEIC وJPEG XL وTIFF وPNG وWebP وAVIF. تبقى أزواج RAW وJPEG معًا"
+  "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together": {
+    "en": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together",
+    "es": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, AVIF. los pares RAW+JPEG van juntos",
+    "zh-Hans": "支持 RAW、JPEG、HEIC、HIF（富士、佳能、索尼）、JPEG XL、TIFF、PNG、WebP 和 AVIF。RAW+JPEG 成对显示",
+    "hi": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP और AVIF। RAW+JPEG जोड़े साथ रहते हैं",
+    "pt": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, AVIF. pares RAW+JPEG ficam juntos",
+    "ar": "RAW وJPEG وHEIC وHIF (Fujifilm وCanon وSony) وJPEG XL وTIFF وPNG وWebP وAVIF. تبقى أزواج RAW وJPEG معًا"
   },
   "play video and audio, with audio levels in Info": {
     "en": "play video and audio, with audio levels in Info",
@@ -3158,5 +3158,13 @@
     "hi": "24 का आइटम 1 · “हाँ” 0",
     "pt": "item 1 de 24 · 0 sim",
     "ar": "العنصر 1 من 24 · نعم 0"
+  },
+  "Gallery, captured in Louppe 1.13": {
+    "en": "Gallery, captured in Louppe 1.13",
+    "es": "Galería, capturada en Louppe 1.13",
+    "zh-Hans": "图库，截自 Louppe 1.13",
+    "hi": "गैलरी, Louppe 1.13 में लिया गया स्क्रीनशॉट",
+    "pt": "Galeria, capturada no Louppe 1.13",
+    "ar": "المعرض، التُقط في Louppe 1.13"
   }
 }
