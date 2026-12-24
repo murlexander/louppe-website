@@ -57,7 +57,7 @@ function setup(hash = '') {
     activeElement: body,
   });
   let intersection;
-  const window = element({IntersectionObserver: true, innerHeight: 800});
+  const window = element({innerHeight: 800});
   const context = {document, window, location: {hash}, IntersectionObserver: class {
     constructor(callback) { intersection = callback; }
     observe() {}

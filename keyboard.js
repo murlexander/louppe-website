@@ -1,7 +1,6 @@
 // Defaults: app/Sources/Louppe/ReviewShortcuts.swift and app/Sources/Louppe/CommandShortcuts.swift
 (() => {
   const explorer = document.querySelector('.key-explorer');
-  if (!explorer) return;
   const review = {
     f: 'mark yes',
     d: 'mark no',
@@ -30,9 +29,7 @@
     0: 'clear stars',
   };
   for (let stars = 1; stars <= 5; stars++) {
-    review[stars] = siteTranslations['rate {count} stars']
-      ? translateSite(stars === 1 ? 'rate {count} star' : 'rate {count} stars').replace('{count}', stars)
-      : `rate ${stars} ${stars === 1 ? 'star' : 'stars'}`;
+    review[stars] = translateSite(stars === 1 ? 'rate {count} star' : 'rate {count} stars').replace('{count}', stars);
   }
   const command = {
     o: 'open a folder',

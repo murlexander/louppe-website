@@ -64,10 +64,10 @@ function mediaSize(b) {
 function scriptedViews(source) {
   const element = (fields = {}) => ({ dataset: {}, listeners: {}, addEventListener(type, callback) { this.listeners[type] = callback; }, setAttribute() {}, removeAttribute() {}, pause() {}, load() {}, showModal() {}, querySelectorAll: () => [], ...fields });
   const video = element();
-  const elements = { 'app-image': element(), 'image-link': element(), 'image-dialog': element(), 'dialog-image': element(), 'image-panel': element(), 'review-demo': element({ querySelector: () => video }) };
+  const elements = { 'app-image': element(), 'image-link': element(), 'image-dialog': element(), 'dialog-image': element(), 'image-panel': element(), 'review-demo': element({ querySelector: () => video }), 'try-panel': element() };
   const buttons = ['gallery', 'grid'].map(view => element({ dataset: { view } }));
   const document = element({ body: { style: { setProperty() {} } }, getElementById: id => elements[id], querySelectorAll: selector => selector === '[data-view]' ? buttons : [] });
-  vm.runInNewContext(source, { document, window: element(), location: { hash: '' } });
+  vm.runInNewContext(source, { document, window: element(), location: { hash: '' }, IntersectionObserver: class { observe() {} } });
   return buttons.map(button => {
     button.listeners.click();
     elements['image-link'].listeners.click({ button: 0, preventDefault() {} });

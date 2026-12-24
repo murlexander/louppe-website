@@ -35,11 +35,9 @@ function loadDemo() {
 
 function selectView(name) {
   const isDemo = name === 'demo';
-  const isTry = name === 'try' && Boolean(tryPanel);
-  if (!isDemo && !isTry && !views[name]) return;
+  const isTry = name === 'try';
   // Every panel keeps its layout space (see .showcase in styles.css); inert keeps the hidden ones out of focus.
   for (const [panel, shown] of [[imagePanel, !isDemo && !isTry], [demoPanel, isDemo], [tryPanel, isTry]]) {
-    if (!panel) continue;
     panel.hidden = !shown;
     panel.inert = !shown;
   }
@@ -94,12 +92,9 @@ function updateVisibility() {
 document.addEventListener('visibilitychange', updateVisibility);
 window.addEventListener('pagehide', () => demoVideo.pause());
 updateVisibility();
-if ('IntersectionObserver' in window) {
-  const observer = new IntersectionObserver(entries => {
-    if (!entries[0].isIntersecting) demoVideo.pause();
-  });
-  observer.observe(demoVideo);
-}
+new IntersectionObserver(entries => {
+  if (!entries[0].isIntersecting) demoVideo.pause();
+}).observe(demoVideo);
 
 // The playable session's code and its other 23 photos load on the first sign of interest.
 const trySession = document.getElementById('try-session');
