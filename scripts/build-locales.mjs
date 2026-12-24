@@ -9,8 +9,8 @@ export const languages = [
   { code: 'pt', path: 'pt', label: 'Português', og: 'pt_BR' },
   { code: 'ar', path: 'ar', label: 'العربية', og: 'ar_AR' },
 ];
-const origin = 'https://louppe.eu';
-const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+export const origin = 'https://louppe.eu';
+export const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const decode = value => value.replace(/&(?:amp|lt|gt|quot|#39);/g, c => ({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#39;':"'"}[c]));
 export const localizedPath = (path, language) => language.path ? `/${language.path}${path}` : path;
 const invariant = /^(?:[A-Z0-9+\-=]|·|×|louppe|Alex Markin|a@alex-markin\.com|alex-markin\.com|English)$/;
