@@ -49,6 +49,11 @@ who plays loads 8.4 KB of script and the photos they look at, up to 1.1 MB for
 all 24 at full size. Real-network times were not measured. Run
 `node --test scripts/try.test.mjs` for the session rules.
 
+Article covers have 400, 800, 1200, and 1600px copies. On 24 December 2026 the
+1200px size cut the blog index on a 3x phone, scrolled to the end, from
+1,596 KB of covers to 754 KB. The two 3024px article screenshots have 1360px
+copies, 647 KB down to 129 KB for the pair.
+
 [22 October performance checks](Docs/Archive/2026-10-22/WEBSITE_PERFORMANCE.md):
 80% fewer homepage media bytes on a phone, 73% fewer desktop blog media bytes,
 and no repeated idle paint/raster work in the sampled Chromium trace. These

@@ -22,3 +22,8 @@ captured: background capture failed with ScreenCaptureKit error -3811.
 `glass-blocks-*` (23 December 2026) is a 3:2 crop of the portrait `glass-light`
 master, made with `cwebp -q 82 -m 6`, so the cover matches the other landscapes.
 `media/2026-11-04/gallery-400.webp` was resized from `gallery.webp` the same way.
+
+Every article cover also has a 1200px copy for phones at 3x (24 December 2026),
+resized from its largest delivery with `cwebp -q 82 -m 6 -resize 1200 0`. That
+includes the covers in `media/2026-10-22-interface/`, `media/2026-11-04/`, and
+`media/2026-09-26/`.

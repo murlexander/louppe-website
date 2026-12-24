@@ -58,10 +58,12 @@ An optional `caption` identifies historical app versions or an editorial
 composition; translate it in the same catalog.
 Add an optional `thumbnail` path to a 400px WebP for compact index entries.
 Its dimensions must be in the media catalog. Larger candidates remain available
-for full-width phone thumbnails and article covers.
+for full-width phone thumbnails and article covers. Add `medium`, a 1200px WebP
+also in the catalog, so that 3x phones don't load the full cover.
 Record actual asset dimensions in `content/media-dimensions.json`; inline
-Markdown images use these to reserve space and load lazily. Images link to the
-full delivery. Keep source photos and editable exports in `media-library/`;
+Markdown images use these to reserve space and load lazily. For a screenshot
+much wider than 1360px, add `"column"` to its entry with the path of a 1360px
+copy: articles then show the copy. Images link to the full delivery. Keep source photos and editable exports in `media-library/`;
 only optimized public derivatives belong in this repository.
 
 Every article needs at least two centered **Try Louppe** buttons without small print. Put `<!-- try-louppe -->` on its own line between body sections; the generator adds the final button. Missing markers or empty sections fail the build. More markers are supported.

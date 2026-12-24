@@ -13,6 +13,7 @@
     "cover": {
       "src": "/media/2026-10-22-canada/glass-blocks-1600.webp",
       "small": "/media/2026-10-22-canada/glass-blocks-800.webp",
+      "medium": "/media/2026-10-22-canada/glass-blocks-1200.webp",
       "alt": "Colors and light distorted by glass blocks",
       "width": 1600,
       "height": 1067,
@@ -64,6 +65,7 @@
     "cover": {
       "src": "/media/2026-11-04/gallery.webp",
       "small": "/media/2026-11-04/gallery-small.webp",
+      "medium": "/media/2026-11-04/gallery-1200.webp",
       "alt": "Louppe Gallery with a mountain sunset, five stars, a purple label, and a Yes mark, beside camera settings and a histogram",
       "width": 1800,
       "height": 975,
@@ -89,6 +91,7 @@
     "cover": {
       "src": "/media/2026-10-22-canada/maple-leaves-1600.webp",
       "small": "/media/2026-10-22-canada/maple-leaves-800.webp",
+      "medium": "/media/2026-10-22-canada/maple-leaves-1200.webp",
       "alt": "Maple leaves on a rain-darkened ledge",
       "width": 1600,
       "height": 1067,
@@ -140,6 +143,7 @@
     "cover": {
       "src": "/media/2026-10-22-canada/morning-glory-1600.webp",
       "small": "/media/2026-10-22-canada/morning-glory-800.webp",
+      "medium": "/media/2026-10-22-canada/morning-glory-1200.webp",
       "alt": "A purple morning glory against green leaves",
       "width": 1600,
       "height": 1067,
@@ -191,6 +195,7 @@
     "cover": {
       "src": "/media/2026-11-04/grid.webp",
       "small": "/media/2026-11-04/grid-small.webp",
+      "medium": "/media/2026-11-04/grid-1200.webp",
       "alt": "Louppe Grid with landscape photos grouped by date, showing stars, color labels, and Yes/No marks on each photo",
       "width": 1800,
       "height": 975,
@@ -270,6 +275,7 @@
     "cover": {
       "src": "/media/2026-10-22-interface/jpeg-grid-gallery-1600.webp",
       "small": "/media/2026-10-22-interface/jpeg-grid-gallery-800.webp",
+      "medium": "/media/2026-10-22-interface/jpeg-grid-gallery-1200.webp",
       "alt": "Louppe Grid and Gallery with street photographs and a yellow flower",
       "width": 1600,
       "height": 1000,
@@ -322,6 +328,7 @@
     "cover": {
       "src": "/media/2026-10-22-interface/raw-100-percent-1600.webp",
       "small": "/media/2026-10-22-interface/raw-100-percent-800.webp",
+      "medium": "/media/2026-10-22-interface/raw-100-percent-1200.webp",
       "alt": "A RAW photo at 100% in Louppe with the histogram and camera information",
       "width": 1600,
       "height": 1004,
@@ -370,6 +377,7 @@
     "cover": {
       "src": "/media/2026-10-22-canada/streetcar-wires-1600.webp",
       "small": "/media/2026-10-22-canada/streetcar-wires-800.webp",
+      "medium": "/media/2026-10-22-canada/streetcar-wires-1200.webp",
       "alt": "Streetcar wires crossing a blue Toronto sky",
       "width": 1600,
       "height": 1067,
@@ -421,6 +429,7 @@
     "cover": {
       "src": "/media/2026-10-22-canada/garden-light-1600.webp",
       "small": "/media/2026-10-22-canada/garden-light-800.webp",
+      "medium": "/media/2026-10-22-canada/garden-light-1200.webp",
       "alt": "Purple flowers and red leaves in dappled light",
       "width": 1600,
       "height": 1067,
@@ -472,6 +481,7 @@
     "cover": {
       "src": "/media/2026-10-22-interface/paired-file-info-1600.webp",
       "small": "/media/2026-10-22-interface/paired-file-info-800.webp",
+      "medium": "/media/2026-10-22-interface/paired-file-info-1200.webp",
       "alt": "A brick facade in Louppe with paired RAW and JPEG filenames in Info",
       "width": 1600,
       "height": 1172,
@@ -497,6 +507,7 @@
     "cover": {
       "src": "/media/2026-09-26/grid-overview.webp",
       "small": "/media/2026-09-26/grid-overview-small.webp",
+      "medium": "/media/2026-09-26/grid-overview-1200.webp",
       "alt": "Louppe reviewing a local media folder on Mac",
       "width": 1800,
       "height": 1068,

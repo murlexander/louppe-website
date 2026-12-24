@@ -103,10 +103,29 @@ test('draft isolation, publication, validation and withdrawal', async () => {
     assert.match(compactIndex,/class="post-thumbnail" src="\/media\/sample-400.webp"/);
     assert.match(compactIndex,/srcset="\/media\/sample-400.webp 400w, \/media\/sample.webp 800w, \/media\/sample.webp 1600w"/);
     assert.match(compactIndex,/sizes="\(max-width: 600px\) calc\(100vw - 40px\), 172px"/);
+    // A 1200px copy sits between the small and full covers, for phone displays at 3x.
+    await save('media/sample-1200.webp','medium-image');
+    dimensions['/media/sample-1200.webp'] = {width:1200,height:800};
+    // A screenshot much wider than the column offers a copy at twice the column's width and links to the original.
+    dimensions['/media/sample.webp'] = {width:3024,height:1898,column:'/media/sample-1200.webp'};
+    await save('content/media-dimensions.json',JSON.stringify(dimensions));
+    const article = await load('content/posts/sample.md');
+    await save('content/posts/sample.md',`![Grid](/media/sample.webp)\n\n${article}`);
+    await save('content/posts.json',JSON.stringify([{...record,cover:{...compactCover,medium:'/media/sample-1200.webp'}}]));
+    assert.equal(run().status,0);
+    assert.match(await load('blog/index.html'),/\/media\/sample-1200.webp 1200w, \/media\/sample.webp 1600w"/);
+    assert.match(await load('blog/sample/index.html'),/href="\/media\/sample.webp"><img src="\/media\/sample.webp" srcset="\/media\/sample-1200.webp 1200w, \/media\/sample.webp 3024w" sizes="[^"]+680px" alt="Grid" width="3024" height="1898" loading="lazy"/);
+    await save('content/posts/sample.md',article);
+    delete dimensions['/media/sample.webp'];
+    await save('content/media-dimensions.json',JSON.stringify(dimensions));
+    await save('content/posts.json',JSON.stringify([{...record,cover:compactCover}]));
+    assert.equal(run().status,0);
     for (const thumbnail of ['/media/../sample-400.webp','https://example.com/sample-400.webp','/media/missing-400.webp','/media/sample.webp']) {
-      await save('content/posts.json',JSON.stringify([{...record,cover:{...cover,thumbnail}}]));
-      assert.notEqual(run().status,0);
-      assert.equal(await load('blog/index.html'),compactIndex);
+      for (const size of ['thumbnail','medium']) {
+        await save('content/posts.json',JSON.stringify([{...record,cover:{...cover,[size]:thumbnail}}]));
+        assert.notEqual(run().status,0);
+        assert.equal(await load('blog/index.html'),compactIndex);
+      }
     }
     // Publication is explicit; an editorial date does not schedule or hide a post.
     await save('content/posts.json',JSON.stringify([{...record,date:'2999-01-01'}]));

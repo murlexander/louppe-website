@@ -85,11 +85,13 @@
   },
   "/media/2026-10-22/jpeg-grid.webp": {
     "width": 3024,
-    "height": 1898
+    "height": 1898,
+    "column": "/media/2026-10-22/jpeg-grid-1360.webp"
   },
   "/media/2026-10-22/raw-histogram.webp": {
     "width": 3024,
-    "height": 1794
+    "height": 1794,
+    "column": "/media/2026-10-22/raw-histogram-1360.webp"
   },
   "/media/2026-10-22/guest-copy.webp": {
     "width": 1280,
@@ -178,5 +180,57 @@
   "/media/2026-11-04/gallery-400.webp": {
     "width": 400,
     "height": 217
+  },
+  "/media/2026-10-22-canada/glass-blocks-1200.webp": {
+    "width": 1200,
+    "height": 801
+  },
+  "/media/2026-11-04/gallery-1200.webp": {
+    "width": 1200,
+    "height": 650
+  },
+  "/media/2026-10-22-canada/maple-leaves-1200.webp": {
+    "width": 1200,
+    "height": 801
+  },
+  "/media/2026-10-22-canada/morning-glory-1200.webp": {
+    "width": 1200,
+    "height": 801
+  },
+  "/media/2026-11-04/grid-1200.webp": {
+    "width": 1200,
+    "height": 650
+  },
+  "/media/2026-10-22-interface/jpeg-grid-gallery-1200.webp": {
+    "width": 1200,
+    "height": 750
+  },
+  "/media/2026-10-22-interface/raw-100-percent-1200.webp": {
+    "width": 1200,
+    "height": 753
+  },
+  "/media/2026-10-22-canada/streetcar-wires-1200.webp": {
+    "width": 1200,
+    "height": 801
+  },
+  "/media/2026-10-22-canada/garden-light-1200.webp": {
+    "width": 1200,
+    "height": 801
+  },
+  "/media/2026-10-22-interface/paired-file-info-1200.webp": {
+    "width": 1200,
+    "height": 879
+  },
+  "/media/2026-09-26/grid-overview-1200.webp": {
+    "width": 1200,
+    "height": 712
+  },
+  "/media/2026-10-22/raw-histogram-1360.webp": {
+    "width": 1360,
+    "height": 807
+  },
+  "/media/2026-10-22/jpeg-grid-1360.webp": {
+    "width": 1360,
+    "height": 854
   }
 }

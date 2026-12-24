@@ -6,6 +6,11 @@ at native dimensions, without cropping or resizing. `manifest.json` records
 source paths relative to the shared Louppe workspace, capture versions,
 checksums, and delivery sizes.
 
+`jpeg-grid-1360.webp` and `raw-histogram-1360.webp` (24 December 2026) are copies
+at twice the 680px article column, made from these deliveries with
+`cwebp -q 85 -m 6 -resize 1360 0`. Articles show them and link to the 3024px
+delivery.
+
 - `jpeg-grid.webp`: JPEG-only workflow; 16 JPEGs, with the current item selected
 - `raw-histogram.webp`: RAW rendering explanation; a RAW+JPEG pair with Info
 - `guest-gallery.webp`: Kirill's proposed folder-workflow article; Gallery

@@ -19,7 +19,10 @@ const mediaDimensions = await json('content/media-dimensions.json');
 marked.use({renderer:{image({href, title, text}) {
   const dimensions = mediaDimensions[href];
   const size = dimensions ? ` width="${dimensions.width}" height="${dimensions.height}"` : '';
-  return `<a class="article-image-link" href="${escape(href)}"><img src="${escape(href)}" alt="${escape(text)}"${size} loading="lazy" decoding="async"${title ? ` title="${escape(title)}"` : ''}></a>`;
+  // A copy at twice the 680px column, for screenshots much larger than that; the link keeps the full delivery.
+  const column = dimensions?.column;
+  const candidates = column ? ` srcset="${escape(column)} ${mediaDimensions[column].width}w, ${escape(href)} ${dimensions.width}w" sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 744px) calc(100vw - 64px), 680px"` : '';
+  return `<a class="article-image-link" href="${escape(href)}"><img src="${escape(href)}"${candidates} alt="${escape(text)}"${size} loading="lazy" decoding="async"${title ? ` title="${escape(title)}"` : ''}></a>`;
 }}});
 
 async function loadPosts(manifest, directory, draft = false) {
@@ -56,11 +59,12 @@ async function loadContent(record, directory, name) {
     const {src,small,alt,width,height} = record.cover ?? {};
     if (![src,small].every(path => typeof path === 'string' && /^\/media\/[a-zA-Z0-9/_-]+\.(?:jpg|png|webp)$/.test(path)) || typeof alt !== 'string' || !alt.trim() || ![width,height].every(value => Number.isInteger(value) && value > 0)) throw new Error(`Invalid article cover for ${name}`);
     await Promise.all([src,small].map(path => access(resolve(root,path.slice(1)))));
-    if (record.cover.thumbnail !== undefined) {
-      const thumbnail = record.cover.thumbnail;
-      const dimensions = mediaDimensions[thumbnail];
-      if (typeof thumbnail !== 'string' || !/^\/media\/[a-zA-Z0-9/_-]+\.webp$/.test(thumbnail) || ![dimensions?.width,dimensions?.height].every(value => Number.isInteger(value) && value > 0)) throw new Error(`Invalid cover thumbnail for ${name}`);
-      await access(resolve(root,thumbnail.slice(1)));
+    for (const size of ['thumbnail','medium']) {
+      const path = record.cover[size];
+      if (path === undefined) continue;
+      const dimensions = mediaDimensions[path];
+      if (typeof path !== 'string' || !/^\/media\/[a-zA-Z0-9/_-]+\.webp$/.test(path) || ![dimensions?.width,dimensions?.height].every(value => Number.isInteger(value) && value > 0)) throw new Error(`Invalid cover ${size} for ${name}`);
+      await access(resolve(root,path.slice(1)));
     }
     if (record.cover.caption !== undefined && (typeof record.cover.caption !== 'string' || !record.cover.caption.trim())) throw new Error(`Invalid cover caption for ${name}`);
   }
@@ -103,7 +107,7 @@ function coverImage(cover, thumbnail = false) {
   const sizes = thumbnail ? '(max-width: 600px) calc(100vw - 40px), 172px' : '(max-width: 680px) calc(100vw - 40px), (max-width: 1104px) calc(100vw - 64px), 1040px';
   const smallWidth = mediaDimensions[cover.small]?.width ?? 800;
   const thumbnailSource = cover.thumbnail ?? cover.small;
-  const candidates = `${cover.thumbnail ? `${escape(cover.thumbnail)} ${mediaDimensions[cover.thumbnail].width}w, ` : ''}${escape(cover.small)} ${smallWidth}w, ${escape(cover.src)} ${cover.width}w`;
+  const candidates = `${cover.thumbnail ? `${escape(cover.thumbnail)} ${mediaDimensions[cover.thumbnail].width}w, ` : ''}${escape(cover.small)} ${smallWidth}w, ${cover.medium ? `${escape(cover.medium)} ${mediaDimensions[cover.medium].width}w, ` : ''}${escape(cover.src)} ${cover.width}w`;
   return `<img${thumbnail ? ' class="post-thumbnail"' : ''} src="${escape(thumbnail ? thumbnailSource : cover.src)}" srcset="${candidates}" sizes="${sizes}" alt="${thumbnail ? '' : escape(cover.alt)}" width="${cover.width}" height="${cover.height}"${thumbnail ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async">`;
 }
 const listing = posts.length ? `<ol class="post-list">${posts.map(post => `<li><h2><a href="${post.path}">${escape(post.title)}</a></h2>${coverImage(post.cover,true)}<p>${escape(post.description)}</p></li>`).join('')}</ol>` : `<section class="blog-empty"><h2>no posts yet</h2><p>notes will appear here</p><a href="/">explore Louppe</a></section>`;
