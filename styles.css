@@ -132,18 +132,16 @@ dialog form{display:flex;justify-content:flex-end;margin:0 0 18px}
  :root{--section-gap:72px;--column-gap:24px}
  .shell,.reading-width{width:calc(100% - 40px)}
  .site-header{min-height:80px;gap:16px}.wordmark{font-size:28px}.site-header nav{font-size:12px;gap:4px 14px;max-width:75%}
- .hero{padding:24px 0 32px}h1{font-size:clamp(37px,8.6vw,52px);letter-spacing:-1.6px;line-height:1.07}.hero-copy{font-size:16px;max-width:400px;margin-top:16px;margin-bottom:var(--block-gap)}
- .download-button{min-height:46px;font-size:14px}.requirements{font-size:12px;gap:7px}
- .view-picker{margin-bottom:16px;gap:24px}.view-picker button{min-height:44px}
+ .hero{padding:24px 0 32px}h1{font-size:clamp(37px,8.6vw,52px);letter-spacing:-1.6px;line-height:1.07}.hero-copy{font-size:16px;max-width:400px}
+ .download-button{font-size:14px}.requirements{font-size:12px;gap:7px}
  .app-image-link{border-radius:7px}.app-image-stage{border-radius:7px}
-
- .workflow{grid-template-columns:1fr;gap:24px}.workflow h2{font-size:22px;margin-bottom:var(--copy-gap)}.workflow p{font-size:15px;max-width:470px}
+ .workflow{grid-template-columns:1fr}.workflow h2{font-size:22px}.workflow p{max-width:470px}
  .features-section{grid-template-columns:1fr}.section-intro h2{font-size:35px;letter-spacing:-1.2px}
  .keyboard-intro{display:block}.keyboard-intro>p{margin-top:var(--copy-gap);max-width:none}.key-description{gap:12px}.key-description p{font-size:18px}
- .feature-disclosures summary{font-size:15px}.feature-disclosures details>div{font-size:14px}
+ .feature-disclosures summary{font-size:15px}
  .get-section h2{font-size:36px;letter-spacing:-1.2px}
  .author-section h2{font-size:23px}.author-section p{max-width:100%}
- .site-footer{flex-direction:column;align-items:flex-start;padding-bottom:32px;gap:12px}.site-footer nav{gap:8px 20px;font-size:13px;justify-content:flex-start}.site-footer nav a,.site-footer nav button{min-height:30px;display:flex;align-items:center}
+ .site-footer{flex-direction:column;align-items:flex-start;gap:12px}.site-footer nav{gap:8px 20px}.site-footer nav a,.site-footer nav button{min-height:30px;display:flex;align-items:center}
  #image-dialog{width:calc(100% - 20px);max-width:calc(100% - 20px);padding:12px}dialog form{margin-bottom:10px}
 }
 /* On phones, offer a shortcut pad instead of a cropped keyboard. */
