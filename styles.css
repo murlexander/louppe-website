@@ -13,7 +13,7 @@ a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
 a:hover{color:var(--purple-text)}
 button,summary{cursor:pointer}
 button{font:inherit}
-button,input,select,textarea,option{text-transform:inherit}
+button,input{text-transform:inherit}
 button,a,summary{-webkit-tap-highlight-color:transparent}
 :focus-visible{outline:2px solid var(--purple-text);outline-offset:6px;border-radius:3px}
 p,h1,h2,h3,figure{margin:0}
@@ -62,7 +62,6 @@ video{display:block;width:100%;height:auto;background:var(--surface);border-radi
 .workflow p{font-size:15px;color:var(--muted);line-height:1.6}
 .features-section{display:grid;grid-template-columns:1fr 1.2fr;gap:var(--column-gap);margin-top:var(--section-gap)}
 .section-intro h2{font-size:38px;font-weight:520;letter-spacing:-1.3px;line-height:1.12;text-wrap:balance}
-.section-intro p{font-size:16px;color:var(--muted);line-height:1.65;margin-top:var(--copy-gap);max-width:320px}
 .keyboard-section{margin-top:var(--section-gap)}
 .keyboard-intro{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:var(--block-gap)}
 .keyboard-intro>p{font-size:14px;color:var(--muted);max-width:255px;line-height:1.6}
@@ -117,7 +116,6 @@ button.keyboard-key:hover:not(:disabled){border-color:var(--purple-text)}
 .site-footer nav{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
 .site-footer nav a{text-decoration:none}
 .small{font-size:13px}
-.muted{color:var(--muted)}
 dialog{background:#171717;color:var(--ink);border:1px solid #444;border-radius:14px;padding:22px;max-width:calc(100% - 32px);max-height:calc(100% - 32px)}
 dialog::backdrop{background:rgba(0,0,0,.88)}
 dialog form{display:flex;justify-content:flex-end;margin:0 0 18px}
@@ -140,7 +138,7 @@ dialog form{display:flex;justify-content:flex-end;margin:0 0 18px}
  .app-image-link{border-radius:7px}.app-image-stage{border-radius:7px}
 
  .workflow{grid-template-columns:1fr;gap:24px}.workflow h2{font-size:22px;margin-bottom:var(--copy-gap)}.workflow p{font-size:15px;max-width:470px}
- .features-section{grid-template-columns:1fr}.section-intro h2{font-size:35px;letter-spacing:-1.2px}.section-intro p{max-width:460px;font-size:15px;margin-top:var(--copy-gap)}
+ .features-section{grid-template-columns:1fr}.section-intro h2{font-size:35px;letter-spacing:-1.2px}
  .keyboard-intro{display:block}.keyboard-intro>p{margin-top:var(--copy-gap);max-width:none}.key-description{gap:12px}.key-description p{font-size:18px}
  .feature-disclosures summary{font-size:15px}.feature-disclosures details>div{font-size:14px}
  .get-section h2{font-size:36px;letter-spacing:-1.2px}
