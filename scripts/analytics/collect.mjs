@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Collects the command-line sources into <analytics>/raw/<date>/<source>.json (see lib.mjs).
-// Usage: node scripts/analytics/collect.mjs [github] [cloudflare] [itunes] [app-store-reports]   (default: all)
+// Usage: node scripts/analytics/collect.mjs [github] [cloudflare] [itunes] [app-store-reports] [app-counts]   (default: all)
 // A failed or skipped source is still written, with its status and reason, so
 // ingest and the summary report it instead of treating it as zero.
 import { execFileSync } from 'node:child_process';
@@ -12,6 +12,8 @@ export const githubRepos = ['murlexander/louppe-media-culler', 'murlexander/loup
 export const appStoreId = '6820131477';
 const cloudflareAccount = 'f273a35c8f99d5f15f12fc44a35f150b';
 const keychainService = 'louppe-cloudflare-analytics';
+export const countsUrl = 'https://louppe-counts.alex-markin.com/v1/counts';
+const countsKeychainService = 'louppe-counts';
 
 function gh(path, accept) {
   const args = ['api', '--paginate', '--slurp', path];
@@ -59,9 +61,9 @@ export async function itunes() {
   return envelope('itunes', { options: { url }, data: Object.fromEntries(keep.filter((k) => k in app).map((k) => [k, app[k]])) });
 }
 
-function keychain(account) {
+function keychain(account, service = keychainService) {
   try {
-    return execFileSync('security', ['find-generic-password', '-s', keychainService, '-a', account, '-w'],
+    return execFileSync('security', ['find-generic-password', '-s', service, '-a', account, '-w'],
       { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim() || null;
   } catch {
     return null;
@@ -142,7 +144,19 @@ export async function cloudflare({ now = new Date(), days = 28, post = fetch, to
   return envelope('cloudflare', { status, options, ...(problems.length ? { error: problems.slice(0, 5).join('; ') } : {}), data: { days: ok } });
 }
 
-const collectors = { github, cloudflare: () => cloudflare({ exact: exactCloudflareDays(readRaw()) }), itunes, 'app-store-reports': () => appStoreReports({ known: knownInstances(readRaw()) }) };
+// The app's optional usage counts (workers/louppe-counts): running totals per event, channel, and cohort,
+// read through the Worker's token-protected GET. The Cloudflare analytics token can't read D1.
+export async function appCounts({ get = fetch, token = keychain('read-token', countsKeychainService) } = {}) {
+  if (!token) return envelope('app-counts', { status: 'skipped', error: `Keychain service "${countsKeychainService}" lacks account "read-token"` });
+  const res = await get(countsUrl, { headers: { Authorization: `Bearer ${token}` } });
+  if (!res.ok) throw new Error(`app counts HTTP ${res.status}`);
+  const body = await res.json();
+  if (!Array.isArray(body.counts)) throw new Error('app counts response has no counts list');
+  const counts = body.counts.map(({ event, channel, cohort, n }) => ({ event, channel, cohort, n }));
+  return envelope('app-counts', { options: { url: countsUrl }, data: { read_at: body.read_at, counts } });
+}
+
+const collectors = { github, cloudflare: () => cloudflare({ exact: exactCloudflareDays(readRaw()) }), itunes, 'app-store-reports': () => appStoreReports({ known: knownInstances(readRaw()) }), 'app-counts': appCounts };
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const names = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(collectors);

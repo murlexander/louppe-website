@@ -4,7 +4,7 @@ The 21 October 2026 experiment adds a six-language ApolloOne comparison and upda
 
 ## Collection
 
-Use GA4 **Louppe Media Culler**, property `555464552`, measurement ID `G-9P9KKLZ5BN`. Analytics loads only after consent on HTTPS `louppe.eu`. Local previews cannot collect. No app usage or confirmed installations are measured. Enhanced measurement keeps page loads only; browser-history views, automatic outbound/file clicks, search, form, scroll, and video events are disabled. Explicit site events supply the article and download measurements. Checked 4 November: the stream measures page views only. The 14 `scroll`, 2 `click`, and 2 `file_download` events in lifetime reports all fall between 1 September and 21 October, before enhanced measurement was narrowed; none have arrived since 22 October. The remaining automatic events (`page_view`, `session_start`, `first_visit`, `user_engagement`) are GA4's standard page-view and session events, covered by the privacy policy. Google signals and ad personalization are off in the property and in the tag config.
+Use GA4 **Louppe Media Culler**, property `555464552`, measurement ID `G-9P9KKLZ5BN`. Analytics loads only after consent on HTTPS `louppe.eu`. Local previews cannot collect. GA4 measures no app usage or confirmed installations; see “App usage counts” below for the app’s optional counts. Enhanced measurement keeps page loads only; browser-history views, automatic outbound/file clicks, search, form, scroll, and video events are disabled. Explicit site events supply the article and download measurements. Checked 4 November: the stream measures page views only. The 14 `scroll`, 2 `click`, and 2 `file_download` events in lifetime reports all fall between 1 September and 21 October, before enhanced measurement was narrowed; none have arrived since 22 October. The remaining automatic events (`page_view`, `session_start`, `first_visit`, `user_engagement`) are GA4's standard page-view and session events, covered by the privacy policy. Google signals and ad personalization are off in the property and in the tag config.
 
 | Measurement | Fields |
 | --- | --- |
@@ -54,7 +54,7 @@ Download intent by source/medium and landing page comes from GA4 key events
 (`louppe_download` is the only key event that fires), listed in `summary.md`.
 
 ```sh
-node scripts/analytics/collect.mjs      # GitHub, Cloudflare, App Store lookup, App Store Connect API reports
+node scripts/analytics/collect.mjs      # GitHub, Cloudflare, App Store lookup, App Store Connect API reports, app counts
 node scripts/analytics/due.mjs          # browser sources missing, not ok, or 5+ days old
 node scripts/analytics/snippet.mjs ga4 '{"report":"traffic","ranges":["last7","prev7"]}'
 node scripts/analytics/save.mjs --downloads   # import browser snippet results
@@ -94,20 +94,64 @@ Metric definitions:
   since-release totals. The summary uses it instead of the dashboard snippet when
   it reaches a later day, and `due.mjs` skips the snippet while it is at most
   5 days old.
-- GitHub release downloads count every fetch of `Louppe.zip`: new direct and
-  Homebrew installs, Sparkle auto-updates, and one fetch per release by the
-  Homebrew workflow. They are not first-time installs. Assets before v1.11 were
-  deleted; those downloads are unknown.
+- GitHub release downloads are recorded per asset. From the next release, each
+  release carries the same ZIP twice: `Louppe.zip` for the website and Homebrew,
+  and `Louppe-update.zip` for the Sparkle appcast. `Louppe.zip` then counts new
+  direct and Homebrew installs plus one fetch per release by the Homebrew
+  workflow; `Louppe-update.zip` counts Sparkle auto-updates. In earlier releases
+  `Louppe.zip` counts both. Neither is a count of first-time installs. Assets
+  before v1.11 were deleted; those downloads are unknown.
+- App usage counts (`app-counts`, source `app_counts`): see below.
+
+## App usage counts
+
+Since the app version that ships them, Louppe sends three optional counts to the
+`louppe-counts` Cloudflare Worker (`workers/louppe-counts/`, deployed at
+`louppe-counts.alex-markin.com`): `opted_in` when the user chooses Share,
+`first_mark` for the first Yes or No mark, and `second_day` for a later mark on
+another day within 30 days of the first. The app sends nothing until the user
+chooses Share and nothing while the counts are off in Settings. The app keeps its
+milestones locally either way, so turning the counts on later sends what already
+happened: the first mark at any time, a repeat mark only within 30 days of the
+first. Each install sends each
+event at most once. A request holds only the event, the channel (`store` or
+`direct`), and a cohort: the UTC ISO week of the opt-in for `opted_in`, of the
+first mark for the other two, or `existing` for installs that used Louppe before
+the counting version.
+
+The Worker adds one to a running total per event, channel, and cohort in D1 and
+keeps those totals indefinitely. It stores nothing else: no IP address, device ID, version, time, or request log.
+Workers Logs and Logpush are off. Its README lists the deploy steps. The
+collector reads the totals through the Worker's `GET /v1/counts` with the token in
+Keychain service `louppe-counts`, account `read-token`; the Cloudflare analytics
+token can't read D1.
+
+`summary.md` shows opt-ins, first marks, and repeat marks per channel and cohort
+week, and two rates, always with numerator and denominator:
+
+- Activation: first marks ÷ opt-ins in the same cohort week and channel.
+- 30-day repeat rate: `second_day` ÷ `first_mark`.
+
+Both pool the 4 most recent calendar weeks whose last day is at least 31 days
+before the read, so every first mark had its full 30 days; weeks without counts
+are zero. A mark can come before the opt-in and is then sent on Share, so a first
+mark and its opt-in can fall in different cohort weeks. Weeks at the edges of the
+pool are approximate.
+
+The `existing` cohort is shown apart and never pooled. Participants are people who
+chose to share, not all users, so the counts undercount and may differ from the
+whole user base.
 
 Privacy rules for the store:
 
 - Collect only aggregate counts the services already publish to Alex: no IP
   addresses, user IDs, client IDs, raw event logs, or GitHub usernames
   (stargazers keep only the date).
-- The app sends nothing. Store usage figures (installs, sessions, deletions,
-  crashes, active devices) come from Apple's analytics for users who opted in
-  to share with developers, above Apple's privacy threshold. The direct build
-  has no app analytics.
+- The app sends only the three optional counts above, and only after the user
+  chooses Share; the privacy policy describes them in all six languages. Store
+  usage figures (installs, sessions, deletions, crashes, active devices) come
+  from Apple's analytics for users who opted in to share with developers, above
+  Apple's privacy threshold.
 - Website figures come from consented GA4 and cookieless Cloudflare Web
   Analytics, as the privacy policy describes. Adding a source or a new kind of
   visitor data needs a matching privacy-policy update in all six languages first.

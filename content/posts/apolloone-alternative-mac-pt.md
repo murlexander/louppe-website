@@ -18,7 +18,7 @@ Os dois aplicativos permitem explorar pastas existentes sem importar para um cat
 
 Os detalhes do ApolloOne vêm da [página de recursos do desenvolvedor](https://anogeissus.com/apolloone.html), consultada em 21 de outubro de 2026. Os recursos variam por edição. Esta é uma comparação de fluxos de trabalho documentados; não medi a velocidade dos dois aplicativos um contra o outro
 
-Se você depende dos mapas, da exibição dos pontos de foco automático, ou das ferramentas de edição do ApolloOne, confira essas necessidades antes de trocar. A Galeria e a Grade do Louppe não substituem todas as partes desse fluxo de trabalho
+Se você depende da exibição dos pontos de foco automático ou das ferramentas de edição do ApolloOne, confira essas necessidades antes de trocar. A Galeria e a Grade do Louppe não substituem todas as partes desse fluxo de trabalho
 
 ## Experimente o Louppe com uma pasta
 

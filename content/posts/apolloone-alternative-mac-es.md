@@ -18,7 +18,7 @@ Las dos aplicaciones permiten explorar carpetas existentes sin importarlas a un 
 
 Los datos de ApolloOne proceden de [la página de funciones de su desarrollador](https://anogeissus.com/apolloone.html), consultada el 21 de octubre de 2026. Las funciones varían según la edición. Esta es una comparación de flujos de trabajo documentados; no he medido la velocidad de las dos aplicaciones una frente a otra
 
-Si dependes de los mapas, la visualización de puntos de enfoque automático, o las herramientas de edición de ApolloOne, comprueba esas necesidades antes de cambiar. Galería y Cuadrícula de Louppe no sustituyen todas las partes de ese flujo de trabajo
+Si dependes de la visualización de puntos de enfoque automático o las herramientas de edición de ApolloOne, comprueba esas necesidades antes de cambiar. Galería y Cuadrícula de Louppe no sustituyen todas las partes de ese flujo de trabajo
 
 ## Prueba Louppe con una carpeta
 

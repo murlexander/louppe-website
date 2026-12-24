@@ -18,7 +18,7 @@ Both apps can browse existing folders without importing them into a catalogue. T
 
 ApolloOne details come from [its developer's feature page](https://anogeissus.com/apolloone.html), checked on 21 October 2026. Features vary by edition. This is a comparison of documented workflows; I haven't measured the two apps' speed against each other
 
-If you depend on ApolloOne's maps, autofocus-point display, or editing tools, check those needs before switching. Louppe's Gallery and Grid won't replace every part of that workflow
+If you depend on ApolloOne's autofocus-point display or editing tools, check those needs before switching. Louppe's Gallery and Grid won't replace every part of that workflow
 
 ## Try Louppe on one folder
 

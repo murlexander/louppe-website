@@ -11,7 +11,7 @@ Common workflows:
 - sort JPEG photos: choose keepers with Yes/No decisions; stars and color labels are optional
 - remove unwanted photos: No marks a review decision; Clean Up separately moves files to macOS Trash
 - cull RAW+JPEG pairs before Lightroom Classic, Capture One, or darktable; editing is optional
-- use an ApolloOne alternative for local photo browsing and manual culling; Louppe does not replace ApolloOne editing, maps, or synchronised two-image comparison
+- use an ApolloOne alternative for local photo browsing and manual culling; Louppe does not replace ApolloOne editing or synchronised two-image comparison
 
 review camera JPEGs, RAW photos, video, audio, and read-only text in Gallery or Grid. Grid lays out photos like a contact sheet, with decisions, stars, and color labels on each photo. mark yes or no; stars and color labels are optional and independent. marking no never trashes files. Clean Up is a separate action that sends unwanted files to macOS Trash
 

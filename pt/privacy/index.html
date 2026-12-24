@@ -43,11 +43,11 @@
       <header class="post-header">
         <h1>política de privacidade</h1>
         <p class="post-deck">o Louppe revisa a mídia localmente. o Google Analytics neste site é opcional</p>
-        <p class="article-author">atualizado em 18 de novembro de 2026 · Alex Markin · <a href="mailto:a@alex-markin.com">a@alex-markin.com</a></p>
+        <p class="article-author">atualizado em 24 de dezembro de 2026 · Alex Markin · <a href="mailto:a@alex-markin.com">a@alex-markin.com</a></p>
       </header>
       <div class="article-body">
         <h2 id="app">o app Louppe</h2>
-        <p>o Louppe funciona no seu Mac. não tem conta, anúncios, análise de uso do app ou rastreamento. sua mídia, decisões de revisão e histórico de uso não são enviados a Alex</p>
+        <p>o Louppe funciona no seu Mac. não tem conta, anúncios ou rastreamento. sua mídia e suas decisões de revisão não são enviadas a Alex. o app envia dados anônimos só se você escolher Compartilhar</p>
 
         <div class="feature-disclosures privacy-details">
           <details>
@@ -59,6 +59,15 @@
 
               <p>arquivos de sessão, backups, preferências e prévias em cache podem permanecer após fechar ou desinstalar o Louppe. arquivos auxiliares e exportações ficam até você removê-los. apagar dados locais pelo macOS pode eliminar decisões ou informações de recuperação. o Louppe limpa miniaturas e remove registros de operações concluídas</p>
               <p>a exportação copia por padrão. mover, renomear, organizar, gravar XMP e enviar à lixeira exigem ações escolhidas por você. serviços de nuvem ou pastas compartilhadas podem sincronizar arquivos e dados auxiliares conforme suas próprias configurações e políticas</p>
+            </div>
+          </details>
+          <details>
+            <summary>dados de uso opcionais</summary>
+            <div id="usage-counts">
+              <p>se você escolher Compartilhar quando o Louppe perguntar, o app envia três contagens a Alex por meio de um Cloudflare Worker: que você escolheu compartilhar, a primeira vez que você marca uma foto ou vídeo com Sim ou Não, e a primeira vez que marca de novo em outro dia dentro de 30 dias. cada contagem é enviada no máximo uma vez</p>
+              <p>cada contagem traz o evento, a origem do app (Mac App Store ou download direto) e uma semana: a semana em que você escolheu Compartilhar ou a da sua primeira marcação. instalações que já usavam o Louppe antes das contagens enviam “existing” em vez de uma semana. as contagens não têm ID de dispositivo, nomes ou dados de arquivos, nem a versão do app</p>
+              <p>Alex guarda só totais acumulados por evento, origem do app e semana. os totais são mantidos por tempo indeterminado, e nada é guardado por solicitação. a Cloudflare vê seu endereço IP durante a transmissão. o Worker não o guarda, e os registros de solicitações estão desativados. a Cloudflare trata a conexão conforme <a href="https://www.cloudflare.com/privacypolicy/">a política de privacidade da Cloudflare</a></p>
+              <p>nada é enviado até você escolher Compartilhar, nem enquanto a opção estiver desativada. ative ou desative Compartilhar dados anônimos quando quiser em Ajustes. se você ativá-la depois, o Louppe envia as contagens do que já aconteceu, como sua primeira marcação. uma marcação em outro dia só é enviada se ocorreu dentro de 30 dias da sua primeira marcação</p>
             </div>
           </details>
           <details>
@@ -74,8 +83,9 @@
             <summary>atualizações e recursos da Apple</summary>
             <div>
               <p>o download direto usa Sparkle para verificar e baixar versões do GitHub. o servidor recebe dados de conexão, incluindo seu IP. a coleta de perfil do sistema do Sparkle está desativada. desative verificações automáticas em Ajustes → Geral → Atualizações. versões da Mac App Store usam atualizações da Apple sem Sparkle</p>
-              <p>nas versões da Mac App Store, após três cópias bem-sucedidas em dois dias diferentes, o Louppe pode pedir uma avaliação uma vez por versão com o aviso padrão da Apple. as contagens ficam no seu Mac</p>
+              <p>nas versões da Mac App Store, após três tarefas concluídas em dois dias diferentes, o Louppe pode pedir uma avaliação com o aviso padrão da Apple, no máximo uma vez por versão e com pelo menos 14 dias de intervalo. o registro de tarefas fica no seu Mac e nunca é enviado</p>
               <p>se um decodificador RAW da Apple precisar de recursos de modelo, o macOS poderá baixá-los da Apple. a decodificação permanece local. a Apple gerencia os downloads conforme <a href="https://www.apple.com/legal/privacy/">a política de privacidade da Apple</a></p>
+              <p>quando você abre a visualização de mapa e escolhe Mostrar mapa, o MapKit da Apple carrega o mapa da área exibida na tela. o Louppe pergunta uma vez e depois carrega o mapa sempre que você abre a visualização de mapa. o mapa abre onde suas fotos foram tiradas, então a Apple consegue ver mais ou menos onde fica, além do seu endereço IP. o Louppe não envia à Apple fotos nem nomes de arquivos, e você pode desativar o mapa nos Ajustes do Louppe</p>
             </div>
           </details>
           <details>
