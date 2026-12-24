@@ -21,9 +21,9 @@ button::-moz-focus-inner{border:0}
 img{max-width:100%;height:auto}
 .shell{width:min(1040px,calc(100% - 64px));margin-inline:auto}
 .reading-width{width:min(920px,calc(100% - 64px));margin-inline:auto}
-.site-header{height:88px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.site-header{min-height:88px;padding-block:16px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .wordmark{font-size:31px;font-weight:650;letter-spacing:-1.9px;line-height:1;text-decoration:none}
-.site-header nav{display:flex;gap:24px;align-items:center;font-size:14px;color:var(--muted)}
+.site-header nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px 20px;align-items:center;font-size:14px;color:var(--muted)}
 .site-header nav a{text-decoration:none;padding-block:10px}
 .hero{text-align:center;padding:16px 0 32px}
 h1{font-size:clamp(42px,5.2vw,58px);font-weight:580;letter-spacing:-2.3px;line-height:1.04;text-wrap:balance}
@@ -55,7 +55,7 @@ video{display:block;width:100%;height:auto;background:var(--surface);border-radi
 
 .transcript{font-size:14px;margin-top:16px;color:var(--muted)}
 .transcript>summary{text-decoration:underline;text-underline-offset:4px;display:inline-block;padding-block:7px}
-.transcript ol{max-width:760px;padding-left:22px}
+.transcript ol{max-width:760px;padding-inline:22px 0}
 .transcript li{padding:4px 0}
 .workflow{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:var(--section-gap)}
 .workflow h2{font-size:21px;font-weight:550;letter-spacing:-.5px;line-height:1.25;margin-bottom:var(--copy-gap)}
@@ -131,7 +131,7 @@ dialog form{display:flex;justify-content:flex-end;margin:0 0 18px}
 @media(max-width:680px){
  :root{--section-gap:72px;--column-gap:24px}
  .shell,.reading-width{width:calc(100% - 40px)}
- .site-header{height:80px;gap:16px}.wordmark{font-size:28px}.site-header nav{font-size:12px;gap:18px}
+ .site-header{min-height:80px;gap:16px}.wordmark{font-size:28px}.site-header nav{font-size:12px;gap:4px 14px;max-width:75%}
  .hero{padding:24px 0 32px}h1{font-size:clamp(37px,8.6vw,52px);letter-spacing:-1.6px;line-height:1.07}.hero-copy{font-size:16px;max-width:400px;margin-top:16px;margin-bottom:var(--block-gap)}
  .download-button{min-height:46px;font-size:14px}.requirements{font-size:12px;gap:7px}
  .view-picker{margin-bottom:16px;gap:24px}.view-picker button{min-height:44px}
@@ -156,7 +156,7 @@ dialog form{display:flex;justify-content:flex-end;margin:0 0 18px}
  .shortcut-pad [data-shortcut-key=space] kbd{font-size:14px}
 }
 @media(min-width:431px) and (max-width:600px){.shortcut-pad{grid-template-columns:repeat(6,minmax(0,1fr))}}
-@media(max-width:360px){.site-header nav{gap:12px;font-size:11px}.site-footer nav{gap:8px 16px}.view-picker{gap:12px}}
+@media(max-width:360px){.site-header nav{font-size:11px}.site-footer nav{gap:8px 16px}.view-picker{gap:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 
 /* Preserve the live site's opt-in analytics and withdrawal controls. */
@@ -186,11 +186,7 @@ main>.analytics-consent .analytics-consent-actions button{flex:1}
 .language-switch ul{position:absolute;z-index:5;inset-inline-end:0;top:100%;min-width:160px;margin:0;padding:10px 16px;list-style:none;background:var(--background);border:1px solid var(--line);border-radius:8px}
 .language-switch li a{display:block;white-space:nowrap}
 .language-switch a[aria-current=page]{color:var(--purple-text)}
-.site-header{height:auto;min-height:88px;padding-block:16px}
-.site-header nav{flex-wrap:wrap;justify-content:flex-end;gap:8px 20px}
 html[lang=ar] h1,html[lang=ar] h2,html[lang=hi] h1,html[lang=hi] h2{letter-spacing:normal;line-height:1.35}
 html[dir=rtl] .mac-keyboard,html[dir=rtl] .shortcut-pad,html[dir=rtl] kbd{direction:ltr}
 html[dir=rtl] .feature-disclosures summary{padding-inline:0 24px}
 html[dir=rtl] .feature-disclosures summary::after{right:auto;left:2px}
-.transcript ol{padding-inline-start:22px;padding-inline-end:0}
-@media(max-width:680px){.site-header{min-height:80px}.site-header nav{gap:4px 14px;max-width:75%}}
