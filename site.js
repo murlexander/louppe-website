@@ -112,7 +112,7 @@ if (trySession) {
     if (requested || trySession.dataset.ready) return;
     requested = true;
     const script = document.createElement('script');
-    script.src = '/try.js?v=20261223-2';
+    script.src = '/try.js?v=20261224-1';
     // A failed load is tried again on the next sign of interest.
     script.onerror = () => {
       requested = false;

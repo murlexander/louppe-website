@@ -308,22 +308,26 @@
     if (photo && (state.startedAt !== null || own)) warmAround(current);
   }
 
-  // Decode the next photos ahead of the key press, nearest first, and keep them.
-  function warmAround(current) {
+  // Decode photos ahead of the key press and keep them: the one on screen first, then the nearest, one at a
+  // time, so that on a slow connection the next photo never shares the line with the whole set.
+  let warmJob = 0;
+  async function warmAround(current) {
+    const job = ++warmJob;
     const wanted = [1, 2, -1, 3, 4].map(offset => current + offset).filter(index => photos[index]);
     const order = own ? wanted : [...wanted, ...photos.keys()];
-    warm = warm.filter(entry => entry.own === own);
+    // A folder of large files stays within a few decoded photos.
+    warm = warm.filter(entry => entry.own === own && (!own || Math.abs(entry.index - current) <= 4));
+    await image.decode?.().catch(() => {});
     for (const index of order) {
+      if (job !== warmJob) return;
       if (warm.some(entry => entry.index === index)) continue;
       const picture = new Image();
       picture.srcset = photos[index].srcset;
       picture.sizes = image.sizes;
       picture.src = photos[index].src;
-      picture.decode?.().catch(() => {});
       warm.push({ own, index, picture });
+      await picture.decode?.().catch(() => {});
     }
-    // A folder of large files stays within a few decoded photos.
-    if (own) warm = warm.filter(entry => Math.abs(entry.index - current) <= 4);
   }
 
   function showSummary() {
@@ -382,6 +386,7 @@
     photos = list;
     own = isOwn;
     warm = [];
+    warmJob++;
     thumbnailJob++;
     session = createSession(photos.length);
     image.dataset.index = '';
