@@ -136,7 +136,7 @@ if (preview) {
 let previous = [];
 try { previous = JSON.parse(await readFile(resolve(out,'blog/generated-files.json'),'utf8')); } catch(error) { if(error.code !== 'ENOENT') throw error; }
 for (const path of previous) {
-  if (!/^blog\/(?:[a-z0-9-]+\/)?(?:index\.html|feed\.xml)$/.test(path)) throw new Error('Invalid generated-file manifest');
+  if (!/^blog\/(?:[a-z0-9-]+\/)?index\.html$/.test(path)) throw new Error('Invalid generated-file manifest');
   if (!(path in generated)) await rm(resolve(out,path),{force:true});
 }
 for (const [path,content] of Object.entries(generated)) await write(path,content);
