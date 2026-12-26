@@ -232,5 +232,81 @@
   "/media/2026-10-22/jpeg-grid-1360.webp": {
     "width": 1360,
     "height": 854
+  },
+  "/media/2026-12-26-mobile/buttons-then-both.webp": {
+    "width": 1360,
+    "height": 1417
+  },
+  "/media/2026-12-26-mobile/cover-1200.webp": {
+    "width": 1200,
+    "height": 750
+  },
+  "/media/2026-12-26-mobile/cover-1600.webp": {
+    "width": 1600,
+    "height": 1000
+  },
+  "/media/2026-12-26-mobile/cover-400.webp": {
+    "width": 400,
+    "height": 250
+  },
+  "/media/2026-12-26-mobile/cover-800.webp": {
+    "width": 800,
+    "height": 500
+  },
+  "/media/2026-12-26-mobile/foldable.webp": {
+    "width": 1360,
+    "height": 970
+  },
+  "/media/2026-12-26-mobile/gray-then-black.webp": {
+    "width": 1360,
+    "height": 1417
+  },
+  "/media/2026-12-26-mobile/grid-stacks-and-plain.webp": {
+    "width": 1360,
+    "height": 1206
+  },
+  "/media/2026-12-26-mobile/hold-overlay-and-viewer.webp": {
+    "width": 1360,
+    "height": 1417
+  },
+  "/media/2026-12-26-mobile/ipad-both.webp": {
+    "width": 1360,
+    "height": 926
+  },
+  "/media/2026-12-26-mobile/ipad-buttons.webp": {
+    "width": 1360,
+    "height": 1837
+  },
+  "/media/2026-12-26-mobile/ipad-grid.webp": {
+    "width": 1360,
+    "height": 1668
+  },
+  "/media/2026-12-26-mobile/raw-and-jpeg.webp": {
+    "width": 1360,
+    "height": 1206
+  },
+  "/media/2026-12-26-mobile/red-notes.webp": {
+    "width": 1360,
+    "height": 1279
+  },
+  "/media/2026-12-26-mobile/same-spot.webp": {
+    "width": 1360,
+    "height": 1332
+  },
+  "/media/2026-12-26-mobile/three-strokes.webp": {
+    "width": 1360,
+    "height": 760
+  },
+  "/media/2026-12-26-mobile/three-trials.webp": {
+    "width": 1360,
+    "height": 959
+  },
+  "/media/2026-12-26-mobile/two-shots.webp": {
+    "width": 1360,
+    "height": 926
+  },
+  "/media/2026-12-26-mobile/where-a-push-counted.webp": {
+    "width": 1360,
+    "height": 1417
   }
 }
