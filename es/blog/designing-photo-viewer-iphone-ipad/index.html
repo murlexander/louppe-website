@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diseñar un visor de fotos para iPhone y iPad: qué probé y qué descarté — Louppe</title>
+  <meta name="description" content="Cómo tomaron forma la galería de fotos y el visor de Louppe para iPhone y iPad, con imágenes de los gestos, los botones, y los diseños que no duraron">
+  <meta name="author" content="Alex Markin">
+  <meta name="color-scheme" content="dark">
+
+  <link rel="icon" href="/favicon.ico?v=20260909">
+  <link rel="stylesheet" href="/styles.css?v=20261223-1">
+  <link rel="stylesheet" href="/blog.css?v=20261022-3">
+  <meta property="og:title" content="Diseñar un visor de fotos para iPhone y iPad: qué probé y qué descarté">
+  <meta property="og:description" content="Cómo tomaron forma la galería de fotos y el visor de Louppe para iPhone y iPad, con imágenes de los gestos, los botones, y los diseños que no duraron">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://louppe.eu/media/2026-12-26-mobile/cover-social.jpg">
+  <meta property="og:image:alt" content="Tres versiones de prueba de Louppe en iPhone: una cuadrícula de fotos, un visor anterior con un No en rojo, y el visor actual con un botón Yes en verde">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Diseñar un visor de fotos para iPhone y iPad: qué probé y qué descarté">
+  <meta name="twitter:description" content="Cómo tomaron forma la galería de fotos y el visor de Louppe para iPhone y iPad, con imágenes de los gestos, los botones, y los diseños que no duraron">
+  <meta name="twitter:image" content="https://louppe.eu/media/2026-12-26-mobile/cover-social.jpg">
+  <meta name="twitter:image:alt" content="Tres versiones de prueba de Louppe en iPhone: una cuadrícula de fotos, un visor anterior con un No en rojo, y el visor actual con un botón Yes en verde">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Diseñar un visor de fotos para iPhone y iPad: qué probé y qué descarté","description":"Cómo tomaron forma la galería de fotos y el visor de Louppe para iPhone y iPad, con imágenes de los gestos, los botones, y los diseños que no duraron","url":"https://louppe.eu/es/blog/designing-photo-viewer-iphone-ipad/","datePublished":"2026-12-27","author":{"@type":"Person","name":"Alex Markin","url":"https://alex-markin.com/"},"image":"https://louppe.eu/media/2026-12-26-mobile/cover-social.jpg","mainEntityOfPage":"https://louppe.eu/es/blog/designing-photo-viewer-iphone-ipad/","inLanguage":"es"}</script>
+  <script src="/analytics-consent.js?v=20261223-2" defer></script>
+  <script src="/prefetch.js?v=20261008-1" defer></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f1b7eccca320482d87c3f562667caf01"}'></script>
+  <link rel="canonical" href="https://louppe.eu/es/blog/designing-photo-viewer-iphone-ipad/">
+  <meta property="og:url" content="https://louppe.eu/es/blog/designing-photo-viewer-iphone-ipad/">
+  <meta property="og:locale" content="es_ES">
+  <link rel="alternate" hreflang="en" href="https://louppe.eu/blog/designing-photo-viewer-iphone-ipad/">
+  <link rel="alternate" hreflang="es" href="https://louppe.eu/es/blog/designing-photo-viewer-iphone-ipad/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://louppe.eu/zh/blog/designing-photo-viewer-iphone-ipad/">
+  <link rel="alternate" hreflang="hi" href="https://louppe.eu/hi/blog/designing-photo-viewer-iphone-ipad/">
+  <link rel="alternate" hreflang="pt" href="https://louppe.eu/pt/blog/designing-photo-viewer-iphone-ipad/">
+  <link rel="alternate" hreflang="ar" href="https://louppe.eu/ar/blog/designing-photo-viewer-iphone-ipad/">
+  <link rel="alternate" hreflang="x-default" href="https://louppe.eu/blog/designing-photo-viewer-iphone-ipad/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://louppe.eu/es/blog/designing-photo-viewer-iphone-ipad/#webpage","url":"https://louppe.eu/es/blog/designing-photo-viewer-iphone-ipad/","inLanguage":"es","name":"Diseñar un visor de fotos para iPhone y iPad: qué probé y qué descarté — Louppe"}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">ir al contenido</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="/es/" aria-label="inicio de Louppe">louppe</a>
+    <nav aria-label="navegación principal"><a href="/es/blog/" aria-current="false">blog</a><a href="https://github.com/murlexander/louppe-media-culler" target="_blank" rel="noopener">código abierto</a><details class="language-switch"><summary><svg class="language-globe" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>idiomas</span></summary><ul><li><a href="/blog/designing-photo-viewer-iphone-ipad/" hreflang="en" lang="en" dir="ltr">English</a></li><li><a href="/es/blog/designing-photo-viewer-iphone-ipad/" hreflang="es" lang="es" dir="ltr" aria-current="page">Español</a></li><li><a href="/zh/blog/designing-photo-viewer-iphone-ipad/" hreflang="zh-Hans" lang="zh-Hans" dir="ltr">简体中文</a></li><li><a href="/hi/blog/designing-photo-viewer-iphone-ipad/" hreflang="hi" lang="hi" dir="ltr">हिन्दी</a></li><li><a href="/pt/blog/designing-photo-viewer-iphone-ipad/" hreflang="pt" lang="pt" dir="ltr">Português</a></li><li><a href="/ar/blog/designing-photo-viewer-iphone-ipad/" hreflang="ar" lang="ar" dir="rtl">العربية</a></li></ul></details></nav>
+  </header>
+  <main id="main" class="blog-main"><a class="article-back" href="/es/blog/">todas las notas</a><article><header class="post-header"><h1>Diseñar un visor de fotos para iPhone y iPad: qué probé y qué descarté</h1><p class="post-deck">Cómo tomaron forma la galería de fotos y el visor de Louppe para iPhone y iPad, con imágenes de los gestos, los botones, y los diseños que no duraron</p><div class="article-author"><div class="post-meta"><a href="https://alex-markin.com/" rel="author">Alex Markin</a></div></div></header><figure class="article-cover"><a href="/media/2026-12-26-mobile/cover-1600.webp"><img src="/media/2026-12-26-mobile/cover-1600.webp" srcset="/media/2026-12-26-mobile/cover-400.webp 400w, /media/2026-12-26-mobile/cover-800.webp 800w, /media/2026-12-26-mobile/cover-1200.webp 1200w, /media/2026-12-26-mobile/cover-1600.webp 1600w" sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1104px) calc(100vw - 64px), 1040px" alt="Tres versiones de prueba de Louppe en iPhone: una cuadrícula de fotos, un visor anterior con un No en rojo, y el visor actual con un botón Yes en verde" width="1600" height="1000" fetchpriority="high" decoding="async"></a><figcaption>Versiones de prueba de Louppe para iPhone, que todavía no ha salido. La del centro es una versión anterior</figcaption></figure><div class="article-body"><p>Estoy haciendo Louppe para iPhone y iPad para poder conectar una tarjeta de memoria al teléfono, elegir las fotos y los vídeos buenos, e importar solo esos. Que eso funcione depende de dos pantallas, la cuadrícula y el visor a pantalla completa. Aquí cuento qué probé en las dos, qué descarté, y qué puse en su lugar</p>
+<p>Louppe es una app gratuita para elegir qué fotos y vídeos conservar. Hoy está en el Mac, y la app para iPhone y iPad está en camino. Todavía no ha salido, así que los detalles pueden cambiar. Las imágenes de abajo son de versiones de prueba con mis propias fotos. Donde las tomas parecen casi idénticas, son copias ligeramente desplazadas de una misma foto, hechas para las pruebas</p>
+<h2>Muestra primero toda la cuadrícula</h2>
+<p>La primera versión abría la tarjeta con las tomas similares apiladas, así que 45 fotos y un vídeo se convertían en 16 miniaturas. Después de probarlo en mi teléfono, no me pareció que lo necesitara, al menos no de forma predeterminada. Prefiero ver primero toda la cuadrícula y decidir después cómo filtrarla y agruparla. Las pilas también se equivocaban, porque la agrupación a menudo dividía una escena en varias</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/grid-stacks-and-plain.webp"><img src="/media/2026-12-26-mobile/grid-stacks-and-plain.webp" alt="Dos cuadrículas de fotos en iPhone. La de la izquierda muestra 16 miniaturas con números pequeños en las fotos apiladas, la de la derecha muestra todas las fotos y una fila de filtros" width="1360" height="1206" loading="lazy" decoding="async"></a></p>
+<p><em>A la izquierda, una versión anterior que se abría con las fotos similares apiladas. Ahora cada foto tiene su propia miniatura</em></p>
+<p>Lo que echaba en falta era una forma de filtrar. Ahora la fila que hay sobre la cuadrícula filtra por fotos, vídeos, o tipo de archivo, y por lo que está sin marcar, elegido, o descartado. La agrupación sigue ahí para cuando la quieras. Pellizca para cambiar cuántas fotos caben en una fila, hasta dejar una sola, y la cuadrícula se convierte en un feed</p>
+<h2>Haz que volver sea tan rápido como avanzar</h2>
+<p>En el Mac alterno a menudo entre la foto siguiente y la anterior para quitar duplicados y tomas similares. Quería lo mismo en el teléfono, así que volver tenía que ser tan rápido como avanzar</p>
+<p>La foto cambia en el mismo lugar, sin animación de deslizamiento, y el zoom se queda en el mismo punto. En pruebas con el simulador, la foto nueva apareció unos 40 milisegundos después del toque, en cualquiera de las dos direcciones</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/same-spot.webp"><img src="/media/2026-12-26-mobile/same-spot.webp" alt="Dos tomas de la misma hoja de otoño con el mismo zoom, la foto 1 de 46 a la izquierda y la foto 2 de 46 a la derecha" width="1360" height="1332" loading="lazy" decoding="async"></a></p>
+<p><em>La foto 1 y la foto 2 en una versión anterior. El zoom se queda en la misma hoja</em></p>
+<p>Cuando las tomas similares están agrupadas, también puedes ver dos de ellas una al lado de la otra. <strong>Only This</strong> (solo esta) conserva la que eliges y descarta las demás que ya has mirado</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/two-shots.webp"><img src="/media/2026-12-26-mobile/two-shots.webp" alt="Dos fotos similares de una sombra en una pared naranja, una al lado de la otra en un iPad, con los botones Yes, No, y Only This" width="1360" height="926" loading="lazy" decoding="async"></a></p>
+<p><em>Dos tomas similares en un iPad mini</em></p>
+<aside class="article-cta" aria-label="Prueba Louppe"><a class="download-button" href="https://apps.apple.com/app/louppe/id6820131477?pt=128797295&amp;ct=blog-designing-photo-viewer-iphone-ipad&amp;mt=12">Prueba Louppe</a></aside><h2>Prueba más de una forma de conservar o descartar una foto</h2>
+<p>El primer visor tenía dos botones debajo de la foto. Estaban bien, pero eran un poco directos, y no estaba seguro de que fueran la mejor opción. Buscaba algo creativo que siguiera siendo minimalista, así que la siguiente versión tenía otras tres formas para probar</p>
+<ul>
+<li><strong>Dial.</strong> Una tira debajo de la foto tiene una rayita por cada foto. Deslízate por ella para moverte, y empuja hacia arriba para «sí» o hacia abajo para «no»</li>
+<li><strong>Tap.</strong> Toca el lado derecho de la foto para ir a la siguiente y el izquierdo para volver. Empuja la foto hacia arriba o hacia abajo para marcarla</li>
+<li><strong>Swipe.</strong> Desliza la foto hacia un lado para moverte. Empújala hacia arriba o hacia abajo para marcarla, y aparece la siguiente</li>
+</ul>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/three-trials.webp"><img src="/media/2026-12-26-mobile/three-trials.webp" alt="Tres visores anteriores en iPhone. En el primero un dedo empuja hacia abajo desde la tira para No, en el segundo toca el lado derecho, y en el tercero empuja la foto hacia arriba para Yes" width="1360" height="959" loading="lazy" decoding="async"></a></p>
+<p><em>Dial, Tap, y Swipe en una misma versión anterior. El círculo gris es el dedo</em></p>
+<p>Tap y Swipe duraron una sola versión. Mantuve Dial y los botones como dos modos, y después también los uní, porque una sola vista con ambos es más simple y más fácil de entender. Un botón marca la foto y pasa a la siguiente, y si pulsas un botón encendido se quita la marca</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/buttons-then-both.webp"><img src="/media/2026-12-26-mobile/buttons-then-both.webp" alt="Un visor anterior solo con los botones No y Yes, y el visor actual con una tira de rayitas encima de los botones" width="1360" height="1417" loading="lazy" decoding="async"></a></p>
+<p><em>Los botones solos en una versión anterior, y la vista unificada a la derecha</em></p>
+<h2>Mide el gesto desde donde se apoya el dedo</h2>
+<p>Los gestos fueron lo que más intentos necesitó, porque a veces deslizaba hacia arriba o hacia abajo y la foto cambiaba sin querer. El pulgar suele desviarse hacia un lado al empezar, y el visor lo tomaba por un paso a la foto siguiente. En una simulación, esa versión interpretaba mal entre 13 y 24 de cada 100 gestos</p>
+<p>Ahora no cuenta una foto que apareció menos de 0,18 segundos antes del empujón, y el visor vuelve a la que estabas mirando. Después de ese cambio, no falló ninguno de los 2160 gestos simulados. A cambio, un gesto muy diagonal a menudo no hace nada</p>
+<p>El segundo problema era dónde podía empezar un empujón. Solo contaba en la tira estrecha, y el sí y el no también se medían desde la tira. Yo quería desplazarme y marcar desde cualquier lugar, así que ahora la distancia se mide desde el punto donde se apoyó el dedo</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/where-a-push-counted.webp"><img src="/media/2026-12-26-mobile/where-a-push-counted.webp" alt="Dos visores de iPhone con zonas moradas dibujadas encima. A la izquierda solo la tira es morada, a la derecha lo es toda la zona de la foto" width="1360" height="1417" loading="lazy" decoding="async"></a></p>
+<p><em>La zona morada muestra dónde podía empezar un empujón en una versión anterior, y dónde puede empezar ahora</em></p>
+<p>Deslizar directamente hacia abajo ya cerraba la foto, así que para marcar sobre la foto primero hay que deslizar hacia un lado. Sin levantar el dedo, deslízate hasta una foto y luego empuja hacia arriba más o menos 1 cm para «sí», o hacia abajo un poco menos para «no». La foto muestra lo que va a pasar antes de que levantes el dedo, y si retrocedes se cancela</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/three-strokes.webp"><img src="/media/2026-12-26-mobile/three-strokes.webp" alt="Diagrama de tres recorridos del dedo. Hacia un lado y luego arriba da una marca verde, hacia un lado y luego abajo da una cruz roja, y directo hacia abajo lleva a la cuadrícula" width="1360" height="760" loading="lazy" decoding="async"></a></p>
+<p><em>El círculo gris es donde se apoya el dedo. Desliza y empuja hacia arriba para «sí», desliza y empuja hacia abajo para «no», o baja directamente para volver a la cuadrícula</em></p>
+<aside class="article-cta" aria-label="Prueba Louppe"><a class="download-button" href="https://apps.apple.com/app/louppe/id6820131477?pt=128797295&amp;ct=blog-designing-photo-viewer-iphone-ipad&amp;mt=12">Prueba Louppe</a></aside><h2>Quita cosas de la pantalla</h2>
+<p>Marqué en rojo, sobre capturas de pantalla, lo que quería quitar. Lo primero en desaparecer fueron las indicaciones, porque nadie necesita verlas todo el tiempo. En el visor taché la línea de detrás de la tira y el botón de cerrar, ya que deslizar hacia abajo cierra la foto de todos modos</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/red-notes.webp"><img src="/media/2026-12-26-mobile/red-notes.webp" alt="Dos capturas recortadas con anotaciones a mano en rojo. Una indicación está rodeada con un círculo, y las notas dicen en inglés «quitar la línea» y «quitar, deslizar hacia abajo»" width="1360" height="1279" loading="lazy" decoding="async"></a></p>
+<p><em>Mis notas sobre dos versiones anteriores</em></p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/gray-then-black.webp"><img src="/media/2026-12-26-mobile/gray-then-black.webp" alt="La misma foto de hojas en dos visores, uno gris con un botón de cerrar y una línea, otro negro sin ellos" width="1360" height="1417" loading="lazy" decoding="async"></a></p>
+<p><em>A la izquierda, una versión anterior. Después el fondo pasó a ser negro, y la línea y el botón de cerrar desaparecieron</em></p>
+<p>Mantener pulsada una foto en la cuadrícula abría una pantalla aparte para marcarla. También la descarté, así que ahora una pulsación larga simplemente abre la foto en el visor. Tiene un inconveniente, porque ya no puedes descartar una foto directamente desde la cuadrícula</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/hold-overlay-and-viewer.webp"><img src="/media/2026-12-26-mobile/hold-overlay-and-viewer.webp" alt="Una pantalla superpuesta anterior con una marca de verificación arriba y una cruz abajo, junto al visor que se abre ahora" width="1360" height="1417" loading="lazy" decoding="async"></a></p>
+<p><em>Lo que abría una pulsación larga en una versión anterior, y lo que abre ahora</em></p>
+<h2>Mueve los botones en el iPad</h2>
+<p>En un iPad en horizontal, los botones Yes y No (sí y no) quedaban antes en la parte inferior, debajo de la foto. Ahora están en el borde derecho, lo que deja más altura para la foto</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/ipad-buttons.webp"><img src="/media/2026-12-26-mobile/ipad-buttons.webp" alt="Dos visores en iPad en horizontal, el primero con No y Yes debajo de la foto, el segundo con ellos en una columna a la derecha" width="1360" height="1837" loading="lazy" decoding="async"></a></p>
+<p><em>Una versión anterior en un iPad de 11 pulgadas, y la siguiente en un iPad mini</em></p>
+<p>En la cuadrícula, una columna vacía para las fotos elegidas ocupaba antes un tercio de un iPad en vertical. Ahora las fotos aprovechan todo el ancho</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/ipad-grid.webp"><img src="/media/2026-12-26-mobile/ipad-grid.webp" alt="Cuadrícula de fotos en un iPad en vertical con ocho fotos en cada fila y filtros encima" width="1360" height="1668" loading="lazy" decoding="async"></a></p>
+<p><em>Una cuadrícula anterior en un iPad mini en vertical</em></p>
+<p>En un iPhone Duo medio abierto, la foto queda por encima del pliegue y los controles por debajo. La misma foto sigue abierta mientras pliegas el teléfono</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/foldable.webp"><img src="/media/2026-12-26-mobile/foldable.webp" alt="Un visor en iPhone Duo cerrado, y medio abierto con la foto en la mitad superior" width="1360" height="970" loading="lazy" decoding="async"></a></p>
+<p><em>Una versión anterior en el simulador, cerrado a la izquierda y medio abierto a la derecha</em></p>
+<h2>Ordena RAW, JPEG, y vídeos de una tarjeta de memoria</h2>
+<p>Una tarjeta se abre en la misma cuadrícula y el mismo visor que la fototeca. Mi tarjeta de prueba tenía 215 pares RAW y JPEG y 8 vídeos, y la lista apareció casi al instante con un lector de tarjetas. Las vistas previas tardaron unos 15 segundos. Louppe importa las fotos que marcaste con «sí» y nunca modifica la tarjeta</p>
+<p>Un par puede contar como una sola foto, o cada archivo puede tener su propia marca, como en <a href="/es/blog/cull-raw-jpeg-pairs-mac/">Louppe para Mac</a>. Una cámara conectada con un cable USB-C también funciona, pero hasta ahora solo he probado una Fujifilm X-T50</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/raw-and-jpeg.webp"><img src="/media/2026-12-26-mobile/raw-and-jpeg.webp" alt="Un menú de tipos de archivo con cantidades, y una cuadrícula donde el RAW y el JPEG de cada foto tienen su propia miniatura" width="1360" height="1206" loading="lazy" decoding="async"></a></p>
+<p><em>El menú Type (tipo), y una tarjeta con los archivos RAW y JPEG por separado en una versión un poco anterior</em></p>
+<h2>Qué comprobar en tu propia galería de fotos</h2>
+<p>Si estás diseñando una galería o un visor, yo empezaría por estas comprobaciones</p>
+<ol>
+<li>Ábrela con todas las fotos a la vista, y deja que cada persona elija los filtros y los grupos</li>
+<li>Mantén el zoom y el punto cuando cambia la foto, y haz que volver sea tan rápido como avanzar</li>
+<li>Pon varios gestos en una misma versión de prueba y úsalos en un teléfono de verdad antes de elegir uno</li>
+<li>Mide el empujón desde donde se apoya el dedo, y deja que empiece en cualquier punto de la foto</li>
+<li>Desliza rápido hacia arriba y hacia abajo, y fíjate en si alguna foto cambia sin querer</li>
+<li>Pon el iPad en horizontal y mira dónde quedan los botones</li>
+</ol>
+<h2>¿Cuándo llega Louppe a iPhone y iPad?</h2>
+<p>Está en camino, pero todavía no tengo fecha. Eliminar y compartir fotos aún está en pruebas</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/ipad-both.webp"><img src="/media/2026-12-26-mobile/ipad-both.webp" alt="El visor actual en un iPad mini en horizontal, con una foto marcada Yes y los botones en el borde derecho" width="1360" height="926" loading="lazy" decoding="async"></a></p>
+<p><em>El visor en un iPad mini, tal como está ahora</em></p>
+<p>Mientras tanto, Louppe para Mac es gratis en el App Store. Es para Mac con Apple silicon y macOS 14 o posterior, y <a href="/es/blog/fastest-way-to-cull-photos-mac/">esta guía muestra cómo revisar con él una tarjeta llena</a>. ¿Qué esperarías que hiciera un deslizamiento? <a href="mailto:a@alex-markin.com">Escríbeme</a></p>
+</div><aside class="article-cta" aria-label="Prueba Louppe"><a class="download-button" href="https://apps.apple.com/app/louppe/id6820131477?pt=128797295&amp;ct=blog-designing-photo-viewer-iphone-ipad&amp;mt=12">Prueba Louppe</a></aside></article></main>
+  <footer class="site-footer reading-width"><a class="footer-brand" href="/es/">louppe</a><nav aria-label="navegación del pie de página"><a href="/es/blog/">blog</a><a href="/es/privacy/">privacidad</a><a href="https://kirill-markin.com/samo-danni-eood/" target="_blank" rel="noopener">legal</a><button class="text-button" data-analytics-settings type="button">analítica</button></nav></footer>
+  <aside class="analytics-consent" id="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
+    <div class="analytics-consent-copy">
+      <h2 id="analytics-consent-title">analítica opcional del sitio</h2>
+      <p>Alex Markin usa Google Analytics (Google LLC) para contar visitas. con tu consentimiento, Google recibe páginas vistas y datos del navegador y dispositivo mediante cookies. puedes retirarlo en cualquier momento</p>
+      <details class="analytics-details">
+        <summary>más detalles</summary>
+        <p><code>_ga</code> y <code>_ga_*</code> las cookies duran 30 días; tu elección dura 180 días. retira tu consentimiento en «analítica» del pie de página para borrar las cookies</p>
+        <p>GitHub Pages aloja este sitio y recibe solicitudes de páginas. <a href="/es/privacy/#website">privacidad del sitio</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacidad de Google</a> · <a href="mailto:a@alex-markin.com">contactar con Alex</a></p>
+      </details>
+    </div>
+    <div class="analytics-consent-actions">
+      <button type="button" data-analytics-choice="rejected">sin analítica</button>
+      <button type="button" data-analytics-choice="accepted">permitir analítica</button>
+    </div>
+  </aside>
+</body>
+</html>
