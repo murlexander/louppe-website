@@ -2151,14 +2151,6 @@
     "pt": "Publicadora na App Store: SAMO DANNI EOOD",
     "ar": "الناشر على App Store: ⁦SAMO DANNI EOOD⁩"
   },
-  "Louppe works on your Mac. it has no account, ads, app analytics, or tracking. your media, review decisions, and usage history are not sent to Alex": {
-    "en": "Louppe works on your Mac. it has no account, ads, app analytics, or tracking. your media, review decisions, and usage history are not sent to Alex",
-    "es": "Louppe funciona en tu Mac. no tiene cuentas, anuncios, analítica de la app ni seguimiento. tus medios, decisiones de revisión e historial de uso no se envían a Alex",
-    "zh-Hans": "Louppe 在您的 Mac 上运行。无需账号，没有广告、应用分析或跟踪。您的媒体、筛选决定和使用历史不会发送给 Alex",
-    "hi": "Louppe आपके Mac पर काम करता है। इसमें खाता, विज्ञापन, ऐप एनालिटिक्स या ट्रैकिंग नहीं है। आपका मीडिया, समीक्षा निर्णय और उपयोग का इतिहास Alex को नहीं भेजा जाता",
-    "pt": "o Louppe funciona no seu Mac. não tem conta, anúncios, análise de uso do app ou rastreamento. sua mídia, decisões de revisão e histórico de uso não são enviados a Alex",
-    "ar": "يعمل Louppe على جهاز Mac الخاص بك. لا يتضمن حسابات أو إعلانات أو تحليلات للتطبيق أو تتبعًا. لا تُرسل وسائطك أو قرارات المراجعة أو سجل الاستخدام إلى Alex"
-  },
   "website data and analytics": {
     "en": "website data and analytics",
     "es": "datos y analítica del sitio",
@@ -2342,14 +2334,6 @@
     "hi": "Louppe मीडिया की समीक्षा स्थानीय रूप से करता है। इस वेबसाइट पर Google Analytics वैकल्पिक है",
     "pt": "o Louppe revisa a mídia localmente. o Google Analytics neste site é opcional",
     "ar": "يراجع Louppe الوسائط محليًا. Google Analytics على هذا الموقع اختيارية"
-  },
-  "updated 18 November 2026 · Alex Markin ·": {
-    "en": "updated 18 November 2026 · Alex Markin ·",
-    "es": "actualizado el 18 de noviembre de 2026 · Alex Markin ·",
-    "zh-Hans": "更新于 2026 年 11 月 18 日 · Alex Markin ·",
-    "hi": "18 नवंबर 2026 को अपडेट किया गया · Alex Markin ·",
-    "pt": "atualizado em 18 de novembro de 2026 · Alex Markin ·",
-    "ar": "حُدّث في 18 نوفمبر 2026 · Alex Markin ·"
   },
   "this site uses GitHub Pages and counts visits with Cloudflare Web Analytics, without cookies. Google Analytics is off unless you allow it. change your choice anytime through “analytics” in the footer": {
     "en": "this site uses GitHub Pages and counts visits with Cloudflare Web Analytics, without cookies. Google Analytics is off unless you allow it. change your choice anytime through “analytics” in the footer",
@@ -3166,5 +3150,117 @@
     "hi": "गैलरी, Louppe 1.13 में लिया गया स्क्रीनशॉट",
     "pt": "Galeria, capturada no Louppe 1.13",
     "ar": "المعرض، التُقط في Louppe 1.13"
+  },
+  "Louppe works on your own device. it has no account, ads, app analytics, or tracking. your media, review decisions, and usage history are not sent to Alex": {
+    "en": "Louppe works on your own device. it has no account, ads, app analytics, or tracking. your media, review decisions, and usage history are not sent to Alex",
+    "es": "Louppe funciona en tu propio dispositivo. no tiene cuentas, anuncios, analítica de la app ni seguimiento. tus medios, decisiones de revisión e historial de uso no se envían a Alex",
+    "zh-Hans": "Louppe 在您自己的设备上运行。无需账号，没有广告、应用分析或跟踪。您的媒体、筛选决定和使用历史不会发送给 Alex",
+    "hi": "Louppe आपके अपने डिवाइस पर काम करता है। इसमें खाता, विज्ञापन, ऐप एनालिटिक्स या ट्रैकिंग नहीं है। आपका मीडिया, समीक्षा निर्णय और उपयोग का इतिहास Alex को नहीं भेजा जाता",
+    "pt": "o Louppe funciona no seu próprio aparelho. não tem conta, anúncios, análise de uso do app ou rastreamento. sua mídia, decisões de revisão e histórico de uso não são enviados a Alex",
+    "ar": "يعمل Louppe على جهازك نفسه. لا يتضمن حسابات أو إعلانات أو تحليلات للتطبيق أو تتبعًا. لا تُرسل وسائطك أو قرارات المراجعة أو سجل الاستخدام إلى Alex"
+  },
+  "updated 27 December 2026 · Alex Markin ·": {
+    "en": "updated 27 December 2026 · Alex Markin ·",
+    "es": "actualizado el 27 de diciembre de 2026 · Alex Markin ·",
+    "zh-Hans": "更新于 2026 年 12 月 27 日 · Alex Markin ·",
+    "hi": "27 दिसंबर 2026 को अपडेट किया गया · Alex Markin ·",
+    "pt": "atualizado em 27 de dezembro de 2026 · Alex Markin ·",
+    "ar": "حُدّث في 27 ديسمبر 2026 · Alex Markin ·"
+  },
+  "Louppe on iPhone and iPad": {
+    "en": "Louppe on iPhone and iPad",
+    "es": "Louppe en el iPhone y el iPad",
+    "zh-Hans": "iPhone 和 iPad 上的 Louppe",
+    "hi": "iPhone और iPad पर Louppe",
+    "pt": "Louppe no iPhone e no iPad",
+    "ar": "Louppe على iPhone وiPad"
+  },
+  "the iPhone and iPad app asks for access to your Photos library. it finds trips from the dates and places of your photos and groups similar shots, all on the device. it never edits a photo and sends nothing to Alex. it has no usage stats": {
+    "en": "the iPhone and iPad app asks for access to your Photos library. it finds trips from the dates and places of your photos and groups similar shots, all on the device. it never edits a photo and sends nothing to Alex. it has no usage stats",
+    "es": "la app para iPhone y iPad pide acceso a tu fototeca. encuentra viajes por las fechas y los lugares de tus fotos y agrupa tomas parecidas, todo en el dispositivo. nunca edita una foto y no envía nada a Alex. no tiene datos de uso",
+    "zh-Hans": "iPhone 和 iPad 应用会请求访问您的照片图库。它根据照片的日期和地点找出旅行，并把相似照片归为一组，全部在设备上完成。它从不编辑照片，也不会向 Alex 发送任何内容。它没有使用统计",
+    "hi": "iPhone और iPad ऐप आपकी फ़ोटो लाइब्रेरी का ऐक्सेस माँगता है। यह फ़ोटो की तारीख़ और जगह से यात्राएँ ढूँढता है और मिलती-जुलती फ़ोटो को समूह में रखता है, सब कुछ डिवाइस पर। यह कभी फ़ोटो संपादित नहीं करता और Alex को कुछ नहीं भेजता। इसमें उपयोग आँकड़े नहीं हैं",
+    "pt": "o app para iPhone e iPad pede acesso à sua fototeca. ele encontra viagens pelas datas e pelos lugares das fotos e agrupa fotos parecidas, tudo no aparelho. nunca edita uma foto e não envia nada a Alex. não tem dados de uso",
+    "ar": "يطلب تطبيق iPhone وiPad الوصول إلى مكتبة صورك. يجد الرحلات من تواريخ صورك وأماكنها ويجمع الصور المتشابهة، وكل ذلك على الجهاز. لا يعدّل أي صورة أبدًا، ولا يرسل أي شيء إلى Alex. ولا يتضمن إحصاءات استخدام"
+  },
+  "looking through your photos downloads nothing from iCloud. when you share a photo whose original is only in iCloud, Photos first downloads it from your own iCloud library. a shared photo goes only where you send it in Apple’s share screen, never to Alex": {
+    "en": "looking through your photos downloads nothing from iCloud. when you share a photo whose original is only in iCloud, Photos first downloads it from your own iCloud library. a shared photo goes only where you send it in Apple’s share screen, never to Alex",
+    "es": "ver tus fotos no descarga nada de iCloud. cuando compartes una foto cuyo original solo está en iCloud, Fotos lo descarga antes de tu propia fototeca de iCloud. una foto compartida va solo adonde la envías en la pantalla de compartir de Apple, nunca a Alex",
+    "zh-Hans": "浏览照片不会从 iCloud 下载任何内容。当您共享原件只存放在 iCloud 中的照片时，“照片”会先从您自己的 iCloud 图库下载。共享的照片只会发送到您在 Apple 共享界面中选择的地方，绝不会发送给 Alex",
+    "hi": "फ़ोटो देखने से iCloud से कुछ डाउनलोड नहीं होता। जब आप ऐसी फ़ोटो शेयर करते हैं जिसकी मूल फ़ाइल सिर्फ़ iCloud में है, तो Photos पहले उसे आपकी अपनी iCloud लाइब्रेरी से डाउनलोड करता है। शेयर की गई फ़ोटो सिर्फ़ वहीं जाती है जहाँ आप उसे Apple की शेयर स्क्रीन से भेजते हैं, Alex को कभी नहीं",
+    "pt": "ver suas fotos não baixa nada do iCloud. quando você compartilha uma foto cujo original está só no iCloud, o app Fotos a baixa antes da sua própria fototeca do iCloud. uma foto compartilhada vai só para onde você a envia na tela de compartilhamento da Apple, nunca para Alex",
+    "ar": "لا ينزّل تصفّح صورك أي شيء من iCloud. عندما تشارك صورة نسختها الأصلية في iCloud فقط، ينزّلها تطبيق الصور أولًا من مكتبتك الخاصة على iCloud. ولا تذهب الصورة المشتركة إلا إلى حيث ترسلها من شاشة المشاركة من Apple، ولا تصل إلى Alex أبدًا"
+  },
+  "Yes and No marks, your picks, and a record of past imports are saved in the app’s own data on the device. they go when you delete the app, and may be part of your device backup": {
+    "en": "Yes and No marks, your picks, and a record of past imports are saved in the app’s own data on the device. they go when you delete the app, and may be part of your device backup",
+    "es": "las marcas Sí y No, tu selección y un registro de las importaciones anteriores se guardan en los datos de la app en el dispositivo. desaparecen al eliminar la app y pueden formar parte de la copia de seguridad del dispositivo",
+    "zh-Hans": "“是”和“否”标记、您选中的照片以及过往导入记录保存在设备上的应用数据中。删除应用时会一并删除，也可能包含在设备备份中",
+    "hi": "हाँ और नहीं के चुनाव, आपकी चुनी हुई फ़ोटो और पिछले इंपोर्ट का रिकॉर्ड डिवाइस पर ऐप के अपने डेटा में सेव होते हैं। ऐप हटाने पर ये भी हट जाते हैं, और आपके डिवाइस के बैकअप में शामिल हो सकते हैं",
+    "pt": "as marcações Sim e Não, suas escolhas e um registro das importações anteriores ficam nos dados do app no aparelho. eles somem quando você apaga o app e podem fazer parte do backup do aparelho",
+    "ar": "تُحفظ علامات نعم ولا وما اخترته وسجل عمليات الاستيراد السابقة في بيانات التطبيق على الجهاز. تُحذف عند حذف التطبيق، وقد تكون جزءًا من النسخة الاحتياطية للجهاز"
+  },
+  "when you connect a camera or card reader, the app reads it to show previews and copies only the photos you mark into Photos. it changes nothing on the card. a short log about connected cameras and cards, such as their names, file counts, and errors, stays on the device": {
+    "en": "when you connect a camera or card reader, the app reads it to show previews and copies only the photos you mark into Photos. it changes nothing on the card. a short log about connected cameras and cards, such as their names, file counts, and errors, stays on the device",
+    "es": "cuando conectas una cámara o un lector de tarjetas, la app lo lee para mostrar previsualizaciones y copia a Fotos solo las fotos que marcas. no cambia nada en la tarjeta. un breve registro sobre las cámaras y tarjetas conectadas, como sus nombres, el número de archivos y los errores, se queda en el dispositivo",
+    "zh-Hans": "连接相机或读卡器时，应用会读取内容以显示预览，并且只把您标记的照片复制到“照片”。它不会更改卡上的任何内容。关于所连接相机和存储卡的简短日志（例如名称、文件数量和错误）只保存在设备上",
+    "hi": "जब आप कैमरा या कार्ड रीडर जोड़ते हैं, तो ऐप पूर्वावलोकन दिखाने के लिए उसे पढ़ता है और सिर्फ़ आपकी चुनी हुई फ़ोटो Photos में कॉपी करता है। यह कार्ड पर कुछ नहीं बदलता। जुड़े हुए कैमरों और कार्ड का एक छोटा लॉग, जैसे उनके नाम, फ़ाइलों की संख्या और त्रुटियाँ, डिवाइस पर ही रहता है",
+    "pt": "quando você conecta uma câmera ou um leitor de cartão, o app o lê para mostrar prévias e copia para o Fotos só as fotos que você marca. nada muda no cartão. um pequeno registro sobre câmeras e cartões conectados, como nomes, número de arquivos e erros, fica no aparelho",
+    "ar": "عند توصيل كاميرا أو قارئ بطاقات، يقرأه التطبيق لعرض المعاينات وينسخ إلى تطبيق الصور ما تعلّمه فقط. لا يغيّر أي شيء على البطاقة. ويبقى على الجهاز سجل قصير عن الكاميرات والبطاقات الموصولة، مثل أسمائها وعدد الملفات والأخطاء"
+  },
+  "the app changes your library only when you add photos to an album, import, or choose to delete photos. iOS asks before anything is deleted, and deleted photos stay in Recently Deleted for 30 days. with iCloud Photos on, Apple syncs these changes to your other devices": {
+    "en": "the app changes your library only when you add photos to an album, import, or choose to delete photos. iOS asks before anything is deleted, and deleted photos stay in Recently Deleted for 30 days. with iCloud Photos on, Apple syncs these changes to your other devices",
+    "es": "la app cambia tu fototeca solo cuando añades fotos a un álbum, importas o decides eliminar fotos. iOS pregunta antes de eliminar nada, y las fotos eliminadas permanecen 30 días entre las eliminadas recientemente. si usas Fotos en iCloud, Apple sincroniza estos cambios con tus otros dispositivos",
+    "zh-Hans": "只有在您将照片添加到相簿、导入或选择删除照片时，应用才会更改您的图库。删除前 iOS 会征求您的同意，删除的照片会在“最近删除”中保留 30 天。如果开启了 iCloud 照片，Apple 会将这些更改同步到您的其他设备",
+    "hi": "ऐप आपकी लाइब्रेरी को तभी बदलता है जब आप फ़ोटो एल्बम में जोड़ते हैं, इंपोर्ट करते हैं या फ़ोटो हटाना चुनते हैं। कुछ भी हटाने से पहले iOS पूछता है, और हटाई गई फ़ोटो 30 दिन तक हाल ही में हटाई गई फ़ोटो में रहती हैं। iCloud फ़ोटो चालू होने पर Apple ये बदलाव आपके दूसरे डिवाइस पर सिंक करता है",
+    "pt": "o app muda sua fototeca só quando você adiciona fotos a um álbum, importa ou decide apagar fotos. o iOS pergunta antes de apagar qualquer coisa, e as fotos apagadas ficam 30 dias entre os itens apagados recentemente. com o Fotos do iCloud ativado, a Apple sincroniza essas mudanças com seus outros aparelhos",
+    "ar": "لا يغيّر التطبيق مكتبتك إلا عندما تضيف صورًا إلى ألبوم أو تستورد أو تختار حذف صور. يسألك iOS قبل حذف أي شيء، وتبقى الصور المحذوفة 30 يومًا ضمن المحذوفات مؤخرًا. وعند تشغيل صور iCloud، تزامن Apple هذه التغييرات مع أجهزتك الأخرى"
+  },
+  "tips in the iPhone and iPad app are Apple in-app purchases and unlock no features. Apple handles the payment and tells Alex nothing about who paid": {
+    "en": "tips in the iPhone and iPad app are Apple in-app purchases and unlock no features. Apple handles the payment and tells Alex nothing about who paid",
+    "es": "las propinas en la app para iPhone y iPad son compras dentro de la app de Apple y no desbloquean funciones. Apple gestiona el pago y no le dice a Alex quién pagó",
+    "zh-Hans": "iPhone 和 iPad 应用中的打赏是 Apple 的 App 内购买，不会解锁任何功能。Apple 负责处理付款，不会告诉 Alex 付款人是谁",
+    "hi": "iPhone और iPad ऐप में टिप Apple की इन-ऐप ख़रीदारी है और इससे कोई सुविधा अनलॉक नहीं होती। भुगतान Apple संभालता है और Alex को नहीं बताता कि भुगतान किसने किया",
+    "pt": "as gorjetas no app para iPhone e iPad são compras no app da Apple e não desbloqueiam recursos. a Apple cuida do pagamento e não informa a Alex quem pagou",
+    "ar": "الإكراميات في تطبيق iPhone وiPad مشتريات داخل التطبيق من Apple ولا تفتح أي ميزات. تتولى Apple الدفع ولا تخبر Alex بمن دفع"
+  },
+  "what Apple tells Alex": {
+    "en": "what Apple tells Alex",
+    "es": "qué le comunica Apple a Alex",
+    "zh-Hans": "Apple 会告诉 Alex 什么",
+    "hi": "Apple Alex को क्या बताता है",
+    "pt": "o que a Apple informa a Alex",
+    "ar": "ما الذي تخبر به Apple Alex"
+  },
+  "if you get Louppe from the App Store, Apple shows Alex totals for downloads, updates, tips, countries, and device types. if you also share analytics with app developers in your device’s privacy settings, Apple adds totals for how often Louppe is opened and deleted, and sends crash reports with the device model and system version. none of this includes your name or your photos": {
+    "en": "if you get Louppe from the App Store, Apple shows Alex totals for downloads, updates, tips, countries, and device types. if you also share analytics with app developers in your device’s privacy settings, Apple adds totals for how often Louppe is opened and deleted, and sends crash reports with the device model and system version. none of this includes your name or your photos",
+    "es": "si obtienes Louppe en la App Store, Apple muestra a Alex totales de descargas, actualizaciones, propinas, países y tipos de dispositivo. si además compartes análisis con los desarrolladores de apps en los ajustes de privacidad de tu dispositivo, Apple añade totales de cuántas veces se abre y se elimina Louppe, y envía informes de fallos con el modelo del dispositivo y la versión del sistema. nada de esto incluye tu nombre ni tus fotos",
+    "zh-Hans": "如果您从 App Store 获取 Louppe，Apple 会向 Alex 显示下载、更新、打赏、国家或地区以及设备类型的总数。如果您还在设备的隐私设置中选择与 App 开发者共享分析数据，Apple 会另外提供 Louppe 被打开和删除次数的总数，并发送包含设备型号和系统版本的崩溃报告。这些内容都不包含您的姓名或照片",
+    "hi": "अगर आप Louppe App Store से लेते हैं, तो Apple Alex को डाउनलोड, अपडेट, टिप, देश और डिवाइस के प्रकार के कुल आँकड़े दिखाता है। अगर आप अपने डिवाइस की गोपनीयता सेटिंग्स में ऐप डेवलपर के साथ विश्लेषण डेटा भी साझा करते हैं, तो Apple यह भी जोड़ता है कि Louppe कुल कितनी बार खोला और हटाया गया, और डिवाइस मॉडल व सिस्टम संस्करण के साथ क्रैश रिपोर्ट भेजता है। इनमें आपका नाम या आपकी फ़ोटो नहीं होतीं",
+    "pt": "se você obtém o Louppe na App Store, a Apple mostra a Alex totais de downloads, atualizações, gorjetas, países e tipos de aparelho. se você também compartilha análises com desenvolvedores de apps nos ajustes de privacidade do aparelho, a Apple acrescenta totais de quantas vezes o Louppe é aberto e apagado e envia relatórios de falhas com o modelo do aparelho e a versão do sistema. nada disso inclui seu nome ou suas fotos",
+    "ar": "إذا حصلت على Louppe من App Store، تعرض Apple على Alex مجاميع التنزيلات والتحديثات والإكراميات والبلدان وأنواع الأجهزة. وإذا كنت تشارك أيضًا التحليلات مع مطوري التطبيقات في إعدادات الخصوصية على جهازك، تضيف Apple مجاميع عدد مرات فتح Louppe وحذفه، وترسل تقارير الأعطال مع طراز الجهاز وإصدار النظام. لا يتضمن أي من ذلك اسمك أو صورك"
+  },
+  "if you test a beta through TestFlight, Apple always sends Alex crash reports, your device model, and how often you use the beta, along with any feedback and screenshots you choose to send. Alex sees your name and email if you were invited by email. if you joined through a public link, Alex sees neither, unless you add them to your feedback": {
+    "en": "if you test a beta through TestFlight, Apple always sends Alex crash reports, your device model, and how often you use the beta, along with any feedback and screenshots you choose to send. Alex sees your name and email if you were invited by email. if you joined through a public link, Alex sees neither, unless you add them to your feedback",
+    "es": "si pruebas una beta con TestFlight, Apple siempre envía a Alex los informes de fallos, el modelo de tu dispositivo y cuántas veces usas la beta, además de los comentarios y capturas que decidas enviar. Alex ve tu nombre y tu correo si te invitó por correo. si te uniste con un enlace público, no ve ninguno de los dos, salvo que los incluyas en tus comentarios",
+    "zh-Hans": "如果您通过 TestFlight 测试 Beta 版，Apple 始终会向 Alex 发送崩溃报告、您的设备型号和您使用 Beta 版的次数，以及您选择发送的反馈和截屏。如果您是通过电子邮件受邀的，Alex 会看到您的姓名和电子邮件地址。如果您通过公开链接加入，Alex 两者都看不到，除非您在反馈中写明",
+    "hi": "अगर आप TestFlight से बीटा आज़माते हैं, तो Apple हमेशा Alex को क्रैश रिपोर्ट, आपका डिवाइस मॉडल और यह भेजता है कि आप बीटा कितनी बार इस्तेमाल करते हैं, साथ ही वह फ़ीडबैक और स्क्रीनशॉट भी जो आप भेजना चुनते हैं। अगर आपको ईमेल से बुलाया गया था, तो Alex को आपका नाम और ईमेल दिखता है। अगर आप सार्वजनिक लिंक से जुड़े हैं, तो दोनों नहीं दिखते, जब तक आप उन्हें फ़ीडबैक में न लिखें",
+    "pt": "se você testa um beta pelo TestFlight, a Apple sempre envia a Alex relatórios de falhas, o modelo do seu aparelho e quantas vezes você usa o beta, além dos comentários e capturas de tela que você decidir enviar. Alex vê seu nome e e-mail se o convite foi por e-mail. se você entrou por um link público, Alex não vê nenhum dos dois, a menos que você os inclua nos comentários",
+    "ar": "إذا اختبرت إصدارًا تجريبيًا عبر TestFlight، ترسل Apple دائمًا إلى Alex تقارير الأعطال وطراز جهازك وعدد مرات استخدامك للإصدار التجريبي، إضافة إلى الملاحظات ولقطات الشاشة التي تختار إرسالها. يرى Alex اسمك وبريدك الإلكتروني إذا كانت دعوتك بالبريد الإلكتروني. أما إذا انضممت عبر رابط عام، فلا يرى أيًا منهما ما لم تضفهما إلى ملاحظاتك"
+  },
+  "Apple handles this data under": {
+    "en": "Apple handles this data under",
+    "es": "Apple trata estos datos según",
+    "zh-Hans": "Apple 处理这些数据时适用",
+    "hi": "Apple इस डेटा को इस नीति के तहत संभालता है:",
+    "pt": "a Apple trata esses dados conforme",
+    "ar": "تعالج Apple هذه البيانات بموجب"
+  },
+  "you can ask to see, correct, or delete any personal data Alex holds about you, such as emails you sent, and you can complain to your data protection authority. Google Analytics on this site relies on your consent, which you can withdraw anytime": {
+    "en": "you can ask to see, correct, or delete any personal data Alex holds about you, such as emails you sent, and you can complain to your data protection authority. Google Analytics on this site relies on your consent, which you can withdraw anytime",
+    "es": "puedes pedir ver, corregir o eliminar los datos personales que Alex tenga sobre ti, como los correos que enviaste, y puedes reclamar ante tu autoridad de protección de datos. Google Analytics en este sitio se basa en tu consentimiento, que puedes retirar cuando quieras",
+    "zh-Hans": "您可以要求查看、更正或删除 Alex 持有的您的个人数据，例如您发送的电子邮件，也可以向您所在地的数据保护机构投诉。本网站的 Google Analytics 以您的同意为依据，您可以随时撤回",
+    "hi": "आप Alex के पास मौजूद अपना निजी डेटा, जैसे आपके भेजे ईमेल, देखने, सुधारने या हटाने का अनुरोध कर सकते हैं, और अपने डेटा सुरक्षा प्राधिकरण से शिकायत कर सकते हैं। इस साइट पर Google Analytics आपकी सहमति पर आधारित है, जिसे आप कभी भी वापस ले सकते हैं",
+    "pt": "você pode pedir para ver, corrigir ou apagar os dados pessoais que Alex tem sobre você, como e-mails que enviou, e pode reclamar à autoridade de proteção de dados. o Google Analytics neste site depende do seu consentimento, que você pode retirar quando quiser",
+    "ar": "يمكنك طلب الاطلاع على أي بيانات شخصية يحتفظ بها Alex عنك، مثل الرسائل التي أرسلتها، أو تصحيحها أو حذفها، ويمكنك تقديم شكوى إلى هيئة حماية البيانات لديك. يعتمد Google Analytics في هذا الموقع على موافقتك، ويمكنك سحبها في أي وقت"
   }
 }
