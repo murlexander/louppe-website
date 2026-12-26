@@ -21,7 +21,7 @@ Video clips in the same folder take the same decisions as photos
 
 When the keepers are easy to spot, Grid saves key presses too. Press **G**, select the photos you want, and press **F** once to mark them all Yes. You don't have to pass the rest one by one
 
-In a 17,000-photo folder on an M2 Pro Mac, with an arrow key held down, the next photo follows about 17 ms after each press
+In a 17,000-photo folder on an M2 Pro Mac, with an arrow key held down, each next photo appears about 17 ms after the key repeats
 
 <!-- try-louppe -->
 

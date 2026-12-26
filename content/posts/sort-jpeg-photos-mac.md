@@ -10,7 +10,7 @@ Copy your shoot from the camera card to a folder on your Mac or an external driv
 
 This guide starts with ordinary `.jpg` or `.jpeg` files in Finder. For photos in Apple Photos, choose **File → Open Apple Photos…** instead and review the library in place. Leave the library's internal files alone
 
-To review only some of the photos, select them in Finder and choose **Open With → Louppe**. If the folder also holds other file types, press **⌘K** and type “jpeg only”
+To review only some of the photos, select them in Finder and choose **Open With → Louppe**. If the folder also holds other file types, press **⌘K**, type “jpeg only”, and press **Return**
 
 ![A folder of 16 camera JPEGs in Louppe Grid, including street scenes, buildings, and a yellow flower](/media/2026-10-22/jpeg-grid.webp)
 

@@ -33,7 +33,7 @@ Louppe se descarga gratis desde la [Mac App Store](https://apps.apple.com/app/lo
 
 ## Una pasada manual rápida en Louppe
 
-1. Abre una carpeta, una tarjeta de memoria, o una cámara conectada por USB. Las carpetas grandes se abren mientras se cargan los detalles
+1. Abre una carpeta, una tarjeta de memoria o una cámara conectada por USB. Las carpetas grandes se abren mientras se cargan los detalles
 2. Pulsa **F** para Sí y **D** para No. De forma predeterminada, Louppe pasa a la foto siguiente después de cada decisión. Deja Sin marcar las fotos dudosas
 3. Pulsa **P** para el realce de enfoque y ver dónde cayó el foco sin ampliar, y **S** para ver el 100% real
 4. En sesiones con muchas ráfagas, elige **Ordenar → Grupos de revisión → Analizar carpeta localmente** para revisar juntos los duplicados exactos, las fotos probablemente parecidas, y las ráfagas

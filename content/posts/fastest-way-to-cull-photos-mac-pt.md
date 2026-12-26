@@ -21,7 +21,7 @@ Vídeos na mesma pasta recebem as mesmas decisões que as fotos
 
 Quando é fácil reconhecer as fotos boas, a Grade também economiza toques. Pressione **G**, selecione as fotos que você quer, e pressione **F** uma vez para marcar todas como Sim. Você não precisa passar pelas outras uma a uma
 
-Em uma pasta com 17.000 fotos, em um Mac com M2 Pro e com uma tecla de seta pressionada, a próxima foto aparece cerca de 17 ms depois de cada toque
+Em uma pasta com 17.000 fotos, em um Mac com M2 Pro e com uma tecla de seta pressionada, cada foto seguinte aparece cerca de 17 ms depois de cada repetição da tecla
 
 <!-- try-louppe -->
 

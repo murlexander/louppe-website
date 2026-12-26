@@ -813,7 +813,7 @@
     "zh-Hans": "如果用线缆连接的相机未显示为驱动器，筛选决定会保存在 Mac 上 Louppe 的 Application Support 数据中，而不是相机里。“清理”会先将每张照片复制到这台 Mac 的废纸篓，再从相机中删除。“共享…”会将原始文件交给您选择的应用或联系人",
     "hi": "अगर केबल से जुड़ा कैमरा ड्राइव के रूप में नहीं दिखता, तो उसके फ़ैसले आपके Mac पर Louppe के Application Support डेटा में सहेजे जाते हैं, कैमरे में नहीं। सफ़ाई हर फ़ोटो को कैमरे से मिटाने से पहले इस Mac के कूड़ेदान में कॉपी करती है। साझा करें… मूल फ़ाइलें आपके चुने हुए ऐप या व्यक्ति को देता है",
     "pt": "se uma câmera conectada por cabo não aparece como unidade, as decisões dela são salvas nos dados de Application Support do Louppe no seu Mac, não na câmera. Limpar copia cada foto para a Lixeira deste Mac antes de apagá-la da câmera. Compartilhar… entrega os originais ao app ou à pessoa que você escolher",
-    "ar": "إذا لم تظهر الكاميرا المتصلة بكابل كقرص، تُحفظ قراراتها ضمن بيانات Application Support الخاصة بـ Louppe على جهاز Mac، لا على الكاميرا. ينسخ «تنظيف» كل صورة إلى سلة المهملات على هذا الجهاز قبل حذفها من الكاميرا. تسلّم «مشاركة…» الملفات الأصلية إلى التطبيق أو الشخص الذي تختاره"
+    "ar": "إذا لم تظهر الكاميرا المتصلة بكابل كقرص، تُحفظ قراراتها ضمن بيانات Application Support الخاصة بـ Louppe على جهاز Mac، لا على الكاميرا. ينسخ «تنظيف» كل صورة إلى سلة المهملات على هذا الـ Mac قبل حذفها من الكاميرا. تسلّم «مشاركة…» الملفات الأصلية إلى التطبيق أو الشخص الذي تختاره"
   },
   "preferences and recent folder paths stay local. sandboxed builds retain macOS access bookmarks for chosen folders. thumbnail caches speed up review. local operation journals record paths and progress for recovery; destination access is retained while interrupted work may need it": {
     "en": "preferences and recent folder paths stay local. sandboxed builds retain macOS access bookmarks for chosen folders. thumbnail caches speed up review. local operation journals record paths and progress for recovery; destination access is retained while interrupted work may need it",
@@ -2695,8 +2695,8 @@
     "pt": "explore pastas do acervo e fixe-as para reabrir rápido",
     "ar": "تصفّح مجلدات الأرشيف وثبّتها لإعادة فتحها بسرعة"
   },
-  "filter by decision, stars, labels, date, camera, file type, and Fuji film simulation. or press ⌘K and type “jpeg only”": {
-    "en": "filter by decision, stars, labels, date, camera, file type, and Fuji film simulation. or press ⌘K and type “jpeg only”",
+  "filter by decision, stars, labels, date, camera, file type, and Fuji film simulation. or press ⌘K, type “jpeg only”, and press Return": {
+    "en": "filter by decision, stars, labels, date, camera, file type, and Fuji film simulation. or press ⌘K, type “jpeg only”, and press Return",
     "es": "filtra por decisión, estrellas, etiquetas, fecha, cámara, tipo de archivo y simulación de película de Fuji. o pulsa ⌘K y escribe “jpeg” para ver solo ese tipo",
     "zh-Hans": "按决定、星级、标签、日期、相机、文件类型和 Fuji 胶片模拟筛选。也可以按 ⌘K 并输入“jpeg”，只看 JPEG",
     "hi": "फ़ैसले, सितारे, लेबल, तारीख, कैमरा, फ़ाइल प्रकार और Fuji फ़िल्म सिमुलेशन से फ़िल्टर करें। या ⌘K दबाकर “jpeg” लिखें और केवल JPEG देखें",
@@ -2715,7 +2715,7 @@
     "en": "in a 17,000-photo folder on an M2 Pro Mac, marking Yes or No in Gallery takes 27 ms, and turning a filter on or off takes 25 ms",
     "es": "en una carpeta de 17 000 fotos, en un Mac con M2 Pro, marcar Sí o No en Galería tarda 27 ms, y activar o quitar un filtro, 25 ms",
     "zh-Hans": "在搭载 M2 Pro 的 Mac 上打开含 17,000 张照片的文件夹，在图库中标记“是”或“否”需 27 毫秒，打开或关闭筛选条件需 25 毫秒",
-    "hi": "M2 Pro वाले Mac पर 17,000 फ़ोटो के फ़ोल्डर में, गैलरी में हाँ या नहीं चिह्नित करने में 27 ms और फ़िल्टर चालू या बंद करने में 25 ms लगते हैं",
+    "hi": "M2 Pro वाले Mac पर 17,000 फ़ोटो के फ़ोल्डर में, गैलरी में “हाँ” या “नहीं” चिह्नित करने में 27 ms और फ़िल्टर चालू या बंद करने में 25 ms लगते हैं",
     "pt": "em uma pasta com 17.000 fotos, em um Mac com M2 Pro, marcar Sim ou Não na Galeria leva 27 ms, e ativar ou desativar um filtro, 25 ms",
     "ar": "في مجلد يضم 17,000 صورة على جهاز Mac بشريحة M2 Pro، يستغرق وضع علامة نعم أو لا في المعرض 27 مللي ثانية، وتشغيل عامل تصفية أو إيقافه 25 مللي ثانية"
   },

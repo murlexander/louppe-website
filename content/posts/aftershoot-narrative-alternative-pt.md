@@ -33,7 +33,7 @@ O Louppe pode ser baixado grátis na [Mac App Store](https://apps.apple.com/app/
 
 ## Uma passada manual rápida no Louppe
 
-1. Abra uma pasta, um cartão de memória, ou uma câmera conectada por USB. Pastas grandes abrem enquanto os detalhes carregam
+1. Abra uma pasta, um cartão de memória ou uma câmera conectada por USB. Pastas grandes abrem enquanto os detalhes carregam
 2. Pressione **F** para Sim e **D** para Não. Por padrão, o Louppe passa para a próxima foto depois de cada decisão. Deixe as fotos duvidosas Sem marcação
 3. Pressione **P** para o realce de foco e ver onde o foco caiu sem ampliar, e **S** para ver o 100% real
 4. Em ensaios com muitas sequências de disparos, escolha **Ordenar → Grupos de revisão → Analisar pasta localmente** para revisar juntas as duplicatas exatas, as fotos provavelmente parecidas, e as sequências

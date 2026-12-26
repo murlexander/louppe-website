@@ -10,7 +10,7 @@ Copia la sesión de la tarjeta de la cámara a una carpeta de tu Mac o de un dis
 
 Esta guía parte de archivos `.jpg` o `.jpeg` normales en Finder. Para las fotos de Apple Photos, elige **Archivo → Abrir Apple Photos…** y revisa la fototeca donde está. No manipules los archivos internos de la fototeca
 
-Para revisar solo algunas fotos, selecciónalas en Finder y elige **Abrir con → Louppe**. Si la carpeta también contiene otros tipos de archivo, pulsa **⌘K**, escribe “jpeg”, y elige **Mostrar JPEG solamente**
+Para revisar solo algunas fotos, selecciónalas en Finder y elige **Abrir con → Louppe**. Si la carpeta también contiene otros tipos de archivo, pulsa **⌘K**, escribe “jpeg” y elige **Mostrar JPEG solamente**
 
 ![Una carpeta de 16 fotos JPEG de cámara en Cuadrícula de Louppe, con escenas callejeras, edificios, y una flor amarilla](/media/2026-10-22/jpeg-grid.webp)
 
@@ -54,6 +54,6 @@ La carpeta de origen sigue disponible para otra pasada. Trasladar, Cambiar nombr
 
 ## Termina sin un editor RAW
 
-Ahora tienes una carpeta normal con los JPEG elegidos. Ábrela en otro visor, envía fotos con **Archivo → Compartir…** en Louppe, o consérvala como tu selección. Seleccionar archivos no cambia su exposición ni su color
+Ahora tienes una carpeta normal con los JPEG elegidos. Ábrela en otro visor, envía fotos con **Archivo → Compartir…** en Louppe o consérvala como tu selección. Seleccionar archivos no cambia su exposición ni su color
 
 Si también disparas en RAW, consulta la [guía para emparejar RAW + JPEG](/blog/cull-raw-jpeg-pairs-mac/). Si el siguiente paso es editar, sigue el [flujo de trabajo previo a Lightroom](/blog/cull-photos-mac-before-lightroom/)
