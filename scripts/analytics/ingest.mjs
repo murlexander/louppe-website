@@ -149,12 +149,15 @@ function appCountsSection(rows, line) {
   const at = all.filter((r) => r.period_start === day);
   // The Worker keeps a row only once a count arrives, so a missing row is zero.
   const n = (metric, channel, cohort) => at.find((r) => r.metric === metric && r.dimension_value === `${channel} ${cohort}`)?.value ?? 0;
-  const channels = ['store', 'direct'];
+  // iPhone and iPad join once they have counts.
+  const channels = ['store', 'direct', ...(at.some((r) => r.dimension_value.startsWith('ios ')) ? ['ios'] : [])];
+  const together = channels.length > 2 ? 'all' : 'both';
   const weeks = [...new Set(at.map((r) => r.dimension_value.split(' ')[1]).filter(isWeek))].sort().reverse();
-  line(`Cumulative totals read ${day}. Participants are people who chose Share in the app, not all users. Cohort weeks are UTC ISO weeks: the week of the opt-in for opt-ins, the week of the first mark for marks. "Marked again" means a mark on a later day within 30 days of the first.`);
+  line(`Cumulative totals read ${day}. Participants are people who chose Share in the app, not all users. Cohort weeks are UTC ISO weeks: the week of the opt-in for opt-ins, the week of the first mark for marks, the week it happened for the rest. "Marked again" means a mark on a later day within 30 days of the first.`);
   line();
-  line('| Cohort week | Opt-ins store | Opt-ins direct | First marks store | First marks direct | Marked again store | Marked again direct |');
-  line('| --- | --- | --- | --- | --- | --- | --- |');
+  const columns = ['Opt-ins', 'First marks', 'Marked again'].flatMap((name) => channels.map((c) => `${name} ${c}`));
+  line(`| Cohort week | ${columns.join(' | ')} |`);
+  line(`| --- | ${columns.map(() => '---').join(' | ')} |`);
   for (const w of weeks) line(`| ${w} | ${['opted_in', 'first_mark', 'second_day'].flatMap((m) => channels.map((c) => n(m, c, w))).join(' | ')} |`);
   line(`| existing | ${['opted_in', 'first_mark', 'second_day'].flatMap((m) => channels.map((c) => n(m, c, 'existing'))).join(' | ')} |`);
   line();
@@ -163,7 +166,7 @@ function appCountsSection(rows, line) {
   const pooled = (label, num, den) => {
     if (tooEarly) return line(`- ${label}: no cohort week with counts ended 31 or more days before ${day} yet.`);
     const sum = (metric, cs) => pick.reduce((t, w) => t + cs.reduce((u, c) => u + n(metric, c, w), 0), 0);
-    const parts = [...channels.map((c) => `${c} ${ratio(sum(num, [c]), sum(den, [c]))}`), `both ${ratio(sum(num, channels), sum(den, channels))}`];
+    const parts = [...channels.map((c) => `${c} ${ratio(sum(num, [c]), sum(den, [c]))}`), `${together} ${ratio(sum(num, channels), sum(den, channels))}`];
     line(`- ${label}, cohort weeks ${pick.at(-1)}…${pick[0]} (4 calendar weeks; empty weeks count as zero): ${parts.join(', ')}`);
   };
   pooled('Activation (first marks ÷ opt-ins)', 'first_mark', 'opted_in');
@@ -171,6 +174,12 @@ function appCountsSection(rows, line) {
   line('- Both rates pool the 4 latest cohort weeks that ended 31 or more days before the read. A mark can come before the opt-in, because the app keeps it and sends it on Share, so a first mark and its opt-in can fall in different cohort weeks; weeks at the edges of the pool are approximate.');
   const ex = (num, den) => channels.map((c) => `${c} ${ratio(n(num, c, 'existing'), n(den, c, 'existing'))}`).join(', ');
   line(`- Existing installs (used Louppe before the counts; no cohort week, so not pooled with cohorts): activation ${ex('first_mark', 'opted_in')}; marked again ÷ first marks ${ex('second_day', 'first_mark')}.`);
+  // Each of these can come before the opt-in or without a mark, so they are compared with all opt-ins.
+  const total = (metric, c) => at.filter((r) => r.metric === metric && r.dimension_value.startsWith(`${c} `)).reduce((t, r) => t + r.value, 0);
+  for (const [label, metric] of [['Finished a job', 'first_finish'], ['Used a camera or card', 'first_camera'], ['Used Apple Photos', 'first_photos']]) {
+    const cs = metric === 'first_photos' ? channels.filter((c) => c !== 'ios') : channels;
+    line(`- ${label} at least once ÷ all opt-ins, every week together: ${cs.map((c) => `${c} ${ratio(total(metric, c), total('opted_in', c))}`).join(', ')}.`);
+  }
   line();
 }
 

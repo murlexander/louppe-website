@@ -1,6 +1,6 @@
 # Louppe usage counts Worker
 
-Louppe sends three optional counts, and only after the user chooses Share in the app. This Worker receives them at `https://louppe-counts.alex-markin.com` and adds one to a running total in Cloudflare D1.
+Louppe sends six optional counts, and only after the user chooses Share in the app. This Worker receives them at `https://louppe-counts.alex-markin.com` and adds one to a running total in Cloudflare D1.
 
 ## What is stored
 
@@ -8,9 +8,9 @@ One table, `counts`, with one row per event, channel, and cohort:
 
 | Column | Values |
 | --- | --- |
-| `event` | `opted_in`: the user chose Share. `first_mark`: the first Yes or No mark. `second_day`: a later mark on another day within 30 days of the first. Each install sends each event at most once |
-| `channel` | `store` (Mac App Store build) or `direct` (GitHub and Homebrew build) |
-| `cohort` | UTC ISO week, such as `2026-W51`: the week of the opt-in for `opted_in`, of the first mark for the other two. `existing` for installs that used Louppe before the counting version |
+| `event` | `opted_in`: the user chose Share. `first_mark`: the first Yes or No mark. `second_day`: a later mark on another day within 30 days of the first. `first_finish`: the first job that finished cleanly. `first_camera`: the first photos opened from a camera or card. `first_photos`: the first opened from Apple Photos (Mac only). Each install sends each event at most once |
+| `channel` | `store` (Mac App Store build) `direct` (GitHub and Homebrew build), or `ios` (iPhone and iPad) |
+| `cohort` | UTC ISO week, such as `2026-W51`: the week it happened, except for `second_day`, which has the week of the first mark. `existing` for installs that used Louppe before the counting version |
 | `n` | Running total |
 
 The Worker stores nothing else. It doesn't write the IP address, headers, request time, or any device, file, or version data. Cloudflare sees the IP address in transit. The rate-limiting binding uses it as a key in Cloudflare's memory and doesn't store it. Workers Logs, invocation logs, traces, and Logpush are off in `wrangler.toml`.
@@ -35,6 +35,7 @@ Run from this folder with a Cloudflare account that has Workers, D1, and the `al
    `npx wrangler d1 create louppe-counts`
 2. Apply the schema: `npx wrangler d1 execute louppe-counts --remote --file schema.sql`
 3. Set `LAUNCH_WEEK` in `wrangler.toml` to the ISO week the counting app version ships, or earlier. Counts with an older cohort week get 400.
+   A new event or channel needs new CHECK lists: SQLite can't alter them, so make a table from the new `schema.sql`, copy the rows, and rename it before deploying.
 4. Deploy: `npx wrangler deploy`. This creates the custom domain `louppe-counts.alex-markin.com`.
 5. Create the read token in the Keychain of the Mac that runs the stats collector, and give the Worker only its SHA-256, so the token never leaves that Mac:
    ```sh

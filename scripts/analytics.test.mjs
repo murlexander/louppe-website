@@ -542,6 +542,23 @@ test('summary shows activation and the 30-day repeat rate only for old enough co
   assert.match(md, /Existing installs .*activation store 0\/0, direct 7\/10 \(70%\); marked again ÷ first marks store 0\/0, direct 3\/7 \(43%\)/);
 });
 
+test('summary shows first uses against all opt-ins, and iPhone and iPad once they have counts', () => {
+  const counts = [c('opted_in', 'store', '2026-W51', 6), c('opted_in', 'store', 'existing', 4), c('first_finish', 'store', '2026-W52', 5), c('first_camera', 'store', 'existing', 2),
+    c('first_photos', 'store', '2026-W51', 1)];
+  const read = (list) => {
+    const envs = [{ path: 'raw/2027-02-15/app-counts.json', env: countsEnv('2027-02-15T06:00:00.000Z', list) }];
+    return summarize(parseAppCounts(envs[0].env, 'x'), envs, new Date('2027-02-15T08:00:00Z'));
+  };
+  const mac = read(counts);
+  assert.match(mac, /- Finished a job at least once ÷ all opt-ins, every week together: store 5\/10 \(50%\), direct 0\/0\./);
+  assert.match(mac, /- Used a camera or card .*: store 2\/10 \(20%\), direct 0\/0\./);
+  assert.doesNotMatch(mac, /Opt-ins ios/);
+  const all = read([...counts, c('opted_in', 'ios', '2026-W52', 3), c('first_camera', 'ios', '2026-W52', 2)]);
+  assert.match(all, /\| Cohort week \| Opt-ins store \| Opt-ins direct \| Opt-ins ios \|/);
+  assert.match(all, /- Used a camera or card .*, ios 2\/3 \(67%\)\./);
+  assert.match(all, /- Used Apple Photos .*: store 1\/10 \(10%\), direct 0\/0\./);
+});
+
 test('summary says when no cohort is old enough and when no counts exist', () => {
   const envs = [{ path: 'raw/2026-12-20/app-counts.json', env: countsEnv('2026-12-20T06:00:00.000Z', [c('opted_in', 'store', '2026-W51', 1)]) }];
   const md = summarize(parseAppCounts(envs[0].env, 'x'), envs, new Date('2026-12-20T08:00:00Z'));

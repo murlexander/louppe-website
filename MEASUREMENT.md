@@ -105,19 +105,25 @@ Metric definitions:
 
 ## App usage counts
 
-Since the app version that ships them, Louppe sends three optional counts to the
+Since the app version that ships them, Louppe sends six optional counts to the
 `louppe-counts` Cloudflare Worker (`workers/louppe-counts/`, deployed at
 `louppe-counts.alex-markin.com`): `opted_in` when the user chooses Share,
-`first_mark` for the first Yes or No mark, and `second_day` for a later mark on
-another day within 30 days of the first. The app sends nothing until the user
+`first_mark` for the first Yes or No mark, `second_day` for a later mark on
+another day within 30 days of the first, `first_finish` for the first job that
+finished cleanly (Copy, Move, Clean Up, or an Apple Photos change), `first_camera`
+for the first photos opened from a camera or card, and `first_photos` for the first
+opened from Apple Photos. The app sends nothing until the user
 chooses Share and nothing while the counts are off in Settings. The app keeps its
 milestones locally either way, so turning the counts on later sends what already
-happened: the first mark at any time, a repeat mark only within 30 days of the
+happened: the first uses at any time, a repeat mark only within 30 days of the
 first. Each install sends each
-event at most once. A request holds only the event, the channel (`store` or
-`direct`), and a cohort: the UTC ISO week of the opt-in for `opted_in`, of the
-first mark for the other two, or `existing` for installs that used Louppe before
-the counting version.
+event at most once. A request holds only the event, the channel (`store`,
+`direct`, or `ios` for iPhone and iPad, which has no `first_photos`), and a cohort:
+the UTC ISO week it happened, the week of the first mark for `second_day`, or
+`existing` for installs that used Louppe before the counting version.
+
+People agree to the counts the question names. A new count needs a new question,
+so don't add one to this list later without asking again.
 
 The Worker adds one to a running total per event, channel, and cohort in D1 and
 keeps those totals indefinitely. It stores nothing else: no IP address, device ID, version, time, or request log.
@@ -132,7 +138,10 @@ week, and two rates, always with numerator and denominator:
 - Activation: first marks ÷ opt-ins in the same cohort week and channel.
 - 30-day repeat rate: `second_day` ÷ `first_mark`.
 
-Both pool the 4 most recent calendar weeks whose last day is at least 31 days
+It also shows `first_finish`, `first_camera`, and `first_photos` against all opt-ins
+of the channel, every week together, because these can come weeks after the opt-in.
+
+The two rates pool the 4 most recent calendar weeks whose last day is at least 31 days
 before the read, so every first mark had its full 30 days; weeks without counts
 are zero. A mark can come before the opt-in and is then sent on Share, so a first
 mark and its opt-in can fall in different cohort weeks. Weeks at the edges of the
@@ -147,7 +156,7 @@ Privacy rules for the store:
 - Collect only aggregate counts the services already publish to Alex: no IP
   addresses, user IDs, client IDs, raw event logs, or GitHub usernames
   (stargazers keep only the date).
-- The app sends only the three optional counts above, and only after the user
+- The app sends only the six optional counts above, and only after the user
   chooses Share; the privacy policy describes them in all six languages. Store
   usage figures (installs, sessions, deletions, crashes, active devices) come
   from Apple's analytics for users who opted in to share with developers, above

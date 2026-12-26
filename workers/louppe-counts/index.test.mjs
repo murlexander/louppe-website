@@ -1,7 +1,8 @@
 // Tests the Worker's request handler with a fake D1 and rate limiter (no Cloudflare runtime needed).
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { handle, isoWeek, readSql, upsertSql, validCohort } from './src/index.js';
+import { channels, events, handle, isoWeek, readSql, upsertSql, validCohort } from './src/index.js';
 
 const now = new Date('2026-12-16T12:00:00Z'); // ISO week 2026-W51
 const url = 'https://louppe-counts.alex-markin.com';
@@ -85,6 +86,23 @@ test('a valid count is stored as a running total and answers 204', async () => {
   assert.deepEqual([...f.table], [['first_mark|store|2026-W51', 2], ['second_day|direct|existing', 1], ['opted_in|store|2026-W50', 1]]);
   assert.ok(f.calls.every((c) => c.args.length === 3), 'only event, channel, and cohort reach the database');
   assert.deepEqual(f.limits[0], { key: '192.0.2.1' }, 'the rate limit is keyed by IP');
+});
+
+test('every event is accepted from Mac and iOS channels', async () => {
+  const f = fakeEnv();
+  for (const event of ['opted_in', 'first_mark', 'second_day', 'first_finish', 'first_camera', 'first_photos']) {
+    for (const channel of ['store', 'direct', 'ios']) {
+      assert.equal((await handle(post({ event, channel, cohort: '2026-W51' }), f.env, now)).status, 204, `${event} ${channel}`);
+    }
+  }
+  assert.equal(f.table.size, 18);
+});
+
+test('the table allows exactly the events and channels the handler accepts', () => {
+  const schema = readFileSync(new URL('./schema.sql', import.meta.url), 'utf8');
+  const list = (column) => [...schema.match(new RegExp(`CHECK \\(${column} IN \\(([^)]*)`))[1].matchAll(/'([^']+)'/g)].map((m) => m[1]);
+  assert.deepEqual(list('event'), [...events]);
+  assert.deepEqual(list('channel'), [...channels]);
 });
 
 test('bad input answers 400 and stores nothing', async () => {

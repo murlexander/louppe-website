@@ -1,12 +1,13 @@
 // Louppe usage counts: a Cloudflare Worker that keeps running totals in D1 and nothing else.
 // POST /v1/count  {"event","channel","cohort"} from the app, only after the user chose Share.
-// Events: opted_in (chose Share), first_mark (first Yes/No), second_day (marked again on a later day within 30 days).
+// Events: opted_in (chose Share), first_mark (first Yes/No), second_day (marked again on a later day within 30 days),
+// first_finish (first finished job), first_camera (first camera or card), first_photos (first Apple Photos, Mac only).
 // GET  /v1/counts with "Authorization: Bearer <read token>" for the private stats collector; the Worker stores only its SHA-256.
 // The request's IP address, headers, and time are never stored; the per-IP rate limit is kept by
 // Cloudflare's rate-limiting binding, not here. See README.md.
 
-export const events = new Set(['opted_in', 'first_mark', 'second_day']);
-export const channels = new Set(['store', 'direct']);
+export const events = new Set(['opted_in', 'first_mark', 'second_day', 'first_finish', 'first_camera', 'first_photos']);
+export const channels = new Set(['store', 'direct', 'ios']);
 export const maxBodyBytes = 256;
 
 const pad = (n) => String(n).padStart(2, '0');
