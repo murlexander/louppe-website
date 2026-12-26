@@ -64,7 +64,11 @@ const match = (rows, q) => rows.filter((r) => Object.entries(q).every(([k, v]) =
 function bestRange(c, days) {
   const len = (r) => daysBetween(r.period_start, r.period_end) + 1;
   const exact = c.filter((r) => len(r) === days);
-  const pool = exact.length ? exact : c;
+  // Without an exact match, keep only ranges about as close in length as the best one, so a newer
+  // 28-day report can't stand in for an older all-time one (26 Dec 2026).
+  const diff = (r) => Math.abs(len(r) - days);
+  const nearest = Math.min(...c.map(diff));
+  const pool = exact.length ? exact : c.filter((r) => diff(r) <= nearest + Math.max(3, Math.ceil(len(r) / 10)));
   const end = pool.reduce((m, r) => (r.period_end > m ? r.period_end : m), '');
   return pool.filter((r) => r.period_end === end).sort((a, b) => Math.abs(len(a) - days) - Math.abs(len(b) - days))[0];
 }

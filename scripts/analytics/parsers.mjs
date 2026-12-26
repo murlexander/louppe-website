@@ -27,14 +27,15 @@ export function parseShortDate(s) {
   return `${y}-${m[1].padStart(2, '0')}-${m[2].padStart(2, '0')}`;
 }
 
-// GA/SC cell -> number: "24 (80%)" 24, "46.67%" 46.67, "1m 5s" 65, "1,234" 1234, "—" null.
+// GA/SC cell -> number: "24 (80%)" 24, "46.67%" 46.67, "1m 5s" 65, "1,234" 1234, "1.52K" 1520, "—" null.
+const scale = { K: 1e3, M: 1e6, B: 1e9 };
 export function parseNumber(cell) {
   const s = String(cell ?? '').replace(icons, '').trim();
   if (!s || /^[—–-]$/.test(s)) return null;
   const dur = /^(?:(\d+)h\s*)?(?:(\d+)m\s*)?(?:(\d+(?:\.\d+)?)s)?$/.exec(s);
   if (dur && (dur[1] || dur[2] || dur[3])) return Number(dur[1] || 0) * 3600 + Number(dur[2] || 0) * 60 + Number(dur[3] || 0);
-  const m = /^[^\d-]*(-?[\d,]*\.?\d+)/.exec(s);
-  return m ? Number(m[1].replaceAll(',', '')) : null;
+  const m = /^[^\d-]*(-?[\d,]*\.?\d+)\s*([KMB](?![a-z]))?/.exec(s);
+  return m ? Math.round(Number(m[1].replaceAll(',', '')) * (scale[m[2]] || 1) * 1e6) / 1e6 : null;
 }
 
 const skipHeader = (h) => /revenue|^actions$/i.test(h);
@@ -203,7 +204,7 @@ export function parseSearchConsole(env, origin) {
   if (!range.period_start) Object.assign(range, { granularity: 'approx_range', period_start: addDays(day, -92), period_end: addDays(day, -2) });
   const t = (totals?.text || '').replace(icons, '');
   for (const [label, metric] of [['Total clicks', 'clicks'], ['Total impressions', 'impressions'], ['Average CTR', 'ctr'], ['Average position', 'position']]) {
-    const m = new RegExp(`${label}\\n+([\\d.,]+%?)`).exec(t);
+    const m = new RegExp(`${label}\\n+([\\d.,]+[KMB]?%?)`).exec(t);
     if (m) rows.push(make({ ...range, metric, value: parseNumber(m[1]) }));
   }
   for (const part of env.data || []) {

@@ -1,5 +1,78 @@
 [
   {
+    "slug": "designing-photo-viewer-iphone-ipad",
+    "title": "Designing a photo viewer for iPhone and iPad: what I tried and dropped",
+    "description": "How the photo gallery and viewer in Louppe for iPhone and iPad took shape, with pictures of the gestures, buttons, and layouts that didn't last",
+    "file": "designing-photo-viewer-iphone-ipad.md",
+    "status": "published",
+    "cta": {
+      "label": "Try Louppe",
+      "href": "https://apps.apple.com/app/louppe/id6820131477"
+    },
+    "image": {
+      "src": "/media/2026-12-26-mobile/cover-social.jpg",
+      "alt": "Three Louppe test builds on iPhone: a grid of photos, an earlier viewer with a red No, and the current viewer with a green Yes button"
+    },
+    "cover": {
+      "src": "/media/2026-12-26-mobile/cover-1600.webp",
+      "small": "/media/2026-12-26-mobile/cover-800.webp",
+      "medium": "/media/2026-12-26-mobile/cover-1200.webp",
+      "thumbnail": "/media/2026-12-26-mobile/cover-400.webp",
+      "alt": "Three Louppe test builds on iPhone: a grid of photos, an earlier viewer with a red No, and the current viewer with a green Yes button",
+      "caption": "Test builds of Louppe for iPhone, which isn't out yet. The middle one is an earlier version",
+      "width": 1600,
+      "height": 1000
+    },
+    "translations": {
+      "es": {
+        "title": "Diseñar un visor de fotos para iPhone y iPad: qué probé y qué descarté",
+        "description": "Cómo tomaron forma la galería de fotos y el visor de Louppe para iPhone y iPad, con imágenes de los gestos, los botones, y los diseños que no duraron",
+        "file": "designing-photo-viewer-iphone-ipad-es.md",
+        "image": {
+          "src": "/media/2026-12-26-mobile/cover-social.jpg",
+          "alt": "Tres versiones de prueba de Louppe en iPhone: una cuadrícula de fotos, un visor anterior con un No en rojo, y el visor actual con un botón Yes en verde"
+        }
+      },
+      "pt": {
+        "title": "Projetar um visualizador de fotos para iPhone e iPad: o que testei e o que descartei",
+        "description": "Como a galeria de fotos e o visualizador do Louppe para iPhone e iPad tomaram forma, com imagens dos gestos, botões, e layouts que não duraram",
+        "file": "designing-photo-viewer-iphone-ipad-pt.md",
+        "image": {
+          "src": "/media/2026-12-26-mobile/cover-social.jpg",
+          "alt": "Três versões de teste do Louppe no iPhone: uma grade de fotos, um visualizador anterior com um No em vermelho, e o visualizador atual com um botão Yes em verde"
+        }
+      },
+      "zh-Hans": {
+        "title": "为 iPhone 和 iPad 设计照片查看器：我试过什么，又放弃了什么",
+        "description": "iPhone 和 iPad 版 Louppe 的照片图库和查看器是怎样成形的，附有那些没有留下来的手势、按钮和布局的图片",
+        "file": "designing-photo-viewer-iphone-ipad-zh.md",
+        "image": {
+          "src": "/media/2026-12-26-mobile/cover-social.jpg",
+          "alt": "iPhone 上的三个 Louppe 测试版本：照片网格、带红色 No 的较早查看器，以及带绿色 Yes 按钮的当前查看器"
+        }
+      },
+      "hi": {
+        "title": "iPhone और iPad के लिए फ़ोटो व्यूअर डिज़ाइन करना: मैंने क्या आज़माया और क्या हटाया",
+        "description": "iPhone और iPad के लिए Louppe की फ़ोटो गैलरी और व्यूअर ने कैसे आकार लिया, उन इशारों, बटन, और लेआउट की तस्वीरों के साथ जो टिक नहीं पाए",
+        "file": "designing-photo-viewer-iphone-ipad-hi.md",
+        "image": {
+          "src": "/media/2026-12-26-mobile/cover-social.jpg",
+          "alt": "iPhone पर Louppe के तीन टेस्ट बिल्ड: फ़ोटो का ग्रिड, लाल No वाला एक पुराना व्यूअर, और हरे Yes बटन वाला मौजूदा व्यूअर"
+        }
+      },
+      "ar": {
+        "title": "تصميم عارض صور لأجهزة iPhone وiPad: ما جرّبته وما تخلّيت عنه",
+        "description": "كيف تشكّل معرض الصور والعارض في Louppe لأجهزة iPhone وiPad، مع صور للإيماءات، والأزرار، والتخطيطات التي لم تستمر",
+        "file": "designing-photo-viewer-iphone-ipad-ar.md",
+        "image": {
+          "src": "/media/2026-12-26-mobile/cover-social.jpg",
+          "alt": "ثلاث نسخ تجريبية من Louppe على iPhone: شبكة صور، وعارض أقدم فيه No باللون الأحمر، والعارض الحالي وفيه زر Yes باللون الأخضر"
+        }
+      }
+    },
+    "date": "2026-12-27"
+  },
+  {
     "slug": "fastest-way-to-cull-photos-mac",
     "title": "The fastest way to cull photos on a Mac: picks only",
     "description": "Mark only the photos you want, then let Clean Up move the rest to the Trash. A picks-only Louppe workflow with shortcuts and limits",

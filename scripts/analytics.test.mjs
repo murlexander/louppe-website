@@ -24,6 +24,8 @@ test('parseNumber handles GA and Search Console cells', () => {
   assert.equal(parseNumber('1,234'), 1234);
   assert.equal(parseNumber('12.00 (100%)'), 12);
   assert.equal(parseNumber('—'), null);
+  assert.equal(parseNumber('1.52K'), 1520);
+  assert.equal(parseNumber('2.1M'), 2100000);
   assert.equal(parseLongDate('Nov 1, 2026'), '2026-11-01');
   assert.equal(parseLongDate('September 22, 2026'), '2026-09-22');
 });
@@ -86,13 +88,14 @@ test('parseSearchConsole reads totals, tables, days, sitemaps, and indexing', ()
   const perf = {
     source: 'search-console', collected_at: at, status: 'ok', options: { view: 'performance' },
     data: [
-      { tab: 'TOTALS', text: 'Total clicks\n7\n\nTotal impressions\n70\nAverage CTR\n10%\nAverage position\n4.5\nChart, containing counts of Total clicks from October 1, 2026 to October 31, 2026\n' },
+      { tab: 'TOTALS', text: 'Total clicks\n7\n\nTotal impressions\n1.52K\n\ue8fd\nAverage CTR\n10%\nAverage position\n4.5\nChart, containing counts of Total clicks from October 1, 2026 to October 31, 2026\n' },
       { tab: 'QUERIES', pages: ['\n\nTop queries\n\t\nClicks\n\t\nImpressions\n\t\nCTR\n\t\nPosition\n\nphoto culling mac\t3\t30\t10%\t5.0\nraw viewer\t0\t9\t0%\t12.1\nRows per page:\n1-2 of 2\n'] },
       { tab: 'DAYS', pages: ['\n\nDay\n\t\nClicks\n\t\nImpressions\n\t\nCTR\n\t\nPosition\n\nOct 31, 2026\t2\t5\t40%\t3.0\nOct 30, 2026\t0\t0\t—\t—\nRows per page:\n'] },
     ],
   };
   const rows = parseSearchConsole(perf, 'x');
   assert.deepEqual(find(rows, { metric: 'clicks', dimension: '', granularity: 'range' })[0], { ...find(rows, { metric: 'clicks', dimension: '', granularity: 'range' })[0], period_start: '2026-10-01', period_end: '2026-10-31', value: 7 });
+  assert.equal(find(rows, { metric: 'impressions', dimension: '', granularity: 'range' })[0].value, 1520, 'Search Console abbreviates 1,520 as 1.52K');
   assert.equal(find(rows, { metric: 'impressions', dimension_value: 'raw viewer' })[0].value, 9);
   assert.equal(find(rows, { granularity: 'day', metric: 'clicks', period_start: '2026-10-31' })[0].value, 2);
   assert.equal(find(rows, { granularity: 'day', metric: 'ctr', period_start: '2026-10-30' }).length, 0);
@@ -318,6 +321,8 @@ test('a newer one-off custom range does not displace the 7-day GA4 window', () =
   const rows = [r('2026-11-15', '2026-11-21', 7), r('2026-11-08', '2026-11-14', 9), r('2026-10-28', '2026-11-25', 32)];
   assert.equal(pickRange(rows, { source: 'ga4', metric: 'sessions' }, 7).value, 7);
   assert.equal(pickRange(rows, { source: 'ga4', metric: 'sessions' }, 9999).value, 32);
+  const all = [r('2026-09-01', '2026-11-21', 80), r('2026-10-30', '2026-11-26', 18)];
+  assert.equal(pickRange(all, { source: 'ga4', metric: 'sessions' }, 9999).value, 80, 'a newer 28-day range is not all time');
   assert.match(summarize(rows, [], new Date('2026-11-26T08:00:00Z')), /\| Website sessions \(consented\) \| 7 \|/);
 });
 

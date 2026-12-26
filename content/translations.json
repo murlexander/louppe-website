@@ -3190,5 +3190,21 @@
     "hi": "हर गिनती में इवेंट, ऐप का स्रोत (Mac App Store या सीधा डाउनलोड) और वह सप्ताह होता है जब यह हुआ। किसी दूसरे दिन के चिह्न में आपके पहले चिह्न का सप्ताह होता है। गिनतियाँ शुरू होने से पहले से Louppe इस्तेमाल कर रहे इंस्टॉलेशन सप्ताह की जगह “existing” भेजते हैं। गिनतियों में कोई डिवाइस ID, फ़ाइल नाम, फ़ाइल डेटा या ऐप संस्करण नहीं होता",
     "pt": "cada contagem traz o evento, a origem do app (Mac App Store ou download direto) e a semana em que aconteceu. uma marcação em outro dia leva a semana da sua primeira marcação. instalações que já usavam o Louppe antes das contagens enviam “existing” em vez de uma semana. as contagens não têm ID de dispositivo, nomes ou dados de arquivos, nem a versão do app",
     "ar": "يتضمن كل عدد الحدث، ومصدر التطبيق (Mac App Store أو التنزيل المباشر)، والأسبوع الذي حدث فيه. وتحمل العلامة في يوم آخر أسبوع أول علامة. التثبيتات التي استخدمت Louppe قبل وجود الأعداد ترسل “existing” بدلًا من الأسبوع. لا تحمل الأعداد معرّف جهاز أو أسماء ملفات أو بيانات ملفات أو إصدار التطبيق"
+  },
+  "Three Louppe test builds on iPhone: a grid of photos, an earlier viewer with a red No, and the current viewer with a green Yes button": {
+    "en": "Three Louppe test builds on iPhone: a grid of photos, an earlier viewer with a red No, and the current viewer with a green Yes button",
+    "es": "Tres versiones de prueba de Louppe en iPhone: una cuadrícula de fotos, un visor anterior con un No en rojo, y el visor actual con un botón Yes en verde",
+    "zh-Hans": "iPhone 上的三个 Louppe 测试版本：照片网格、带红色 No 的较早查看器，以及带绿色 Yes 按钮的当前查看器",
+    "hi": "iPhone पर Louppe के तीन टेस्ट बिल्ड: फ़ोटो का ग्रिड, लाल No वाला एक पुराना व्यूअर, और हरे Yes बटन वाला मौजूदा व्यूअर",
+    "pt": "Três versões de teste do Louppe no iPhone: uma grade de fotos, um visualizador anterior com um No em vermelho, e o visualizador atual com um botão Yes em verde",
+    "ar": "ثلاث نسخ تجريبية من Louppe على iPhone: شبكة صور، وعارض أقدم فيه No باللون الأحمر، والعارض الحالي وفيه زر Yes باللون الأخضر"
+  },
+  "Test builds of Louppe for iPhone, which isn't out yet. The middle one is an earlier version": {
+    "en": "Test builds of Louppe for iPhone, which isn't out yet. The middle one is an earlier version",
+    "es": "Versiones de prueba de Louppe para iPhone, que todavía no ha salido. La del centro es una versión anterior",
+    "zh-Hans": "iPhone 版 Louppe 的测试版本，尚未发布。中间是较早的版本",
+    "hi": "iPhone के लिए Louppe के टेस्ट बिल्ड, जो अभी रिलीज़ नहीं हुआ है। बीच वाला एक पुराना संस्करण है",
+    "pt": "Versões de teste do Louppe para iPhone, que ainda não foi lançado. A do meio é uma versão anterior",
+    "ar": "نسخ تجريبية من Louppe لأجهزة iPhone، وهو لم يصدر بعد. الوسطى نسخة أقدم"
   }
 }
