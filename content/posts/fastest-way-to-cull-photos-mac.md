@@ -44,7 +44,7 @@ Check these before confirming:
 
 - Stars and color labels don't protect a photo. An Unmarked photo with five stars still goes to the Trash
 - A RAW + JPEG pair with Mixed decisions stays in the folder until you decide
-- In a folder, nothing is deleted permanently. Files go to the macOS Trash, which you empty yourself. On a camera connected by USB, Louppe copies each photo to the Trash and then deletes it from the camera, and **⌘Z** can't put it back there
+- In a folder, nothing is deleted permanently. Files go to the macOS Trash, which you empty yourself. A camera connected by USB may not let a computer delete photos. If it does, Louppe copies each photo to the Trash and then deletes it from the camera, and **⌘Z** can't put it back there
 
 If you'd rather not move anything, skip Clean Up. Press **E** to open Export: with nothing selected, it starts with filtered **Keepers (Yes)**. Choose **Copy** to put your picks in a new folder and leave the source folder as it was
 

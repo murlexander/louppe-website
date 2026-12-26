@@ -44,7 +44,7 @@ Comprueba esto antes de confirmar:
 
 - Las estrellas y las etiquetas de color no protegen una foto. Una foto Sin marcar con cinco estrellas también va a la Papelera
 - Un par RAW + JPEG con decisiones Mixto se queda en la carpeta hasta que decidas
-- En una carpeta, no se elimina nada de forma permanente. Los archivos van a la Papelera de macOS, que vacías tú. En una cámara conectada por USB, Louppe copia cada foto a la Papelera y luego la borra de la cámara, y **⌘Z** no puede devolverla allí
+- En una carpeta, no se elimina nada de forma permanente. Los archivos van a la Papelera de macOS, que vacías tú. Una cámara conectada por USB puede no permitir que un ordenador borre fotos. Si lo permite, Louppe copia cada foto a la Papelera y luego la borra de la cámara, y **⌘Z** no puede devolverla allí
 
 Si prefieres no mover nada, sáltate Limpiar. Pulsa **E** para abrir Exportar: sin nada seleccionado, empieza con **Aceptadas (Sí)** del filtro actual. Elige **Copiar** para llevar tus elegidas a una carpeta nueva y dejar la carpeta de origen como estaba
 
