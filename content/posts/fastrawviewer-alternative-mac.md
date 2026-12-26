@@ -1,6 +1,6 @@
 Louppe is a free, open-source photo viewer and culling app for Mac. It can replace FastRawViewer when you want to choose keepers from RAW, JPEG, or RAW + JPEG folders, and you judge each frame by what you see on screen. If you judge exposure from the RAW data itself, FastRawViewer is built for that and Louppe isn't
 
-I make Louppe, so this comparison comes from one side. FastRawViewer details come from LibRaw's [home page](https://www.fastrawviewer.com/), [purchase page](https://www.fastrawviewer.com/purchase), and [download page](https://www.fastrawviewer.com/download), checked on 8 December 2026. Louppe details match version 1.15
+I make Louppe, so this comparison comes from one side. FastRawViewer details come from LibRaw's [home page](https://www.fastrawviewer.com/), [purchase page](https://www.fastrawviewer.com/purchase), and [download page](https://www.fastrawviewer.com/download), checked on 8 December 2026. Louppe details match version 1.16
 
 ## Louppe vs FastRawViewer at a glance
 

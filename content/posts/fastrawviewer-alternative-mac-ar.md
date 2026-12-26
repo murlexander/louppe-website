@@ -1,6 +1,6 @@
 Louppe تطبيق مجاني ومفتوح المصدر لعرض الصور وفرزها على Mac. يمكنه أن يحلّ محل FastRawViewer عندما تريد اختيار الصور التي تحتفظ بها من مجلدات RAW أو JPEG أو RAW + JPEG، وتحكم على كل لقطة بما تراه على الشاشة. أما إذا كنت تحكم على التعريض من بيانات RAW نفسها، فقد صُمّم FastRawViewer لذلك، وLouppe ليس كذلك
 
-أنا من يطوّر Louppe، لذا تأتي هذه المقارنة من أحد الطرفين. تأتي معلومات FastRawViewer من [الصفحة الرئيسية](https://www.fastrawviewer.com/)، و[صفحة الشراء](https://www.fastrawviewer.com/purchase)، و[صفحة التنزيل](https://www.fastrawviewer.com/download) لدى LibRaw، وقد تحقّقت منها في 8 ديسمبر 2026. تطابق معلومات Louppe الإصدار 1.15
+أنا من يطوّر Louppe، لذا تأتي هذه المقارنة من أحد الطرفين. تأتي معلومات FastRawViewer من [الصفحة الرئيسية](https://www.fastrawviewer.com/)، و[صفحة الشراء](https://www.fastrawviewer.com/purchase)، و[صفحة التنزيل](https://www.fastrawviewer.com/download) لدى LibRaw، وقد تحقّقت منها في 8 ديسمبر 2026. تطابق معلومات Louppe الإصدار 1.16
 
 ## Louppe وFastRawViewer في لمحة
 

@@ -59,6 +59,8 @@ Cuando incluyes un par agrupado, se copian los dos archivos. Por tanto, una foto
 
 Para una selección que solo contenga una versión, usa el modo separado y selecciona o filtra primero los archivos que quieras. Comprueba de nuevo Exportar: con una selección activa empieza con **Todos seleccionados**, mientras que sin selección empieza con **Keepers (Yes)** del filtro actual, las fotos marcadas Sí
 
+Para enviar a alguien solo el JPEG, elige **Archivo → Compartir…**. De cada par se envía el JPEG, sin el RAW
+
 Prueba primero el flujo de trabajo con unos pocos pares, después abre el destino en Finder y comprueba que los nombres de archivo y los formatos coincidan con lo que querías. Conserva la carpeta de origen y la copia de seguridad hasta verificar el resultado
 
 ![Vista previa de copia de Louppe con siete fotos y catorce archivos emparejados](/media/2026-10-22-canada/copy-keepers.webp)

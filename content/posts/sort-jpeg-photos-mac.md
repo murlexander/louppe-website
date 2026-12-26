@@ -10,6 +10,8 @@ Copy your shoot from the camera card to a folder on your Mac or an external driv
 
 This guide starts with ordinary `.jpg` or `.jpeg` files in Finder. For photos in Apple Photos, choose **File → Open Apple Photos…** instead and review the library in place. Leave the library's internal files alone
 
+To review only some of the photos, select them in Finder and choose **Open With → Louppe**. If the folder also holds other file types, press **⌘K** and type “jpeg only”
+
 ![A folder of 16 camera JPEGs in Louppe Grid, including street scenes, buildings, and a yellow flower](/media/2026-10-22/jpeg-grid.webp)
 
 *A JPEG-only folder in Grid, captured in Louppe 1.10. The purple outline identifies the current photo; it doesn't mark a keeper*
@@ -52,6 +54,6 @@ The source folder remains available for another pass. Move, Rename, Organize, an
 
 ## Finish without a RAW editor
 
-You now have an ordinary folder of chosen JPEGs. Open it in another viewer, send selected files, or keep it as your shortlist. Selecting files doesn't change their exposure or color
+You now have an ordinary folder of chosen JPEGs. Open it in another viewer, send photos with **File → Share…** in Louppe, or keep it as your shortlist. Selecting files doesn't change their exposure or color
 
 If you also shoot RAW, use the [RAW + JPEG pairing guide](/blog/cull-raw-jpeg-pairs-mac/). If the next step is editing, follow the [before-Lightroom workflow](/blog/cull-photos-mac-before-lightroom/)

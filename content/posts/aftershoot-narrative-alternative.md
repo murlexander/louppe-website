@@ -1,6 +1,6 @@
 Aftershoot and Narrative (formerly Narrative Select) cull with AI. They flag blinks and soft focus, group similar frames, and pick or rank photos for you, on a monthly or yearly plan. Louppe is a free, open-source Mac app for the other approach. You look at each photo and decide yourself, with focus peaking, groups of duplicates and bursts, and automatic advance to the next photo after each decision
 
-I make Louppe, so this comparison comes from one side. Aftershoot details come from its [home page](https://aftershoot.com/), [culling page](https://aftershoot.com/selects/), [editing page](https://aftershoot.com/edit/), and [downloads page](https://aftershoot.com/downloads/). Narrative details come from its [culling page](https://narrative.so/select), [pricing page](https://narrative.so/pricing), and [system requirements](https://help.narrative.so/en/articles/7337411-what-are-the-minimum-system-requirements-for-narrative). All were checked on 8 December 2026. Louppe details match version 1.15
+I make Louppe, so this comparison comes from one side. Aftershoot details come from its [home page](https://aftershoot.com/), [culling page](https://aftershoot.com/selects/), [editing page](https://aftershoot.com/edit/), and [downloads page](https://aftershoot.com/downloads/). Narrative details come from its [culling page](https://narrative.so/select), [pricing page](https://narrative.so/pricing), and [system requirements](https://help.narrative.so/en/articles/7337411-what-are-the-minimum-system-requirements-for-narrative). All were checked on 8 December 2026. Louppe details match version 1.16
 
 ## Louppe vs Aftershoot vs Narrative at a glance
 
@@ -33,7 +33,7 @@ Louppe is free to download from the [Mac App Store](https://apps.apple.com/app/l
 
 ## A fast manual pass in Louppe
 
-1. Open a folder or a memory card. Large folders open while details load
+1. Open a folder, a memory card, or a camera on a USB cable. Large folders open while details load
 2. Press **F** for Yes and **D** for No. By default, Louppe moves to the next photo after each decision. Leave uncertain frames Unmarked
 3. Press **P** for focus peaking to see where focus landed without zooming, and **S** for true 100%
 4. For burst-heavy shoots, choose **Sort → Review groups → Analyze Folder Locally** to review exact duplicates, likely similar photos, and bursts together

@@ -1,6 +1,6 @@
 Aftershoot 和 Narrative（原名 Narrative Select）用 AI 选片。它们会标出闭眼和对焦不实的照片，把相似画面分组，并替你挑选照片或给照片排名，按月或按年付费。Louppe 是一款免费、开源的 Mac 应用，走的是另一条路。每张照片都由你自己看、自己决定，应用提供峰值对焦、重复照片和连拍分组，以及每次决定后自动前往下一张照片
 
-Louppe 是我开发的，所以这篇比较站在其中一方。Aftershoot 的信息来自其官方的[首页](https://aftershoot.com/)、[选片页面](https://aftershoot.com/selects/)、[编辑页面](https://aftershoot.com/edit/)和[下载页面](https://aftershoot.com/downloads/)。Narrative 的信息来自其官方的[选片页面](https://narrative.so/select)、[价格页面](https://narrative.so/pricing)和[系统要求](https://help.narrative.so/en/articles/7337411-what-are-the-minimum-system-requirements-for-narrative)。所有信息的核对日期均为 2026 年 12 月 8 日。Louppe 的信息对应 1.15 版
+Louppe 是我开发的，所以这篇比较站在其中一方。Aftershoot 的信息来自其官方的[首页](https://aftershoot.com/)、[选片页面](https://aftershoot.com/selects/)、[编辑页面](https://aftershoot.com/edit/)和[下载页面](https://aftershoot.com/downloads/)。Narrative 的信息来自其官方的[选片页面](https://narrative.so/select)、[价格页面](https://narrative.so/pricing)和[系统要求](https://help.narrative.so/en/articles/7337411-what-are-the-minimum-system-requirements-for-narrative)。所有信息的核对日期均为 2026 年 12 月 8 日。Louppe 的信息对应 1.16 版
 
 ## Louppe、Aftershoot 与 Narrative 对比一览
 
@@ -33,7 +33,7 @@ Louppe 可以从 [Mac App Store](https://apps.apple.com/app/louppe/id6820131477)
 
 ## 在 Louppe 中快速手动筛选一遍
 
-1. 打开一个文件夹或存储卡。大文件夹会先打开，详细信息随后继续载入
+1. 打开文件夹、存储卡或用 USB 线连接的相机。大文件夹会先打开，详细信息随后继续载入
 2. 按 **F** 标记为“是”，按 **D** 标记为“否”。默认情况下，Louppe 会在每次决定后前往下一张照片。拿不准的照片保持“未标记”
 3. 按 **P** 开启峰值对焦，无需放大就能看到焦点落在哪里；按 **S** 查看真正的 100%
 4. 连拍较多时，选择**排序 → 审阅分组 → 在本机分析文件夹**，把完全重复的照片、可能相似的照片和连拍放在一起查看

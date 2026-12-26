@@ -1,6 +1,6 @@
 The fastest photo-culling workflow in Louppe is to mark only the photos you want: press **F** on each keeper, pass everything else, then let Clean Up move the rest to the Trash. You decide on each keeper and never stop to reject a photo
 
-Louppe is a free, open-source photo viewer and sorter for Apple silicon Macs running macOS 14 or later. It reviews photos and video in local folders, offline, without an account or a catalog import. These steps use Louppe 1.15 and its default shortcuts
+Louppe is a free, open-source photo viewer and sorter for Apple silicon Macs running macOS 14 or later. It reviews photos and video in local folders, offline, without an account or a catalog import. These steps use Louppe 1.16 and its default shortcuts
 
 ## What does “picks only” mean?
 
@@ -20,6 +20,8 @@ Video clips in the same folder take the same decisions as photos
 6. Keep going to the end of the folder. Louppe stops on the last item rather than wrapping back to the start
 
 When the keepers are easy to spot, Grid saves key presses too. Press **G**, select the photos you want, and press **F** once to mark them all Yes. You don't have to pass the rest one by one
+
+In a 17,000-photo folder on an M2 Pro Mac, with an arrow key held down, the next photo follows about 17 ms after each press
 
 <!-- try-louppe -->
 
@@ -42,7 +44,7 @@ Check these before confirming:
 
 - Stars and color labels don't protect a photo. An Unmarked photo with five stars still goes to the Trash
 - A RAW + JPEG pair with Mixed decisions stays in the folder until you decide
-- Nothing is deleted permanently. Files go to the macOS Trash, which you empty yourself
+- In a folder, nothing is deleted permanently. Files go to the macOS Trash, which you empty yourself. On a camera connected by USB, Louppe copies each photo to the Trash and then deletes it from the camera, and **⌘Z** can't put it back there
 
 If you'd rather not move anything, skip Clean Up. Press **E** to open Export: with nothing selected, it starts with filtered **Keepers (Yes)**. Choose **Copy** to put your picks in a new folder and leave the source folder as it was
 

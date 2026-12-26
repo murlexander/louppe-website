@@ -1,6 +1,6 @@
 La forma más rápida de seleccionar fotos en Louppe es marcar solo las que quieres: pulsa **F** en cada foto que te quedas, deja pasar las demás, y luego deja que Limpiar mueva el resto a la Papelera. Decides sobre cada foto que te quedas y nunca te paras a descartar una
 
-Louppe es un visor y organizador de fotos gratuito y de código abierto para Mac con Apple silicon y macOS 14 o posterior. Revisa fotos y vídeo en carpetas locales, sin conexión, sin cuenta y sin importar nada a un catálogo. Estos pasos usan Louppe 1.15 y sus atajos predeterminados
+Louppe es un visor y organizador de fotos gratuito y de código abierto para Mac con Apple silicon y macOS 14 o posterior. Revisa fotos y vídeo en carpetas locales, sin conexión, sin cuenta y sin importar nada a un catálogo. Estos pasos usan Louppe 1.16 y sus atajos predeterminados
 
 ## ¿Qué significa «solo elegidas»?
 
@@ -20,6 +20,8 @@ Los vídeos de la misma carpeta admiten las mismas decisiones que las fotos
 6. Sigue hasta el final de la carpeta. Louppe se detiene en el último elemento en lugar de volver al principio
 
 Cuando las fotos buenas se ven a simple vista, Cuadrícula también ahorra pulsaciones. Pulsa **G**, selecciona las fotos que quieres, y pulsa **F** una vez para marcarlas todas Sí. No tienes que pasar por las demás una a una
+
+En una carpeta de 17 000 fotos, en un Mac con M2 Pro y manteniendo pulsada una tecla de flecha, la foto siguiente aparece unos 17 ms después de cada pulsación
 
 <!-- try-louppe -->
 
@@ -42,7 +44,7 @@ Comprueba esto antes de confirmar:
 
 - Las estrellas y las etiquetas de color no protegen una foto. Una foto Sin marcar con cinco estrellas también va a la Papelera
 - Un par RAW + JPEG con decisiones Mixto se queda en la carpeta hasta que decidas
-- No se elimina nada de forma permanente. Los archivos van a la Papelera de macOS, que vacías tú
+- En una carpeta, no se elimina nada de forma permanente. Los archivos van a la Papelera de macOS, que vacías tú. En una cámara conectada por USB, Louppe copia cada foto a la Papelera y luego la borra de la cámara, y **⌘Z** no puede devolverla allí
 
 Si prefieres no mover nada, sáltate Limpiar. Pulsa **E** para abrir Exportar: sin nada seleccionado, empieza con **Aceptadas (Sí)** del filtro actual. Elige **Copiar** para llevar tus elegidas a una carpeta nueva y dejar la carpeta de origen como estaba
 

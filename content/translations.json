@@ -783,13 +783,13 @@
     "pt": "seus arquivos e dados de revisão",
     "ar": "ملفاتك وبيانات المراجعة"
   },
-  "Louppe reads chosen folders for previews, playback, metadata, and review. duplicate and similarity analysis runs on your Mac. no media is uploaded to Alex or a cloud analysis service": {
-    "en": "Louppe reads chosen folders for previews, playback, metadata, and review. duplicate and similarity analysis runs on your Mac. no media is uploaded to Alex or a cloud analysis service",
-    "es": "Louppe lee las carpetas elegidas para previsualizar, reproducir, consultar metadatos y revisar. el análisis de duplicados y similitud se ejecuta en tu Mac. no se suben medios a Alex ni a servicios de análisis en la nube",
-    "zh-Hans": "Louppe 读取选定文件夹用于预览、播放、元数据和筛选。重复和相似性分析在您的 Mac 上运行。媒体不会上传给 Alex 或云端分析服务",
-    "hi": "Louppe पूर्वावलोकन, प्लेबैक, मेटाडेटा और समीक्षा के लिए चुने गए फ़ोल्डर पढ़ता है। डुप्लिकेट और समानता का विश्लेषण आपके Mac पर होता है। मीडिया Alex या क्लाउड विश्लेषण सेवा पर अपलोड नहीं होता",
-    "pt": "o Louppe lê as pastas escolhidas para prévias, reprodução, metadados e revisão. a análise de duplicados e semelhança roda no seu Mac. nenhuma mídia é enviada a Alex ou a um serviço de análise na nuvem",
-    "ar": "يقرأ Louppe المجلدات المختارة للمعاينة والتشغيل والبيانات الوصفية والمراجعة. يعمل تحليل التكرار والتشابه على جهاز Mac. لا تُرفع الوسائط إلى Alex أو إلى خدمة تحليل سحابية"
+  "Louppe reads the folders and cameras you open for previews, playback, metadata, and review. duplicate and similarity analysis runs on your Mac. no media is uploaded to Alex or a cloud analysis service": {
+    "en": "Louppe reads the folders and cameras you open for previews, playback, metadata, and review. duplicate and similarity analysis runs on your Mac. no media is uploaded to Alex or a cloud analysis service",
+    "es": "Louppe lee las carpetas y cámaras que abres para previsualizar, reproducir, consultar metadatos y revisar. el análisis de duplicados y similitud se ejecuta en tu Mac. no se suben medios a Alex ni a servicios de análisis en la nube",
+    "zh-Hans": "Louppe 读取您打开的文件夹和相机，用于预览、播放、元数据和筛选。重复和相似性分析在您的 Mac 上运行。媒体不会上传给 Alex 或云端分析服务",
+    "hi": "Louppe पूर्वावलोकन, प्लेबैक, मेटाडेटा और समीक्षा के लिए आपके खोले गए फ़ोल्डर और कैमरे पढ़ता है। डुप्लिकेट और समानता का विश्लेषण आपके Mac पर होता है। मीडिया Alex या क्लाउड विश्लेषण सेवा पर अपलोड नहीं होता",
+    "pt": "o Louppe lê as pastas e câmeras que você abre para prévias, reprodução, metadados e revisão. a análise de duplicados e semelhança roda no seu Mac. nenhuma mídia é enviada a Alex ou a um serviço de análise na nuvem",
+    "ar": "يقرأ Louppe المجلدات والكاميرات التي تفتحها للمعاينة والتشغيل والبيانات الوصفية والمراجعة. يعمل تحليل التكرار والتشابه على جهاز Mac. لا تُرفع الوسائط إلى Alex أو إلى خدمة تحليل سحابية"
   },
   "decisions, star ratings, color labels, filenames, and file identities are saved in": {
     "en": "decisions, star ratings, color labels, filenames, and file identities are saved in",
@@ -806,6 +806,14 @@
     "hi": "खुले फ़ोल्डर में सेव होते हैं। Louppe के Application Support डेटा में स्थानीय बैकअप सेव किए गए फ़ैसलों को सत्यापित फ़ाइल सामग्री से जोड़ता है। XMP साइडकार और एक्सपोर्ट चुनी गई जगहों पर जाते हैं",
     "pt": "na pasta aberta. um backup local nos dados de suporte do Louppe vincula as decisões salvas ao conteúdo verificado dos arquivos. os arquivos auxiliares XMP e as exportações vão para os locais escolhidos",
     "ar": "في المجلد المفتوح. تربط نسخة احتياطية محلية في بيانات دعم Louppe القرارات المحفوظة بمحتوى الملفات الذي جرى التحقّق منه. تُحفظ ملفات XMP المرافقة والصادرات في الأماكن التي تختارها"
+  },
+  "if a camera on a cable doesn’t appear as a drive, its decisions are saved in Louppe’s Application Support data on your Mac, not on the camera. Clean Up copies each photo to this Mac’s Trash before deleting it from the camera. Share… passes originals to the app or person you choose": {
+    "en": "if a camera on a cable doesn’t appear as a drive, its decisions are saved in Louppe’s Application Support data on your Mac, not on the camera. Clean Up copies each photo to this Mac’s Trash before deleting it from the camera. Share… passes originals to the app or person you choose",
+    "es": "si una cámara conectada por cable no aparece como unidad, sus decisiones se guardan en los datos de Application Support de Louppe en tu Mac, no en la cámara. Limpiar copia cada foto a la Papelera de este Mac antes de borrarla de la cámara. Compartir… entrega los originales a la app o persona que elijas",
+    "zh-Hans": "如果用线缆连接的相机未显示为驱动器，筛选决定会保存在 Mac 上 Louppe 的 Application Support 数据中，而不是相机里。“清理”会先将每张照片复制到这台 Mac 的废纸篓，再从相机中删除。“共享…”会将原始文件交给您选择的应用或联系人",
+    "hi": "अगर केबल से जुड़ा कैमरा ड्राइव के रूप में नहीं दिखता, तो उसके फ़ैसले आपके Mac पर Louppe के Application Support डेटा में सहेजे जाते हैं, कैमरे में नहीं। सफ़ाई हर फ़ोटो को कैमरे से मिटाने से पहले इस Mac के कूड़ेदान में कॉपी करती है। साझा करें… मूल फ़ाइलें आपके चुने हुए ऐप या व्यक्ति को देता है",
+    "pt": "se uma câmera conectada por cabo não aparece como unidade, as decisões dela são salvas nos dados de Application Support do Louppe no seu Mac, não na câmera. Limpar copia cada foto para a Lixeira deste Mac antes de apagá-la da câmera. Compartilhar… entrega os originais ao app ou à pessoa que você escolher",
+    "ar": "إذا لم تظهر الكاميرا المتصلة بكابل كقرص، تُحفظ قراراتها ضمن بيانات Application Support الخاصة بـ Louppe على جهاز Mac، لا على الكاميرا. ينسخ «تنظيف» كل صورة إلى سلة المهملات على هذا الجهاز قبل حذفها من الكاميرا. تسلّم «مشاركة…» الملفات الأصلية إلى التطبيق أو الشخص الذي تختاره"
   },
   "preferences and recent folder paths stay local. sandboxed builds retain macOS access bookmarks for chosen folders. thumbnail caches speed up review. local operation journals record paths and progress for recovery; destination access is retained while interrupted work may need it": {
     "en": "preferences and recent folder paths stay local. sandboxed builds retain macOS access bookmarks for chosen folders. thumbnail caches speed up review. local operation journals record paths and progress for recovery; destination access is retained while interrupted work may need it",
@@ -1479,21 +1487,21 @@
     "pt": "selecionar todos os visíveis",
     "ar": "تحديد جميع العناصر الظاهرة"
   },
-  "smaller thumbnails": {
-    "en": "smaller thumbnails",
-    "es": "miniaturas más pequeñas",
-    "zh-Hans": "缩小缩略图",
-    "hi": "छोटे थंबनेल",
-    "pt": "miniaturas menores",
-    "ar": "صور مصغّرة أصغر"
+  "smaller thumbnails / zoom map out": {
+    "en": "smaller thumbnails / zoom map out",
+    "es": "miniaturas más pequeñas / alejar el mapa",
+    "zh-Hans": "缩小缩略图 / 缩小地图",
+    "hi": "छोटे थंबनेल / मानचित्र ज़ूम आउट",
+    "pt": "miniaturas menores / afastar o mapa",
+    "ar": "صور مصغّرة أصغر / تصغير الخريطة"
   },
-  "larger thumbnails": {
-    "en": "larger thumbnails",
-    "es": "miniaturas más grandes",
-    "zh-Hans": "放大缩略图",
-    "hi": "बड़े थंबनेल",
-    "pt": "miniaturas maiores",
-    "ar": "صور مصغّرة أكبر"
+  "larger thumbnails / zoom map in": {
+    "en": "larger thumbnails / zoom map in",
+    "es": "miniaturas más grandes / acercar el mapa",
+    "zh-Hans": "放大缩略图 / 放大地图",
+    "hi": "बड़े थंबनेल / मानचित्र ज़ूम इन",
+    "pt": "miniaturas maiores / aproximar o mapa",
+    "ar": "صور مصغّرة أكبر / تكبير الخريطة"
   },
   "move to Trash": {
     "en": "move to Trash",
@@ -1959,13 +1967,13 @@
     "pt": "o Louppe aceita arquivos RAW comuns de câmera, incluindo .3FR da Hasselblad, além de JPEG, JPEG XL (.jxl), TIFF, PNG, HEIC/HEIF, WebP e AVIF. agrupe um RAW com um JPEG de mesmo nome ou, na falta dele, com um HEIC/HEIF ou JPEG XL de mesmo nome na mesma pasta. cada arquivo mantém suas decisões, estrelas e etiquetas de cor",
     "ar": "يدعم Louppe ملفات RAW الشائعة في الكاميرات، ومنها ملفات .3FR من Hasselblad، وكذلك JPEG وJPEG XL ‏(.jxl) وTIFF وPNG وHEIC/HEIF وWebP وAVIF. اجمع ملف RAW مع ملف JPEG يحمل الاسم نفسه، أو مع HEIC/HEIF أو JPEG XL بالاسم نفسه في المجلد نفسه عند عدم وجود JPEG. يحتفظ كل ملف بقراراته ونجومه وتسميات ألوانه"
   },
-  "drop a folder onto the Dock icon or review window. no catalog import": {
-    "en": "drop a folder onto the Dock icon or review window. no catalog import",
-    "es": "arrastra una carpeta al icono del Dock o a la ventana de revisión. sin importar a un catálogo",
-    "zh-Hans": "将文件夹拖到 Dock 图标或筛选窗口，无需导入目录库",
-    "hi": "फ़ोल्डर को Dock आइकन या समीक्षा विंडो पर छोड़ें। कैटलॉग में आयात करने की ज़रूरत नहीं",
-    "pt": "arraste uma pasta para o ícone no Dock ou para a janela de revisão. sem importar para um catálogo",
-    "ar": "أفلت مجلدًا على أيقونة Dock أو نافذة المراجعة. دون استيراد إلى كتالوج"
+  "open a folder, a memory card, or a camera on a USB cable. no catalog import": {
+    "en": "open a folder, a memory card, or a camera on a USB cable. no catalog import",
+    "es": "abre una carpeta, una tarjeta de memoria o una cámara conectada por USB. sin importar a un catálogo",
+    "zh-Hans": "打开文件夹、存储卡或用 USB 线连接的相机，无需导入目录库",
+    "hi": "फ़ोल्डर, मेमोरी कार्ड या USB केबल से जुड़ा कैमरा खोलें। कैटलॉग में आयात करने की ज़रूरत नहीं",
+    "pt": "abra uma pasta, um cartão de memória ou uma câmera conectada por USB. sem importar para um catálogo",
+    "ar": "افتح مجلدًا أو بطاقة ذاكرة أو كاميرا متصلة بكابل USB. دون استيراد إلى كتالوج"
   },
   "mark yes or no. add stars and color labels when you need them": {
     "en": "mark yes or no. add stars and color labels when you need them",
@@ -2447,6 +2455,14 @@
     "pt": "galeria / grade",
     "ar": "المعرض / الشبكة"
   },
+  "show / hide map": {
+    "en": "show / hide map",
+    "es": "mostrar / ocultar mapa",
+    "zh-Hans": "显示 / 隐藏地图",
+    "hi": "मानचित्र दिखाएँ / छिपाएँ",
+    "pt": "mostrar / ocultar mapa",
+    "ar": "إظهار / إخفاء الخريطة"
+  },
   "play / pause video or audio. otherwise next item": {
     "en": "play / pause video or audio. otherwise next item",
     "es": "reproducir / pausar vídeo o audio. en otros medios, siguiente elemento",
@@ -2607,6 +2623,14 @@
     "pt": "na Galeria, uma foto por vez. na Grade, uma folha de contato",
     "ar": "يعرض المعرض صورة واحدة كل مرة، وتعرض الشبكة الصور كمصغّرات"
   },
+  "Map shows photos and videos where they were taken. the map comes from Apple and loads only after you choose Show Map": {
+    "en": "Map shows photos and videos where they were taken. the map comes from Apple and loads only after you choose Show Map",
+    "es": "Mapa muestra las fotos y los vídeos en el lugar donde se hicieron. el mapa es de Apple y solo se carga cuando eliges Mostrar mapa",
+    "zh-Hans": "地图会在拍摄地点显示照片和视频。地图由 Apple 提供，仅在选择“显示地图”后加载",
+    "hi": "मानचित्र में फ़ोटो और वीडियो वहीं दिखते हैं जहाँ वे लिए गए थे। मानचित्र Apple का है और “मानचित्र दिखाएँ” चुनने के बाद ही लोड होता है",
+    "pt": "Mapa mostra as fotos e os vídeos no lugar onde foram feitos. o mapa é da Apple e só carrega depois que você escolhe Mostrar mapa",
+    "ar": "تعرض الخريطة الصور والفيديوهات في أماكن التقاطها. الخريطة من Apple ولا تُحمَّل إلا بعد اختيار «إظهار الخريطة»"
+  },
   "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together": {
     "en": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together",
     "es": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, AVIF. los pares RAW+JPEG van juntos",
@@ -2623,13 +2647,13 @@
     "pt": "reproduza vídeo e áudio. níveis em Informações",
     "ar": "شغّل الفيديو والصوت. تجد مستويات الصوت في لوحة المعلومات"
   },
-  "filter Fuji photos by film simulation": {
-    "en": "filter Fuji photos by film simulation",
-    "es": "filtra fotos Fuji por simulación de película",
-    "zh-Hans": "按胶片模拟筛选 Fuji 照片",
-    "hi": "फ़िल्म सिमुलेशन से Fuji फ़ोटो फ़िल्टर करें",
-    "pt": "filtre fotos Fuji por simulação de filme",
-    "ar": "رشّح صور Fuji حسب محاكاة الأفلام"
+  "cull straight from a camera on a USB cable, with nothing copied to your Mac first. it works with cameras that offer their photos over USB": {
+    "en": "cull straight from a camera on a USB cable, with nothing copied to your Mac first. it works with cameras that offer their photos over USB",
+    "es": "selecciona fotos directamente en una cámara conectada por USB, sin copiar nada antes al Mac. funciona con las cámaras que dan acceso a sus fotos por USB",
+    "zh-Hans": "直接从用 USB 线连接的相机中选片，无需先复制到 Mac。适用于可通过 USB 读取照片的相机",
+    "hi": "USB केबल से जुड़े कैमरे की फ़ोटो सीधे छाँटें, पहले Mac पर कुछ कॉपी किए बिना। यह उन कैमरों के साथ काम करता है जिनकी फ़ोटो USB से पढ़ी जा सकती हैं",
+    "pt": "escolha fotos direto de uma câmera conectada por USB, sem copiar nada antes para o Mac. funciona com câmeras que dão acesso às fotos por USB",
+    "ar": "افرز الصور مباشرة من كاميرا متصلة بكابل USB، دون نسخ أي شيء إلى Mac أولًا. يعمل ذلك مع الكاميرات التي تتيح صورها عبر USB"
   },
   "review an Apple Photos library or album without exporting": {
     "en": "review an Apple Photos library or album without exporting",
@@ -2671,13 +2695,29 @@
     "pt": "explore pastas do acervo e fixe-as para reabrir rápido",
     "ar": "تصفّح مجلدات الأرشيف وثبّتها لإعادة فتحها بسرعة"
   },
-  "filter by decision, stars, labels, date, camera, and file type": {
-    "en": "filter by decision, stars, labels, date, camera, and file type",
-    "es": "filtra por decisión, estrellas, etiquetas, fecha, cámara y tipo de archivo",
-    "zh-Hans": "按决定、星级、标签、日期、相机和文件类型筛选",
-    "hi": "फ़ैसले, सितारे, लेबल, तारीख, कैमरा और फ़ाइल प्रकार से फ़िल्टर करें",
-    "pt": "filtre por decisão, estrelas, etiquetas, data, câmera e tipo de arquivo",
-    "ar": "صفِّ حسب القرار والنجوم والتسميات والتاريخ والكاميرا ونوع الملف"
+  "filter by decision, stars, labels, date, camera, file type, and Fuji film simulation. or press ⌘K and type “jpeg only”": {
+    "en": "filter by decision, stars, labels, date, camera, file type, and Fuji film simulation. or press ⌘K and type “jpeg only”",
+    "es": "filtra por decisión, estrellas, etiquetas, fecha, cámara, tipo de archivo y simulación de película de Fuji. o pulsa ⌘K y escribe “jpeg” para ver solo ese tipo",
+    "zh-Hans": "按决定、星级、标签、日期、相机、文件类型和 Fuji 胶片模拟筛选。也可以按 ⌘K 并输入“jpeg”，只看 JPEG",
+    "hi": "फ़ैसले, सितारे, लेबल, तारीख, कैमरा, फ़ाइल प्रकार और Fuji फ़िल्म सिमुलेशन से फ़िल्टर करें। या ⌘K दबाकर “jpeg” लिखें और केवल JPEG देखें",
+    "pt": "filtre por decisão, estrelas, etiquetas, data, câmera, tipo de arquivo e simulação de filme da Fuji. ou pressione ⌘K e digite “jpeg” para ver só esse tipo",
+    "ar": "صفِّ حسب القرار والنجوم والتسميات والتاريخ والكاميرا ونوع الملف ومحاكاة أفلام Fuji. أو اضغط ⌘K واكتب “jpeg” لعرض ملفات JPEG فقط"
+  },
+  "to open only some files, select them in Finder and choose Open With → Louppe": {
+    "en": "to open only some files, select them in Finder and choose Open With → Louppe",
+    "es": "para abrir solo algunos archivos, selecciónalos en Finder y elige Abrir con → Louppe",
+    "zh-Hans": "如果只想打开部分文件，请在 Finder 中选中它们，再选择“打开方式”→ Louppe",
+    "hi": "केवल कुछ फ़ाइलें खोलने के लिए उन्हें Finder में चुनें, फिर इसके साथ खोलें → Louppe चुनें",
+    "pt": "para abrir só alguns arquivos, selecione-os no Finder e escolha Abrir com → Louppe",
+    "ar": "لفتح بعض الملفات فقط، حدّدها في Finder ثم اختر «فتح باستخدام» ← Louppe"
+  },
+  "in a 17,000-photo folder on an M2 Pro Mac, marking Yes or No in Gallery takes 27 ms, and turning a filter on or off takes 25 ms": {
+    "en": "in a 17,000-photo folder on an M2 Pro Mac, marking Yes or No in Gallery takes 27 ms, and turning a filter on or off takes 25 ms",
+    "es": "en una carpeta de 17 000 fotos, en un Mac con M2 Pro, marcar Sí o No en Galería tarda 27 ms, y activar o quitar un filtro, 25 ms",
+    "zh-Hans": "在搭载 M2 Pro 的 Mac 上打开含 17,000 张照片的文件夹，在图库中标记“是”或“否”需 27 毫秒，打开或关闭筛选条件需 25 毫秒",
+    "hi": "M2 Pro वाले Mac पर 17,000 फ़ोटो के फ़ोल्डर में, गैलरी में हाँ या नहीं चिह्नित करने में 27 ms और फ़िल्टर चालू या बंद करने में 25 ms लगते हैं",
+    "pt": "em uma pasta com 17.000 fotos, em um Mac com M2 Pro, marcar Sim ou Não na Galeria leva 27 ms, e ativar ou desativar um filtro, 25 ms",
+    "ar": "في مجلد يضم 17,000 صورة على جهاز Mac بشريحة M2 Pro، يستغرق وضع علامة نعم أو لا في المعرض 27 مللي ثانية، وتشغيل عامل تصفية أو إيقافه 25 مللي ثانية"
   },
   "rename and organize files with a preview and undo": {
     "en": "rename and organize files with a preview and undo",
@@ -2695,21 +2735,37 @@
     "pt": "exporte cópias das escolhidas ou grave XMP para seu editor",
     "ar": "صدّر نسخًا من مختاراتك أو اكتب XMP لبرنامج التحرير"
   },
+  "Share… sends originals with AirDrop, Messages, or Mail. a RAW+JPEG pair sends only the JPEG": {
+    "en": "Share… sends originals with AirDrop, Messages, or Mail. a RAW+JPEG pair sends only the JPEG",
+    "es": "Compartir… envía los originales con AirDrop, Mensajes o Mail. de un par RAW+JPEG solo se envía el JPEG",
+    "zh-Hans": "“共享…”可通过隔空投送、信息或邮件发送原始文件。RAW+JPEG 组合只发送 JPEG",
+    "hi": "साझा करें… से मूल फ़ाइलें AirDrop, Messages या Mail से भेजें। RAW+JPEG जोड़ी में से केवल JPEG भेजी जाती है",
+    "pt": "Compartilhar… envia os originais por AirDrop, Mensagens ou Mail. de um par RAW+JPEG, só o JPEG é enviado",
+    "ar": "ترسل «مشاركة…» الملفات الأصلية عبر AirDrop أو الرسائل أو البريد. ويُرسل ملف JPEG فقط من زوج RAW+JPEG"
+  },
   "marking no never deletes. Clean Up to Trash is a separate step": {
     "en": "marking no never deletes. Clean Up to Trash is a separate step",
-    "es": "marcar «no» no borra. usa Clean Up para enviar a la papelera",
+    "es": "marcar «no» no borra. usa Limpiar para enviar a la Papelera",
     "zh-Hans": "标记舍弃不会删除文件，需另用“清理”移入废纸篓",
-    "hi": "न रखने का निशान फ़ाइल नहीं मिटाता। ट्रैश में भेजने के लिए अलग से Clean Up करें",
-    "pt": "marcar “não” não apaga. use Clean Up para enviar à lixeira",
-    "ar": "الاستبعاد لا يحذف الملفات. النقل إلى السلة عبر Clean Up خطوة منفصلة"
+    "hi": "न रखने का निशान फ़ाइल नहीं मिटाता। कूड़ेदान में भेजने के लिए अलग से सफ़ाई चुनें",
+    "pt": "marcar “não” não apaga. use Limpar para enviar à Lixeira",
+    "ar": "الاستبعاد لا يحذف الملفات. النقل إلى سلة المهملات عبر «تنظيف» خطوة منفصلة"
   },
-  "works with the keyboard and VoiceOver": {
-    "en": "works with the keyboard and VoiceOver",
-    "es": "funciona con teclado y VoiceOver",
-    "zh-Hans": "支持键盘和 VoiceOver",
-    "hi": "कीबोर्ड और VoiceOver का समर्थन",
-    "pt": "funciona com teclado e VoiceOver",
-    "ar": "يدعم لوحة المفاتيح وVoiceOver"
+  "on a camera that lets a computer delete photos, Clean Up copies each one to the Mac’s Trash, then deletes it from the camera. undo can’t put it back on the camera": {
+    "en": "on a camera that lets a computer delete photos, Clean Up copies each one to the Mac’s Trash, then deletes it from the camera. undo can’t put it back on the camera",
+    "es": "si la cámara permite que un ordenador borre fotos, Limpiar copia cada una a la Papelera del Mac y luego la borra de la cámara. deshacer no la devuelve a la cámara",
+    "zh-Hans": "如果相机允许电脑删除照片，“清理”会先将每张照片复制到 Mac 的废纸篓，再从相机中删除。撤销无法将照片放回相机",
+    "hi": "अगर कैमरा कंप्यूटर को फ़ोटो मिटाने देता है, तो सफ़ाई हर फ़ोटो को पहले Mac के कूड़ेदान में कॉपी करती है, फिर कैमरे से मिटाती है। पूर्ववत करने पर फ़ोटो कैमरे में वापस नहीं आती",
+    "pt": "se a câmera permite que um computador apague fotos, Limpar copia cada uma para a Lixeira do Mac e depois a apaga da câmera. desfazer não a devolve à câmera",
+    "ar": "إذا كانت الكاميرا تسمح للكمبيوتر بحذف الصور، ينسخ «تنظيف» كل صورة إلى سلة المهملات على Mac ثم يحذفها من الكاميرا. التراجع لا يعيدها إلى الكاميرا"
+  },
+  "works with the keyboard and VoiceOver. choose your own accent color in Settings": {
+    "en": "works with the keyboard and VoiceOver. choose your own accent color in Settings",
+    "es": "funciona con teclado y VoiceOver. elige tu color de énfasis en Ajustes",
+    "zh-Hans": "支持键盘和 VoiceOver。可在设置中选择自己的强调色",
+    "hi": "कीबोर्ड और VoiceOver का समर्थन। सेटिंग्स में अपना ऐक्सेंट रंग चुनें",
+    "pt": "funciona com teclado e VoiceOver. escolha sua cor de destaque nos Ajustes",
+    "ar": "يدعم لوحة المفاتيح وVoiceOver. اختر لون التمييز من الإعدادات"
   },
   "mark yes or no, then copy the keepers": {
     "en": "mark yes or no, then copy the keepers",
@@ -3119,13 +3175,13 @@
     "pt": "Galeria, capturada no Louppe 1.13",
     "ar": "المعرض، التُقط في Louppe 1.13"
   },
-  "updated 24 December 2026 · Alex Markin ·": {
-    "en": "updated 24 December 2026 · Alex Markin ·",
-    "es": "actualizado el 24 de diciembre de 2026 · Alex Markin ·",
-    "zh-Hans": "更新于 2026 年 12 月 24 日 · Alex Markin ·",
-    "hi": "24 दिसंबर 2026 को अपडेट किया गया · Alex Markin ·",
-    "pt": "atualizado em 24 de dezembro de 2026 · Alex Markin ·",
-    "ar": "حُدّث في 24 ديسمبر 2026 · Alex Markin ·"
+  "updated 27 December 2026 · Alex Markin ·": {
+    "en": "updated 27 December 2026 · Alex Markin ·",
+    "es": "actualizado el 27 de diciembre de 2026 · Alex Markin ·",
+    "zh-Hans": "更新于 2026 年 12 月 27 日 · Alex Markin ·",
+    "hi": "27 दिसंबर 2026 को अपडेट किया गया · Alex Markin ·",
+    "pt": "atualizado em 27 de dezembro de 2026 · Alex Markin ·",
+    "ar": "حُدّث في 27 ديسمبر 2026 · Alex Markin ·"
   },
   "Louppe works on your Mac. it has no account, ads, or tracking. your media and review decisions are not sent to Alex. the app sends anonymous stats only if you choose Share": {
     "en": "Louppe works on your Mac. it has no account, ads, or tracking. your media and review decisions are not sent to Alex. the app sends anonymous stats only if you choose Share",

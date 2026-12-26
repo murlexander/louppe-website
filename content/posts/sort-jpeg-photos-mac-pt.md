@@ -10,6 +10,8 @@ Copie o ensaio do cartão da câmera para uma pasta no Mac ou em uma unidade ext
 
 Este guia começa com arquivos `.jpg` ou `.jpeg` comuns no Finder. Para fotos no Fotos da Apple, escolha **Arquivo → Abrir Apple Photos…** e revise a biblioteca onde ela está. Não mexa nos arquivos internos da biblioteca
 
+Para revisar só algumas fotos, selecione-as no Finder e escolha **Abrir com → Louppe**. Se a pasta também tiver outros tipos de arquivo, pressione **⌘K**, digite “jpeg”, e escolha **Mostrar apenas JPEG**
+
 ![Uma pasta com 16 JPEGs da câmera na Grade do Louppe, incluindo cenas de rua, prédios, e uma flor amarela](/media/2026-10-22/jpeg-grid.webp)
 
 *Uma pasta só de JPEGs na Grade, capturada no Louppe 1.10. O contorno roxo identifica a foto atual; ele não marca uma foto como aprovada*
@@ -52,6 +54,6 @@ A pasta de origem continua disponível para outra revisão. Mover, Renomear, Org
 
 ## Termine sem um editor RAW
 
-Agora você tem uma pasta comum com os JPEGs escolhidos. Abra-a em outro visualizador, envie os arquivos selecionados, ou guarde-a como sua seleção. Selecionar arquivos não altera a exposição nem a cor das fotos
+Agora você tem uma pasta comum com os JPEGs escolhidos. Abra-a em outro visualizador, envie fotos com **Arquivo → Compartilhar…** no Louppe, ou guarde-a como sua seleção. Selecionar arquivos não altera a exposição nem a cor das fotos
 
 Se você também fotografa em RAW, use o [guia de agrupamento de RAW + JPEG](/blog/cull-raw-jpeg-pairs-mac/). Se o próximo passo é editar, siga o [fluxo de trabalho antes do Lightroom](/blog/cull-photos-mac-before-lightroom/)

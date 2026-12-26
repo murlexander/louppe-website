@@ -1,6 +1,6 @@
 Louppe, Mac पर फ़ोटो देखने और छाँटने का मुफ़्त, ओपन-सोर्स ऐप है। अगर आप RAW, JPEG, या RAW + JPEG फ़ोल्डर से रखने वाली फ़ोटो चुनना चाहते हैं और हर फ़ोटो को स्क्रीन पर दिखने वाली तस्वीर से परखते हैं, तो यह FastRawViewer की जगह ले सकता है। अगर आप एक्सपोज़र को RAW डेटा से ही परखते हैं, तो FastRawViewer इसी के लिए बना है और Louppe नहीं
 
-Louppe मैं बनाता हूँ, इसलिए यह तुलना एक पक्ष की ओर से है। FastRawViewer की जानकारी LibRaw के [होम पेज](https://www.fastrawviewer.com/), [ख़रीद पेज](https://www.fastrawviewer.com/purchase), और [डाउनलोड पेज](https://www.fastrawviewer.com/download) से ली गई है, जिन्हें 8 दिसंबर 2026 को जाँचा गया। Louppe की जानकारी संस्करण 1.15 के अनुसार है
+Louppe मैं बनाता हूँ, इसलिए यह तुलना एक पक्ष की ओर से है। FastRawViewer की जानकारी LibRaw के [होम पेज](https://www.fastrawviewer.com/), [ख़रीद पेज](https://www.fastrawviewer.com/purchase), और [डाउनलोड पेज](https://www.fastrawviewer.com/download) से ली गई है, जिन्हें 8 दिसंबर 2026 को जाँचा गया। Louppe की जानकारी संस्करण 1.16 के अनुसार है
 
 ## Louppe और FastRawViewer की एक नज़र में तुलना
 

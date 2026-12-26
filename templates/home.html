@@ -40,7 +40,8 @@
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "macOS 14 or later",
       "featureList": [
-        "Keyboard-first Gallery and Grid review",
+        "Keyboard-first Gallery, Grid, and Map review",
+        "Review straight from a camera on a USB cable",
         "Apple Photos library and album review without exporting",
         "Folder-tree browsing and pinned archive folders",
         "Yes/No decisions, stars, color labels, filtering, sorting, and selection",
@@ -68,7 +69,7 @@
   <link rel="stylesheet" href="/styles.css?v=20261223-1">
   <link rel="stylesheet" href="/try.css?v=20261223-2">
   <script src="/site.js?v=20261224-1" defer></script>
-  <script src="/keyboard.js?v=20261118-1" defer></script>
+  <script src="/keyboard.js?v=20261227-1" defer></script>
   <script src="/analytics-consent.js?v=20261223-2" defer></script>
   <script src="/prefetch.js?v=20261008-1" defer></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f1b7eccca320482d87c3f562667caf01"}'></script>
@@ -184,7 +185,7 @@
     </aside>
 
     <section class="workflow reading-width" id="how-it-works" aria-label="From folder to keepers">
-      <div><h2>start with a folder</h2><p>drop a folder onto the Dock icon or review window. no catalog import</p></div>
+      <div><h2>start with a folder</h2><p>open a folder, a memory card, or a camera on a USB cable. no catalog import</p></div>
       <div><h2>make your choices</h2><p>mark yes or no. add stars and color labels when you need them</p></div>
       <div><h2>take your keepers</h2><p>export copies by default. originals stay in place</p></div>
     </section>
@@ -249,7 +250,7 @@
               <span class="keyboard-key unused-key" aria-hidden="true"><kbd>v</kbd></span>
               <span class="keyboard-key unused-key" aria-hidden="true"><kbd>b</kbd></span>
               <span class="keyboard-key unused-key" aria-hidden="true"><kbd>n</kbd></span>
-              <span class="keyboard-key unused-key" aria-hidden="true"><kbd>m</kbd></span>
+              <button class="keyboard-key" type="button" data-shortcut-key="m" aria-label="M" aria-pressed="false" aria-controls="key-description"><kbd>m</kbd></button>
               <button class="keyboard-key" type="button" data-shortcut-key="," aria-label="Comma" aria-pressed="false" aria-controls="key-description" disabled><kbd>,</kbd></button>
               <span class="keyboard-key unused-key" aria-hidden="true"><kbd>.</kbd></span>
               <span class="keyboard-key unused-key" aria-hidden="true"><kbd>/</kbd></span>
@@ -276,11 +277,11 @@
     <section class="features-section reading-width" aria-labelledby="features-title">
       <div class="section-intro"><h2 id="features-title">review tools<br>and file actions</h2></div>
       <div class="feature-disclosures">
-        <details><summary>photos, video, and audio</summary><div><p>Gallery shows one photo at a time; Grid is a contact sheet</p><p>RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together</p><p>play video and audio, with audio levels in Info</p><p>filter Fuji photos by film simulation</p><p>review an Apple Photos library or album without exporting</p><p><a href="/blog/cull-raw-jpeg-pairs-mac/">How to cull RAW + JPEG pairs on Mac</a></p></div></details>
+        <details><summary>photos, video, and audio</summary><div><p>Gallery shows one photo at a time; Grid is a contact sheet</p><p>Map shows photos and videos where they were taken. the map comes from Apple and loads only after you choose Show Map</p><p>RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together</p><p>play video and audio, with audio levels in Info</p><p>cull straight from a camera on a USB cable, with nothing copied to your Mac first. it works with cameras that offer their photos over USB</p><p>review an Apple Photos library or album without exporting</p><p><a href="/blog/cull-raw-jpeg-pairs-mac/">How to cull RAW + JPEG pairs on Mac</a></p></div></details>
         <details><summary>zoom and compare</summary><div><p>check focus at 100%, with histogram and clipping</p><p>flag high ISO, slow shutter speeds, and clipped highlights or shadows</p><p>find duplicates and bursts. nothing changes automatically</p></div></details>
-        <details><summary>filter, sort, and organise</summary><div><p>browse an archive’s folders and pin them for quick reopening</p><p>filter by decision, stars, labels, date, camera, and file type</p><p>rename and organize files with a preview and undo</p></div></details>
-        <details><summary>export and clean up</summary><div><p>export copies your keepers, or writes XMP for your editor</p><p>marking no never deletes. Clean Up to Trash is a separate step</p></div></details>
-        <details><summary>local, free, and open source</summary><div><p>no account, ads, or tracking. anonymous stats only if you choose Share. free, MIT licensed</p><p>works with the keyboard and VoiceOver</p><a href="https://github.com/murlexander/louppe-media-culler" target="_blank" rel="noopener">explore the source code</a> · <a href="/privacy/#app">app privacy policy</a></div></details>
+        <details><summary>filter, sort, and organise</summary><div><p>browse an archive’s folders and pin them for quick reopening</p><p>to open only some files, select them in Finder and choose Open With → Louppe</p><p>filter by decision, stars, labels, date, camera, file type, and Fuji film simulation. or press ⌘K and type “jpeg only”</p><p>in a 17,000-photo folder on an M2 Pro Mac, marking Yes or No in Gallery takes 27 ms, and turning a filter on or off takes 25 ms</p><p>rename and organize files with a preview and undo</p></div></details>
+        <details><summary>export and clean up</summary><div><p>export copies your keepers, or writes XMP for your editor</p><p>Share… sends originals with AirDrop, Messages, or Mail. a RAW+JPEG pair sends only the JPEG</p><p>marking no never deletes. Clean Up to Trash is a separate step</p><p>on a camera that lets a computer delete photos, Clean Up copies each one to the Mac’s Trash, then deletes it from the camera. undo can’t put it back on the camera</p></div></details>
+        <details><summary>local, free, and open source</summary><div><p>no account, ads, or tracking. anonymous stats only if you choose Share. free, MIT licensed</p><p>works with the keyboard and VoiceOver. choose your own accent color in Settings</p><a href="https://github.com/murlexander/louppe-media-culler" target="_blank" rel="noopener">explore the source code</a> · <a href="/privacy/#app">app privacy policy</a></div></details>
       </div>
     </section>
 

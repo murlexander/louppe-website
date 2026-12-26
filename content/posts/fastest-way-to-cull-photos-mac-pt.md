@@ -1,6 +1,6 @@
 A forma mais rápida de selecionar fotos no Louppe é marcar só as que você quer: pressione **F** em cada foto que vai manter, passe pelas outras, e depois deixe o Limpar mover o resto para a Lixeira. Você decide sobre cada foto que mantém e nunca para para descartar uma
 
-O Louppe é um visualizador e organizador de fotos gratuito e de código aberto para Macs com Apple silicon e macOS 14 ou posterior. Ele revisa fotos e vídeos em pastas locais, offline, sem conta e sem importar nada para um catálogo. Estes passos usam o Louppe 1.15 e seus atalhos padrão
+O Louppe é um visualizador e organizador de fotos gratuito e de código aberto para Macs com Apple silicon e macOS 14 ou posterior. Ele revisa fotos e vídeos em pastas locais, offline, sem conta e sem importar nada para um catálogo. Estes passos usam o Louppe 1.16 e seus atalhos padrão
 
 ## O que significa “só as escolhidas”?
 
@@ -20,6 +20,8 @@ Vídeos na mesma pasta recebem as mesmas decisões que as fotos
 6. Continue até o fim da pasta. O Louppe para no último item em vez de voltar ao início
 
 Quando é fácil reconhecer as fotos boas, a Grade também economiza toques. Pressione **G**, selecione as fotos que você quer, e pressione **F** uma vez para marcar todas como Sim. Você não precisa passar pelas outras uma a uma
+
+Em uma pasta com 17.000 fotos, em um Mac com M2 Pro e com uma tecla de seta pressionada, a próxima foto aparece cerca de 17 ms depois de cada toque
 
 <!-- try-louppe -->
 
@@ -42,7 +44,7 @@ Confira isto antes de confirmar:
 
 - Estrelas e etiquetas de cor não protegem uma foto. Uma foto Sem marcação com cinco estrelas também vai para a Lixeira
 - Um par RAW + JPEG com decisões Misto fica na pasta até você decidir
-- Nada é apagado permanentemente. Os arquivos vão para a Lixeira do macOS, que você mesmo esvazia
+- Em uma pasta, nada é apagado permanentemente. Os arquivos vão para a Lixeira do macOS, que você mesmo esvazia. Em uma câmera conectada por USB, o Louppe copia cada foto para a Lixeira e depois a apaga da câmera, e **⌘Z** não consegue devolvê-la à câmera
 
 Se preferir não mover nada, pule o Limpar. Pressione **E** para abrir Exportar: sem nada selecionado, ele começa com **Aprovadas (Sim)** do filtro atual. Escolha **Copiar** para colocar suas escolhidas em uma pasta nova e deixar a pasta de origem como estava
 

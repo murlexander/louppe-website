@@ -1,6 +1,6 @@
 Louppe 是一款免费、开源的 Mac 照片查看与筛选工具。如果你要从 RAW、JPEG 或 RAW + JPEG 文件夹中挑出要保留的照片，并且凭屏幕上看到的画面判断每一张，Louppe 可以替代 FastRawViewer（FRV）。如果你要根据 RAW 数据本身判断曝光，FastRawViewer 正是为此设计的，Louppe 则不是
 
-Louppe 是我开发的，所以这篇比较站在其中一方。FastRawViewer 的信息来自 LibRaw 官方的[首页](https://www.fastrawviewer.com/)、[购买页面](https://www.fastrawviewer.com/purchase)和[下载页面](https://www.fastrawviewer.com/download)，核对日期为 2026 年 12 月 8 日。Louppe 的信息对应 1.15 版
+Louppe 是我开发的，所以这篇比较站在其中一方。FastRawViewer 的信息来自 LibRaw 官方的[首页](https://www.fastrawviewer.com/)、[购买页面](https://www.fastrawviewer.com/purchase)和[下载页面](https://www.fastrawviewer.com/download)，核对日期为 2026 年 12 月 8 日。Louppe 的信息对应 1.16 版
 
 ## Louppe 与 FastRawViewer 对比一览
 

@@ -85,6 +85,30 @@ Checked in headless Chromium from 320px to 1440px wide, in English and Arabic.
   recapturing because a macOS screen-sharing indicator covers the traffic lights.
   Foreground capture needs Alex to hand over the unlocked Mac.
 
+- [ ] **Media outdated by Louppe 1.16.** No new captures yet; keep the 24:13 frame.
+  - `media/2026-11-04/gallery*.webp` and `grid*.webp` (1.13): the toolbar has no
+    Map view, and the Browser button isn't beside Info
+  - `media/2026-11-04/social-preview.jpg` (1.13): its toolbar has no Map view
+  - `media/2026-11-05/showcase.mp4` and its poster (1.9 interface): same toolbar,
+    already listed above for a new recording
+  - The site has no picture of Map, a camera on the start screen, or a custom accent color
+  - Article screenshots name the version they show (1.9 and 1.10) and can stay
+
+## Louppe 1.16 copy, on branch `site-1.16`
+
+Publish with the 1.16 release, not before.
+
+- [ ] Compare the text with the released CHANGELOG. The camera, Map, and Share lines
+  and the 17, 25, and 27 ms figures come from its 1.16.0 section
+- [ ] The privacy page lists six usage counts, but the 1.16.0 changelog, user guide,
+  and `UsageCounts.swift` still have three. They must match before publishing
+- [ ] Set the privacy page's “updated” date to the publication day, in `templates/privacy.html`
+  and `content/translations.json`
+- [ ] `free-photo-culling-apps-mac` gives versions as of 23 December 2026. Change its
+  Louppe row to 1.16.0 with the release date, “Louppe 1.15” in the text, and add
+  a camera on a USB cable to its “Folder or library workflow” cell
+- [ ] Review the new es, zh, hi, pt, and ar strings with a native reader; an agent wrote them
+
 ## Release and publicity follow-up
 
 - [ ] **MacNative badge.** Louppe was submitted to
