@@ -47,7 +47,7 @@
       </header>
       <div class="article-body">
         <h2 id="app">o app Louppe</h2>
-        <p>o Louppe funciona no seu próprio aparelho. não tem conta, anúncios, análise de uso do app ou rastreamento. sua mídia, decisões de revisão e histórico de uso não são enviados a Alex</p>
+        <p>o Louppe funciona no seu próprio aparelho. não tem conta, anúncios ou rastreamento. sua mídia e suas decisões de revisão não são enviadas a Alex. o app envia dados anônimos só se você escolher Compartilhar</p>
 
         <div class="feature-disclosures privacy-details">
           <details>
@@ -81,7 +81,11 @@
           <details id="iphone-ipad">
             <summary>Louppe no iPhone e no iPad</summary>
             <div>
-              <p>o app para iPhone e iPad pede acesso à sua fototeca. ele encontra viagens pelas datas e pelos lugares das fotos e agrupa fotos parecidas, tudo no aparelho. nunca edita uma foto e não envia nada a Alex. não tem dados de uso</p>
+              <p>o app para iPhone e iPad pede acesso à sua fototeca. ele encontra viagens pelas datas e pelos lugares das fotos e agrupa fotos parecidas, tudo no aparelho. nunca edita uma foto, e suas fotos e marcações nunca são enviadas a Alex</p>
+              <p>depois que você marca suas primeiras fotos, o app pergunta uma vez se você quer compartilhar dados anônimos. se você escolher Compartilhar, ele envia cinco contagens a Alex por meio de um Cloudflare Worker: que você escolheu compartilhar, seu primeiro Sim ou Não, a primeira vez que marca de novo em outro dia dentro de 30 dias, sua primeira importação, álbum, compartilhamento ou exclusão concluída, e a primeira vez que você abre uma câmera ou cartão. cada contagem é enviada no máximo uma vez</p>
+              <p>cada contagem traz o evento, que ela vem do app para iPhone e iPad, e a semana em que aconteceu. uma marcação em outro dia leva a semana da sua primeira marcação. as contagens não têm ID de dispositivo, fotos, nomes de arquivos nem a versão do app. só a versão da App Store as envia, nunca uma beta do TestFlight. se você escolher Compartilhar em uma beta, a versão da App Store as envia quando for instalada por cima da beta</p>
+              <p>nada é enviado até você escolher Compartilhar, e nada novo é enviado depois que você desativa. mude sua escolha quando quiser em Support Louppe, no fim da tela inicial. se você ativar depois, o app envia as contagens do que já aconteceu</p>
+              <p>Alex guarda só totais acumulados por evento, origem do app e semana. os totais são mantidos por tempo indeterminado, e nada é guardado por solicitação. a Cloudflare vê seu endereço IP durante a transmissão. o Worker não o guarda, e os registros de solicitações estão desativados. a Cloudflare trata a conexão conforme <a href="https://www.cloudflare.com/privacypolicy/">a política de privacidade da Cloudflare</a></p>
               <p>ver suas fotos não baixa nada do iCloud. quando você compartilha uma foto cujo original está só no iCloud, o app Fotos a baixa antes da sua própria fototeca do iCloud. uma foto compartilhada vai só para onde você a envia na tela de compartilhamento da Apple, nunca para Alex. o arquivo pode incluir o local onde a foto foi tirada</p>
               <p>as marcações Sim e Não, suas escolhas e um registro das importações anteriores ficam nos dados do app no aparelho. eles somem quando você apaga o app e podem fazer parte do backup do aparelho</p>
               <p>quando você conecta uma câmera ou um leitor de cartão, o app o lê para mostrar prévias e copia para o Fotos só as fotos que você marca. nada muda no cartão. um pequeno registro sobre câmeras e cartões conectados, como nomes, número de arquivos e erros, fica no aparelho</p>
@@ -131,7 +135,7 @@
 
         <h2>perguntas e mudanças</h2>
         <p>envie perguntas ou pedidos sobre privacidade para <a href="mailto:a@alex-markin.com">a@alex-markin.com</a>. mudanças nas práticas de privacidade aparecerão aqui com a data atualizada</p>
-        <p>você pode pedir para ver, corrigir ou apagar os dados pessoais que Alex tem sobre você, como e-mails que enviou, e pode reclamar à autoridade de proteção de dados. o Google Analytics neste site depende do seu consentimento, que você pode retirar quando quiser</p>
+        <p>você pode pedir para ver, corrigir ou apagar os dados pessoais que Alex tem sobre você, como e-mails que enviou, e pode reclamar à autoridade de proteção de dados. os dados de uso opcionais do app e o Google Analytics neste site dependem do seu consentimento, que você pode retirar quando quiser. os dados do app são só totais, então Alex não consegue encontrar nem apagar a parte que veio de você</p>
       </div>
     </article>
 </main>
