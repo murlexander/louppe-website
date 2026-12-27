@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>为 iPhone 和 iPad 设计照片查看器：我试过什么，又放弃了什么 — Louppe</title>
+  <meta name="description" content="iPhone 和 iPad 版 Louppe 的照片图库和查看器是怎样成形的，附有那些没有留下来的手势、按钮和布局的图片">
+  <meta name="author" content="Alex Markin">
+  <meta name="color-scheme" content="dark">
+
+  <link rel="icon" href="/favicon.ico?v=20260909">
+  <link rel="stylesheet" href="/styles.css?v=20261223-1">
+  <link rel="stylesheet" href="/blog.css?v=20261022-3">
+  <meta property="og:title" content="为 iPhone 和 iPad 设计照片查看器：我试过什么，又放弃了什么">
+  <meta property="og:description" content="iPhone 和 iPad 版 Louppe 的照片图库和查看器是怎样成形的，附有那些没有留下来的手势、按钮和布局的图片">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://louppe.eu/media/2026-12-26-mobile/cover-social.jpg">
+  <meta property="og:image:alt" content="iPhone 上的三个 Louppe 测试版本：照片网格、带红色 No 的较早查看器，以及带绿色 Yes 按钮的当前查看器">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="为 iPhone 和 iPad 设计照片查看器：我试过什么，又放弃了什么">
+  <meta name="twitter:description" content="iPhone 和 iPad 版 Louppe 的照片图库和查看器是怎样成形的，附有那些没有留下来的手势、按钮和布局的图片">
+  <meta name="twitter:image" content="https://louppe.eu/media/2026-12-26-mobile/cover-social.jpg">
+  <meta name="twitter:image:alt" content="iPhone 上的三个 Louppe 测试版本：照片网格、带红色 No 的较早查看器，以及带绿色 Yes 按钮的当前查看器">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"为 iPhone 和 iPad 设计照片查看器：我试过什么，又放弃了什么","description":"iPhone 和 iPad 版 Louppe 的照片图库和查看器是怎样成形的，附有那些没有留下来的手势、按钮和布局的图片","url":"https://louppe.eu/zh/blog/designing-photo-viewer-iphone-ipad/","datePublished":"2026-12-27","author":{"@type":"Person","name":"Alex Markin","url":"https://alex-markin.com/"},"image":"https://louppe.eu/media/2026-12-26-mobile/cover-social.jpg","mainEntityOfPage":"https://louppe.eu/zh/blog/designing-photo-viewer-iphone-ipad/","inLanguage":"zh-Hans"}</script>
+  <script src="/analytics-consent.js?v=20261223-2" defer></script>
+  <script src="/prefetch.js?v=20261008-1" defer></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f1b7eccca320482d87c3f562667caf01"}'></script>
+  <link rel="canonical" href="https://louppe.eu/zh/blog/designing-photo-viewer-iphone-ipad/">
+  <meta property="og:url" content="https://louppe.eu/zh/blog/designing-photo-viewer-iphone-ipad/">
+  <meta property="og:locale" content="zh_CN">
+  <link rel="alternate" hreflang="en" href="https://louppe.eu/blog/designing-photo-viewer-iphone-ipad/">
+  <link rel="alternate" hreflang="es" href="https://louppe.eu/es/blog/designing-photo-viewer-iphone-ipad/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://louppe.eu/zh/blog/designing-photo-viewer-iphone-ipad/">
+  <link rel="alternate" hreflang="hi" href="https://louppe.eu/hi/blog/designing-photo-viewer-iphone-ipad/">
+  <link rel="alternate" hreflang="pt" href="https://louppe.eu/pt/blog/designing-photo-viewer-iphone-ipad/">
+  <link rel="alternate" hreflang="ar" href="https://louppe.eu/ar/blog/designing-photo-viewer-iphone-ipad/">
+  <link rel="alternate" hreflang="x-default" href="https://louppe.eu/blog/designing-photo-viewer-iphone-ipad/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://louppe.eu/zh/blog/designing-photo-viewer-iphone-ipad/#webpage","url":"https://louppe.eu/zh/blog/designing-photo-viewer-iphone-ipad/","inLanguage":"zh-Hans","name":"为 iPhone 和 iPad 设计照片查看器：我试过什么，又放弃了什么 — Louppe"}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至正文</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="/zh/" aria-label="Louppe 首页">louppe</a>
+    <nav aria-label="主导航"><a href="/zh/blog/" aria-current="false">博客</a><a href="https://github.com/murlexander/louppe-media-culler" target="_blank" rel="noopener">开源</a><details class="language-switch"><summary><svg class="language-globe" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>语言</span></summary><ul><li><a href="/blog/designing-photo-viewer-iphone-ipad/" hreflang="en" lang="en" dir="ltr">English</a></li><li><a href="/es/blog/designing-photo-viewer-iphone-ipad/" hreflang="es" lang="es" dir="ltr">Español</a></li><li><a href="/zh/blog/designing-photo-viewer-iphone-ipad/" hreflang="zh-Hans" lang="zh-Hans" dir="ltr" aria-current="page">简体中文</a></li><li><a href="/hi/blog/designing-photo-viewer-iphone-ipad/" hreflang="hi" lang="hi" dir="ltr">हिन्दी</a></li><li><a href="/pt/blog/designing-photo-viewer-iphone-ipad/" hreflang="pt" lang="pt" dir="ltr">Português</a></li><li><a href="/ar/blog/designing-photo-viewer-iphone-ipad/" hreflang="ar" lang="ar" dir="rtl">العربية</a></li></ul></details></nav>
+  </header>
+  <main id="main" class="blog-main"><a class="article-back" href="/zh/blog/">所有笔记</a><article><header class="post-header"><h1>为 iPhone 和 iPad 设计照片查看器：我试过什么，又放弃了什么</h1><p class="post-deck">iPhone 和 iPad 版 Louppe 的照片图库和查看器是怎样成形的，附有那些没有留下来的手势、按钮和布局的图片</p><div class="article-author"><div class="post-meta"><a href="https://alex-markin.com/" rel="author">Alex Markin</a></div></div></header><figure class="article-cover"><a href="/media/2026-12-26-mobile/cover-1600.webp"><img src="/media/2026-12-26-mobile/cover-1600.webp" srcset="/media/2026-12-26-mobile/cover-400.webp 400w, /media/2026-12-26-mobile/cover-800.webp 800w, /media/2026-12-26-mobile/cover-1200.webp 1200w, /media/2026-12-26-mobile/cover-1600.webp 1600w" sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1104px) calc(100vw - 64px), 1040px" alt="iPhone 上的三个 Louppe 测试版本：照片网格、带红色 No 的较早查看器，以及带绿色 Yes 按钮的当前查看器" width="1600" height="1000" fetchpriority="high" decoding="async"></a><figcaption>iPhone 版 Louppe 的测试版本，尚未发布。中间是较早的版本</figcaption></figure><div class="article-body"><p>我正在做 iPhone 和 iPad 版的 Louppe，这样就能把存储卡接到手机上，选出好的照片和视频，只导入这些。这件事能不能成，取决于两个界面：网格和全屏查看器。下面是我在这两个界面上试过什么、放弃了什么，以及后来换成了什么</p>
+<p>Louppe 是一款免费应用，用来挑选要保留的照片和视频。目前它可以在 Mac 上使用，iPhone 和 iPad 版还在路上。它尚未发布，所以细节仍可能改变。下面的图片来自测试版本，里面是我自己拍的照片。有些画面看起来几乎一样，那是为了测试，把同一张照片稍微移动后做成的副本</p>
+<h2>先显示完整的网格</h2>
+<p>第一个版本打开存储卡时，会把相似照片叠在一起，于是 45 张照片和一个视频变成了 16 个缩略图。在手机上试过之后，我觉得自己并不需要这样，至少不该默认如此。我更想先看到完整的网格，再决定怎么筛选和分组。堆叠还会出错，因为分组时常把同一个场景拆成好几组</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/grid-stacks-and-plain.webp"><img src="/media/2026-12-26-mobile/grid-stacks-and-plain.webp" alt="iPhone 上的两个照片网格。左边有 16 个缩略图，堆叠的照片上带有小数字，右边显示每一张照片和一排筛选条件" width="1360" height="1206" loading="lazy" decoding="async"></a></p>
+<p><em>左边是较早的版本，打开时相似照片叠在一起。现在每张照片都有自己的缩略图</em></p>
+<p>我真正缺少的是筛选。现在网格上方的一排按钮可以按照片、视频或文件类型筛选，也可以按未标记、保留或不要来筛选。想分组时，分组功能还在。双指捏合可以改变每行显示几张照片，最少一张，这时网格就成了信息流</p>
+<h2>让后退和前进一样快</h2>
+<p>在 Mac 上，我经常在下一张和上一张之间来回切换，剔除重复照片和相似照片。我希望手机上也能这样，所以后退必须和前进一样快</p>
+<p>照片在原位切换，没有滑动动画，缩放也停在同一个位置。在模拟器测试中，无论往哪个方向，新照片都在触摸后约 40 毫秒出现</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/same-spot.webp"><img src="/media/2026-12-26-mobile/same-spot.webp" alt="同一片秋叶的两张画面，缩放相同，左边是第 1 张，右边是第 2 张，共 46 张" width="1360" height="1332" loading="lazy" decoding="async"></a></p>
+<p><em>较早版本中的第 1 张和第 2 张照片。缩放停在同一片叶子上</em></p>
+<p>相似照片分组后，还可以把其中两张并排显示。<strong>Only This</strong>（只留这张）会保留你选中的那张，并把你看过的其他几张标为不要</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/two-shots.webp"><img src="/media/2026-12-26-mobile/two-shots.webp" alt="iPad 上并排显示两张相似照片，拍的是橙色墙面上的影子，下方有 Yes、No 和 Only This 按钮" width="1360" height="926" loading="lazy" decoding="async"></a></p>
+<p><em>iPad mini 上的两张相似照片</em></p>
+<aside class="article-cta" aria-label="试用 Louppe"><a class="download-button" href="https://apps.apple.com/app/louppe/id6820131477?pt=128797295&amp;ct=blog-designing-photo-viewer-iphone-ipad&amp;mt=12">试用 Louppe</a></aside><h2>多试几种保留或淘汰照片的方式</h2>
+<p>第一个查看器在照片下方有两个按钮。它们没什么问题，只是有点直白，我也不确定这是不是最好的选择。我想找一种有创意又保持极简的方式，所以下一个版本多了三种可以试的操作</p>
+<ul>
+<li><strong>Dial.</strong> 照片下方有一条刻度带，每张照片对应一个刻度。沿着它滑动可以切换照片，向上推是 Yes（是），向下推是 No（否）</li>
+<li><strong>Tap.</strong> 点按照片右侧前往下一张，点按左侧返回上一张。把照片向上或向下推就能标记</li>
+<li><strong>Swipe.</strong> 左右滑动照片可以切换。向上或向下推就能标记，随后出现下一张</li>
+</ul>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/three-trials.webp"><img src="/media/2026-12-26-mobile/three-trials.webp" alt="iPhone 上三个较早的查看器。第一个中，手指从刻度带向下推，选择 No；第二个中，手指点按右侧；第三个中，手指把照片向上推，选择 Yes" width="1360" height="959" loading="lazy" decoding="async"></a></p>
+<p><em>同一个较早版本中的 Dial、Tap 和 Swipe。灰色圆圈代表手指</em></p>
+<p>Tap 和 Swipe 只存在了一个版本。我把 Dial 和按钮保留为两种模式，后来又把这两种也合并了，因为一个界面同时有这两样，更简单，也更容易理解。按下按钮会标记照片并前往下一张，再按一次亮着的按钮就会取消标记</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/buttons-then-both.webp"><img src="/media/2026-12-26-mobile/buttons-then-both.webp" alt="较早的查看器只有 No 和 Yes 按钮，当前的查看器在按钮上方多了一条刻度带" width="1360" height="1417" loading="lazy" decoding="async"></a></p>
+<p><em>左边是较早版本中单独的按钮，右边是合并后的界面</em></p>
+<h2>从手指落下的位置开始测量滑动</h2>
+<p>手势改的次数最多，因为有时我向上或向下滑，照片却意外切换了。拇指刚开始移动时常会往旁边偏，查看器就把它当成了切换到下一张。在一次模拟中，那个版本每 100 次滑动会判断错 13 到 24 次</p>
+<p>现在，如果一张照片在上推或下推之前不到 0.18 秒才出现，它就不算数，查看器会回到你刚才在看的那一张。改动之后，2160 次模拟滑动没有一次出错。代价是，斜得很厉害的滑动常常没有任何反应</p>
+<p>第二个问题是推动可以从哪里开始。它只在那条窄窄的刻度带上有效，“是”和“否”也都从刻度带开始测量。我希望在任何位置都能切换和标记，所以现在的距离从手指落下的那一点开始计算</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/where-a-push-counted.webp"><img src="/media/2026-12-26-mobile/where-a-push-counted.webp" alt="两个 iPhone 查看器，上面画有紫色区域。左边只有刻度带是紫色，右边整个照片区域都是紫色" width="1360" height="1417" loading="lazy" decoding="async"></a></p>
+<p><em>紫色区域表示推动可以从哪里开始，左边是较早的版本，右边是现在</em></p>
+<p>直接向下滑原本就会关闭照片，所以在照片上标记时，需要先左右滑动。手指不离开屏幕，先滑到一张照片，再向上推约 1 厘米选择“是”，或向下推，距离稍短一些，选择“否”。抬起手指之前，照片会显示接下来的结果，往回移动就能取消</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/three-strokes.webp"><img src="/media/2026-12-26-mobile/three-strokes.webp" alt="三种手指轨迹的示意图。先横滑再向上出现绿色对勾，先横滑再向下出现红色叉号，直接向下则回到网格" width="1360" height="760" loading="lazy" decoding="async"></a></p>
+<p><em>灰色圆圈是手指落下的位置。横滑后向上推选择“是”，横滑后向下推选择“否”，直接向下则返回网格</em></p>
+<aside class="article-cta" aria-label="试用 Louppe"><a class="download-button" href="https://apps.apple.com/app/louppe/id6820131477?pt=128797295&amp;ct=blog-designing-photo-viewer-iphone-ipad&amp;mt=12">试用 Louppe</a></aside><h2>把多余的东西从屏幕上拿掉</h2>
+<p>我在截图上用红笔标出了想去掉的东西。最先去掉的是提示，因为没有人需要一直看着它们。在查看器里，我划掉了刻度带后面的线和关闭按钮，反正向下滑就能关闭照片</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/red-notes.webp"><img src="/media/2026-12-26-mobile/red-notes.webp" alt="两张裁剪过的截图，上面有红色手写字。一条提示被圈出，英文批注写着“去掉这条线”和“去掉，向下滑”" width="1360" height="1279" loading="lazy" decoding="async"></a></p>
+<p><em>我在两个较早版本上写的批注</em></p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/gray-then-black.webp"><img src="/media/2026-12-26-mobile/gray-then-black.webp" alt="同一张树叶照片在两个查看器中，一个是灰色背景，有关闭按钮和一条线，另一个是黑色背景，两者都没有" width="1360" height="1417" loading="lazy" decoding="async"></a></p>
+<p><em>左边是较早的版本。后来背景变成了黑色，那条线和关闭按钮也不见了</em></p>
+<p>以前在网格中长按照片，会打开一个单独的界面来标记它。我也放弃了这个界面，现在长按就是在查看器中打开照片。这样做有代价，因为不能再直接在网格里淘汰照片了</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/hold-overlay-and-viewer.webp"><img src="/media/2026-12-26-mobile/hold-overlay-and-viewer.webp" alt="较早的全屏浮层，上方是对勾，下方是叉号，旁边是现在打开的查看器" width="1360" height="1417" loading="lazy" decoding="async"></a></p>
+<p><em>较早版本中长按打开的界面，以及现在打开的界面</em></p>
+<h2>在 iPad 上移动按钮</h2>
+<p>iPad 横放时，Yes 和 No 以前在底部，位于照片下方。现在它们在右侧边缘，照片因此有了更多高度</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/ipad-buttons.webp"><img src="/media/2026-12-26-mobile/ipad-buttons.webp" alt="两个横放的 iPad 查看器，第一个的 No 和 Yes 在照片下方，第二个的按钮在右侧排成一列" width="1360" height="1837" loading="lazy" decoding="async"></a></p>
+<p><em>较早的版本在 11 英寸 iPad 上，下一个版本在 iPad mini 上</em></p>
+<p>在网格中，以前有一列用来放选中的照片，空着也会占去竖放 iPad 的三分之一。现在照片可以使用整个宽度</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/ipad-grid.webp"><img src="/media/2026-12-26-mobile/ipad-grid.webp" alt="竖放 iPad 上的照片网格，每行八张照片，上方是筛选条件" width="1360" height="1668" loading="lazy" decoding="async"></a></p>
+<p><em>竖放的 iPad mini 上较早的网格</em></p>
+<p>在半开的 iPhone Duo 上，照片在折痕上方，控件在折痕下方。折叠手机时，打开的仍是同一张照片</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/foldable.webp"><img src="/media/2026-12-26-mobile/foldable.webp" alt="iPhone Duo 上的查看器，一个是合上的状态，一个是半开的状态，照片位于上半部分" width="1360" height="970" loading="lazy" decoding="async"></a></p>
+<p><em>模拟器中较早的版本，左边合上，右边半开</em></p>
+<h2>整理存储卡中的 RAW、JPEG 和视频</h2>
+<p>存储卡使用的网格和查看器，与照片图库相同。我的测试卡里有 215 对 RAW 和 JPEG，以及 8 个视频，通过读卡器连接时，列表几乎立刻就出现了。预览用了约 15 秒。Louppe 会导入你标记为“是”的照片，绝不会改动存储卡</p>
+<p>一对文件可以算作一张照片，也可以让每个文件有自己的标记，就像 <a href="/zh/blog/cull-raw-jpeg-pairs-mac/">Mac 版 Louppe</a> 那样。用 USB-C 线连接相机也可以，不过到目前为止我只试过富士 X-T50</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/raw-and-jpeg.webp"><img src="/media/2026-12-26-mobile/raw-and-jpeg.webp" alt="带有数量的文件类型菜单，以及一个网格，其中每张照片的 RAW 和 JPEG 各有自己的缩略图" width="1360" height="1206" loading="lazy" decoding="async"></a></p>
+<p><em>Type（类型）菜单，以及稍早版本中分开显示 RAW 和 JPEG 文件的存储卡</em></p>
+<h2>在你自己的照片图库中要检查什么</h2>
+<p>如果你正在设计图库或查看器，我会先检查这几点</p>
+<ol>
+<li>打开时显示每一张照片，让用户自己选择筛选条件和分组</li>
+<li>切换照片时保持缩放和位置，并让后退和前进一样快</li>
+<li>把几种手势放进同一个测试版本，在真正的手机上用过之后再选定一种</li>
+<li>从手指落下的位置开始测量推动，并允许它从照片上的任何位置开始</li>
+<li>快速向上和向下滑动，留意照片有没有意外切换</li>
+<li>把 iPad 横过来，看看按钮在哪里</li>
+</ol>
+<h2>Louppe 什么时候登陆 iPhone 和 iPad？</h2>
+<p>它会来的，但我还没有具体日期。删除和分享照片的功能仍在测试中</p>
+<p><a class="article-image-link" href="/media/2026-12-26-mobile/ipad-both.webp"><img src="/media/2026-12-26-mobile/ipad-both.webp" alt="横放的 iPad mini 上当前的查看器，一张照片标记为 Yes，按钮在右侧边缘" width="1360" height="926" loading="lazy" decoding="async"></a></p>
+<p><em>iPad mini 上的查看器现在的样子</em></p>
+<p>在那之前，可以在 App Store 免费下载 Mac 版 Louppe。它适用于运行 macOS 14 或更高版本的 Apple 芯片 Mac，<a href="/zh/blog/fastest-way-to-cull-photos-mac/">这篇指南介绍了如何用它筛选一整张存储卡</a>。你觉得滑动一下应该做什么？<a href="mailto:a@alex-markin.com">给我写信</a></p>
+</div><aside class="article-cta" aria-label="试用 Louppe"><a class="download-button" href="https://apps.apple.com/app/louppe/id6820131477?pt=128797295&amp;ct=blog-designing-photo-viewer-iphone-ipad&amp;mt=12">试用 Louppe</a></aside></article></main>
+  <footer class="site-footer reading-width"><a class="footer-brand" href="/zh/">louppe</a><nav aria-label="页脚导航"><a href="/zh/blog/">博客</a><a href="/zh/privacy/">隐私</a><a href="https://kirill-markin.com/samo-danni-eood/" target="_blank" rel="noopener">法律</a><button class="text-button" data-analytics-settings type="button">分析</button></nav></footer>
+  <aside class="analytics-consent" id="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
+    <div class="analytics-consent-copy">
+      <h2 id="analytics-consent-title">可选的网站访问分析</h2>
+      <p>Alex Markin 使用 Google Analytics（Google LLC）统计访问量。经您同意，Google 会通过 Cookie 接收页面浏览记录及浏览器和设备数据。您可随时撤回同意</p>
+      <details class="analytics-details">
+        <summary>更多详情</summary>
+        <p><code>_ga</code> 和 <code>_ga_*</code> Cookie 保留 30 天；您的选择保留 180 天。在页脚的“分析”撤回同意即可清除 Cookie</p>
+        <p>本网站由 GitHub Pages 托管，该服务会接收页面请求。 <a href="/zh/privacy/#website">网站隐私政策</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私政策</a> · <a href="mailto:a@alex-markin.com">联系 Alex</a></p>
+      </details>
+    </div>
+    <div class="analytics-consent-actions">
+      <button type="button" data-analytics-choice="rejected">不允许分析</button>
+      <button type="button" data-analytics-choice="accepted">允许分析</button>
+    </div>
+  </aside>
+</body>
+</html>

@@ -100,12 +100,15 @@ test('static language pages, crawl discovery, links, and withdrawal remain consi
         if (articleRoutes.includes(route)) {
           const article = schemas.find(schema=>schema['@type']==='BlogPosting');
           const post = published.find(post=>route===`/blog/${post.slug}/`);
-          const imageAlt = post.image?.alt ?? translationCatalog['Louppe reviewing a local media folder on Mac'][language.code];
+          const imageAlt = post.translations?.[language.code]?.image?.alt ?? post.image?.alt ?? translationCatalog['Louppe reviewing a local media folder on Mac'][language.code];
           const escapedAlt = imageAlt.replaceAll('&','&amp;').replaceAll('"','&quot;');
           assert.ok(html.includes(`<meta property="og:image:alt" content="${escapedAlt}">`));
           assert.ok(html.includes(`<meta name="twitter:image:alt" content="${escapedAlt}">`));
           const primary = [...html.matchAll(/class="download-button" href="([^"]+)"/g)];
-          assert.equal(primary.length,2);
+          // One button for each marker in the text, and the final one.
+          const markers = (await load(`content/posts/${post.file}`)).split('<!-- try-louppe -->').length-1;
+          assert.ok(markers>=1);
+          assert.equal(primary.length,markers+1);
           assert.ok(primary.every(match=>match[1]===`https://apps.apple.com/app/louppe/id6820131477?pt=128797295&amp;ct=blog-${post.slug}&amp;mt=12`));
           assert.doesNotMatch(html,/href="https:\/\/apps\.apple\.com\/app\/louppe\/id6820131477"/);
           assert.equal(article.inLanguage,language.code);
