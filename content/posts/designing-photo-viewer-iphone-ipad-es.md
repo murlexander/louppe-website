@@ -129,7 +129,7 @@ Si estás diseñando una galería o un visor, yo empezaría por estas comprobaci
 
 ## ¿Cuándo llega Louppe a iPhone y iPad?
 
-Está en camino, pero todavía no tengo fecha. Eliminar y compartir fotos aún está en pruebas
+Todavía no hay fecha de lanzamiento, pero ya puedes [probarla con TestFlight](https://testflight.apple.com/join/tZEeJQRD). Es una beta, así que puede tener errores. Si encuentras alguno, cuéntamelo
 
 ![El visor actual en un iPad mini en horizontal, con una foto marcada Yes y los botones en el borde derecho](/media/2026-12-26-mobile/ipad-both.webp)
 

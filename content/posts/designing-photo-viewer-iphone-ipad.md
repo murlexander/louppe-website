@@ -129,7 +129,7 @@ If you're designing a gallery or a viewer, I'd start with these checks
 
 ## When is Louppe coming to iPhone and iPad?
 
-It's coming, but I don't have a date yet. Deleting and sharing photos are still being tested
+There's no release date yet, but you can [test it now with TestFlight](https://testflight.apple.com/join/tZEeJQRD). It's a beta, so expect a few bugs and tell me about them
 
 ![The current viewer on an iPad mini held sideways, with a photo marked Yes and the buttons at the right edge](/media/2026-12-26-mobile/ipad-both.webp)
 

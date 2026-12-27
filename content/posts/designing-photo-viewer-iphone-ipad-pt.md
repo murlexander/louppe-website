@@ -129,7 +129,7 @@ Se você está projetando uma galeria ou um visualizador, eu começaria por este
 
 ## Quando o Louppe chega ao iPhone e ao iPad?
 
-Ele está a caminho, mas ainda não tenho uma data. Apagar e compartilhar fotos ainda está em teste
+Ainda não há data de lançamento, mas você já pode [testar pelo TestFlight](https://testflight.apple.com/join/tZEeJQRD). É uma versão beta, então pode ter alguns erros. Se encontrar algum, me conte
 
 ![O visualizador atual em um iPad mini na horizontal, com uma foto marcada como Yes e os botões na borda direita](/media/2026-12-26-mobile/ipad-both.webp)
 

@@ -75,6 +75,6 @@ A picks-only cull needs two keys: **F** to pick and **→** to move on. These ar
 
 Picks only works when you trust your first look, because Clean Up treats every frame you passed as unwanted. If you keep most of a shoot, turn it around: mark the few rejects No and choose **Trash No…**, which leaves Unmarked photos alone. A frame you passed by mistake then stays in the folder
 
-Louppe doesn't edit photos or choose keepers for you, and it doesn't run on Intel Macs, Windows, or iPad
+Louppe doesn't edit photos or choose keepers for you, and it doesn't run on Intel Macs or Windows. The iPhone and iPad version is [in beta](https://testflight.apple.com/join/tZEeJQRD)
 
 If you shoot RAW + JPEG, the [RAW + JPEG guide](/blog/cull-raw-jpeg-pairs-mac/) covers pairing. If you edit next, [copy your keepers for Lightroom, Capture One, or darktable](/blog/cull-photos-mac-before-lightroom/)

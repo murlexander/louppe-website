@@ -129,7 +129,7 @@ iPad 横放时，Yes 和 No 以前在底部，位于照片下方。现在它们�
 
 ## Louppe 什么时候登陆 iPhone 和 iPad？
 
-它会来的，但我还没有具体日期。删除和分享照片的功能仍在测试中
+发布日期还没定，但你现在就可以[通过 TestFlight 试用](https://testflight.apple.com/join/tZEeJQRD)。这是测试版，可能会有一些问题，遇到了请告诉我
 
 ![横放的 iPad mini 上当前的查看器，一张照片标记为 Yes，按钮在右侧边缘](/media/2026-12-26-mobile/ipad-both.webp)
 

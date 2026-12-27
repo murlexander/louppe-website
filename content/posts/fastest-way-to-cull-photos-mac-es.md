@@ -75,6 +75,6 @@ Para marcar solo las elegidas bastan dos teclas: **F** para elegir y **→** par
 
 Marcar solo las elegidas funciona cuando confías en tu primera impresión, porque Limpiar trata como no deseada cada toma que dejaste pasar. Si te quedas con casi toda la sesión, hazlo al revés: marca No en los pocos descartes y elige **Llevar No a la Papelera…**, que no toca las fotos Sin marcar. Así, una toma que dejaste pasar por error se queda en la carpeta
 
-Louppe no edita fotos ni elige por ti cuáles conservar, y no funciona en Mac con Intel, Windows, ni iPad
+Louppe no edita fotos ni elige por ti cuáles conservar, y no funciona en Mac con Intel ni en Windows. La versión para iPhone y iPad está [en beta](https://testflight.apple.com/join/tZEeJQRD)
 
 Si disparas en RAW + JPEG, la [guía de RAW + JPEG](/blog/cull-raw-jpeg-pairs-mac/) explica cómo se emparejan. Si después editas, [copia tus fotos elegidas para Lightroom, Capture One, o darktable](/blog/cull-photos-mac-before-lightroom/)
