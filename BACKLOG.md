@@ -100,8 +100,8 @@ Publish with the 1.16 release, not before.
 
 - [ ] Compare the text with the released CHANGELOG. The camera, Map, and Share lines
   and the 17, 25, and 27 ms figures come from its 1.16.0 section
-- [ ] The privacy page lists six usage counts, as Alex approved on 26 December. The
-  app sends them once its `counts` branch is merged; check that before publishing
+- [x] The privacy page lists six usage counts, as Alex approved on 26 December. The
+  app's local `main` sends them since 27 December
 - [ ] Set the privacy page's “updated” date to the publication day, in `templates/privacy.html`
   and `content/translations.json`
 - [ ] `free-photo-culling-apps-mac` gives versions as of 23 December 2026. Change its
