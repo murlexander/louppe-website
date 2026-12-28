@@ -23,7 +23,7 @@ names its change.
 
 No photo is a portrait: people appear from behind, in silhouette, or small
 in a street scene. `manifest.json` lists every frame's source
-file and kind; `scripts/try.test.mjs` checks it against the page's descriptions.
+file and kind; keep it in step with the page's descriptions.
 
 ## Files
 

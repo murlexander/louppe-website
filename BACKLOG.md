@@ -16,7 +16,7 @@ Website work ships independently. Claims must match the released app.
   An HTTP local preview stayed disabled after opt-in. Original consent restored.
   Resource Timing supplied network observations; no proxy interception was used.
   [Acceptance evidence](Docs/Archive/2026-10-22/SITE_ACCEPTANCE.md).
-  VM tests retain quota-failure and delayed-event coverage. If both storage writes
+  VM tests retain write-failure and missed-event coverage. If both storage writes
   and removal fail, refusal lasts only for the current visit.
 
 ## Playable session, built 23 December 2026, not published

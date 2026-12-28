@@ -534,7 +534,7 @@ function storeDimensions(r) {
   ].filter(([d, v]) => d && v && !/^(none|null|unavailable)$/i.test(v));
 }
 
-export function parseAppStoreReports(env, origin) {
+function parseAppStoreReports(env, origin) {
   const make = rowMaker({ ...env, source: 'app_store_reports' }, origin);
   // The newest instance per report and day wins (ONGOING over the one-time snapshot on the same date).
   const order = (i) => `${i.processing_date}|${i.access_type === 'ONGOING' ? 1 : 0}`;

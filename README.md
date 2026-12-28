@@ -25,11 +25,11 @@
 
 `prefetch.js` fetches internal HTML after 100 ms of hover or keyboard focus, or immediately on an unmodified primary pointer press (including touch). It uses Speculation Rules when available, then supported `rel=prefetch` hints; other browsers keep ordinary navigation. It does not render pages or execute their scripts. Each page requests at most eight unique destinations, skips external links, downloads, assets, same-page anchors, redirect routes, and query parameters other than `look` and `seed`, and respects offline state, data saver, and 2G connections. Add `data-no-prefetch` to a link or ancestor to opt out.
 
-This starts loading the next document early; it does not fetch page images, fonts, or API data. Benefits depend on hover time, network latency, and browser caching. No measured speedup is claimed. The independently hosted sites keep the same script and behavior tests.
+This starts loading the next document early; it does not fetch page images, fonts, or API data. Benefits depend on hover time, network latency, and browser caching. No measured speedup is claimed. The independently hosted sites keep the same script.
 
-Run `node --test scripts/prefetch.test.mjs`. Sources: [Chrome navigation prefetch guidance](https://developer.chrome.com/docs/web-platform/prerender-pages#prefetch) and [web.dev resource prefetch guidance](https://web.dev/articles/link-prefetch).
+Sources: [Chrome navigation prefetch guidance](https://developer.chrome.com/docs/web-platform/prerender-pages#prefetch) and [web.dev resource prefetch guidance](https://web.dev/articles/link-prefetch).
 
-Local verification, 8 October 2026: 22 automated tests pass. Chromium 151 confirmed hover requests and navigation cache reuse (`deliveryType: navigational-prefetch`); keyboard focus also exercised the resource-hint fallback. Louppe checks included an Arabic article. No Safari or Firefox browser run was performed.
+Local verification, 8 October 2026: Chromium 151 confirmed hover requests and navigation cache reuse (`deliveryType: navigational-prefetch`); keyboard focus also exercised the resource-hint fallback. Louppe checks included an Arabic article. No Safari or Firefox browser run was performed.
 
 ## Rendering and media
 
@@ -47,8 +47,7 @@ before and 104.9 KB after on a 2x desktop, 57.1 KB before and 56.8 KB after on
 a 2x phone, with one more request on a phone and two on a desktop. A visitor
 who plays loads 8.4 KB of script and the photos they look at, up to 1.1 MB for
 all 24 at full size. The photo on screen loads first, then the nearest ones,
-one at a time. Real-network times were not measured. Run
-`node --test scripts/try.test.mjs` for the session rules.
+one at a time. Real-network times were not measured.
 
 Article covers have 400, 800, 1200, and 1600px copies. On 24 December 2026 the
 1200px size cut the blog index on a 3x phone, scrolled to the end, from
@@ -98,7 +97,7 @@ Published blog posts with complete translations get localized article URLs. New 
 
 Every translated page has its own canonical URL, reciprocal `hreflang` links, an English `x-default`, localized metadata, and WebPage language data. Homepage SoftwareApplication data describes the free app without invented reviews. Public copy leads with photo viewing and sorting, explains photo culling as choosing keepers, and uses photo browser, JPEG/RAW folders, and ApolloOne alternative where those tasks are described. Use natural equivalents in each language. Keep hardware requirements, limits, and file-safety conditions alongside the workflow; search wording must match released behavior.
 
-`npm test` covers language discovery, links/assets, metadata, missing translations, article withdrawal, private previews, and existing consent behavior. `npm run preview:blog` includes all languages. GitHub Pages publishes only after changes are committed and pushed to `main`.
+`npm test` covers analytics consent, saving and labeling collected statistics, drafts staying private, article withdrawal, and working links and pictures on every built page. `npm run preview:blog` includes all languages. GitHub Pages publishes only after changes are committed and pushed to `main`.
 
 The sitemap gives each article and blog index a `lastmod` from post dates; the homepage and privacy policy omit it. After a deployment is live, run `npm run indexnow` to submit sitemap URLs to IndexNow search engines (Bing, Yandex, Seznam, Naver, and Yep), or `npm run indexnow -- /blog/<slug>/` for specific pages. The key file at the site root must stay published. Google ignores IndexNow; request indexing in Search Console.
 

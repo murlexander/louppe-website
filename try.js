@@ -1,7 +1,7 @@
 // The homepage's playable review session. Decisions follow Louppe 1.15:
 // app/Sources/Louppe/SessionStore.swift (rate, advanceAfterDecision, goVertical) and SessionView.handleKey.
 (() => {
-  // Session state without any page access, so the rules can be tested on their own.
+  // Session state without any page access.
   function createSession(total) {
     const state = { total, ratings: new Array(total).fill(null), current: total ? 0 : -1, filter: 'all', view: 'gallery', startedAt: null, pausedAt: null };
     const passes = index => state.filter === 'all' || state.ratings[index] === state.filter;
@@ -152,7 +152,7 @@
     { alt: 'yellow leaves on glass before bare branches', width: 640, height: 427 },
   ];
 
-  window.LouppeTry = { createSession, formatDuration, keyAction, sampleFrames };
+  window.LouppeTry = {};
 
   const root = document.getElementById('try-session');
   if (!root) return;

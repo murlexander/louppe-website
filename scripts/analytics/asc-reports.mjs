@@ -47,7 +47,7 @@ export function makeToken({ der, keyId, issuerId }, now = Date.now()) {
 }
 
 // Tab-separated report text -> objects, without the app-identifying columns.
-export function parseTsv(text) {
+function parseTsv(text) {
   const lines = text.replace(/^﻿/, '').split(/\r?\n/).filter((l) => l.trim());
   if (!lines.length) return [];
   const header = lines[0].split('\t').map((h) => h.trim().replace(/^"|"$/g, ''));
