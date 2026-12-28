@@ -6,6 +6,8 @@ Keep public copy and internal docs short, concrete, and free of slogans or fille
 
 After replacing homepage or app media, load the page at 1440 and 390 px wide and confirm the stage keeps one size across the Gallery, Grid, and Demo tabs (24:13) before committing. Start SEO or publicity work from `analytics/summary.md` in the parent workspace and the publicity section of BACKLOG.md; read MEASUREMENT.md or BLOG.md in full only when editing them.
 
+Add no test by default. A test belongs here only when a break would be silent and costly, or when a real bug could come back; today's cover tracking without consent, statistics saved wrong for good, and a blog build that publishes a draft or a broken page. Don't test copy, markup details, styling, or parsers whose output is rebuilt from raw files.
+
 ## Project location
 
 Standalone website clones contain their own development instructions. In Alex's

@@ -49,7 +49,7 @@ export function merge(...lists) {
 }
 
 // All raw envelopes -> the rows of metrics.csv.
-export function buildRows(envelopes) {
+function buildRows(envelopes) {
   return merge(finishCloudflare(finishStoreReports(merge(envelopes.flatMap(({ path, env }) => parseEnvelope(env, path))))));
 }
 

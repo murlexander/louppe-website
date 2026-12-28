@@ -48,7 +48,7 @@ same day gets a time suffix). `metrics.csv` is rebuilt from all raw files on eve
 ingest (one row per source, window, metric, and dimension value; the newest
 collection wins), and `summary.md` is regenerated with totals, a funnel over one
 shared 7-day window, week-over-week changes, top lists, and data-quality notes.
-Scripts live in `scripts/analytics/`; parser tests in `scripts/analytics.test.mjs`.
+Scripts live in `scripts/analytics/`; collection tests in `scripts/analytics.test.mjs`.
 
 Download intent by source/medium and landing page comes from GA4 key events
 (`louppe_download` is the only key event that fires), listed in `summary.md`.

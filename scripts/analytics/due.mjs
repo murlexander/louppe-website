@@ -9,7 +9,7 @@
 import { daysBetween, localDate, readRaw } from './lib.mjs';
 
 // Each expected raw file and the snippet call that produces it.
-export const browserSources = {
+const browserSources = {
   'app-store-connect': ['app-store-connect', {}],
   'ga4-traffic-last7+prev7': ['ga4', { report: 'traffic', ranges: ['last7', 'prev7'] }],
   'ga4-traffic-last28+lifetime': ['ga4', { report: 'traffic', ranges: ['last28', 'lifetime'] }],
@@ -31,7 +31,7 @@ export const browserSources = {
 
 export const optionalSources = new Set(['app-store-connect']);
 
-export function dueSources(envelopes, today = localDate(), maxAge = 5) {
+function dueSources(envelopes, today = localDate(), maxAge = 5) {
   const latest = new Map();
   for (const { env } of envelopes) {
     const name = env.name || env.source;
