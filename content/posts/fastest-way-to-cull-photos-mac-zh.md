@@ -77,6 +77,6 @@ Louppe 是一款免费、开源的照片查看和整理工具，适用于运行 
 
 只有当你相信自己的第一眼判断时，“只标记入选”才适用，因为清理会把你跳过的每张照片都当作不需要的照片。如果一次拍摄中大部分照片都要留下，就反过来做：把少数淘汰的照片标记为“否”，再选择**将“否”移到废纸篓…**，它不会动“未标记”的照片。这样，误跳过的照片仍会留在文件夹中
 
-Louppe 不会编辑照片，也不会替你挑选入选照片，并且不能在 Intel Mac、Windows 或 iPad 上运行
+Louppe 不会编辑照片，也不会替你挑选入选照片，并且不能在 Intel Mac 或 Windows 上运行。iPhone 和 iPad 版正在[公开测试](https://testflight.apple.com/join/tZEeJQRD)
 
 如果你拍摄 RAW + JPEG，[RAW + JPEG 指南](/blog/cull-raw-jpeg-pairs-mac/)介绍了配对方式。如果接下来要后期，可以[把入选照片复制到 Lightroom、Capture One 或 darktable](/blog/cull-photos-mac-before-lightroom/)

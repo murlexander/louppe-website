@@ -32,7 +32,7 @@
       <header class="post-header">
         <h1>privacy policy</h1>
         <p class="post-deck">Louppe reviews media locally. Google Analytics on this website is optional</p>
-        <p class="article-author">updated 27 December 2026 · Alex Markin · <a href="mailto:a@alex-markin.com">a@alex-markin.com</a></p>
+        <p class="article-author">updated 28 December 2026 · Alex Markin · <a href="mailto:a@alex-markin.com">a@alex-markin.com</a></p>
       </header>
       <div class="article-body">
         <h2 id="app">the Louppe app</h2>
@@ -81,7 +81,11 @@
           <details id="iphone-ipad">
             <summary>Louppe on iPhone and iPad</summary>
             <div>
-              <p>the iPhone and iPad app asks for access to your Photos library. it finds trips from the dates and places of your photos and groups similar shots, all on the device. it never edits a photo and sends nothing to Alex. it has no usage stats</p>
+              <p>the iPhone and iPad app asks for access to your Photos library. it finds trips from the dates and places of your photos and groups similar shots, all on the device. it never edits a photo, and your photos and marks are never sent to Alex</p>
+              <p>after you have marked your first photos, the app asks once whether to share anonymous stats. if you choose Share, it sends five counts to Alex through a Cloudflare Worker: that you chose to share, your first Yes or No, the first time you mark again on another day within 30 days, your first finished import, album, share, or deletion, and the first time you open a camera or card. each count is sent at most once</p>
+              <p>each count holds the event, that it comes from the iPhone and iPad app, and the week it happened. a mark on another day carries the week of your first mark. the counts carry no device ID, photos, file names, or app version. only the App Store version sends them, never a TestFlight beta. if you choose Share in a beta, the App Store version sends them once you install it over the beta</p>
+              <p>nothing is sent until you choose Share, and nothing new is sent after you turn it off. change your choice anytime under Support Louppe at the end of Home. if you turn it on later, the app sends the counts for things that already happened</p>
+              <p>Alex keeps only running totals for each event, app source, and week. the totals are kept indefinitely, and nothing is stored per request. Cloudflare sees your IP address in transit. the Worker doesn’t store it, and its request logs are off. Cloudflare handles the connection under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a></p>
               <p>looking through your photos downloads nothing from iCloud. when you share a photo whose original is only in iCloud, Photos first downloads it from your own iCloud library. a shared photo goes only where you send it in Apple’s share screen, never to Alex. the file may include the place where the photo was taken</p>
               <p>Yes and No marks, your picks, and a record of past imports are saved in the app’s own data on the device. they go when you delete the app, and may be part of your device backup</p>
               <p>when you connect a camera or card reader, the app reads it to show previews and copies only the photos you mark into Photos. it changes nothing on the card. a short log about connected cameras and cards, such as their names, file counts, and errors, stays on the device</p>

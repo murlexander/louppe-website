@@ -77,6 +77,6 @@ Marcar só as escolhidas pede duas teclas: **F** para escolher e **→** para se
 
 Marcar só as escolhidas funciona quando você confia na primeira olhada, porque o Limpar trata cada foto que você deixou passar como indesejada. Se você mantém a maior parte de um ensaio, faça o contrário: marque os poucos descartes como Não e escolha **Mover Não para a Lixeira…**, que não mexe nas fotos Sem marcação. Assim, uma foto que você deixou passar por engano fica na pasta
 
-O Louppe não edita fotos nem escolhe por você o que manter, e não roda em Macs Intel, Windows, ou iPad
+O Louppe não edita fotos nem escolhe por você o que manter, e não roda em Macs Intel nem no Windows. A versão para iPhone e iPad está [em beta](https://testflight.apple.com/join/tZEeJQRD)
 
 Se você fotografa em RAW + JPEG, o [guia de RAW + JPEG](/blog/cull-raw-jpeg-pairs-mac/) explica o agrupamento. Se for editar em seguida, [copie suas escolhidas para Lightroom, Capture One, ou darktable](/blog/cull-photos-mac-before-lightroom/)

@@ -3175,14 +3175,6 @@
     "pt": "Galeria, capturada no Louppe 1.13",
     "ar": "المعرض، التُقط في Louppe 1.13"
   },
-  "updated 27 December 2026 · Alex Markin ·": {
-    "en": "updated 27 December 2026 · Alex Markin ·",
-    "es": "actualizado el 27 de diciembre de 2026 · Alex Markin ·",
-    "zh-Hans": "更新于 2026 年 12 月 27 日 · Alex Markin ·",
-    "hi": "27 दिसंबर 2026 को अपडेट किया गया · Alex Markin ·",
-    "pt": "atualizado em 27 de dezembro de 2026 · Alex Markin ·",
-    "ar": "حُدّث في 27 ديسمبر 2026 · Alex Markin ·"
-  },
   "Louppe works on your Mac. it has no account, ads, or tracking. your media and review decisions are not sent to Alex. the app sends anonymous stats only if you choose Share": {
     "en": "Louppe works on your Mac. it has no account, ads, or tracking. your media and review decisions are not sent to Alex. the app sends anonymous stats only if you choose Share",
     "es": "Louppe funciona en tu Mac. no tiene cuentas, anuncios ni seguimiento. tus medios y decisiones de revisión no se envían a Alex. la app envía datos anónimos solo si eliges Compartir",
@@ -3486,5 +3478,45 @@
     "hi": "आप Alex के पास मौजूद अपना निजी डेटा, जैसे आपके भेजे ईमेल, देखने, सुधारने या हटाने का अनुरोध कर सकते हैं, और अपने डेटा सुरक्षा प्राधिकरण से शिकायत कर सकते हैं। ऐप के वैकल्पिक आँकड़े और इस साइट पर Google Analytics आपकी सहमति पर आधारित हैं, जिसे आप कभी भी वापस ले सकते हैं। ऐप के आँकड़े केवल कुल संख्याएँ हैं, इसलिए Alex उनमें से आपका हिस्सा ढूँढ या हटा नहीं सकता",
     "pt": "você pode pedir para ver, corrigir ou apagar os dados pessoais que Alex tem sobre você, como e-mails que enviou, e pode reclamar à autoridade de proteção de dados. os dados de uso opcionais do app e o Google Analytics neste site dependem do seu consentimento, que você pode retirar quando quiser. os dados do app são só totais, então Alex não consegue encontrar nem apagar a parte que veio de você",
     "ar": "يمكنك طلب الاطلاع على أي بيانات شخصية يحتفظ بها Alex عنك، مثل الرسائل التي أرسلتها، أو تصحيحها أو حذفها، ويمكنك تقديم شكوى إلى هيئة حماية البيانات لديك. تعتمد الإحصاءات الاختيارية في التطبيق وGoogle Analytics في هذا الموقع على موافقتك، ويمكنك سحبها في أي وقت. إحصاءات التطبيق مجاميع فقط، لذلك لا يستطيع Alex العثور على الجزء الذي جاء منك أو حذفه"
+  },
+  "updated 28 December 2026 · Alex Markin ·": {
+    "en": "updated 28 December 2026 · Alex Markin ·",
+    "es": "actualizado el 28 de diciembre de 2026 · Alex Markin ·",
+    "zh-Hans": "更新于 2026 年 12 月 28 日 · Alex Markin ·",
+    "hi": "28 दिसंबर 2026 को अपडेट किया गया · Alex Markin ·",
+    "pt": "atualizado em 28 de dezembro de 2026 · Alex Markin ·",
+    "ar": "حُدّث في 28 ديسمبر 2026 · Alex Markin ·"
+  },
+  "the iPhone and iPad app asks for access to your Photos library. it finds trips from the dates and places of your photos and groups similar shots, all on the device. it never edits a photo, and your photos and marks are never sent to Alex": {
+    "en": "the iPhone and iPad app asks for access to your Photos library. it finds trips from the dates and places of your photos and groups similar shots, all on the device. it never edits a photo, and your photos and marks are never sent to Alex",
+    "es": "la app para iPhone y iPad pide acceso a tu fototeca. encuentra viajes por las fechas y los lugares de tus fotos y agrupa tomas parecidas, todo en el dispositivo. nunca edita una foto, y tus fotos y marcas nunca se envían a Alex",
+    "zh-Hans": "iPhone 和 iPad 应用会请求访问您的照片图库。它根据照片的日期和地点找出旅行，并把相似照片归为一组，全部在设备上完成。它从不编辑照片，您的照片和标记也绝不会发送给 Alex",
+    "hi": "iPhone और iPad ऐप आपकी फ़ोटो लाइब्रेरी का ऐक्सेस माँगता है। यह फ़ोटो की तारीख़ और जगह से यात्राएँ ढूँढता है और मिलती-जुलती फ़ोटो को समूह में रखता है, सब कुछ डिवाइस पर। यह कभी फ़ोटो संपादित नहीं करता, और आपकी फ़ोटो और चिह्न Alex को कभी नहीं भेजे जाते",
+    "pt": "o app para iPhone e iPad pede acesso à sua fototeca. ele encontra viagens pelas datas e pelos lugares das fotos e agrupa fotos parecidas, tudo no aparelho. nunca edita uma foto, e suas fotos e marcações nunca são enviadas a Alex",
+    "ar": "يطلب تطبيق iPhone وiPad الوصول إلى مكتبة صورك. يجد الرحلات من تواريخ صورك وأماكنها ويجمع الصور المتشابهة، وكل ذلك على الجهاز. لا يعدّل أي صورة أبدًا، ولا تُرسل صورك وعلاماتك إلى Alex أبدًا"
+  },
+  "after you have marked your first photos, the app asks once whether to share anonymous stats. if you choose Share, it sends five counts to Alex through a Cloudflare Worker: that you chose to share, your first Yes or No, the first time you mark again on another day within 30 days, your first finished import, album, share, or deletion, and the first time you open a camera or card. each count is sent at most once": {
+    "en": "after you have marked your first photos, the app asks once whether to share anonymous stats. if you choose Share, it sends five counts to Alex through a Cloudflare Worker: that you chose to share, your first Yes or No, the first time you mark again on another day within 30 days, your first finished import, album, share, or deletion, and the first time you open a camera or card. each count is sent at most once",
+    "es": "después de que marques tus primeras fotos, la app pregunta una vez si quieres compartir datos anónimos. si eliges Compartir, envía cinco recuentos a Alex mediante un Cloudflare Worker: que elegiste compartir, tu primer Sí o No, la primera vez que vuelves a marcar otro día dentro de 30 días, tu primera importación, álbum, envío o eliminación terminados, y la primera vez que abres una cámara o tarjeta. cada recuento se envía como máximo una vez",
+    "zh-Hans": "在您标记第一批照片之后，应用会询问一次是否共享匿名统计数据。如果您选择“共享”，它会通过 Cloudflare Worker 向 Alex 发送五项计数：您选择了共享；您第一次标记“是”或“否”；您在 30 天内的另一天再次标记；您第一次完成导入、添加到相簿、共享或删除；您第一次打开相机或存储卡。每项计数最多发送一次",
+    "hi": "आपके पहली फ़ोटो चिह्नित करने के बाद, ऐप एक बार पूछता है कि क्या आप गुमनाम आँकड़े साझा करना चाहते हैं। अगर आप साझा करें चुनते हैं, तो वह Cloudflare Worker के ज़रिए Alex को पाँच गिनतियाँ भेजता है: कि आपने साझा करना चुना, आपका पहला हाँ या नहीं, पहली बार जब आप 30 दिनों के भीतर किसी दूसरे दिन फिर से चिह्नित करते हैं, आपका पहला पूरा हुआ इंपोर्ट, एल्बम, शेयर या डिलीट, और पहली बार जब आप कोई कैमरा या कार्ड खोलते हैं। हर गिनती ज़्यादा से ज़्यादा एक बार भेजी जाती है",
+    "pt": "depois que você marca suas primeiras fotos, o app pergunta uma vez se você quer compartilhar dados anônimos. se você escolher Compartilhar, ele envia cinco contagens a Alex por meio de um Cloudflare Worker: que você escolheu compartilhar, seu primeiro Sim ou Não, a primeira vez que marca de novo em outro dia dentro de 30 dias, sua primeira importação, álbum, compartilhamento ou exclusão concluída, e a primeira vez que você abre uma câmera ou cartão. cada contagem é enviada no máximo uma vez",
+    "ar": "بعد أن تضع علامات على صورك الأولى، يسألك التطبيق مرة واحدة إن كنت تريد مشاركة إحصاءات مجهولة الهوية. إذا اخترت المشاركة، يرسل خمسة أعداد إلى Alex عبر Cloudflare Worker: أنك اخترت المشاركة، وأول نعم أو لا، وأول مرة تضع فيها علامة مجددًا في يوم آخر خلال 30 يومًا، وأول عملية استيراد أو إضافة إلى ألبوم أو مشاركة أو حذف تكتمل، وأول مرة تفتح فيها كاميرا أو بطاقة. يُرسل كل عدد مرة واحدة على الأكثر"
+  },
+  "each count holds the event, that it comes from the iPhone and iPad app, and the week it happened. a mark on another day carries the week of your first mark. the counts carry no device ID, photos, file names, or app version. only the App Store version sends them, never a TestFlight beta. if you choose Share in a beta, the App Store version sends them once you install it over the beta": {
+    "en": "each count holds the event, that it comes from the iPhone and iPad app, and the week it happened. a mark on another day carries the week of your first mark. the counts carry no device ID, photos, file names, or app version. only the App Store version sends them, never a TestFlight beta. if you choose Share in a beta, the App Store version sends them once you install it over the beta",
+    "es": "cada recuento contiene el evento, que viene de la app para iPhone y iPad, y la semana en que ocurrió. una marca en otro día lleva la semana de tu primera marca. los recuentos no incluyen ID de dispositivo, fotos, nombres de archivos ni la versión de la app. solo los envía la versión de App Store, nunca una beta de TestFlight. si eliges Compartir en una beta, la versión de App Store los envía cuando la instalas sobre la beta",
+    "zh-Hans": "每项计数包含事件、来自 iPhone 和 iPad 应用这一来源，以及发生的周次。另一天的再次标记使用您首次标记的那一周。计数不包含设备 ID、照片、文件名或应用版本。只有 App Store 版本会发送计数，TestFlight 测试版从不发送。如果您在测试版中选择了“共享”，用 App Store 版本覆盖安装后，由该版本发送",
+    "hi": "हर गिनती में इवेंट, यह कि वह iPhone और iPad ऐप से आई है, और वह सप्ताह होता है जब यह हुआ। किसी दूसरे दिन के चिह्न में आपके पहले चिह्न का सप्ताह होता है। गिनतियों में कोई डिवाइस ID, फ़ोटो, फ़ाइल नाम या ऐप संस्करण नहीं होता। इन्हें सिर्फ़ App Store वाला संस्करण भेजता है, TestFlight बीटा कभी नहीं। अगर आप बीटा में साझा करें चुनते हैं, तो App Store वाला संस्करण उसके ऊपर इंस्टॉल होने पर इन्हें भेजता है",
+    "pt": "cada contagem traz o evento, que ela vem do app para iPhone e iPad, e a semana em que aconteceu. uma marcação em outro dia leva a semana da sua primeira marcação. as contagens não têm ID de dispositivo, fotos, nomes de arquivos nem a versão do app. só a versão da App Store as envia, nunca uma beta do TestFlight. se você escolher Compartilhar em uma beta, a versão da App Store as envia quando for instalada por cima da beta",
+    "ar": "يتضمن كل عدد الحدث، وأنه من تطبيق iPhone وiPad، والأسبوع الذي حدث فيه. وتحمل العلامة في يوم آخر أسبوع أول علامة. لا تحمل الأعداد معرّف جهاز أو صورًا أو أسماء ملفات أو إصدار التطبيق. لا ترسلها إلا نسخة App Store، ولا ترسلها نسخة TestFlight التجريبية أبدًا. إذا اخترت المشاركة في نسخة تجريبية، ترسلها نسخة App Store بعد تثبيتها فوقها"
+  },
+  "nothing is sent until you choose Share, and nothing new is sent after you turn it off. change your choice anytime under Support Louppe at the end of Home. if you turn it on later, the app sends the counts for things that already happened": {
+    "en": "nothing is sent until you choose Share, and nothing new is sent after you turn it off. change your choice anytime under Support Louppe at the end of Home. if you turn it on later, the app sends the counts for things that already happened",
+    "es": "no se envía nada hasta que eliges Compartir, ni nada nuevo después de que lo desactivas. cambia tu elección cuando quieras en Support Louppe, al final de la pantalla de inicio. si lo activas más tarde, la app envía los recuentos de lo que ya ocurrió",
+    "zh-Hans": "在您选择“共享”之前不会发送任何内容，关闭之后也不会再发送新的计数。可随时在主屏幕底部的 Support Louppe 中更改选择。如果您之后开启，应用会发送已发生事件的计数",
+    "hi": "जब तक आप साझा करें नहीं चुनते, कुछ नहीं भेजा जाता, और बंद करने के बाद कुछ नया नहीं भेजा जाता। होम के अंत में Support Louppe में कभी भी अपनी पसंद बदलें। अगर आप इसे बाद में चालू करते हैं, तो ऐप उन बातों की गिनतियाँ भेजता है जो पहले हो चुकी हैं",
+    "pt": "nada é enviado até você escolher Compartilhar, e nada novo é enviado depois que você desativa. mude sua escolha quando quiser em Support Louppe, no fim da tela inicial. se você ativar depois, o app envia as contagens do que já aconteceu",
+    "ar": "لا يُرسل أي شيء حتى تختار المشاركة، ولا يُرسل أي شيء جديد بعد إيقافها. غيّر اختيارك في أي وقت من Support Louppe في نهاية الشاشة الرئيسية. إذا شغّلتها لاحقًا، يرسل التطبيق أعداد ما حدث بالفعل"
   }
 }
