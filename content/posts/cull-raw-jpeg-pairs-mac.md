@@ -75,4 +75,4 @@ You don't need Clean Up to finish a cull. Leave unwanted files marked No if you'
 
 For the next step, [copy your keepers into a folder for editing](/blog/cull-photos-mac-before-lightroom/). The guide covers Lightroom Classic, Capture One (C1), and darktable.
 
-[Watch Louppe's short walkthrough](/#review-demo), or [tell me how you work with RAW + JPEG](mailto:a@alex-markin.com)
+[Watch Louppe's short walkthrough](/#review-demo), or [tell me how you work with RAW + JPEG](mailto:alex@louppe.eu)

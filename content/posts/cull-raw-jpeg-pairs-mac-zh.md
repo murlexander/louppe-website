@@ -75,4 +75,4 @@ RAW 文件和相机 JPEG 的外观可能不同。JPEG 包含相机的渲染结�
 
 下一步，可以[把入选照片复制到后期文件夹](/blog/cull-photos-mac-before-lightroom/)。这份指南涵盖 Lightroom Classic、Capture One (C1) 和 darktable.
 
-[观看 Louppe 的简短演示](/#review-demo)，或[告诉我你如何处理 RAW + JPEG](mailto:a@alex-markin.com)
+[观看 Louppe 的简短演示](/#review-demo)，或[告诉我你如何处理 RAW + JPEG](mailto:alex@louppe.eu)

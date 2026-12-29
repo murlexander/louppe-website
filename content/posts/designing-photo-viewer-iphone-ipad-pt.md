@@ -135,4 +135,4 @@ Ainda não há data de lançamento, mas você já pode [testar pelo TestFlight](
 
 *O visualizador em um iPad mini, como está agora*
 
-Enquanto isso, o Louppe para Mac é gratuito na App Store. Ele é para Macs com Apple silicon e macOS 14 ou posterior, e [este guia mostra como revisar um cartão cheio com ele](/blog/fastest-way-to-cull-photos-mac/). O que você esperaria que um deslize fizesse? [Escreva para mim](mailto:a@alex-markin.com)
+Enquanto isso, o Louppe para Mac é gratuito na App Store. Ele é para Macs com Apple silicon e macOS 14 ou posterior, e [este guia mostra como revisar um cartão cheio com ele](/blog/fastest-way-to-cull-photos-mac/). O que você esperaria que um deslize fizesse? [Escreva para mim](mailto:alex@louppe.eu)

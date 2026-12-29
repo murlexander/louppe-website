@@ -13,7 +13,7 @@ export const origin = 'https://louppe.eu';
 export const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const decode = value => value.replace(/&(?:amp|lt|gt|quot|#39);/g, c => ({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#39;':"'"}[c]));
 export const localizedPath = (path, language) => language.path ? `/${language.path}${path}` : path;
-const invariant = /^(?:[A-Z0-9+\-=]|·|×|louppe|Alex Markin|a@alex-markin\.com|alex-markin\.com|English)$/;
+const invariant = /^(?:[A-Z0-9+\-=]|·|×|louppe|Alex Markin|alex@louppe\.eu|alex-markin\.com|English)$/;
 
 // Translate text and accessible labels, never URLs, keys, code, or executable scripts.
 // Unknown copy fails explicitly rather than shipping an English fallback as a translation.

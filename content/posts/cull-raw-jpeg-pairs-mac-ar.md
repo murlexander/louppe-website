@@ -75,4 +75,4 @@ Louppe تطبيق مجاني ومفتوح المصدر لفرز الوسائط �
 
 للخطوة التالية، [انسخ الصور المختارة إلى مجلد للتحرير](/blog/cull-photos-mac-before-lightroom/). يتناول الدليل Lightroom Classic، وCapture One (C1)، وdarktable.
 
-[شاهد الشرح القصير لـ Louppe](/#review-demo)، أو [أخبرني كيف تعمل مع RAW + JPEG](mailto:a@alex-markin.com)
+[شاهد الشرح القصير لـ Louppe](/#review-demo)، أو [أخبرني كيف تعمل مع RAW + JPEG](mailto:alex@louppe.eu)
