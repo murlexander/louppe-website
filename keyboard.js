@@ -1,4 +1,4 @@
-// Defaults: app/Sources/Louppe/ReviewShortcuts.swift and app/Sources/Louppe/CommandShortcuts.swift
+// Defaults: app/mac/Sources/Louppe/ReviewShortcuts.swift and app/mac/Sources/Louppe/CommandShortcuts.swift
 (() => {
   const explorer = document.querySelector('.key-explorer');
   const review = {

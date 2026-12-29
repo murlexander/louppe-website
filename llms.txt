@@ -25,7 +25,7 @@ rename files with reordered filename parts, Mac date formats, and an exact previ
 - [website](https://louppe.eu/): features and download
 - [download on the Mac App Store](https://apps.apple.com/app/louppe/id6820131477): primary download, free for Apple silicon and macOS 14 or later
 - [GitHub download](https://github.com/murlexander/louppe-media-culler/releases/latest/download/Louppe.zip): signed and notarized direct-download alternative
-- [Homebrew](https://github.com/murlexander/louppe-media-culler/blob/main/Docs/HOMEBREW.md): alternative installation instructions
+- [Homebrew](https://github.com/murlexander/louppe-media-culler#homebrew): alternative installation instructions
 - [source](https://github.com/murlexander/louppe-media-culler): application code
 - [blog](https://louppe.eu/blog/): photo culling guides and development notes
 - [fastest way to cull photos on a Mac](https://louppe.eu/blog/fastest-way-to-cull-photos-mac/): mark only the keepers, leave the rest Unmarked, then move them to the Trash with Clean Up
