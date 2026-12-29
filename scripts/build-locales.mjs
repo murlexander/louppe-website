@@ -9,8 +9,8 @@ export const languages = [
   { code: 'pt', path: 'pt', label: 'Português', og: 'pt_BR' },
   { code: 'ar', path: 'ar', label: 'العربية', og: 'ar_AR' },
 ];
-const origin = 'https://louppe.eu';
-const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+export const origin = 'https://louppe.eu';
+export const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const decode = value => value.replace(/&(?:amp|lt|gt|quot|#39);/g, c => ({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#39;':"'"}[c]));
 export const localizedPath = (path, language) => language.path ? `/${language.path}${path}` : path;
 const invariant = /^(?:[A-Z0-9+\-=]|·|×|louppe|Alex Markin|a@alex-markin\.com|alex-markin\.com|English)$/;
@@ -119,7 +119,8 @@ export async function buildLocales({ root, out, published, drafts = [], preview,
       html = html.replace('</head>', `<script type="application/ld+json">${JSON.stringify(pageSchema).replaceAll('<', '\\u003c')}</script>\n</head>`);
       const switcher = `<details class="language-switch"><summary><svg class="language-globe" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>${escape(dictionary.languages[language.code])}</span></summary><ul>${languages.map(other => `<li><a href="${localizedPath(page.path, other)}" hreflang="${other.code}" lang="${other.code}" dir="${other.code === 'ar' ? 'rtl' : 'ltr'}"${other.code === language.code ? ' aria-current="page"' : ''}>${other.label}</a></li>`).join('')}</ul></details>`;
       html = html.replace('</nav>\n  </header>', `${switcher}</nav>\n  </header>`);
-      if (page.path === '/') {
+      // The English phrases are the keys the scripts ask for, so only translations are sent.
+      if (page.path === '/' && language.path) {
         const ui = Object.fromEntries(uiKeys.map(key => [key, dictionary[key][language.code]]));
         html = html.replace('</head>', `<script id="site-translations" type="application/json">${JSON.stringify(ui).replaceAll('<', '\\u003c')}</script>\n</head>`);
       }

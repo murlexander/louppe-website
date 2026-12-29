@@ -2,15 +2,13 @@ import { access, readFile, writeFile, mkdir, cp, rm } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { marked } from 'marked';
-import { buildLocales, languages, translateHTML } from './build-locales.mjs';
+import { buildLocales, escape, languages, origin, translateHTML } from './build-locales.mjs';
 import { tagStoreLinks } from './store-link.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const preview = process.argv.includes('--preview');
 const out = preview ? resolve(root, '_preview') : root;
-const origin = 'https://louppe.eu';
 const defaultImage = {src:'/media/2026-11-04/social-preview.jpg',alt:'Louppe reviewing a local media folder on Mac'};
-const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const read = path => readFile(resolve(root, path), 'utf8');
 const json = async path => JSON.parse(await read(path));
 const write = async (path, data) => { await mkdir(dirname(resolve(out, path)), {recursive:true}); await writeFile(resolve(out, path), data); };
@@ -138,7 +136,7 @@ if (preview) {
 let previous = [];
 try { previous = JSON.parse(await readFile(resolve(out,'blog/generated-files.json'),'utf8')); } catch(error) { if(error.code !== 'ENOENT') throw error; }
 for (const path of previous) {
-  if (!/^blog\/(?:[a-z0-9-]+\/)?(?:index\.html|feed\.xml)$/.test(path)) throw new Error('Invalid generated-file manifest');
+  if (!/^blog\/(?:[a-z0-9-]+\/)?index\.html$/.test(path)) throw new Error('Invalid generated-file manifest');
   if (!(path in generated)) await rm(resolve(out,path),{force:true});
 }
 for (const [path,content] of Object.entries(generated)) await write(path,content);
