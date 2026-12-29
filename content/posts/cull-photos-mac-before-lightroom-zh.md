@@ -96,4 +96,4 @@ Louppe 不编辑照片，也不会自动替你挑选入选照片。它提供图�
 
 在比较不同的选片应用？看看 Louppe 与 [Photo Mechanic](/blog/photo-mechanic-alternative-mac/)、[FastRawViewer](/blog/fastrawviewer-alternative-mac/) 以及 [Aftershoot 和 Narrative](/blog/aftershoot-narrative-alternative/) 的比较
 
-打开一组照片前，可以先[观看简短演示](/#review-demo)。如果这套流程有不适合你的地方，[写信告诉我](mailto:a@alex-markin.com)
+打开一组照片前，可以先[观看简短演示](/#review-demo)。如果这套流程有不适合你的地方，[写信告诉我](mailto:alex@louppe.eu)

@@ -135,4 +135,4 @@ Louppe تطبيق مجاني لاختيار الصور والفيديوهات ا
 
 *العارض على iPad mini كما هو الآن*
 
-إلى ذلك الحين، Louppe لأجهزة Mac مجاني على App Store. وهو لأجهزة Mac المزودة بشرائح Apple silicon وتعمل بنظام macOS 14 أو أحدث، و[يوضح هذا الدليل كيف تفرز به بطاقة كاملة](/blog/fastest-way-to-cull-photos-mac/). ما الذي تتوقع أن تفعله السحبة؟ [راسلني](mailto:a@alex-markin.com)
+إلى ذلك الحين، Louppe لأجهزة Mac مجاني على App Store. وهو لأجهزة Mac المزودة بشرائح Apple silicon وتعمل بنظام macOS 14 أو أحدث، و[يوضح هذا الدليل كيف تفرز به بطاقة كاملة](/blog/fastest-way-to-cull-photos-mac/). ما الذي تتوقع أن تفعله السحبة؟ [راسلني](mailto:alex@louppe.eu)

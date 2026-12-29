@@ -96,4 +96,4 @@ Louppe doesn't edit photographs or choose your keepers automatically. It gives y
 
 Comparing culling apps? Read how Louppe compares with [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), [FastRawViewer](/blog/fastrawviewer-alternative-mac/), and [Aftershoot and Narrative](/blog/aftershoot-narrative-alternative/)
 
-You can [watch the short walkthrough](/#review-demo) before opening a shoot. If something in your workflow doesn't fit, [send me a note](mailto:a@alex-markin.com)
+You can [watch the short walkthrough](/#review-demo) before opening a shoot. If something in your workflow doesn't fit, [send me a note](mailto:alex@louppe.eu)

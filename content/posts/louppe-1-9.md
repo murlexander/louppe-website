@@ -30,6 +30,6 @@ Louppe 1.9 is available now. Review works offline, with no account or app teleme
 
 Give it a try. What wasn't obvious? What did you expect to happen?
 
-[Send me a note](mailto:a@alex-markin.com) — it comes straight to me
+[Send me a note](mailto:alex@louppe.eu) — it comes straight to me
 
 My other work is at [alex-markin.com](https://alex-markin.com/)

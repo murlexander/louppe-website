@@ -96,4 +96,4 @@
 
 هل تقارن بين تطبيقات فرز الصور؟ اطّلع على مقارنة Louppe مع [Photo Mechanic](/blog/photo-mechanic-alternative-mac/)، و[FastRawViewer](/blog/fastrawviewer-alternative-mac/)، و[Aftershoot وNarrative](/blog/aftershoot-narrative-alternative/)
 
-يمكنك [مشاهدة الشرح القصير](/#review-demo) قبل فتح جلسة تصوير. وإذا لم يناسب شيء ما طريقة عملك، [فاكتب لي](mailto:a@alex-markin.com)
+يمكنك [مشاهدة الشرح القصير](/#review-demo) قبل فتح جلسة تصوير. وإذا لم يناسب شيء ما طريقة عملك، [فاكتب لي](mailto:alex@louppe.eu)

@@ -96,4 +96,4 @@ Louppe no edita fotografías ni elige automáticamente cuáles conservar. Te ofr
 
 ¿Comparas apps para seleccionar fotos? Mira cómo se compara Louppe con [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), [FastRawViewer](/blog/fastrawviewer-alternative-mac/), y [Aftershoot y Narrative](/blog/aftershoot-narrative-alternative/)
 
-Puedes [ver la demostración breve](/#review-demo) antes de abrir una sesión. Si algo de tu flujo de trabajo no encaja, [escríbeme](mailto:a@alex-markin.com)
+Puedes [ver la demostración breve](/#review-demo) antes de abrir una sesión. Si algo de tu flujo de trabajo no encaja, [escríbeme](mailto:alex@louppe.eu)

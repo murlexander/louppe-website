@@ -135,4 +135,4 @@ There's no release date yet, but you can [test it now with TestFlight](https://t
 
 *The viewer on an iPad mini, as it is now*
 
-Until then, Louppe for Mac is free on the App Store. It's for Macs with Apple silicon and macOS 14 or later, and [this guide shows how to go through a full card with it](/blog/fastest-way-to-cull-photos-mac/). What would you expect a swipe to do? [Send me a note](mailto:a@alex-markin.com)
+Until then, Louppe for Mac is free on the App Store. It's for Macs with Apple silicon and macOS 14 or later, and [this guide shows how to go through a full card with it](/blog/fastest-way-to-cull-photos-mac/). What would you expect a swipe to do? [Send me a note](mailto:alex@louppe.eu)

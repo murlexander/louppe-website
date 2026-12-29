@@ -96,4 +96,4 @@ Louppe फ़ोटो एडिट नहीं करता और रखन�
 
 फ़ोटो छाँटने वाले ऐप की तुलना कर रहे हैं? देखें कि Louppe की तुलना [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), [FastRawViewer](/blog/fastrawviewer-alternative-mac/), और [Aftershoot और Narrative](/blog/aftershoot-narrative-alternative/) से कैसी है
 
-किसी शूट को खोलने से पहले आप [छोटा वीडियो देखकर तरीका समझ सकते हैं](/#review-demo)। अगर आपके काम करने के तरीके में कुछ मेल न खाए, तो [मुझे लिखें](mailto:a@alex-markin.com)
+किसी शूट को खोलने से पहले आप [छोटा वीडियो देखकर तरीका समझ सकते हैं](/#review-demo)। अगर आपके काम करने के तरीके में कुछ मेल न खाए, तो [मुझे लिखें](mailto:alex@louppe.eu)

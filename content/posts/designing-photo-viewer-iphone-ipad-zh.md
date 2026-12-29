@@ -135,4 +135,4 @@ iPad 横放时，Yes 和 No 以前在底部，位于照片下方。现在它们�
 
 *iPad mini 上的查看器现在的样子*
 
-在那之前，可以在 App Store 免费下载 Mac 版 Louppe。它适用于运行 macOS 14 或更高版本的 Apple 芯片 Mac，[这篇指南介绍了如何用它筛选一整张存储卡](/blog/fastest-way-to-cull-photos-mac/)。你觉得滑动一下应该做什么？[给我写信](mailto:a@alex-markin.com)
+在那之前，可以在 App Store 免费下载 Mac 版 Louppe。它适用于运行 macOS 14 或更高版本的 Apple 芯片 Mac，[这篇指南介绍了如何用它筛选一整张存储卡](/blog/fastest-way-to-cull-photos-mac/)。你觉得滑动一下应该做什么？[给我写信](mailto:alex@louppe.eu)

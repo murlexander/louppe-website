@@ -73,4 +73,4 @@ Louppe के **फास्ट** डिस्प्ले में RAW फ़�
 
 अगले चरण के लिए [चुनी हुई फ़ोटो को एडिटिंग के फ़ोल्डर में कॉपी करें](/blog/cull-photos-mac-before-lightroom/)। इस गाइड में शामिल एडिटर हैं Lightroom Classic, Capture One (C1), और darktable.
 
-[Louppe का छोटा वीडियो देखकर तरीका समझें](/#review-demo), या [मुझे बताएँ कि आप RAW + JPEG के साथ कैसे काम करते हैं](mailto:a@alex-markin.com)
+[Louppe का छोटा वीडियो देखकर तरीका समझें](/#review-demo), या [मुझे बताएँ कि आप RAW + JPEG के साथ कैसे काम करते हैं](mailto:alex@louppe.eu)

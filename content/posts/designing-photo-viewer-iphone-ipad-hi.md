@@ -135,4 +135,4 @@ Tap और Swipe सिर्फ़ एक बिल्ड तक रहे। �
 
 *iPad mini पर व्यूअर, जैसा वह अभी है*
 
-तब तक Mac के लिए Louppe App Store पर मुफ़्त है। यह macOS 14 या बाद के संस्करण वाले Apple silicon Mac के लिए है, और [यह गाइड दिखाती है कि उससे पूरा भरा कार्ड कैसे छाँटें](/blog/fastest-way-to-cull-photos-mac/)। आपके हिसाब से स्वाइप करने पर क्या होना चाहिए? [मुझे लिखें](mailto:a@alex-markin.com)
+तब तक Mac के लिए Louppe App Store पर मुफ़्त है। यह macOS 14 या बाद के संस्करण वाले Apple silicon Mac के लिए है, और [यह गाइड दिखाती है कि उससे पूरा भरा कार्ड कैसे छाँटें](/blog/fastest-way-to-cull-photos-mac/)। आपके हिसाब से स्वाइप करने पर क्या होना चाहिए? [मुझे लिखें](mailto:alex@louppe.eu)

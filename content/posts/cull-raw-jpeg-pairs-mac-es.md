@@ -73,4 +73,4 @@ No necesitas usar Limpiar para terminar una selección. Deja los archivos que no
 
 Para el siguiente paso, [copia las fotos elegidas a una carpeta para editarlas](/blog/cull-photos-mac-before-lightroom/). La guía cubre Lightroom Classic, Capture One (C1), y darktable.
 
-[Mira la demostración breve de Louppe](/#review-demo), o [cuéntame cómo trabajas con RAW + JPEG](mailto:a@alex-markin.com)
+[Mira la demostración breve de Louppe](/#review-demo), o [cuéntame cómo trabajas con RAW + JPEG](mailto:alex@louppe.eu)
