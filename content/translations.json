@@ -2735,13 +2735,13 @@
     "pt": "exporte cópias das escolhidas ou grave XMP para seu editor",
     "ar": "صدّر نسخًا من مختاراتك أو اكتب XMP لبرنامج التحرير"
   },
-  "Share… sends originals with AirDrop, Messages, or Mail. a RAW+JPEG pair sends only the JPEG": {
-    "en": "Share… sends originals with AirDrop, Messages, or Mail. a RAW+JPEG pair sends only the JPEG",
-    "es": "Compartir… envía los originales con AirDrop, Mensajes o Mail. de un par RAW+JPEG solo se envía el JPEG",
-    "zh-Hans": "“共享…”可通过隔空投送、信息或邮件发送原始文件。RAW+JPEG 组合只发送 JPEG",
-    "hi": "साझा करें… से मूल फ़ाइलें AirDrop, Messages या Mail से भेजें। RAW+JPEG जोड़ी में से केवल JPEG भेजी जाती है",
-    "pt": "Compartilhar… envia os originais por AirDrop, Mensagens ou Mail. de um par RAW+JPEG, só o JPEG é enviado",
-    "ar": "ترسل «مشاركة…» الملفات الأصلية عبر AirDrop أو الرسائل أو البريد. ويُرسل ملف JPEG فقط من زوج RAW+JPEG"
+  "Share… sends originals with AirDrop, Messages, or Mail. for a RAW+JPEG pair, choose the JPEG or both files": {
+    "en": "Share… sends originals with AirDrop, Messages, or Mail. for a RAW+JPEG pair, choose the JPEG or both files",
+    "es": "Compartir… envía los originales con AirDrop, Mensajes o Mail. de un par RAW+JPEG, elige el JPEG o los dos archivos",
+    "zh-Hans": "“共享…”可通过隔空投送、信息或邮件发送原始文件。RAW+JPEG 组合可选择只发送 JPEG 或发送两个文件",
+    "hi": "साझा करें… से मूल फ़ाइलें AirDrop, Messages या Mail से भेजें। RAW+JPEG जोड़ी में से केवल JPEG या दोनों फ़ाइलें चुनें",
+    "pt": "Compartilhar… envia os originais por AirDrop, Mensagens ou Mail. de um par RAW+JPEG, escolha o JPEG ou os dois arquivos",
+    "ar": "ترسل «مشاركة…» الملفات الأصلية عبر AirDrop أو الرسائل أو البريد. ومن زوج RAW+JPEG اختر ملف JPEG فقط أو الملفين معًا"
   },
   "marking no never deletes. Clean Up to Trash is a separate step": {
     "en": "marking no never deletes. Clean Up to Trash is a separate step",
