@@ -108,6 +108,85 @@ function top(rows, q, days, n = 8) {
 const clip = (s, n = 60) => (s.length > n ? `${s.slice(0, n - 1)}…` : s);
 const cell = (s) => String(s).replaceAll('|', '\\|').replaceAll('\n', ' ');
 
+// ---------- app usage counts ----------
+// Sunday (last day) of an ISO week "YYYY-Www".
+export function isoWeekEnd(cohort) {
+  const [year, week] = [Number(cohort.slice(0, 4)), Number(cohort.slice(6))];
+  const jan4 = new Date(Date.UTC(year, 0, 4));
+  const monday1 = Date.UTC(year, 0, 4 - ((jan4.getUTCDay() || 7) - 1));
+  return new Date(monday1 + ((week - 1) * 7 + 6) * 86400000).toISOString().slice(0, 10);
+}
+
+// ISO week "YYYY-Www" of a UTC date "YYYY-MM-DD".
+export function isoWeekOf(iso) {
+  const d = new Date(`${iso}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + 4 - (d.getUTCDay() || 7));
+  const year = d.getUTCFullYear();
+  return `${year}-W${String(Math.ceil(((d - Date.UTC(year, 0, 1)) / 86400000 + 1) / 7)).padStart(2, '0')}`;
+}
+
+// The 4 most recent calendar weeks whose last day is at least 31 days before `day`, newest first. Weeks
+// without rows count as zero.
+export function poolWeeks(day) {
+  const cutoff = addDays(day, -31);
+  let end = isoWeekEnd(isoWeekOf(cutoff));
+  if (end > cutoff) end = addDays(end, -7);
+  return [0, 1, 2, 3].map((k) => isoWeekOf(addDays(end, -7 * k)));
+}
+
+const ratio = (a, b) => `${a}/${b}${b ? ` (${Math.round((a / b) * 100)}%)` : ''}`;
+const isWeek = (c) => /^\d{4}-W\d{2}$/.test(c);
+
+// Activation = first_mark ÷ opted_in and 30-day repeat = second_day ÷ first_mark, each within the same cohort
+// week and channel, pooled over the 4 most recent calendar weeks whose last day is at least 31 days before
+// the read (poolWeeks), so every first mark had its full 30 days. Empty weeks count as zero.
+function appCountsSection(rows, line) {
+  const all = match(rows, { source: 'app_counts', granularity: 'snapshot', dimension: 'channel_cohort' });
+  const day = all.map((r) => r.period_start).sort().at(-1);
+  line('## App usage counts');
+  line();
+  if (!day) {
+    line('No app counts collected yet.');
+    line();
+    return;
+  }
+  const at = all.filter((r) => r.period_start === day);
+  // The Worker keeps a row only once a count arrives, so a missing row is zero.
+  const n = (metric, channel, cohort) => at.find((r) => r.metric === metric && r.dimension_value === `${channel} ${cohort}`)?.value ?? 0;
+  // iPhone and iPad join once they have counts.
+  const channels = ['store', 'direct', ...(at.some((r) => r.dimension_value.startsWith('ios ')) ? ['ios'] : [])];
+  const together = channels.length > 2 ? 'all' : 'both';
+  const weeks = [...new Set(at.map((r) => r.dimension_value.split(' ')[1]).filter(isWeek))].sort().reverse();
+  line(`Cumulative totals read ${day}. Participants are people who chose Share in the app, not all users. Cohort weeks are UTC ISO weeks: the week of the opt-in for opt-ins, the week of the first mark for marks, the week it happened for the rest. "Marked again" means a mark on a later day within 30 days of the first.`);
+  line();
+  const columns = ['Opt-ins', 'First marks', 'Marked again'].flatMap((name) => channels.map((c) => `${name} ${c}`));
+  line(`| Cohort week | ${columns.join(' | ')} |`);
+  line(`| --- | ${columns.map(() => '---').join(' | ')} |`);
+  for (const w of weeks) line(`| ${w} | ${['opted_in', 'first_mark', 'second_day'].flatMap((m) => channels.map((c) => n(m, c, w))).join(' | ')} |`);
+  line(`| existing | ${['opted_in', 'first_mark', 'second_day'].flatMap((m) => channels.map((c) => n(m, c, 'existing'))).join(' | ')} |`);
+  line();
+  const pick = poolWeeks(day);
+  const tooEarly = !weeks.length || pick[0] < weeks.at(-1);
+  const pooled = (label, num, den) => {
+    if (tooEarly) return line(`- ${label}: no cohort week with counts ended 31 or more days before ${day} yet.`);
+    const sum = (metric, cs) => pick.reduce((t, w) => t + cs.reduce((u, c) => u + n(metric, c, w), 0), 0);
+    const parts = [...channels.map((c) => `${c} ${ratio(sum(num, [c]), sum(den, [c]))}`), `${together} ${ratio(sum(num, channels), sum(den, channels))}`];
+    line(`- ${label}, cohort weeks ${pick.at(-1)}…${pick[0]} (4 calendar weeks; empty weeks count as zero): ${parts.join(', ')}`);
+  };
+  pooled('Activation (first marks ÷ opt-ins)', 'first_mark', 'opted_in');
+  pooled('30-day repeat rate (marked again ÷ first marks)', 'second_day', 'first_mark');
+  line('- Both rates pool the 4 latest cohort weeks that ended 31 or more days before the read. A mark can come before the opt-in, because the app keeps it and sends it on Share, so a first mark and its opt-in can fall in different cohort weeks; weeks at the edges of the pool are approximate.');
+  const ex = (num, den) => channels.map((c) => `${c} ${ratio(n(num, c, 'existing'), n(den, c, 'existing'))}`).join(', ');
+  line(`- Existing installs (used Louppe before the counts; no cohort week, so not pooled with cohorts): activation ${ex('first_mark', 'opted_in')}; marked again ÷ first marks ${ex('second_day', 'first_mark')}.`);
+  // Each of these can come before the opt-in or without a mark, so they are compared with all opt-ins.
+  const total = (metric, c) => at.filter((r) => r.metric === metric && r.dimension_value.startsWith(`${c} `)).reduce((t, r) => t + r.value, 0);
+  for (const [label, metric] of [['Finished a job', 'first_finish'], ['Used a camera or card', 'first_camera'], ['Used Apple Photos', 'first_photos']]) {
+    const cs = metric === 'first_photos' ? channels.filter((c) => c !== 'ios') : channels;
+    line(`- ${label} at least once ÷ all opt-ins, every week together: ${cs.map((c) => `${c} ${ratio(total(metric, c), total('opted_in', c))}`).join(', ')}.`);
+  }
+  line();
+}
+
 const signIn = { 'app-store-connect': 'App Store Connect', ga4: 'Google Analytics', 'search-console': 'Search Console' };
 
 // The self-check only advises, so a failure in it must not stop the summary.
@@ -188,13 +267,22 @@ export function summarize(rows, envelopes, now = new Date(), check = { suspects:
   const sum = (source, metric, w) => (w ? sumDays(rows, { source, metric }, ...w) : null);
   const span = (w) => (w ? `${w[0]}…${w[1]}` : 'no data');
 
-  // GitHub Louppe.zip downloads between the snapshots that bracket a window.
+  // GitHub downloads of one release asset between the snapshots that bracket a window. Louppe.zip is the
+  // install download; Louppe-update.zip (from the release that adds it) is what Sparkle fetches. An asset
+  // missing from a snapshot that lists others had not been uploaded yet, so it counts as zero there.
   const relSnaps = match(rows, { source: ghRepo, granularity: 'snapshot', metric: 'release_downloads', dimension: '' }).sort((a, b) => a.period_start.localeCompare(b.period_start));
-  const zipDelta = (w) => {
-    const base = relSnaps.filter((r) => r.period_start < w[0] && r.period_start >= addDays(w[0], -3)).at(-1);
-    const top = relSnaps.find((r) => r.period_start >= w[1] && r.period_start <= addDays(w[1], 2));
-    return base && top ? `${top.value - base.value} (snapshots ${base.period_start}→${top.period_start})` : '—';
+  const assetRows = match(rows, { source: ghRepo, granularity: 'snapshot', metric: 'asset_downloads', dimension: 'asset' });
+  const assetDays = [...new Set(assetRows.map((r) => r.period_start))].sort();
+  const assetOn = (name, day) => assetRows.find((r) => r.period_start === day && r.dimension_value === name)?.value ?? 0;
+  const assetDelta = (name, w) => {
+    const base = assetDays.filter((d) => d < w[0] && d >= addDays(w[0], -3)).at(-1);
+    const top = assetDays.find((d) => d >= w[1] && d <= addDays(w[1], 2));
+    return base && top ? `${assetOn(name, top) - assetOn(name, base)} (snapshots ${base}→${top})` : '—';
   };
+  const updateAsset = 'Louppe-update.zip';
+  const splitTag = match(rows, { source: ghRepo, granularity: 'snapshot', metric: 'asset_downloads', dimension: 'release_asset' })
+    .filter((r) => r.dimension_value.endsWith(` ${updateAsset}`)).map((r) => r.dimension_value.split(' ')[0])
+    .sort((a, b) => a.localeCompare(b, 'en', { numeric: true }))[0];
 
   // Funnel: one shared window, GA4's latest 7 days (GA4 has no daily rows), else the earliest
   // latest-day among daily sources, so every step covers the same dates.
@@ -213,7 +301,8 @@ export function summarize(rows, envelopes, now = new Date(), check = { suspects:
     line(`| – of which App Store clicks | ${fmt(gaIn('louppe_download_event_count', fw, { dimension: 'download_method', dimension_value: 'app_store' }))} | GA4 \`download_method\` |`);
     line(`| Store product page views | ${fmtSum(sum(store, 'page_view_count', fw))} | ${storeLabel} |`);
     line(`| Store first-time downloads | ${fmtSum(sum(store, 'units', fw))} | ${storeLabel} |`);
-    line(`| GitHub Louppe.zip downloads (include updates) | ${zipDelta(fw)} | GitHub release assets |`);
+    line(`| GitHub Louppe.zip downloads (${splitTag ? `installs; updates too before ${splitTag}` : 'include updates'}) | ${assetDelta('Louppe.zip', fw)} | GitHub release assets |`);
+    if (splitTag) line(`| GitHub ${updateAsset} downloads (Sparkle updates) | ${assetDelta(updateAsset, fw)} | GitHub release assets |`);
   }
   line();
 
@@ -224,6 +313,8 @@ export function summarize(rows, envelopes, now = new Date(), check = { suspects:
     line(`Since Store release (${storeRange.period_start}…${storeRange.period_end}, the last day Apple has processed): ${fmt(storeRange.value)} Store first-time downloads, ${fmt(web?.value ?? null)} of them referred by louppe.eu. GA4 recorded ${fmt(gaLife?.value ?? null)} consented App Store clicks (${gaLife ? `${gaLife.period_start}…${gaLife.period_end}` : '—'}).`);
     line();
   }
+
+  appCountsSection(rows, line);
 
   line('## Week over week (latest 7 days per source)');
   line();
@@ -288,7 +379,11 @@ export function summarize(rows, envelopes, now = new Date(), check = { suspects:
     const r = match(rows, { source, granularity: 'snapshot', metric, dimension }).sort((a, b) => a.period_start.localeCompare(b.period_start)).at(-1);
     if (r) line(`| ${label} | ${dimension ? r.dimension_value : fmt(r.value)} | ${r.period_start} | ${source} |`);
   };
-  snap('GitHub Louppe.zip downloads since v1.11 (include updates)', ghRepo, 'release_downloads');
+  snap('GitHub release downloads since v1.11 (all assets)', ghRepo, 'release_downloads');
+  const assetDay = assetDays.at(-1);
+  for (const r of assetRows.filter((x) => x.period_start === assetDay).sort((a, b) => a.dimension_value.localeCompare(b.dimension_value))) {
+    line(`| GitHub ${r.dimension_value} downloads since v1.11 | ${fmt(r.value)} | ${assetDay} | ${ghRepo} |`);
+  }
   snap('GitHub stars (app)', ghRepo, 'stars');
   snap('GitHub stars (website)', 'github/louppe-website', 'stars');
   snap('Store ratings', 'itunes', 'user_rating_count');
@@ -328,7 +423,12 @@ export function summarize(rows, envelopes, now = new Date(), check = { suspects:
   list('GitHub referrers (app)', { source: ghRepo, metric: 'referrer_views', dimension: 'referrer' }, 14, 'views');
   const relDay = relSnaps.at(-1)?.period_start;
   const rel = match(rows, { source: ghRepo, granularity: 'snapshot', metric: 'release_downloads', dimension: 'release', period_start: relDay });
-  if (rel.length) line(`**GitHub Louppe.zip downloads by release** (cumulative, ${relDay}): ${rel.sort((a, b) => b.dimension_value.localeCompare(a.dimension_value, 'en', { numeric: true })).map((r) => `${r.dimension_value} ${fmt(r.value)}`).join(' · ')}\n`);
+  const relAssets = match(rows, { source: ghRepo, granularity: 'snapshot', metric: 'asset_downloads', dimension: 'release_asset', period_start: relDay });
+  const relLabel = (r) => {
+    const parts = relAssets.filter((a) => a.dimension_value.startsWith(`${r.dimension_value} `));
+    return parts.length > 1 ? `${r.dimension_value} ${parts.map((a) => `${a.dimension_value.slice(r.dimension_value.length + 1)} ${fmt(a.value)}`).join(', ')}` : `${r.dimension_value} ${fmt(r.value)}`;
+  };
+  if (rel.length) line(`**GitHub release downloads by release** (cumulative, ${relDay}): ${rel.sort((a, b) => b.dimension_value.localeCompare(a.dimension_value, 'en', { numeric: true })).map(relLabel).join(' · ')}\n`);
 
   line('## Data quality');
   line();
@@ -338,7 +438,10 @@ export function summarize(rows, envelopes, now = new Date(), check = { suspects:
     'App Store Connect first-time downloads are the install figure; GA4 clicks are intent. Campaign (ct) tokens exist since 2026-11-04, so campaign rows start then.',
     `App Store Connect lags 1–2 days; days Apple has not processed are left out, not counted as zero (last processed day ${ascEnd || '—'}). Search Console lags 2–3 days (last day ${scEnd || '—'}).`,
     'Store app installs, sessions, deletions, crashes, and active devices count only users who share analytics with developers, so they undercount. Apple hides groups below its privacy threshold.',
-    "GitHub Louppe.zip downloads count every fetch of the release ZIP: new direct and Homebrew installs, Sparkle auto-updates of existing installs (on by default, checked daily), and one fetch per release by the Homebrew workflow. They are not first-time installs. Assets of v1.0–v1.10 were deleted, so downloads before v1.11 (2026-10-15) are unknown. The direct build has no app analytics.",
+    splitTag
+      ? `GitHub release ZIPs: from ${splitTag}, Sparkle auto-updates fetch ${updateAsset}, and Louppe.zip counts new direct and Homebrew installs plus one fetch per release by the Homebrew workflow. Louppe.zip of earlier releases also counts updates. Neither is a count of first-time installs: one person can download twice. Assets of v1.0–v1.10 were deleted, so downloads before v1.11 (2026-10-15) are unknown.`
+      : `GitHub Louppe.zip downloads count every fetch of the release ZIP: new direct and Homebrew installs, Sparkle auto-updates of existing installs (on by default, checked daily), and one fetch per release by the Homebrew workflow. They are not first-time installs. From the release that adds ${updateAsset}, Sparkle fetches that asset instead, so installs and updates read apart. Assets of v1.0–v1.10 were deleted, so downloads before v1.11 (2026-10-15) are unknown.`,
+    'App usage counts come only from people who chose Share in the app, so they undercount and may not represent all users. Each install sends each event at most once; a lost acknowledgment can rarely count one twice.',
     'GitHub keeps traffic for 14 days and counts days in UTC; unique visitor counts per day cannot be summed into unique people. Referrer and path lists are GitHub\'s top 10.',
     `Cloudflare figures are exact: each UTC day is queried separately because longer windows come back 10% sampled, and sampled days are rejected. The beacon went live on ${cloudflareSince} (about 05:50 CET), so earlier days are unknown.`,
     'Rows with granularity `approx_range` come from hand-written receipts whose exact window is unknown.',
