@@ -75,7 +75,7 @@ test('nothing is tracked before opt-in or on a copy of the site; after it each d
   const routes = [
     ['https://apps.apple.com/us/app/louppe/id6820131477?mt=12', 'app_store'],
     ['https://github.com/murlexander/louppe-media-culler/releases/latest/download/Louppe.zip', 'github'],
-    ['https://github.com/murlexander/louppe-media-culler/blob/main/Docs/HOMEBREW.md', 'homebrew'],
+    ['https://github.com/murlexander/louppe-media-culler#homebrew', 'homebrew'],
   ];
   const tab = browser().page();
   for (const [url] of routes) tab.download(url);

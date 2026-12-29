@@ -1,6 +1,6 @@
 # Website backlog
 
-[Project](../README.md) · [App backlog](../app/BACKLOG.md) ·
+[Project](../README.md) · [App backlog](../app/mac/BACKLOG.md) ·
 [Website guide](README.md)
 
 Reviewed 4 November 2026 against the released 1.13 app and recorded publication evidence.

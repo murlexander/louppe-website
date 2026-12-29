@@ -1,5 +1,5 @@
 // The homepage's playable review session. Decisions follow Louppe 1.15:
-// app/Sources/Louppe/SessionStore.swift (rate, advanceAfterDecision, goVertical) and SessionView.handleKey.
+// app/mac/Sources/Louppe/SessionStore.swift (rate, advanceAfterDecision, goVertical) and SessionView.handleKey.
 (() => {
   // Session state without any page access.
   function createSession(total) {

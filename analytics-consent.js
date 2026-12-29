@@ -218,7 +218,7 @@
     } else if (url.hostname === "github.com") {
       if (url.pathname === "/murlexander/louppe-media-culler/releases/latest/download/Louppe.zip") {
         method = "github";
-      } else if (url.pathname === "/murlexander/louppe-media-culler/blob/main/Docs/HOMEBREW.md") {
+      } else if (url.pathname === "/murlexander/louppe-media-culler" && url.hash === "#homebrew") {
         method = "homebrew";
       }
     }
