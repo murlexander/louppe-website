@@ -279,14 +279,6 @@
     "pt": "da pasta aos arquivos escolhidos",
     "ar": "من المجلد إلى الملفات المختارة"
   },
-  "start with a folder": {
-    "en": "start with a folder",
-    "es": "empieza con una carpeta",
-    "zh-Hans": "从文件夹开始",
-    "hi": "फ़ोल्डर से शुरू करें",
-    "pt": "comece com uma pasta",
-    "ar": "ابدأ بمجلد"
-  },
   "open photos, video, and audio without a catalog import": {
     "en": "open photos, video, and audio without a catalog import",
     "es": "abre fotos, vídeos y audio sin importarlos a un catálogo",
@@ -310,22 +302,6 @@
     "hi": "रखना है या नहीं तय करें, सितारे और रंग लेबल जोड़ें",
     "pt": "marque sim ou não, adicione estrelas e etiquetas de cor",
     "ar": "حدّد الاحتفاظ أو الاستبعاد وأضف النجوم والتصنيفات اللونية"
-  },
-  "take your keepers": {
-    "en": "take your keepers",
-    "es": "llévate tus archivos elegidos",
-    "zh-Hans": "导出精选文件",
-    "hi": "चुनी गई फ़ाइलें निर्यात करें",
-    "pt": "exporte os arquivos escolhidos",
-    "ar": "صدّر ملفاتك المختارة"
-  },
-  "export copies by default. originals stay in place": {
-    "en": "export copies by default. originals stay in place",
-    "es": "la exportación copia por defecto. los originales se quedan en su sitio",
-    "zh-Hans": "默认导出副本。原始文件保留在原位置",
-    "hi": "निर्यात डिफ़ॉल्ट रूप से कॉपी करता है। मूल फ़ाइलें अपने स्थान पर रहती हैं",
-    "pt": "a exportação copia por padrão. os originais ficam no lugar",
-    "ar": "التصدير ينسخ الملفات افتراضيًا. تبقى الملفات الأصلية في مكانها"
   },
   "review with": {
     "en": "review with",
@@ -391,22 +367,6 @@
     "pt": "marcar sim",
     "ar": "تحديد الاحتفاظ"
   },
-  "review tools": {
-    "en": "review tools",
-    "es": "herramientas de revisión",
-    "zh-Hans": "筛选工具",
-    "hi": "समीक्षा के उपकरण",
-    "pt": "ferramentas de revisão",
-    "ar": "أدوات المراجعة"
-  },
-  "and file actions": {
-    "en": "and file actions",
-    "es": "y acciones sobre archivos",
-    "zh-Hans": "与文件操作",
-    "hi": "और फ़ाइल कार्रवाइयाँ",
-    "pt": "e ações de arquivos",
-    "ar": "وإجراءات الملفات"
-  },
   "photos, video, audio, and text": {
     "en": "photos, video, audio, and text",
     "es": "fotos, vídeos, audio y texto",
@@ -439,14 +399,6 @@
     "pt": "leia texto, Markdown e arquivos estruturados junto à mídia. as prévias de texto são somente leitura, com texto selecionável e links da web e de email",
     "ar": "اقرأ النصوص وMarkdown والملفات المنظمة بجانب وسائطك. معاينات النصوص للقراءة فقط مع إمكانية تحديد النص وفتح روابط الويب والبريد"
   },
-  "zoom and compare": {
-    "en": "zoom and compare",
-    "es": "amplía y compara",
-    "zh-Hans": "放大与比较",
-    "hi": "ज़ूम करें और तुलना करें",
-    "pt": "amplie e compare",
-    "ar": "كبّر وقارن"
-  },
   "inspect at 100%, check the histogram and clipping, or use a phone-sized preview. optional cues flag high ISO, slow shutter speeds, and dark or bright areas": {
     "en": "inspect at 100%, check the histogram and clipping, or use a phone-sized preview. optional cues flag high ISO, slow shutter speeds, and dark or bright areas",
     "es": "examina al 100%, revisa el histograma y las zonas recortadas, o usa una vista de tamaño móvil. las señales opcionales indican ISO alto, velocidades lentas y zonas oscuras o claras",
@@ -462,14 +414,6 @@
     "hi": "अपने Mac पर हूबहू डुप्लिकेट, संभावित समान फ़ोटो और बर्स्ट स्थानीय रूप से खोजें। विश्लेषण रेटिंग या फ़ाइलें अपने आप नहीं बदलता",
     "pt": "encontre duplicados exatos, fotos possivelmente semelhantes e sequências de captura localmente no Mac. a análise nunca altera avaliações ou arquivos automaticamente",
     "ar": "اعثر محليًا على Mac على النسخ المتطابقة والصور المحتمل تشابهها ومجموعات التصوير المتتابع. لا يغيّر التحليل التقييمات أو الملفات تلقائيًا"
-  },
-  "filter, sort, and organise": {
-    "en": "filter, sort, and organise",
-    "es": "filtra, ordena y organiza",
-    "zh-Hans": "筛选、排序与整理",
-    "hi": "फ़िल्टर करें, क्रम दें और व्यवस्थित करें",
-    "pt": "filtre, ordene e organize",
-    "ar": "رشّح ورتّب ونظّم"
   },
   "filter by decisions, stars, labels, dates, folders, camera details, and file types. narrow dates by range, year, or date. Filter and Sort apply immediately. press Esc or click outside to close. counts use the language’s singular and plural forms and number grouping. decisions save automatically": {
     "en": "filter by decisions, stars, labels, dates, folders, camera details, and file types. narrow dates by range, year, or date. Filter and Sort apply immediately. press Esc or click outside to close. counts use the language’s singular and plural forms and number grouping. decisions save automatically",
@@ -487,14 +431,6 @@
     "pt": "Organize Source Folder mostra a estrutura antes de mover arquivos. Rename Files mostra os novos nomes e mantém juntas as famílias RAW+JPEG/XMP reconhecidas. ambas permitem desfazer durante a sessão aberta",
     "ar": "يعرض Organize Source Folder بنية المجلد قبل نقل الملفات. يعاين Rename Files الأسماء الجديدة ويحافظ على مجموعات RAW+JPEG/XMP المعروفة معًا. يمكن التراجع عن الإجراءين أثناء الجلسة المفتوحة"
   },
-  "export and clean up": {
-    "en": "export and clean up",
-    "es": "exporta y limpia",
-    "zh-Hans": "导出与清理",
-    "hi": "निर्यात करें और सफ़ाई करें",
-    "pt": "exporte e limpe",
-    "ar": "صدّر ونظّف"
-  },
   "export copies by default. you can also choose Move on the same drive, route copies to multiple folders, or write XMP sidecars for compatible editing apps": {
     "en": "export copies by default. you can also choose Move on the same drive, route copies to multiple folders, or write XMP sidecars for compatible editing apps",
     "es": "la exportación copia por defecto. también puedes elegir Move en la misma unidad, copiar a varias carpetas o escribir archivos auxiliares XMP para editores compatibles",
@@ -510,14 +446,6 @@
     "hi": "न रखने के लिए चिह्नित करने से फ़ाइल ट्रैश में नहीं जाती। Clean Up अलग कार्रवाई है जो अनचाही फ़ाइलें macOS ट्रैश में भेजती है। खुले सत्र में, फ़ाइलें ट्रैश में रहने तक इसे पूर्ववत कर सकते हैं",
     "pt": "marcar não não envia o arquivo à lixeira. Clean Up é uma ação separada que envia arquivos indesejados à lixeira do macOS. é possível desfazer durante a sessão aberta enquanto os arquivos estiverem na lixeira",
     "ar": "تحديد الاستبعاد لا ينقل الملف إلى سلة المهملات. Clean Up إجراء مستقل يرسل الملفات غير المرغوبة إلى سلة macOS. يمكنك التراجع أثناء الجلسة المفتوحة ما دامت الملفات في السلة"
-  },
-  "local, free, and open source": {
-    "en": "local, free, and open source",
-    "es": "local, gratis y de código abierto",
-    "zh-Hans": "本机运行、免费与开源",
-    "hi": "स्थानीय, मुफ़्त और ओपन सोर्स",
-    "pt": "local, grátis e de código aberto",
-    "ar": "محلي ومجاني ومفتوح المصدر"
   },
   "Louppe processes your media locally, with no account or app analytics. the direct download runs without Homebrew, and the app is free and open source under the MIT License": {
     "en": "Louppe processes your media locally, with no account or app analytics. the direct download runs without Homebrew, and the app is free and open source under the MIT License",
@@ -567,22 +495,6 @@
     "pt": "para Mac",
     "ar": "لـ Mac"
   },
-  "made by an artist": {
-    "en": "made by an artist",
-    "es": "creado por un artista",
-    "zh-Hans": "由艺术家制作",
-    "hi": "एक कलाकार की रचना",
-    "pt": "feito por um artista",
-    "ar": "من صنع فنان"
-  },
-  "an independent project by": {
-    "en": "an independent project by",
-    "es": "un proyecto independiente de",
-    "zh-Hans": "独立项目，作者为",
-    "hi": "यह स्वतंत्र परियोजना है, निर्माता",
-    "pt": "um projeto independente de",
-    "ar": "مشروع مستقل من"
-  },
   "contact": {
     "en": "contact",
     "es": "contactar con Alex",
@@ -590,14 +502,6 @@
     "hi": "Alex से संपर्क करें",
     "pt": "fale com Alex",
     "ar": "تواصل مع Alex"
-  },
-  "support the author": {
-    "en": "support the author",
-    "es": "apoya al autor",
-    "zh-Hans": "支持作者",
-    "hi": "निर्माता का समर्थन करें",
-    "pt": "apoie o autor",
-    "ar": "ادعم المؤلف"
   },
   "Footer navigation": {
     "en": "Footer navigation",
@@ -1449,11 +1353,11 @@
   },
   "open a folder": {
     "en": "open a folder",
-    "es": "abrir una carpeta",
+    "es": "abre una carpeta",
     "zh-Hans": "打开文件夹",
     "hi": "फ़ोल्डर खोलें",
-    "pt": "abrir uma pasta",
-    "ar": "فتح مجلد"
+    "pt": "abra uma pasta",
+    "ar": "افتح مجلدًا"
   },
   "rescan folder": {
     "en": "rescan folder",
@@ -1975,22 +1879,6 @@
     "pt": "o Louppe aceita arquivos RAW comuns de câmera, incluindo .3FR da Hasselblad, além de JPEG, JPEG XL (.jxl), TIFF, PNG, HEIC/HEIF, WebP e AVIF. agrupe um RAW com um JPEG de mesmo nome ou, na falta dele, com um HEIC/HEIF ou JPEG XL de mesmo nome na mesma pasta. cada arquivo mantém suas decisões, estrelas e etiquetas de cor",
     "ar": "يدعم Louppe ملفات RAW الشائعة في الكاميرات، ومنها ملفات .3FR من Hasselblad، وكذلك JPEG وJPEG XL ‏(.jxl) وTIFF وPNG وHEIC/HEIF وWebP وAVIF. اجمع ملف RAW مع ملف JPEG يحمل الاسم نفسه، أو مع HEIC/HEIF أو JPEG XL بالاسم نفسه في المجلد نفسه عند عدم وجود JPEG. يحتفظ كل ملف بقراراته ونجومه وتسميات ألوانه"
   },
-  "drop a folder onto the Dock icon or review window. no catalog import": {
-    "en": "drop a folder onto the Dock icon or review window. no catalog import",
-    "es": "arrastra una carpeta al icono del Dock o a la ventana de revisión. sin importar a un catálogo",
-    "zh-Hans": "将文件夹拖到 Dock 图标或筛选窗口，无需导入目录库",
-    "hi": "फ़ोल्डर को Dock आइकन या समीक्षा विंडो पर छोड़ें। कैटलॉग में आयात करने की ज़रूरत नहीं",
-    "pt": "arraste uma pasta para o ícone no Dock ou para a janela de revisão. sem importar para um catálogo",
-    "ar": "أفلت مجلدًا على أيقونة Dock أو نافذة المراجعة. دون استيراد إلى كتالوج"
-  },
-  "mark yes or no. add stars and color labels when you need them": {
-    "en": "mark yes or no. add stars and color labels when you need them",
-    "es": "marca sí o no. añade estrellas y etiquetas de color cuando las necesites",
-    "zh-Hans": "标记保留或舍弃，需要时再添加星级和颜色标签",
-    "hi": "रखने या न रखने के लिए चिह्नित करें। ज़रूरत पड़ने पर सितारे और रंग लेबल जोड़ें",
-    "pt": "marque sim ou não. adicione estrelas e etiquetas de cor quando precisar",
-    "ar": "حدّد الاحتفاظ أو الاستبعاد. أضف النجوم والتصنيفات اللونية عند الحاجة"
-  },
   "choose a key to see its default shortcut. try ⌘ and ⇧ for more. in Louppe, go to Settings → Keyboard shortcuts, select a free key, and choose Assign…": {
     "en": "choose a key to see its default shortcut. try ⌘ and ⇧ for more. in Louppe, go to Settings → Keyboard shortcuts, select a free key, and choose Assign…",
     "es": "elige una tecla para ver su atajo predeterminado. prueba ⌘ y ⇧ para ver más. en Louppe, ve a Ajustes → Atajos de teclado, selecciona una tecla libre y elige Asignar…",
@@ -2046,22 +1934,6 @@
     "hi": "कैमरे की JPEG जैसी हैं वैसी ही देखें या RAW+JPEG जोड़ों के साथ काम करें। रखने या न रखने के लिए चिह्नित करें, फिर चुनी फ़ाइलें कॉपी करें या अस्वीकृत फ़ाइलें ट्रैश में भेजने के लिए सफ़ाई इस्तेमाल करें",
     "pt": "revise os JPEGs da câmera como estão ou trabalhe com pares RAW+JPEG. marque sim ou não, depois copie as fotos escolhidas ou use Limpar para enviar as rejeitadas à lixeira",
     "ar": "راجع صور JPEG من الكاميرا كما هي أو اعمل مع أزواج RAW+JPEG. حدّد الاحتفاظ أو الاستبعاد، ثم انسخ الملفات المختارة أو استخدم تنظيف لنقل الملفات المستبعدة إلى سلة المهملات"
-  },
-  "louppe media culler | free photo, video & audio sorter for mac": {
-    "en": "louppe media culler | free photo, video & audio sorter for mac",
-    "es": "Louppe — visor y organizador de fotos gratis para Mac",
-    "zh-Hans": "Louppe — 免费的 Mac 照片查看与筛选工具",
-    "hi": "Louppe — Mac के लिए मुफ़्त फ़ोटो व्यूअर और छँटाई ऐप",
-    "pt": "Louppe — visualizador e organizador de fotos gratuito para Mac",
-    "ar": "Louppe — تطبيق مجاني لعرض الصور وفرزها على Mac"
-  },
-  "Free, open-source photo viewer and culling app for Mac. Browse JPEG and RAW photos and review video without importing. Copy keepers or send rejects to Trash.": {
-    "en": "Free, open-source photo viewer and culling app for Mac. Browse JPEG and RAW photos and review video without importing. Copy keepers or send rejects to Trash.",
-    "es": "Visor y selector de fotos gratuito y de código abierto para Mac. Explora fotos JPEG y RAW, y revisa vídeos sin importarlos. Copia lo que quieras conservar o envía los descartes a la papelera.",
-    "zh-Hans": "免费开源的 Mac 照片查看与筛选应用。无需导入即可浏览 JPEG、RAW 照片和视频。复制要保留的文件，或将舍弃的文件移入废纸篓。",
-    "hi": "Mac के लिए मुफ़्त, ओपन सोर्स फ़ोटो व्यूअर और छँटाई ऐप। बिना इम्पोर्ट किए JPEG और RAW फ़ोटो तथा वीडियो देखें। चुनी हुई फ़ाइलें कॉपी करें या बाकी को ट्रैश में भेजें।",
-    "pt": "Visualizador e seletor de fotos gratuito e de código aberto para Mac. Veja fotos JPEG e RAW, e revise vídeos sem importar. Copie os arquivos escolhidos ou envie os rejeitados à lixeira.",
-    "ar": "تطبيق مجاني ومفتوح المصدر لعرض الصور وفرزها على Mac. تصفّح صور JPEG وRAW وراجع الفيديو دون استيراد. انسخ الملفات المختارة أو انقل المستبعدة إلى سلة المهملات."
   },
   "photo viewer": {
     "en": "photo viewer",
@@ -2599,14 +2471,6 @@
     "pt": "alternar Galeria / Grade. com a navegação pelo teclado do macOS ativa, mover o foco",
     "ar": "التبديل بين المعرض والشبكة. عند تفعيل التنقّل بلوحة المفاتيح في macOS، ينتقل التركيز"
   },
-  "free, open-source photo culling. no import, no subscription. review RAW and JPEG photos and video, then keep the best": {
-    "en": "free, open-source photo culling. no import, no subscription. review RAW and JPEG photos and video, then keep the best",
-    "es": "selección de fotos gratis y de código abierto. sin importar ni suscribirte. elige tus mejores RAW, JPEG y vídeos",
-    "zh-Hans": "免费开源的照片筛选工具，无需导入或订阅。查看 RAW 和 JPEG 照片及视频，选出最好的",
-    "hi": "मुफ़्त, ओपन सोर्स फ़ोटो छँटाई। न आयात, न सदस्यता। RAW और JPEG फ़ोटो और वीडियो देखें, फिर सबसे अच्छे चुनें",
-    "pt": "seleção de fotos grátis e de código aberto. sem importar nem assinar. veja RAW, JPEG e vídeos e guarde os melhores",
-    "ar": "فرز صور مجاني ومفتوح المصدر. بلا استيراد أو اشتراك. راجع صور RAW وJPEG والفيديو واحتفظ بالأفضل"
-  },
   "choose a key to see what it does. try ⌘ and ⇧. change any key in Settings": {
     "en": "choose a key to see what it does. try ⌘ and ⇧. change any key in Settings",
     "es": "pulsa una tecla para ver su función. prueba ⌘ y ⇧. reasigna en Ajustes",
@@ -2622,14 +2486,6 @@
     "hi": "फ़ोटो, वीडियो और ऑडियो",
     "pt": "fotos, vídeos e áudio",
     "ar": "الصور والفيديو والصوت"
-  },
-  "Gallery shows one photo at a time; Grid is a contact sheet": {
-    "en": "Gallery shows one photo at a time; Grid is a contact sheet",
-    "es": "en Galería, una foto. en Cuadrícula, una hoja de contactos",
-    "zh-Hans": "图库一次显示一张照片，网格像一张印样",
-    "hi": "गैलरी में एक-एक फ़ोटो देखें। ग्रिड एक कॉन्टैक्ट शीट है",
-    "pt": "na Galeria, uma foto por vez. na Grade, uma folha de contato",
-    "ar": "يعرض المعرض صورة واحدة كل مرة، وتعرض الشبكة الصور كمصغّرات"
   },
   "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together": {
     "en": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together",
@@ -2655,14 +2511,6 @@
     "pt": "filtre fotos Fuji por simulação de filme",
     "ar": "رشّح صور Fuji حسب محاكاة الأفلام"
   },
-  "review an Apple Photos library or album without exporting": {
-    "en": "review an Apple Photos library or album without exporting",
-    "es": "revisa tu fototeca o un álbum de Apple Photos sin exportar",
-    "zh-Hans": "无需导出即可查看 Apple Photos 图库或相簿",
-    "hi": "Apple Photos लाइब्रेरी या ऐल्बम बिना एक्सपोर्ट किए देखें",
-    "pt": "revise a fototeca ou um álbum do Apple Photos sem exportar",
-    "ar": "راجع مكتبة Apple Photos أو ألبومًا دون تصدير"
-  },
   "check focus at 100%, with histogram and clipping": {
     "en": "check focus at 100%, with histogram and clipping",
     "es": "enfoque al 100%, con histograma y recorte",
@@ -2679,14 +2527,6 @@
     "pt": "sinalize ISO alto, obturador lento e altas luzes ou sombras recortadas",
     "ar": "ارصد ISO المرتفع وبطء الغالق وفقدان تفاصيل الإضاءة أو الظلال"
   },
-  "find duplicates and bursts. nothing changes automatically": {
-    "en": "find duplicates and bursts. nothing changes automatically",
-    "es": "detecta duplicados y ráfagas. nada cambia automáticamente",
-    "zh-Hans": "查找重复照片和连拍组，不会自动改动",
-    "hi": "डुप्लिकेट और फ़ोटो बर्स्ट खोजें। कुछ भी अपने आप नहीं बदलता",
-    "pt": "ache duplicatas e sequências de fotos. nada muda automaticamente",
-    "ar": "اعثر على الصور المكرّرة وتتابعات الصور. لا شيء يتغيّر تلقائيًا"
-  },
   "browse an archive’s folders and pin them for quick reopening": {
     "en": "browse an archive’s folders and pin them for quick reopening",
     "es": "explora las carpetas del archivo y fíjalas para reabrirlas rápido",
@@ -2695,14 +2535,6 @@
     "pt": "explore pastas do acervo e fixe-as para reabrir rápido",
     "ar": "تصفّح مجلدات الأرشيف وثبّتها لإعادة فتحها بسرعة"
   },
-  "filter by decision, stars, labels, date, camera, and file type": {
-    "en": "filter by decision, stars, labels, date, camera, and file type",
-    "es": "filtra por decisión, estrellas, etiquetas, fecha, cámara y tipo de archivo",
-    "zh-Hans": "按决定、星级、标签、日期、相机和文件类型筛选",
-    "hi": "फ़ैसले, सितारे, लेबल, तारीख, कैमरा और फ़ाइल प्रकार से फ़िल्टर करें",
-    "pt": "filtre por decisão, estrelas, etiquetas, data, câmera e tipo de arquivo",
-    "ar": "صفِّ حسب القرار والنجوم والتسميات والتاريخ والكاميرا ونوع الملف"
-  },
   "rename and organize files with a preview and undo": {
     "en": "rename and organize files with a preview and undo",
     "es": "renombra y organiza. puedes previsualizar y deshacer",
@@ -2710,22 +2542,6 @@
     "hi": "नाम बदलें, फ़ाइलें व्यवस्थित करें। पूर्वावलोकन और पूर्ववत",
     "pt": "renomeie e organize com prévia e opção de desfazer",
     "ar": "أعد تسمية الملفات ونظّمها مع المعاينة وإمكانية التراجع"
-  },
-  "export copies your keepers, or writes XMP for your editor": {
-    "en": "export copies your keepers, or writes XMP for your editor",
-    "es": "exporta copias de tus elegidas o escribe XMP para tu editor",
-    "zh-Hans": "导出保留文件的副本，或为编辑软件写入 XMP",
-    "hi": "चुनी फ़ाइलों की कॉपी निर्यात करें या एडिटर के लिए XMP लिखें",
-    "pt": "exporte cópias das escolhidas ou grave XMP para seu editor",
-    "ar": "صدّر نسخًا من مختاراتك أو اكتب XMP لبرنامج التحرير"
-  },
-  "marking no never deletes. Clean Up to Trash is a separate step": {
-    "en": "marking no never deletes. Clean Up to Trash is a separate step",
-    "es": "marcar «no» no borra. usa Clean Up para enviar a la papelera",
-    "zh-Hans": "标记舍弃不会删除文件，需另用“清理”移入废纸篓",
-    "hi": "न रखने का निशान फ़ाइल नहीं मिटाता। ट्रैश में भेजने के लिए अलग से Clean Up करें",
-    "pt": "marcar “não” não apaga. use Clean Up para enviar à lixeira",
-    "ar": "الاستبعاد لا يحذف الملفات. النقل إلى السلة عبر Clean Up خطوة منفصلة"
   },
   "no account and no app analytics. free, MIT licensed": {
     "en": "no account and no app analytics. free, MIT licensed",
@@ -3342,5 +3158,245 @@
     "hi": "जब तक आप साझा करें नहीं चुनते, कुछ नहीं भेजा जाता, और बंद करने के बाद कुछ नया नहीं भेजा जाता। होम के अंत में Support Louppe में कभी भी अपनी पसंद बदलें। अगर आप इसे बाद में चालू करते हैं, तो ऐप उन बातों की गिनतियाँ भेजता है जो पहले हो चुकी हैं",
     "pt": "nada é enviado até você escolher Compartilhar, e nada novo é enviado depois que você desativa. mude sua escolha quando quiser em Support Louppe, no fim da tela inicial. se você ativar depois, o app envia as contagens do que já aconteceu",
     "ar": "لا يُرسل أي شيء حتى تختار المشاركة، ولا يُرسل أي شيء جديد بعد إيقافها. غيّر اختيارك في أي وقت من Support Louppe في نهاية الشاشة الرئيسية. إذا شغّلتها لاحقًا، يرسل التطبيق أعداد ما حدث بالفعل"
+  },
+  "louppe | pick your best photos fast, free photo sorter for Mac": {
+    "en": "louppe | pick your best photos fast, free photo sorter for Mac",
+    "es": "Louppe | elige tus mejores fotos rápido, gratis para Mac",
+    "zh-Hans": "Louppe | 快速挑出最好的照片，免费的 Mac 照片筛选工具",
+    "hi": "Louppe | अपनी सबसे अच्छी फ़ोटो जल्दी चुनें, Mac के लिए मुफ़्त",
+    "pt": "Louppe | escolha suas melhores fotos rápido, grátis para Mac",
+    "ar": "Louppe | اختر أفضل صورك بسرعة، مجانًا على Mac"
+  },
+  "Too many photos? Open a folder, keep the good ones with one key, and copy them out. Free, open-source photo culling for Mac. JPEG, RAW, and video, no import.": {
+    "en": "Too many photos? Open a folder, keep the good ones with one key, and copy them out. Free, open-source photo culling for Mac. JPEG, RAW, and video, no import.",
+    "es": "¿Demasiadas fotos? Abre una carpeta, quédate con las buenas con una tecla y cópialas. Selección de fotos gratis y de código abierto para Mac. JPEG, RAW y vídeo, sin importar.",
+    "zh-Hans": "照片太多？打开文件夹，按一个键留下好照片，再复制出来。免费开源的 Mac 照片筛选工具，支持 JPEG、RAW 和视频，无需导入。",
+    "hi": "बहुत ज़्यादा फ़ोटो? फ़ोल्डर खोलें, एक कुंजी से अच्छी फ़ोटो रखें और उन्हें कॉपी करें। Mac के लिए मुफ़्त, ओपन सोर्स फ़ोटो छँटाई। JPEG, RAW और वीडियो, बिना आयात के।",
+    "pt": "Fotos demais? Abra uma pasta, fique com as boas com uma tecla e copie. Seleção de fotos grátis e de código aberto para Mac. JPEG, RAW e vídeo, sem importar.",
+    "ar": "صور كثيرة جدًا؟ افتح مجلدًا، واحتفظ بالجيد منها بمفتاح واحد، ثم انسخها. فرز صور مجاني ومفتوح المصدر على Mac. يدعم JPEG وRAW والفيديو دون استيراد."
+  },
+  "pick your best": {
+    "en": "pick your best",
+    "es": "elige tus mejores",
+    "zh-Hans": "快速挑出",
+    "hi": "अपनी सबसे अच्छी फ़ोटो",
+    "pt": "escolha suas melhores",
+    "ar": "اختر أفضل صورك"
+  },
+  "photos, fast": {
+    "en": "photos, fast",
+    "es": "fotos, rápido",
+    "zh-Hans": "最好的照片",
+    "hi": "जल्दी चुनें",
+    "pt": "fotos, rápido",
+    "ar": "بسرعة"
+  },
+  "hey, Alex here. I made Louppe to get from too many photos and videos to the good ones, quickly. it’s a free, open-source photo viewer and sorter for Mac": {
+    "en": "hey, Alex here. I made Louppe to get from too many photos and videos to the good ones, quickly. it’s a free, open-source photo viewer and sorter for Mac",
+    "es": "hola, soy Alex. hice Louppe para pasar rápido de demasiadas fotos y vídeos a los que valen la pena. es un visor y organizador de fotos para Mac, gratis y de código abierto",
+    "zh-Hans": "你好，我是 Alex。我做 Louppe，是为了从太多的照片和视频里快速挑出好的。它是免费开源的 Mac 照片查看与筛选工具",
+    "hi": "नमस्ते, मैं Alex हूँ। मैंने Louppe इसलिए बनाया कि बहुत सारी फ़ोटो और वीडियो में से अच्छी चीज़ें जल्दी चुनी जा सकें। यह Mac के लिए मुफ़्त, ओपन सोर्स फ़ोटो व्यूअर और छँटाई ऐप है",
+    "pt": "oi, aqui é o Alex. fiz o Louppe para ir rápido do excesso de fotos e vídeos aos que valem a pena. é um visualizador e organizador de fotos para Mac, grátis e de código aberto",
+    "ar": "مرحبًا، أنا Alex. صنعت Louppe للوصول بسرعة من كثرة الصور ومقاطع الفيديو إلى الجيد منها. إنه عارض صور وأداة فرز على Mac، مجاني ومفتوح المصدر"
+  },
+  "drop it onto the Dock icon or the window and start looking. there’s no import to wait for": {
+    "en": "drop it onto the Dock icon or the window and start looking. there’s no import to wait for",
+    "es": "arrástrala al icono del Dock o a la ventana y empieza a mirar. no hay que esperar a ninguna importación",
+    "zh-Hans": "把它拖到 Dock 图标或窗口上，就可以开始看，不用等待导入",
+    "hi": "उसे Dock आइकन या विंडो पर छोड़ें और देखना शुरू करें। आयात का इंतज़ार नहीं करना पड़ता",
+    "pt": "arraste para o ícone no Dock ou para a janela e comece a olhar. não há importação para esperar",
+    "ar": "أفلته على أيقونة Dock أو على النافذة وابدأ المشاهدة. لا استيراد تنتظره"
+  },
+  "press one key": {
+    "en": "press one key",
+    "es": "pulsa una tecla",
+    "zh-Hans": "按一个键",
+    "hi": "एक कुंजी दबाएँ",
+    "pt": "aperte uma tecla",
+    "ar": "اضغط مفتاحًا واحدًا"
+  },
+  "F for yes, D for no, and the next photo comes up. add stars or color labels only if you want them": {
+    "en": "F for yes, D for no, and the next photo comes up. add stars or color labels only if you want them",
+    "es": "F para sí, D para no, y aparece la siguiente foto. añade estrellas o etiquetas de color solo si quieres",
+    "zh-Hans": "F 表示保留，D 表示舍弃，随后显示下一张。星级和颜色标签想用再用",
+    "hi": "हाँ के लिए F, नहीं के लिए D, और अगली फ़ोटो आ जाती है। सितारे या रंग लेबल चाहें तभी जोड़ें",
+    "pt": "F para sim, D para não, e a próxima foto aparece. adicione estrelas ou etiquetas de cor só se quiser",
+    "ar": "F لنعم، وD للا، ثم تظهر الصورة التالية. أضف النجوم أو التصنيفات اللونية إن أردت فقط"
+  },
+  "take the good ones": {
+    "en": "take the good ones",
+    "es": "llévate las buenas",
+    "zh-Hans": "带走好照片",
+    "hi": "अच्छी फ़ोटो ले जाएँ",
+    "pt": "leve as boas",
+    "ar": "خذ الجيد منها"
+  },
+  "copy them to a folder. the originals stay where they are": {
+    "en": "copy them to a folder. the originals stay where they are",
+    "es": "cópialas a una carpeta. los originales se quedan donde están",
+    "zh-Hans": "把它们复制到文件夹，原始文件留在原处",
+    "hi": "उन्हें किसी फ़ोल्डर में कॉपी करें। मूल फ़ाइलें अपनी जगह रहती हैं",
+    "pt": "copie para uma pasta. os originais ficam onde estão",
+    "ar": "انسخها إلى مجلد. تبقى الملفات الأصلية في مكانها"
+  },
+  "choose faster with": {
+    "en": "choose faster with",
+    "es": "elige más rápido con",
+    "zh-Hans": "使用键盘",
+    "hi": "ज़्यादा तेज़ी से चुनें",
+    "pt": "escolha mais rápido com",
+    "ar": "اختر أسرع باستخدام"
+  },
+  "what helps you": {
+    "en": "what helps you",
+    "es": "lo que te ayuda",
+    "zh-Hans": "这些功能帮你",
+    "hi": "तेज़ी से चुनने में",
+    "pt": "o que ajuda você",
+    "ar": "ما يساعدك"
+  },
+  "choose faster": {
+    "en": "choose faster",
+    "es": "a elegir más rápido",
+    "zh-Hans": "选得更快",
+    "hi": "क्या मदद करता है",
+    "pt": "a escolher mais rápido",
+    "ar": "على الاختيار أسرع"
+  },
+  "photos, video, and audio in one pass": {
+    "en": "photos, video, and audio in one pass",
+    "es": "fotos, vídeos y audio de una pasada",
+    "zh-Hans": "照片、视频和音频一次看完",
+    "hi": "फ़ोटो, वीडियो और ऑडियो एक ही बार में",
+    "pt": "fotos, vídeos e áudio de uma vez só",
+    "ar": "الصور والفيديو والصوت في مرة واحدة"
+  },
+  "look closely at one photo in Gallery, or pick from many at once in Grid": {
+    "en": "look closely at one photo in Gallery, or pick from many at once in Grid",
+    "es": "mira de cerca una foto en Gallery o elige entre muchas a la vez en Grid",
+    "zh-Hans": "在 Gallery 中细看一张照片，或在 Grid 中从多张里挑选",
+    "hi": "Gallery में एक फ़ोटो ध्यान से देखें, या Grid में एक साथ कई में से चुनें",
+    "pt": "olhe uma foto de perto na Gallery ou escolha entre muitas de uma vez na Grid",
+    "ar": "دقّق في صورة واحدة في Gallery، أو اختر من بين صور كثيرة معًا في Grid"
+  },
+  "choose from an Apple Photos library or album without exporting it first": {
+    "en": "choose from an Apple Photos library or album without exporting it first",
+    "es": "elige de una fototeca o un álbum de Fotos de Apple sin exportarlo antes",
+    "zh-Hans": "直接从 Apple 照片图库或相簿中挑选，无需先导出",
+    "hi": "Apple Photos की लाइब्रेरी या ऐल्बम में से सीधे चुनें, पहले निर्यात किए बिना",
+    "pt": "escolha de uma fototeca ou de um álbum do Fotos da Apple sem exportar antes",
+    "ar": "اختر من مكتبة أو ألبوم في تطبيق الصور من Apple دون تصديره أولًا"
+  },
+  "find the sharp one": {
+    "en": "find the sharp one",
+    "es": "encuentra la nítida",
+    "zh-Hans": "找到最清晰的那张",
+    "hi": "सबसे साफ़ फ़ोटो पहचानें",
+    "pt": "encontre a mais nítida",
+    "ar": "اعثر على الصورة الأوضح"
+  },
+  "find duplicates and bursts, then keep the best one. nothing changes automatically": {
+    "en": "find duplicates and bursts, then keep the best one. nothing changes automatically",
+    "es": "encuentra duplicados y ráfagas y quédate con la mejor. nada cambia automáticamente",
+    "zh-Hans": "找出重复照片和连拍，再留下最好的一张。不会自动更改任何内容",
+    "hi": "डुप्लिकेट और बर्स्ट ढूँढें, फिर सबसे अच्छी फ़ोटो रखें। अपने आप कुछ नहीं बदलता",
+    "pt": "encontre duplicatas e sequências e fique com a melhor. nada muda automaticamente",
+    "ar": "اعثر على الصور المكررة واللقطات المتتابعة، ثم احتفظ بالأفضل. لا يتغير شيء تلقائيًا"
+  },
+  "get around a big folder": {
+    "en": "get around a big folder",
+    "es": "muévete por una carpeta grande",
+    "zh-Hans": "在大文件夹中快速查找",
+    "hi": "बड़े फ़ोल्डर में आसानी से खोजें",
+    "pt": "ache o que procura em uma pasta grande",
+    "ar": "تنقّل في مجلد كبير"
+  },
+  "see only what you need, by decision, stars, labels, date, camera, or file type": {
+    "en": "see only what you need, by decision, stars, labels, date, camera, or file type",
+    "es": "mira solo lo que necesitas, por decisión, estrellas, etiquetas, fecha, cámara o tipo de archivo",
+    "zh-Hans": "只看需要的内容，可按决定、星级、标签、日期、相机或文件类型筛选",
+    "hi": "सिर्फ़ ज़रूरत की फ़ाइलें देखें, निर्णय, सितारों, लेबल, तारीख, कैमरे या फ़ाइल प्रकार के अनुसार",
+    "pt": "veja só o que precisa, por decisão, estrelas, etiquetas, data, câmera ou tipo de arquivo",
+    "ar": "اعرض ما تحتاج إليه فقط، حسب القرار أو النجوم أو التصنيفات أو التاريخ أو الكاميرا أو نوع الملف"
+  },
+  "keep the good ones, clear out the rest": {
+    "en": "keep the good ones, clear out the rest",
+    "es": "quédate con las buenas y despeja el resto",
+    "zh-Hans": "留下好的，清走其余的",
+    "hi": "अच्छी रखें, बाकी हटाएँ",
+    "pt": "fique com as boas e limpe o resto",
+    "ar": "احتفظ بالجيد وتخلّص من الباقي"
+  },
+  "copy your keepers to a folder, or write XMP for your editor": {
+    "en": "copy your keepers to a folder, or write XMP for your editor",
+    "es": "copia tus elegidas a una carpeta o escribe XMP para tu editor",
+    "zh-Hans": "把保留的文件复制到文件夹，或为编辑软件写入 XMP",
+    "hi": "चुनी हुई फ़ाइलें किसी फ़ोल्डर में कॉपी करें या एडिटर के लिए XMP लिखें",
+    "pt": "copie as escolhidas para uma pasta ou grave XMP para seu editor",
+    "ar": "انسخ مختاراتك إلى مجلد أو اكتب XMP لبرنامج التحرير"
+  },
+  "send the rest to the Trash with Clean Up when you’re ready. marking no never deletes a file": {
+    "en": "send the rest to the Trash with Clean Up when you’re ready. marking no never deletes a file",
+    "es": "envía el resto a la papelera con Clean Up cuando quieras. marcar no nunca borra un archivo",
+    "zh-Hans": "准备好后，用 Clean Up 把其余文件移入废纸篓。标记舍弃不会删除文件",
+    "hi": "जब तैयार हों, Clean Up से बाकी फ़ाइलें ट्रैश में भेजें। न रखने का निशान लगाने से कोई फ़ाइल नहीं हटती",
+    "pt": "envie o resto à lixeira com o Clean Up quando quiser. marcar não nunca apaga um arquivo",
+    "ar": "انقل الباقي إلى سلة المهملات عبر Clean Up عندما تكون مستعدًا. وضع علامة لا لا يحذف أي ملف"
+  },
+  "free, private, and open source": {
+    "en": "free, private, and open source",
+    "es": "gratis, privado y de código abierto",
+    "zh-Hans": "免费、私密、开源",
+    "hi": "मुफ़्त, निजी और ओपन सोर्स",
+    "pt": "grátis, privado e de código aberto",
+    "ar": "مجاني وخاص ومفتوح المصدر"
+  },
+  "made by Alex": {
+    "en": "made by Alex",
+    "es": "hecho por Alex",
+    "zh-Hans": "由 Alex 制作",
+    "hi": "Alex ने बनाया",
+    "pt": "feito por Alex",
+    "ar": "من صنع Alex"
+  },
+  "I’m an artist, and I made Louppe to get through my own photos. it’s free for everyone. if it saves you time too, you can support my work": {
+    "en": "I’m an artist, and I made Louppe to get through my own photos. it’s free for everyone. if it saves you time too, you can support my work",
+    "es": "soy artista e hice Louppe para poder con mis propias fotos. es gratis para todos. si a ti también te ahorra tiempo, puedes apoyar mi trabajo",
+    "zh-Hans": "我是一名艺术家，做 Louppe 是为了整理我自己的照片。它对所有人免费。如果它也帮你省了时间，可以支持我的工作",
+    "hi": "मैं कलाकार हूँ और मैंने Louppe अपनी ही फ़ोटो छाँटने के लिए बनाया। यह सबके लिए मुफ़्त है। अगर इससे आपका भी समय बचता है, तो आप मेरे काम का समर्थन कर सकते हैं",
+    "pt": "sou artista e fiz o Louppe para dar conta das minhas próprias fotos. ele é grátis para todos. se também poupar seu tempo, você pode apoiar meu trabalho",
+    "ar": "أنا فنان، وصنعت Louppe لأفرز صوري الكثيرة. إنه مجاني للجميع. إذا وفّر وقتك أنت أيضًا، يمكنك دعم عملي"
+  },
+  "write to me": {
+    "en": "write to me",
+    "es": "escríbeme",
+    "zh-Hans": "写信给我",
+    "hi": "मुझे लिखें",
+    "pt": "escreva para mim",
+    "ar": "راسلني"
+  },
+  "see my other work": {
+    "en": "see my other work",
+    "es": "mira mis otros trabajos",
+    "zh-Hans": "看看我的其他作品",
+    "hi": "मेरा बाकी काम देखें",
+    "pt": "veja meus outros trabalhos",
+    "ar": "شاهد أعمالي الأخرى"
+  },
+  "support my work": {
+    "en": "support my work",
+    "es": "apoya mi trabajo",
+    "zh-Hans": "支持我的工作",
+    "hi": "मेरे काम का समर्थन करें",
+    "pt": "apoie meu trabalho",
+    "ar": "ادعم عملي"
+  },
+  "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together, so you can choose once for both": {
+    "en": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together, so you can choose once for both",
+    "es": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, AVIF. los pares RAW+JPEG van juntos, así que puedes elegir una sola vez para los dos",
+    "zh-Hans": "支持 RAW、JPEG、HEIC、HIF（富士、佳能、索尼）、JPEG XL、TIFF、PNG、WebP 和 AVIF。RAW+JPEG 成对显示，一次就能选好两个文件",
+    "hi": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP और AVIF। RAW+JPEG जोड़े साथ रहते हैं, इसलिए दोनों के लिए एक ही बार चुन सकते हैं",
+    "pt": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, AVIF. pares RAW+JPEG ficam juntos, então você pode escolher uma vez só para os dois",
+    "ar": "RAW وJPEG وHEIC وHIF (Fujifilm وCanon وSony) وJPEG XL وTIFF وPNG وWebP وAVIF. تبقى أزواج RAW وJPEG معًا، فيمكنك أن تختار مرة واحدة لكليهما"
   }
 }

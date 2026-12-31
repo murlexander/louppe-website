@@ -1,6 +1,6 @@
 # Louppe website
 
-[Louppe](https://louppe.eu/) is a free, open-source photo viewer and sorter for Mac. Browse JPEG and RAW folders, choose keepers with the keyboard, and review video, audio, and text locally. This site uses static HTML, CSS, and JavaScript. Generate the blog locally from Markdown before publishing. GitHub Pages serves `main`; `CNAME` sets the domain.
+[Louppe](https://louppe.eu/) helps you quickly choose which photos and videos to keep when you have more than you need. It is a free, open-source photo viewer and sorter for Mac. This site uses static HTML, CSS, and JavaScript. Generate the blog locally from Markdown before publishing. GitHub Pages serves `main`; `CNAME` sets the domain.
 
 ## Files
 
@@ -96,7 +96,7 @@ Edit `templates/home.html` and `templates/privacy.html`, not their generated pag
 
 Published blog posts with complete translations get localized article URLs. New untranslated posts remain English, are labeled English on localized indexes, and receive no translated alternate links. For new articles, provide complete translated Markdown and metadata as described in [BLOG.md](BLOG.md); the existing shared catalog remains supported. Drafts stay in private previews. The output manifest removes withdrawn translations; blog rebuilds preserve the language sitemap.
 
-Every translated page has its own canonical URL, reciprocal `hreflang` links, an English `x-default`, localized metadata, and WebPage language data. Homepage SoftwareApplication data describes the free app without invented reviews. Public copy leads with photo viewing and sorting, explains photo culling as choosing keepers, and uses photo browser, JPEG/RAW folders, and ApolloOne alternative where those tasks are described. Use natural equivalents in each language. Keep hardware requirements, limits, and file-safety conditions alongside the workflow; search wording must match released behavior.
+Every translated page has its own canonical URL, reciprocal `hreflang` links, an English `x-default`, localized metadata, and WebPage language data. Homepage SoftwareApplication data describes the free app without invented reviews. Public copy leads with the task, choosing the good photos quickly. The words people search for stay in the title, the description, and the first lines: photo viewer and sorter for Mac, photo culling (explained as choosing keepers), photo browser, JPEG/RAW folders, and ApolloOne alternative where those tasks are described. Use natural equivalents in each language. Keep hardware requirements, limits, and file-safety conditions alongside the workflow; search wording must match released behavior.
 
 `npm test` covers analytics consent, saving and labeling collected statistics, drafts staying private, article withdrawal, and working links and pictures on every built page. `npm run preview:blog` includes all languages. GitHub Pages publishes only after changes are committed and pushed to `main`.
 
