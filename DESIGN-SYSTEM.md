@@ -4,12 +4,13 @@ Static HTML, CSS, and JavaScript; Markdown-generated blog. Approved 26 September
 
 ## Voice
 
-- Address people working with photos, video, and audio
+- One task: getting from too many photos and videos to the good ones, quickly. Each heading and line says how a feature helps with that, before it names the feature
+- Alex speaks as “I”, and greets once per page (“hey, Alex here”). Never “we”. Requirements, limits, file safety, and privacy stay plain and exact
 - Display all website text in lowercase, including proper nouns, technical names, blog articles, and privacy copy. Preserve source spelling and case-sensitive examples
 - Use Oxford commas, including headings and metadata
 - Use periods between sentences; omit trailing periods in headings, lines, and paragraphs
 - Keep copy practical and concise; omit repeated hints and captions
-- Credit “made by an artist” and “an independent project by Alex Markin”
+- Close with “made by Alex”: why he made Louppe, that it’s free, and that people can support his work if it saves them time
 
 ## Appearance
 
@@ -32,7 +33,7 @@ Static HTML, CSS, and JavaScript; Markdown-generated blog. Approved 26 September
 ## Content and controls
 
 - Header: wordmark, blog, source links, and a native language picker that keeps the current page
-- Hero: product purpose, primary Mac App Store download, and Apple-silicon/macOS requirements. Place “or: github, homebrew” directly below the button, before hardware requirements
+- Hero: the task as the headline, Alex’s own line under it with the search words (“photo viewer and sorter for Mac”), primary Mac App Store download, and Apple-silicon/macOS requirements. Place “or: github, homebrew” directly below the button, before hardware requirements
 - One viewer with lowercase try it/Gallery/Grid/Demo controls; no autoplay
 - “Try it” is the first view: a real review of 24 photos in a 24:13 window drawn in the page. F and D mark Yes and No, the same key again unmarks, and a new mark moves on, as in the released app. Show only what the released app does
 - The session's keys sit above the photo so they are on screen before any scrolling. F and D work from anywhere on the page only while the session or its F and D keys are on screen and focus is on the page, the session, or the view tabs; arrows, Space, and G need focus inside it; Tab, Escape, and browser shortcuts stay with the browser. Keys match by position on the keyboard, as in the app, so they work on every layout. Arrows keep their direction in Arabic, as in the app
@@ -47,7 +48,7 @@ Static HTML, CSS, and JavaScript; Markdown-generated blog. Approved 26 September
 - Keyboard: clickable review, Command, and Shift keys; one concise explanation, allowing longer media-dependent actions
 - Above 600px: proportional 15-unit keyboard; below: compact pad. No horizontal scrolling or key captions
 - Keys sit on the page with uniform 1px borders, no backing panel, and no raised edges
-- Closing Mac App Store download with GitHub and Homebrew alternatives, artist credit, contact, and support links
+- Closing Mac App Store download with GitHub and Homebrew alternatives, then Alex’s own section with contact, portfolio, and support links
 - No “how it works” navigation, installation instructions, or visible release-preview notices
 - Preserve canonical/search/social metadata. Primary download metadata points to the Mac App Store; GitHub alternatives retain the latest-release URL
 - Translate page copy, accessible labels, and interactive descriptions. Arabic pages use right-to-left flow; the physical Mac keyboard stays left-to-right

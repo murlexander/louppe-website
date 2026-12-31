@@ -309,7 +309,7 @@ export function summarize(rows, envelopes, now = new Date(), check = { suspects:
   const storeRange = pickRange(rows, { source: store, metric: 'units' }, 9999);
   if (storeRange) {
     const web = match(rows, { source: store, granularity: 'range', metric: 'units', dimension: 'domain_referrer', dimension_value: 'louppe.eu' }).find((r) => r.period_start === storeRange.period_start && r.period_end === storeRange.period_end);
-    const gaLife = match(rows, { source: 'ga4', granularity: 'range', metric: 'louppe_download_event_count', dimension: 'download_method', dimension_value: 'app_store' }).sort((a, b) => b.period_end.localeCompare(a.period_end) || a.period_start.localeCompare(b.period_start))[0];
+    const gaLife = pickRange(rows, { source: 'ga4', metric: 'louppe_download_event_count', dimension: 'download_method', dimension_value: 'app_store' }, 9999);
     line(`Since Store release (${storeRange.period_start}…${storeRange.period_end}, the last day Apple has processed): ${fmt(storeRange.value)} Store first-time downloads, ${fmt(web?.value ?? null)} of them referred by louppe.eu. GA4 recorded ${fmt(gaLife?.value ?? null)} consented App Store clicks (${gaLife ? `${gaLife.period_start}…${gaLife.period_end}` : '—'}).`);
     line();
   }

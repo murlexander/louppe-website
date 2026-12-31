@@ -279,14 +279,6 @@
     "pt": "da pasta aos arquivos escolhidos",
     "ar": "من المجلد إلى الملفات المختارة"
   },
-  "start with a folder": {
-    "en": "start with a folder",
-    "es": "empieza con una carpeta",
-    "zh-Hans": "从文件夹开始",
-    "hi": "फ़ोल्डर से शुरू करें",
-    "pt": "comece com uma pasta",
-    "ar": "ابدأ بمجلد"
-  },
   "open photos, video, and audio without a catalog import": {
     "en": "open photos, video, and audio without a catalog import",
     "es": "abre fotos, vídeos y audio sin importarlos a un catálogo",
@@ -310,22 +302,6 @@
     "hi": "रखना है या नहीं तय करें, सितारे और रंग लेबल जोड़ें",
     "pt": "marque sim ou não, adicione estrelas e etiquetas de cor",
     "ar": "حدّد الاحتفاظ أو الاستبعاد وأضف النجوم والتصنيفات اللونية"
-  },
-  "take your keepers": {
-    "en": "take your keepers",
-    "es": "llévate tus archivos elegidos",
-    "zh-Hans": "导出精选文件",
-    "hi": "चुनी गई फ़ाइलें निर्यात करें",
-    "pt": "exporte os arquivos escolhidos",
-    "ar": "صدّر ملفاتك المختارة"
-  },
-  "export copies by default. originals stay in place": {
-    "en": "export copies by default. originals stay in place",
-    "es": "la exportación copia por defecto. los originales se quedan en su sitio",
-    "zh-Hans": "默认导出副本。原始文件保留在原位置",
-    "hi": "निर्यात डिफ़ॉल्ट रूप से कॉपी करता है। मूल फ़ाइलें अपने स्थान पर रहती हैं",
-    "pt": "a exportação copia por padrão. os originais ficam no lugar",
-    "ar": "التصدير ينسخ الملفات افتراضيًا. تبقى الملفات الأصلية في مكانها"
   },
   "review with": {
     "en": "review with",
@@ -391,22 +367,6 @@
     "pt": "marcar sim",
     "ar": "تحديد الاحتفاظ"
   },
-  "review tools": {
-    "en": "review tools",
-    "es": "herramientas de revisión",
-    "zh-Hans": "筛选工具",
-    "hi": "समीक्षा के उपकरण",
-    "pt": "ferramentas de revisão",
-    "ar": "أدوات المراجعة"
-  },
-  "and file actions": {
-    "en": "and file actions",
-    "es": "y acciones sobre archivos",
-    "zh-Hans": "与文件操作",
-    "hi": "और फ़ाइल कार्रवाइयाँ",
-    "pt": "e ações de arquivos",
-    "ar": "وإجراءات الملفات"
-  },
   "photos, video, audio, and text": {
     "en": "photos, video, audio, and text",
     "es": "fotos, vídeos, audio y texto",
@@ -439,14 +399,6 @@
     "pt": "leia texto, Markdown e arquivos estruturados junto à mídia. as prévias de texto são somente leitura, com texto selecionável e links da web e de email",
     "ar": "اقرأ النصوص وMarkdown والملفات المنظمة بجانب وسائطك. معاينات النصوص للقراءة فقط مع إمكانية تحديد النص وفتح روابط الويب والبريد"
   },
-  "zoom and compare": {
-    "en": "zoom and compare",
-    "es": "amplía y compara",
-    "zh-Hans": "放大与比较",
-    "hi": "ज़ूम करें और तुलना करें",
-    "pt": "amplie e compare",
-    "ar": "كبّر وقارن"
-  },
   "inspect at 100%, check the histogram and clipping, or use a phone-sized preview. optional cues flag high ISO, slow shutter speeds, and dark or bright areas": {
     "en": "inspect at 100%, check the histogram and clipping, or use a phone-sized preview. optional cues flag high ISO, slow shutter speeds, and dark or bright areas",
     "es": "examina al 100%, revisa el histograma y las zonas recortadas, o usa una vista de tamaño móvil. las señales opcionales indican ISO alto, velocidades lentas y zonas oscuras o claras",
@@ -462,14 +414,6 @@
     "hi": "अपने Mac पर हूबहू डुप्लिकेट, संभावित समान फ़ोटो और बर्स्ट स्थानीय रूप से खोजें। विश्लेषण रेटिंग या फ़ाइलें अपने आप नहीं बदलता",
     "pt": "encontre duplicados exatos, fotos possivelmente semelhantes e sequências de captura localmente no Mac. a análise nunca altera avaliações ou arquivos automaticamente",
     "ar": "اعثر محليًا على Mac على النسخ المتطابقة والصور المحتمل تشابهها ومجموعات التصوير المتتابع. لا يغيّر التحليل التقييمات أو الملفات تلقائيًا"
-  },
-  "filter, sort, and organise": {
-    "en": "filter, sort, and organise",
-    "es": "filtra, ordena y organiza",
-    "zh-Hans": "筛选、排序与整理",
-    "hi": "फ़िल्टर करें, क्रम दें और व्यवस्थित करें",
-    "pt": "filtre, ordene e organize",
-    "ar": "رشّح ورتّب ونظّم"
   },
   "filter by decisions, stars, labels, dates, folders, camera details, and file types. narrow dates by range, year, or date. Filter and Sort apply immediately. press Esc or click outside to close. counts use the language’s singular and plural forms and number grouping. decisions save automatically": {
     "en": "filter by decisions, stars, labels, dates, folders, camera details, and file types. narrow dates by range, year, or date. Filter and Sort apply immediately. press Esc or click outside to close. counts use the language’s singular and plural forms and number grouping. decisions save automatically",
@@ -487,14 +431,6 @@
     "pt": "Organize Source Folder mostra a estrutura antes de mover arquivos. Rename Files mostra os novos nomes e mantém juntas as famílias RAW+JPEG/XMP reconhecidas. ambas permitem desfazer durante a sessão aberta",
     "ar": "يعرض Organize Source Folder بنية المجلد قبل نقل الملفات. يعاين Rename Files الأسماء الجديدة ويحافظ على مجموعات RAW+JPEG/XMP المعروفة معًا. يمكن التراجع عن الإجراءين أثناء الجلسة المفتوحة"
   },
-  "export and clean up": {
-    "en": "export and clean up",
-    "es": "exporta y limpia",
-    "zh-Hans": "导出与清理",
-    "hi": "निर्यात करें और सफ़ाई करें",
-    "pt": "exporte e limpe",
-    "ar": "صدّر ونظّف"
-  },
   "export copies by default. you can also choose Move on the same drive, route copies to multiple folders, or write XMP sidecars for compatible editing apps": {
     "en": "export copies by default. you can also choose Move on the same drive, route copies to multiple folders, or write XMP sidecars for compatible editing apps",
     "es": "la exportación copia por defecto. también puedes elegir Move en la misma unidad, copiar a varias carpetas o escribir archivos auxiliares XMP para editores compatibles",
@@ -510,14 +446,6 @@
     "hi": "न रखने के लिए चिह्नित करने से फ़ाइल ट्रैश में नहीं जाती। Clean Up अलग कार्रवाई है जो अनचाही फ़ाइलें macOS ट्रैश में भेजती है। खुले सत्र में, फ़ाइलें ट्रैश में रहने तक इसे पूर्ववत कर सकते हैं",
     "pt": "marcar não não envia o arquivo à lixeira. Clean Up é uma ação separada que envia arquivos indesejados à lixeira do macOS. é possível desfazer durante a sessão aberta enquanto os arquivos estiverem na lixeira",
     "ar": "تحديد الاستبعاد لا ينقل الملف إلى سلة المهملات. Clean Up إجراء مستقل يرسل الملفات غير المرغوبة إلى سلة macOS. يمكنك التراجع أثناء الجلسة المفتوحة ما دامت الملفات في السلة"
-  },
-  "local, free, and open source": {
-    "en": "local, free, and open source",
-    "es": "local, gratis y de código abierto",
-    "zh-Hans": "本机运行、免费与开源",
-    "hi": "स्थानीय, मुफ़्त और ओपन सोर्स",
-    "pt": "local, grátis e de código aberto",
-    "ar": "محلي ومجاني ومفتوح المصدر"
   },
   "review with the keyboard or VoiceOver": {
     "en": "review with the keyboard or VoiceOver",
@@ -559,22 +487,6 @@
     "pt": "para Mac",
     "ar": "لـ Mac"
   },
-  "made by an artist": {
-    "en": "made by an artist",
-    "es": "creado por un artista",
-    "zh-Hans": "由艺术家制作",
-    "hi": "एक कलाकार की रचना",
-    "pt": "feito por um artista",
-    "ar": "من صنع فنان"
-  },
-  "an independent project by": {
-    "en": "an independent project by",
-    "es": "un proyecto independiente de",
-    "zh-Hans": "独立项目，作者为",
-    "hi": "यह स्वतंत्र परियोजना है, निर्माता",
-    "pt": "um projeto independente de",
-    "ar": "مشروع مستقل من"
-  },
   "contact": {
     "en": "contact",
     "es": "contactar con Alex",
@@ -582,14 +494,6 @@
     "hi": "Alex से संपर्क करें",
     "pt": "fale com Alex",
     "ar": "تواصل مع Alex"
-  },
-  "support the author": {
-    "en": "support the author",
-    "es": "apoya al autor",
-    "zh-Hans": "支持作者",
-    "hi": "निर्माता का समर्थन करें",
-    "pt": "apoie o autor",
-    "ar": "ادعم المؤلف"
   },
   "Footer navigation": {
     "en": "Footer navigation",
@@ -1967,22 +1871,6 @@
     "pt": "o Louppe aceita arquivos RAW comuns de câmera, incluindo .3FR da Hasselblad, além de JPEG, JPEG XL (.jxl), TIFF, PNG, HEIC/HEIF, WebP e AVIF. agrupe um RAW com um JPEG de mesmo nome ou, na falta dele, com um HEIC/HEIF ou JPEG XL de mesmo nome na mesma pasta. cada arquivo mantém suas decisões, estrelas e etiquetas de cor",
     "ar": "يدعم Louppe ملفات RAW الشائعة في الكاميرات، ومنها ملفات .3FR من Hasselblad، وكذلك JPEG وJPEG XL ‏(.jxl) وTIFF وPNG وHEIC/HEIF وWebP وAVIF. اجمع ملف RAW مع ملف JPEG يحمل الاسم نفسه، أو مع HEIC/HEIF أو JPEG XL بالاسم نفسه في المجلد نفسه عند عدم وجود JPEG. يحتفظ كل ملف بقراراته ونجومه وتسميات ألوانه"
   },
-  "open a folder, a memory card, or a camera on a USB cable. no catalog import": {
-    "en": "open a folder, a memory card, or a camera on a USB cable. no catalog import",
-    "es": "abre una carpeta, una tarjeta de memoria o una cámara conectada por USB. sin importar a un catálogo",
-    "zh-Hans": "打开文件夹、存储卡或用 USB 线连接的相机，无需导入目录库",
-    "hi": "फ़ोल्डर, मेमोरी कार्ड या USB केबल से जुड़ा कैमरा खोलें। कैटलॉग में आयात करने की ज़रूरत नहीं",
-    "pt": "abra uma pasta, um cartão de memória ou uma câmera conectada por USB. sem importar para um catálogo",
-    "ar": "افتح مجلدًا أو بطاقة ذاكرة أو كاميرا متصلة بكابل USB. دون استيراد إلى كتالوج"
-  },
-  "mark yes or no. add stars and color labels when you need them": {
-    "en": "mark yes or no. add stars and color labels when you need them",
-    "es": "marca sí o no. añade estrellas y etiquetas de color cuando las necesites",
-    "zh-Hans": "标记保留或舍弃，需要时再添加星级和颜色标签",
-    "hi": "रखने या न रखने के लिए चिह्नित करें। ज़रूरत पड़ने पर सितारे और रंग लेबल जोड़ें",
-    "pt": "marque sim ou não. adicione estrelas e etiquetas de cor quando precisar",
-    "ar": "حدّد الاحتفاظ أو الاستبعاد. أضف النجوم والتصنيفات اللونية عند الحاجة"
-  },
   "choose a key to see its default shortcut. try ⌘ and ⇧ for more. in Louppe, go to Settings → Keyboard shortcuts, select a free key, and choose Assign…": {
     "en": "choose a key to see its default shortcut. try ⌘ and ⇧ for more. in Louppe, go to Settings → Keyboard shortcuts, select a free key, and choose Assign…",
     "es": "elige una tecla para ver su atajo predeterminado. prueba ⌘ y ⇧ para ver más. en Louppe, ve a Ajustes → Atajos de teclado, selecciona una tecla libre y elige Asignar…",
@@ -2038,22 +1926,6 @@
     "hi": "कैमरे की JPEG जैसी हैं वैसी ही देखें या RAW+JPEG जोड़ों के साथ काम करें। रखने या न रखने के लिए चिह्नित करें, फिर चुनी फ़ाइलें कॉपी करें या अस्वीकृत फ़ाइलें ट्रैश में भेजने के लिए सफ़ाई इस्तेमाल करें",
     "pt": "revise os JPEGs da câmera como estão ou trabalhe com pares RAW+JPEG. marque sim ou não, depois copie as fotos escolhidas ou use Limpar para enviar as rejeitadas à lixeira",
     "ar": "راجع صور JPEG من الكاميرا كما هي أو اعمل مع أزواج RAW+JPEG. حدّد الاحتفاظ أو الاستبعاد، ثم انسخ الملفات المختارة أو استخدم تنظيف لنقل الملفات المستبعدة إلى سلة المهملات"
-  },
-  "louppe media culler | free photo, video & audio sorter for mac": {
-    "en": "louppe media culler | free photo, video & audio sorter for mac",
-    "es": "Louppe — visor y organizador de fotos gratis para Mac",
-    "zh-Hans": "Louppe — 免费的 Mac 照片查看与筛选工具",
-    "hi": "Louppe — Mac के लिए मुफ़्त फ़ोटो व्यूअर और छँटाई ऐप",
-    "pt": "Louppe — visualizador e organizador de fotos gratuito para Mac",
-    "ar": "Louppe — تطبيق مجاني لعرض الصور وفرزها على Mac"
-  },
-  "Free, open-source photo viewer and culling app for Mac. Browse JPEG and RAW photos and review video without importing. Copy keepers or send rejects to Trash.": {
-    "en": "Free, open-source photo viewer and culling app for Mac. Browse JPEG and RAW photos and review video without importing. Copy keepers or send rejects to Trash.",
-    "es": "Visor y selector de fotos gratuito y de código abierto para Mac. Explora fotos JPEG y RAW, y revisa vídeos sin importarlos. Copia lo que quieras conservar o envía los descartes a la papelera.",
-    "zh-Hans": "免费开源的 Mac 照片查看与筛选应用。无需导入即可浏览 JPEG、RAW 照片和视频。复制要保留的文件，或将舍弃的文件移入废纸篓。",
-    "hi": "Mac के लिए मुफ़्त, ओपन सोर्स फ़ोटो व्यूअर और छँटाई ऐप। बिना इम्पोर्ट किए JPEG और RAW फ़ोटो तथा वीडियो देखें। चुनी हुई फ़ाइलें कॉपी करें या बाकी को ट्रैश में भेजें।",
-    "pt": "Visualizador e seletor de fotos gratuito e de código aberto para Mac. Veja fotos JPEG e RAW, e revise vídeos sem importar. Copie os arquivos escolhidos ou envie os rejeitados à lixeira.",
-    "ar": "تطبيق مجاني ومفتوح المصدر لعرض الصور وفرزها على Mac. تصفّح صور JPEG وRAW وراجع الفيديو دون استيراد. انسخ الملفات المختارة أو انقل المستبعدة إلى سلة المهملات."
   },
   "photo viewer": {
     "en": "photo viewer",
@@ -2591,14 +2463,6 @@
     "pt": "alternar Galeria / Grade. com a navegação pelo teclado do macOS ativa, mover o foco",
     "ar": "التبديل بين المعرض والشبكة. عند تفعيل التنقّل بلوحة المفاتيح في macOS، ينتقل التركيز"
   },
-  "free, open-source photo culling. no import, no subscription. review RAW and JPEG photos and video, then keep the best": {
-    "en": "free, open-source photo culling. no import, no subscription. review RAW and JPEG photos and video, then keep the best",
-    "es": "selección de fotos gratis y de código abierto. sin importar ni suscribirte. elige tus mejores RAW, JPEG y vídeos",
-    "zh-Hans": "免费开源的照片筛选工具，无需导入或订阅。查看 RAW 和 JPEG 照片及视频，选出最好的",
-    "hi": "मुफ़्त, ओपन सोर्स फ़ोटो छँटाई। न आयात, न सदस्यता। RAW और JPEG फ़ोटो और वीडियो देखें, फिर सबसे अच्छे चुनें",
-    "pt": "seleção de fotos grátis e de código aberto. sem importar nem assinar. veja RAW, JPEG e vídeos e guarde os melhores",
-    "ar": "فرز صور مجاني ومفتوح المصدر. بلا استيراد أو اشتراك. راجع صور RAW وJPEG والفيديو واحتفظ بالأفضل"
-  },
   "choose a key to see what it does. try ⌘ and ⇧. change any key in Settings": {
     "en": "choose a key to see what it does. try ⌘ and ⇧. change any key in Settings",
     "es": "pulsa una tecla para ver su función. prueba ⌘ y ⇧. reasigna en Ajustes",
@@ -2614,22 +2478,6 @@
     "hi": "फ़ोटो, वीडियो और ऑडियो",
     "pt": "fotos, vídeos e áudio",
     "ar": "الصور والفيديو والصوت"
-  },
-  "Gallery shows one photo at a time; Grid is a contact sheet": {
-    "en": "Gallery shows one photo at a time; Grid is a contact sheet",
-    "es": "en Galería, una foto. en Cuadrícula, una hoja de contactos",
-    "zh-Hans": "图库一次显示一张照片，网格像一张印样",
-    "hi": "गैलरी में एक-एक फ़ोटो देखें। ग्रिड एक कॉन्टैक्ट शीट है",
-    "pt": "na Galeria, uma foto por vez. na Grade, uma folha de contato",
-    "ar": "يعرض المعرض صورة واحدة كل مرة، وتعرض الشبكة الصور كمصغّرات"
-  },
-  "Map shows photos and videos where they were taken. the map comes from Apple and loads only after you choose Show Map": {
-    "en": "Map shows photos and videos where they were taken. the map comes from Apple and loads only after you choose Show Map",
-    "es": "Mapa muestra las fotos y los vídeos en el lugar donde se hicieron. el mapa es de Apple y solo se carga cuando eliges Mostrar mapa",
-    "zh-Hans": "地图会在拍摄地点显示照片和视频。地图由 Apple 提供，仅在选择“显示地图”后加载",
-    "hi": "मानचित्र में फ़ोटो और वीडियो वहीं दिखते हैं जहाँ वे लिए गए थे। मानचित्र Apple का है और “मानचित्र दिखाएँ” चुनने के बाद ही लोड होता है",
-    "pt": "Mapa mostra as fotos e os vídeos no lugar onde foram feitos. o mapa é da Apple e só carrega depois que você escolhe Mostrar mapa",
-    "ar": "تعرض الخريطة الصور والفيديوهات في أماكن التقاطها. الخريطة من Apple ولا تُحمَّل إلا بعد اختيار «إظهار الخريطة»"
   },
   "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together": {
     "en": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together",
@@ -2647,22 +2495,6 @@
     "pt": "reproduza vídeo e áudio. níveis em Informações",
     "ar": "شغّل الفيديو والصوت. تجد مستويات الصوت في لوحة المعلومات"
   },
-  "cull straight from a camera on a USB cable, with nothing copied to your Mac first. it works with cameras that offer their photos over USB": {
-    "en": "cull straight from a camera on a USB cable, with nothing copied to your Mac first. it works with cameras that offer their photos over USB",
-    "es": "selecciona fotos directamente en una cámara conectada por USB, sin copiar nada antes al Mac. funciona con las cámaras que dan acceso a sus fotos por USB",
-    "zh-Hans": "直接从用 USB 线连接的相机中选片，无需先复制到 Mac。适用于可通过 USB 读取照片的相机",
-    "hi": "USB केबल से जुड़े कैमरे की फ़ोटो सीधे छाँटें, पहले Mac पर कुछ कॉपी किए बिना। यह उन कैमरों के साथ काम करता है जिनकी फ़ोटो USB से पढ़ी जा सकती हैं",
-    "pt": "escolha fotos direto de uma câmera conectada por USB, sem copiar nada antes para o Mac. funciona com câmeras que dão acesso às fotos por USB",
-    "ar": "افرز الصور مباشرة من كاميرا متصلة بكابل USB، دون نسخ أي شيء إلى Mac أولًا. يعمل ذلك مع الكاميرات التي تتيح صورها عبر USB"
-  },
-  "review an Apple Photos library or album without exporting": {
-    "en": "review an Apple Photos library or album without exporting",
-    "es": "revisa tu fototeca o un álbum de Apple Photos sin exportar",
-    "zh-Hans": "无需导出即可查看 Apple Photos 图库或相簿",
-    "hi": "Apple Photos लाइब्रेरी या ऐल्बम बिना एक्सपोर्ट किए देखें",
-    "pt": "revise a fototeca ou um álbum do Apple Photos sem exportar",
-    "ar": "راجع مكتبة Apple Photos أو ألبومًا دون تصدير"
-  },
   "check focus at 100%, with histogram and clipping": {
     "en": "check focus at 100%, with histogram and clipping",
     "es": "enfoque al 100%, con histograma y recorte",
@@ -2679,14 +2511,6 @@
     "pt": "sinalize ISO alto, obturador lento e altas luzes ou sombras recortadas",
     "ar": "ارصد ISO المرتفع وبطء الغالق وفقدان تفاصيل الإضاءة أو الظلال"
   },
-  "find duplicates and bursts. nothing changes automatically": {
-    "en": "find duplicates and bursts. nothing changes automatically",
-    "es": "detecta duplicados y ráfagas. nada cambia automáticamente",
-    "zh-Hans": "查找重复照片和连拍组，不会自动改动",
-    "hi": "डुप्लिकेट और फ़ोटो बर्स्ट खोजें। कुछ भी अपने आप नहीं बदलता",
-    "pt": "ache duplicatas e sequências de fotos. nada muda automaticamente",
-    "ar": "اعثر على الصور المكرّرة وتتابعات الصور. لا شيء يتغيّر تلقائيًا"
-  },
   "browse an archive’s folders and pin them for quick reopening": {
     "en": "browse an archive’s folders and pin them for quick reopening",
     "es": "explora las carpetas del archivo y fíjalas para reabrirlas rápido",
@@ -2694,14 +2518,6 @@
     "hi": "आर्काइव के फ़ोल्डर देखें और जल्दी दोबारा खोलने के लिए पिन करें",
     "pt": "explore pastas do acervo e fixe-as para reabrir rápido",
     "ar": "تصفّح مجلدات الأرشيف وثبّتها لإعادة فتحها بسرعة"
-  },
-  "filter by decision, stars, labels, date, camera, file type, and Fuji film simulation. or press ⌘K, type “jpeg only”, and press Return": {
-    "en": "filter by decision, stars, labels, date, camera, file type, and Fuji film simulation. or press ⌘K, type “jpeg only”, and press Return",
-    "es": "filtra por decisión, estrellas, etiquetas, fecha, cámara, tipo de archivo y simulación de película de Fuji. o pulsa ⌘K y escribe “jpeg” para ver solo ese tipo",
-    "zh-Hans": "按决定、星级、标签、日期、相机、文件类型和 Fuji 胶片模拟筛选。也可以按 ⌘K 并输入“jpeg”，只看 JPEG",
-    "hi": "फ़ैसले, सितारे, लेबल, तारीख, कैमरा, फ़ाइल प्रकार और Fuji फ़िल्म सिमुलेशन से फ़िल्टर करें। या ⌘K दबाकर “jpeg” लिखें और केवल JPEG देखें",
-    "pt": "filtre por decisão, estrelas, etiquetas, data, câmera, tipo de arquivo e simulação de filme da Fuji. ou pressione ⌘K e digite “jpeg” para ver só esse tipo",
-    "ar": "صفِّ حسب القرار والنجوم والتسميات والتاريخ والكاميرا ونوع الملف ومحاكاة أفلام Fuji. أو اضغط ⌘K واكتب “jpeg” لعرض ملفات JPEG فقط"
   },
   "to open only some files, select them in Finder and choose Open With → Louppe": {
     "en": "to open only some files, select them in Finder and choose Open With → Louppe",
@@ -2727,14 +2543,6 @@
     "pt": "renomeie e organize com prévia e opção de desfazer",
     "ar": "أعد تسمية الملفات ونظّمها مع المعاينة وإمكانية التراجع"
   },
-  "export copies your keepers, or writes XMP for your editor": {
-    "en": "export copies your keepers, or writes XMP for your editor",
-    "es": "exporta copias de tus elegidas o escribe XMP para tu editor",
-    "zh-Hans": "导出保留文件的副本，或为编辑软件写入 XMP",
-    "hi": "चुनी फ़ाइलों की कॉपी निर्यात करें या एडिटर के लिए XMP लिखें",
-    "pt": "exporte cópias das escolhidas ou grave XMP para seu editor",
-    "ar": "صدّر نسخًا من مختاراتك أو اكتب XMP لبرنامج التحرير"
-  },
   "Share… sends originals with AirDrop, Messages, or Mail. for a RAW+JPEG pair, choose the JPEG or both files": {
     "en": "Share… sends originals with AirDrop, Messages, or Mail. for a RAW+JPEG pair, choose the JPEG or both files",
     "es": "Compartir… envía los originales con AirDrop, Mensajes o Mail. de un par RAW+JPEG, elige el JPEG o los dos archivos",
@@ -2742,14 +2550,6 @@
     "hi": "साझा करें… से मूल फ़ाइलें AirDrop, Messages या Mail से भेजें। RAW+JPEG जोड़ी में से केवल JPEG या दोनों फ़ाइलें चुनें",
     "pt": "Compartilhar… envia os originais por AirDrop, Mensagens ou Mail. de um par RAW+JPEG, escolha o JPEG ou os dois arquivos",
     "ar": "ترسل «مشاركة…» الملفات الأصلية عبر AirDrop أو الرسائل أو البريد. ومن زوج RAW+JPEG اختر ملف JPEG فقط أو الملفين معًا"
-  },
-  "marking no never deletes. Clean Up to Trash is a separate step": {
-    "en": "marking no never deletes. Clean Up to Trash is a separate step",
-    "es": "marcar «no» no borra. usa Limpiar para enviar a la Papelera",
-    "zh-Hans": "标记舍弃不会删除文件，需另用“清理”移入废纸篓",
-    "hi": "न रखने का निशान फ़ाइल नहीं मिटाता। कूड़ेदान में भेजने के लिए अलग से सफ़ाई चुनें",
-    "pt": "marcar “não” não apaga. use Limpar para enviar à Lixeira",
-    "ar": "الاستبعاد لا يحذف الملفات. النقل إلى سلة المهملات عبر «تنظيف» خطوة منفصلة"
   },
   "on a camera that lets a computer delete photos, Clean Up copies each one to the Mac’s Trash, then deletes it from the camera. undo can’t put it back on the camera": {
     "en": "on a camera that lets a computer delete photos, Clean Up copies each one to the Mac’s Trash, then deletes it from the camera. undo can’t put it back on the camera",
@@ -3303,14 +3103,6 @@
     "pt": "o Louppe processa sua mídia localmente, sem conta nem análise de uso do app. todos os recursos são gratuitos e o app é de código aberto sob a licença MIT. gorjetas opcionais não desbloqueiam nada",
     "ar": "يعالج Louppe وسائطك محليًا دون حساب أو تحليلات استخدام للتطبيق. كل الميزات مجانية والتطبيق مفتوح المصدر بترخيص MIT. الإكراميات الاختيارية لا تفتح أي ميزات"
   },
-  "drop a folder onto the Dock icon or review window. no catalog import": {
-    "en": "drop a folder onto the Dock icon or review window. no catalog import",
-    "es": "arrastra una carpeta al icono del Dock o a la ventana de revisión. sin importar a un catálogo",
-    "zh-Hans": "将文件夹拖到 Dock 图标或筛选窗口，无需导入目录库",
-    "hi": "फ़ोल्डर को Dock आइकन या समीक्षा विंडो पर छोड़ें। कैटलॉग में आयात करने की ज़रूरत नहीं",
-    "pt": "arraste uma pasta para o ícone no Dock ou para a janela de revisão. sem importar para um catálogo",
-    "ar": "أفلت مجلدًا على أيقونة Dock أو نافذة المراجعة. دون استيراد إلى كتالوج"
-  },
   "in Mac App Store builds, after three successful Copies on two different days, Louppe may ask once per version for a rating with Apple’s standard prompt. the counts stay on your Mac": {
     "en": "in Mac App Store builds, after three successful Copies on two different days, Louppe may ask once per version for a rating with Apple’s standard prompt. the counts stay on your Mac",
     "es": "en las versiones de Mac App Store, tras tres copias correctas en dos días distintos, Louppe puede pedir una valoración una vez por versión con el aviso estándar de Apple. los recuentos se quedan en tu Mac",
@@ -3319,30 +3111,6 @@
     "pt": "nas versões da Mac App Store, após três cópias bem-sucedidas em dois dias diferentes, o Louppe pode pedir uma avaliação uma vez por versão com o aviso padrão da Apple. as contagens ficam no seu Mac",
     "ar": "في إصدارات Mac App Store، بعد ثلاث عمليات نسخ ناجحة في يومين مختلفين، قد يطلب Louppe تقييمًا مرة واحدة لكل إصدار عبر نافذة Apple القياسية. تبقى الأعداد على جهاز Mac"
   },
-  "filter Fuji photos by film simulation": {
-    "en": "filter Fuji photos by film simulation",
-    "es": "filtra fotos Fuji por simulación de película",
-    "zh-Hans": "按胶片模拟筛选 Fuji 照片",
-    "hi": "फ़िल्म सिमुलेशन से Fuji फ़ोटो फ़िल्टर करें",
-    "pt": "filtre fotos Fuji por simulação de filme",
-    "ar": "رشّح صور Fuji حسب محاكاة الأفلام"
-  },
-  "filter by decision, stars, labels, date, camera, and file type": {
-    "en": "filter by decision, stars, labels, date, camera, and file type",
-    "es": "filtra por decisión, estrellas, etiquetas, fecha, cámara y tipo de archivo",
-    "zh-Hans": "按决定、星级、标签、日期、相机和文件类型筛选",
-    "hi": "फ़ैसले, सितारे, लेबल, तारीख, कैमरा और फ़ाइल प्रकार से फ़िल्टर करें",
-    "pt": "filtre por decisão, estrelas, etiquetas, data, câmera e tipo de arquivo",
-    "ar": "صفِّ حسب القرار والنجوم والتسميات والتاريخ والكاميرا ونوع الملف"
-  },
-  "no account and no app analytics. free, MIT licensed": {
-    "en": "no account and no app analytics. free, MIT licensed",
-    "es": "sin cuenta ni analítica de la app. gratis, licencia MIT",
-    "zh-Hans": "无需账号，无应用使用分析。免费，采用 MIT 许可证",
-    "hi": "न खाता, न ऐप एनालिटिक्स। मुफ़्त, MIT लाइसेंस के तहत",
-    "pt": "sem conta nem métricas do app. grátis, licença MIT",
-    "ar": "بلا حساب أو تحليلات استخدام. مجاني بترخيص MIT"
-  },
   "works with the keyboard and VoiceOver": {
     "en": "works with the keyboard and VoiceOver",
     "es": "funciona con teclado y VoiceOver",
@@ -3350,14 +3118,6 @@
     "hi": "कीबोर्ड और VoiceOver का समर्थन",
     "pt": "funciona com teclado e VoiceOver",
     "ar": "يدعم لوحة المفاتيح وVoiceOver"
-  },
-  "browse folders and choose keepers. no editing, maps, or synced two-photo comparison": {
-    "en": "browse folders and choose keepers. no editing, maps, or synced two-photo comparison",
-    "es": "explora carpetas y elige. sin edición, mapas ni comparación sincronizada de dos fotos",
-    "zh-Hans": "浏览文件夹，选出要保留的照片。不提供编辑、地图或双图同步比较",
-    "hi": "फ़ोल्डर देखें और चुनें क्या रखें। संपादन, नक्शे या दो फ़ोटो की सिंक्रनाइज़्ड तुलना नहीं",
-    "pt": "veja pastas e escolha o que fica. sem edição, mapas ou comparação sincronizada de duas fotos",
-    "ar": "تصفّح المجلدات واختر ما تحتفظ به. بلا تحرير أو خرائط أو مقارنة متزامنة لصورتين"
   },
   "Louppe works on your own device. it has no account, ads, app analytics, or tracking. your media, review decisions, and usage history are not sent to Alex": {
     "en": "Louppe works on your own device. it has no account, ads, app analytics, or tracking. your media, review decisions, and usage history are not sent to Alex",
@@ -3383,14 +3143,6 @@
     "pt": "o app para iPhone e iPad pede acesso à sua fototeca. ele encontra viagens pelas datas e pelos lugares das fotos e agrupa fotos parecidas, tudo no aparelho. nunca edita uma foto e não envia nada a Alex. não tem dados de uso",
     "ar": "يطلب تطبيق iPhone وiPad الوصول إلى مكتبة صورك. يجد الرحلات من تواريخ صورك وأماكنها ويجمع الصور المتشابهة، وكل ذلك على الجهاز. لا يعدّل أي صورة أبدًا، ولا يرسل أي شيء إلى Alex. ولا يتضمن إحصاءات استخدام"
   },
-  "looking through your photos downloads nothing from iCloud. when you share a photo whose original is only in iCloud, Photos first downloads it from your own iCloud library. a shared photo goes only where you send it in Apple’s share screen, never to Alex. the file may include the place where the photo was taken": {
-    "en": "looking through your photos downloads nothing from iCloud. when you share a photo whose original is only in iCloud, Photos first downloads it from your own iCloud library. a shared photo goes only where you send it in Apple’s share screen, never to Alex. the file may include the place where the photo was taken",
-    "es": "ver tus fotos no descarga nada de iCloud. cuando compartes una foto cuyo original solo está en iCloud, Fotos lo descarga antes de tu propia fototeca de iCloud. una foto compartida va solo adonde la envías en la pantalla de compartir de Apple, nunca a Alex. el archivo puede incluir el lugar donde se tomó la foto",
-    "zh-Hans": "浏览照片不会从 iCloud 下载任何内容。当您共享原件只存放在 iCloud 中的照片时，“照片”会先从您自己的 iCloud 图库下载。共享的照片只会发送到您在 Apple 共享界面中选择的地方，绝不会发送给 Alex。共享的文件可能包含照片的拍摄地点",
-    "hi": "फ़ोटो देखने से iCloud से कुछ डाउनलोड नहीं होता। जब आप ऐसी फ़ोटो शेयर करते हैं जिसकी मूल फ़ाइल सिर्फ़ iCloud में है, तो Photos पहले उसे आपकी अपनी iCloud लाइब्रेरी से डाउनलोड करता है। शेयर की गई फ़ोटो सिर्फ़ वहीं जाती है जहाँ आप उसे Apple की शेयर स्क्रीन से भेजते हैं, Alex को कभी नहीं। फ़ाइल में वह जगह भी हो सकती है जहाँ फ़ोटो खींची गई थी",
-    "pt": "ver suas fotos não baixa nada do iCloud. quando você compartilha uma foto cujo original está só no iCloud, o app Fotos a baixa antes da sua própria fototeca do iCloud. uma foto compartilhada vai só para onde você a envia na tela de compartilhamento da Apple, nunca para Alex. o arquivo pode incluir o local onde a foto foi tirada",
-    "ar": "لا ينزّل تصفّح صورك أي شيء من iCloud. عندما تشارك صورة نسختها الأصلية في iCloud فقط، ينزّلها تطبيق الصور أولًا من مكتبتك الخاصة على iCloud. ولا تذهب الصورة المشتركة إلا إلى حيث ترسلها من شاشة المشاركة من Apple، ولا تصل إلى Alex أبدًا. وقد يتضمن الملف مكان التقاط الصورة"
-  },
   "Yes and No marks, your picks, and a record of past imports are saved in the app’s own data on the device. they go when you delete the app, and may be part of your device backup": {
     "en": "Yes and No marks, your picks, and a record of past imports are saved in the app’s own data on the device. they go when you delete the app, and may be part of your device backup",
     "es": "las marcas Sí y No, tu selección y un registro de las importaciones anteriores se guardan en los datos de la app en el dispositivo. desaparecen al eliminar la app y pueden formar parte de la copia de seguridad del dispositivo",
@@ -3398,22 +3150,6 @@
     "hi": "हाँ और नहीं के चुनाव, आपकी चुनी हुई फ़ोटो और पिछले इंपोर्ट का रिकॉर्ड डिवाइस पर ऐप के अपने डेटा में सेव होते हैं। ऐप हटाने पर ये भी हट जाते हैं, और आपके डिवाइस के बैकअप में शामिल हो सकते हैं",
     "pt": "as marcações Sim e Não, suas escolhas e um registro das importações anteriores ficam nos dados do app no aparelho. eles somem quando você apaga o app e podem fazer parte do backup do aparelho",
     "ar": "تُحفظ علامات نعم ولا وما اخترته وسجل عمليات الاستيراد السابقة في بيانات التطبيق على الجهاز. تُحذف عند حذف التطبيق، وقد تكون جزءًا من النسخة الاحتياطية للجهاز"
-  },
-  "when you connect a camera or card reader, the app reads it to show previews and copies only the photos you mark into Photos. it changes nothing on the card. a short log about connected cameras and cards, such as their names, file counts, and errors, stays on the device": {
-    "en": "when you connect a camera or card reader, the app reads it to show previews and copies only the photos you mark into Photos. it changes nothing on the card. a short log about connected cameras and cards, such as their names, file counts, and errors, stays on the device",
-    "es": "cuando conectas una cámara o un lector de tarjetas, la app lo lee para mostrar previsualizaciones y copia a Fotos solo las fotos que marcas. no cambia nada en la tarjeta. un breve registro sobre las cámaras y tarjetas conectadas, como sus nombres, el número de archivos y los errores, se queda en el dispositivo",
-    "zh-Hans": "连接相机或读卡器时，应用会读取内容以显示预览，并且只把您标记的照片复制到“照片”。它不会更改卡上的任何内容。关于所连接相机和存储卡的简短日志（例如名称、文件数量和错误）只保存在设备上",
-    "hi": "जब आप कैमरा या कार्ड रीडर जोड़ते हैं, तो ऐप पूर्वावलोकन दिखाने के लिए उसे पढ़ता है और सिर्फ़ आपकी चुनी हुई फ़ोटो Photos में कॉपी करता है। यह कार्ड पर कुछ नहीं बदलता। जुड़े हुए कैमरों और कार्ड का एक छोटा लॉग, जैसे उनके नाम, फ़ाइलों की संख्या और त्रुटियाँ, डिवाइस पर ही रहता है",
-    "pt": "quando você conecta uma câmera ou um leitor de cartão, o app o lê para mostrar prévias e copia para o Fotos só as fotos que você marca. nada muda no cartão. um pequeno registro sobre câmeras e cartões conectados, como nomes, número de arquivos e erros, fica no aparelho",
-    "ar": "عند توصيل كاميرا أو قارئ بطاقات، يقرأه التطبيق لعرض المعاينات وينسخ إلى تطبيق الصور ما تعلّمه فقط. لا يغيّر أي شيء على البطاقة. ويبقى على الجهاز سجل قصير عن الكاميرات والبطاقات الموصولة، مثل أسمائها وعدد الملفات والأخطاء"
-  },
-  "the app changes your library only when you add photos to an album, import, or choose to delete photos. iOS asks before anything is deleted, and deleted photos stay in Recently Deleted for 30 days. with iCloud Photos on, Apple syncs these changes to your other devices": {
-    "en": "the app changes your library only when you add photos to an album, import, or choose to delete photos. iOS asks before anything is deleted, and deleted photos stay in Recently Deleted for 30 days. with iCloud Photos on, Apple syncs these changes to your other devices",
-    "es": "la app cambia tu fototeca solo cuando añades fotos a un álbum, importas o decides eliminar fotos. iOS pregunta antes de eliminar nada, y las fotos eliminadas permanecen 30 días entre las eliminadas recientemente. si usas Fotos en iCloud, Apple sincroniza estos cambios con tus otros dispositivos",
-    "zh-Hans": "只有在您将照片添加到相簿、导入或选择删除照片时，应用才会更改您的图库。删除前 iOS 会征求您的同意，删除的照片会在“最近删除”中保留 30 天。如果开启了 iCloud 照片，Apple 会将这些更改同步到您的其他设备",
-    "hi": "ऐप आपकी लाइब्रेरी को तभी बदलता है जब आप फ़ोटो एल्बम में जोड़ते हैं, इंपोर्ट करते हैं या फ़ोटो हटाना चुनते हैं। कुछ भी हटाने से पहले iOS पूछता है, और हटाई गई फ़ोटो 30 दिन तक हाल ही में हटाई गई फ़ोटो में रहती हैं। iCloud फ़ोटो चालू होने पर Apple ये बदलाव आपके दूसरे डिवाइस पर सिंक करता है",
-    "pt": "o app muda sua fototeca só quando você adiciona fotos a um álbum, importa ou decide apagar fotos. o iOS pergunta antes de apagar qualquer coisa, e as fotos apagadas ficam 30 dias entre os itens apagados recentemente. com o Fotos do iCloud ativado, a Apple sincroniza essas mudanças com seus outros aparelhos",
-    "ar": "لا يغيّر التطبيق مكتبتك إلا عندما تضيف صورًا إلى ألبوم أو تستورد أو تختار حذف صور. يسألك iOS قبل حذف أي شيء، وتبقى الصور المحذوفة 30 يومًا ضمن المحذوفات مؤخرًا. وعند تشغيل صور iCloud، تزامن Apple هذه التغييرات مع أجهزتك الأخرى"
   },
   "tips in the iPhone and iPad app are Apple in-app purchases and unlock no features. Apple handles the payment and tells Alex nothing about who paid": {
     "en": "tips in the iPhone and iPad app are Apple in-app purchases and unlock no features. Apple handles the payment and tells Alex nothing about who paid",
@@ -3479,22 +3215,6 @@
     "pt": "você pode pedir para ver, corrigir ou apagar os dados pessoais que Alex tem sobre você, como e-mails que enviou, e pode reclamar à autoridade de proteção de dados. os dados de uso opcionais do app e o Google Analytics neste site dependem do seu consentimento, que você pode retirar quando quiser. os dados do app são só totais, então Alex não consegue encontrar nem apagar a parte que veio de você",
     "ar": "يمكنك طلب الاطلاع على أي بيانات شخصية يحتفظ بها Alex عنك، مثل الرسائل التي أرسلتها، أو تصحيحها أو حذفها، ويمكنك تقديم شكوى إلى هيئة حماية البيانات لديك. تعتمد الإحصاءات الاختيارية في التطبيق وGoogle Analytics في هذا الموقع على موافقتك، ويمكنك سحبها في أي وقت. إحصاءات التطبيق مجاميع فقط، لذلك لا يستطيع Alex العثور على الجزء الذي جاء منك أو حذفه"
   },
-  "updated 28 December 2026 · Alex Markin ·": {
-    "en": "updated 28 December 2026 · Alex Markin ·",
-    "es": "actualizado el 28 de diciembre de 2026 · Alex Markin ·",
-    "zh-Hans": "更新于 2026 年 12 月 28 日 · Alex Markin ·",
-    "hi": "28 दिसंबर 2026 को अपडेट किया गया · Alex Markin ·",
-    "pt": "atualizado em 28 de dezembro de 2026 · Alex Markin ·",
-    "ar": "حُدّث في 28 ديسمبر 2026 · Alex Markin ·"
-  },
-  "the iPhone and iPad app asks for access to your Photos library. it finds trips from the dates and places of your photos and groups similar shots, all on the device. it never edits a photo, and your photos and marks are never sent to Alex": {
-    "en": "the iPhone and iPad app asks for access to your Photos library. it finds trips from the dates and places of your photos and groups similar shots, all on the device. it never edits a photo, and your photos and marks are never sent to Alex",
-    "es": "la app para iPhone y iPad pide acceso a tu fototeca. encuentra viajes por las fechas y los lugares de tus fotos y agrupa tomas parecidas, todo en el dispositivo. nunca edita una foto, y tus fotos y marcas nunca se envían a Alex",
-    "zh-Hans": "iPhone 和 iPad 应用会请求访问您的照片图库。它根据照片的日期和地点找出旅行，并把相似照片归为一组，全部在设备上完成。它从不编辑照片，您的照片和标记也绝不会发送给 Alex",
-    "hi": "iPhone और iPad ऐप आपकी फ़ोटो लाइब्रेरी का ऐक्सेस माँगता है। यह फ़ोटो की तारीख़ और जगह से यात्राएँ ढूँढता है और मिलती-जुलती फ़ोटो को समूह में रखता है, सब कुछ डिवाइस पर। यह कभी फ़ोटो संपादित नहीं करता, और आपकी फ़ोटो और चिह्न Alex को कभी नहीं भेजे जाते",
-    "pt": "o app para iPhone e iPad pede acesso à sua fototeca. ele encontra viagens pelas datas e pelos lugares das fotos e agrupa fotos parecidas, tudo no aparelho. nunca edita uma foto, e suas fotos e marcações nunca são enviadas a Alex",
-    "ar": "يطلب تطبيق iPhone وiPad الوصول إلى مكتبة صورك. يجد الرحلات من تواريخ صورك وأماكنها ويجمع الصور المتشابهة، وكل ذلك على الجهاز. لا يعدّل أي صورة أبدًا، ولا تُرسل صورك وعلاماتك إلى Alex أبدًا"
-  },
   "after you have marked your first photos, the app asks once whether to share anonymous stats. if you choose Share, it sends five counts to Alex through a Cloudflare Worker: that you chose to share, your first Yes or No, the first time you mark again on another day within 30 days, your first finished import, album, share, or deletion, and the first time you open a camera or card. each count is sent at most once": {
     "en": "after you have marked your first photos, the app asks once whether to share anonymous stats. if you choose Share, it sends five counts to Alex through a Cloudflare Worker: that you chose to share, your first Yes or No, the first time you mark again on another day within 30 days, your first finished import, album, share, or deletion, and the first time you open a camera or card. each count is sent at most once",
     "es": "después de que marques tus primeras fotos, la app pregunta una vez si quieres compartir datos anónimos. si eliges Compartir, envía cinco recuentos a Alex mediante un Cloudflare Worker: que elegiste compartir, tu primer Sí o No, la primera vez que vuelves a marcar otro día dentro de 30 días, tu primera importación, álbum, envío o eliminación terminados, y la primera vez que abres una cámara o tarjeta. cada recuento se envía como máximo una vez",
@@ -3518,5 +3238,317 @@
     "hi": "जब तक आप साझा करें नहीं चुनते, कुछ नहीं भेजा जाता, और बंद करने के बाद कुछ नया नहीं भेजा जाता। होम के अंत में Support Louppe में कभी भी अपनी पसंद बदलें। अगर आप इसे बाद में चालू करते हैं, तो ऐप उन बातों की गिनतियाँ भेजता है जो पहले हो चुकी हैं",
     "pt": "nada é enviado até você escolher Compartilhar, e nada novo é enviado depois que você desativa. mude sua escolha quando quiser em Support Louppe, no fim da tela inicial. se você ativar depois, o app envia as contagens do que já aconteceu",
     "ar": "لا يُرسل أي شيء حتى تختار المشاركة، ولا يُرسل أي شيء جديد بعد إيقافها. غيّر اختيارك في أي وقت من Support Louppe في نهاية الشاشة الرئيسية. إذا شغّلتها لاحقًا، يرسل التطبيق أعداد ما حدث بالفعل"
+  },
+  "updated 31 December 2026 · Alex Markin ·": {
+    "en": "updated 31 December 2026 · Alex Markin ·",
+    "es": "actualizado el 31 de diciembre de 2026 · Alex Markin ·",
+    "zh-Hans": "更新于 2026 年 12 月 31 日 · Alex Markin ·",
+    "hi": "31 दिसंबर 2026 को अपडेट किया गया · Alex Markin ·",
+    "pt": "atualizado em 31 de dezembro de 2026 · Alex Markin ·",
+    "ar": "حُدّث في 31 ديسمبر 2026 · Alex Markin ·"
+  },
+  "looking through your photos and videos downloads nothing from iCloud. when you share a photo or video whose original is only in iCloud, or tap Play on such a video, Photos first downloads it from your own iCloud library. what you share goes only where you send it in Apple’s share screen, never to Alex. the file may include the place where it was taken": {
+    "en": "looking through your photos and videos downloads nothing from iCloud. when you share a photo or video whose original is only in iCloud, or tap Play on such a video, Photos first downloads it from your own iCloud library. what you share goes only where you send it in Apple’s share screen, never to Alex. the file may include the place where it was taken",
+    "es": "ver tus fotos y vídeos no descarga nada de iCloud. cuando compartes una foto o un vídeo cuyo original solo está en iCloud, o pulsas Reproducir en un vídeo así, Fotos lo descarga antes de tu propia fototeca de iCloud. lo que compartes va solo adonde lo envías en la pantalla de compartir de Apple, nunca a Alex. el archivo puede incluir el lugar donde se tomó",
+    "zh-Hans": "浏览照片和视频不会从 iCloud 下载任何内容。当您共享原件只存放在 iCloud 中的照片或视频，或点按播放这样的视频时，“照片”会先从您自己的 iCloud 图库下载。您共享的内容只会发送到您在 Apple 共享界面中选择的地方，绝不会发送给 Alex。共享的文件可能包含拍摄地点",
+    "hi": "फ़ोटो और वीडियो देखने से iCloud से कुछ डाउनलोड नहीं होता। जब आप ऐसी फ़ोटो या ऐसा वीडियो शेयर करते हैं जिसकी मूल फ़ाइल सिर्फ़ iCloud में है, या ऐसे वीडियो पर चलाने का बटन दबाते हैं, तो Photos पहले उसे आपकी अपनी iCloud लाइब्रेरी से डाउनलोड करता है। शेयर की गई चीज़ सिर्फ़ वहीं जाती है जहाँ आप उसे Apple की शेयर स्क्रीन से भेजते हैं, Alex को कभी नहीं। फ़ाइल में वह जगह भी हो सकती है जहाँ उसे खींचा गया था",
+    "pt": "ver suas fotos e seus vídeos não baixa nada do iCloud. quando você compartilha uma foto ou um vídeo cujo original está só no iCloud, ou toca em Reproduzir em um vídeo assim, o app Fotos o baixa antes da sua própria fototeca do iCloud. o que você compartilha vai só para onde você envia na tela de compartilhamento da Apple, nunca para Alex. o arquivo pode incluir o local onde foi feito",
+    "ar": "لا ينزّل تصفّح صورك ومقاطع الفيديو أي شيء من iCloud. عندما تشارك صورة أو مقطع فيديو نسخته الأصلية في iCloud فقط، أو تضغط زر التشغيل على مقطع كهذا، ينزّلها تطبيق الصور أولًا من مكتبتك الخاصة على iCloud. ولا يذهب ما تشاركه إلا إلى حيث ترسله من شاشة المشاركة من Apple، ولا يصل إلى Alex أبدًا. وقد يتضمن الملف مكان التصوير"
+  },
+  "when you open Trips, Apple’s MapKit loads the map for the area on screen. the map opens where you took your photos, so Apple can see roughly where that is, along with your IP address. the app places your trips on the map on the device and sends Apple no photos, trip names, or dates": {
+    "en": "when you open Trips, Apple’s MapKit loads the map for the area on screen. the map opens where you took your photos, so Apple can see roughly where that is, along with your IP address. the app places your trips on the map on the device and sends Apple no photos, trip names, or dates",
+    "es": "cuando abres Viajes (Trips), MapKit de Apple carga el mapa de la zona que se ve en pantalla. el mapa se abre donde hiciste tus fotos, así que Apple puede ver más o menos dónde es, junto con tu dirección IP. la app coloca tus viajes en el mapa en el propio dispositivo y no envía a Apple fotos, nombres de viajes ni fechas",
+    "zh-Hans": "当您打开“旅行”（Trips）时，Apple 的 MapKit 会加载屏幕所示区域的地图。地图会在照片的拍摄地点打开，因此 Apple 能看到大致位置以及您的 IP 地址。应用在设备上把您的旅行标到地图上，不会向 Apple 发送照片、旅行名称或日期",
+    "hi": "जब आप यात्राएँ (Trips) खोलते हैं, तो Apple का MapKit स्क्रीन पर दिख रहे क्षेत्र का नक्शा लोड करता है। नक्शा वहीं खुलता है जहाँ आपने फ़ोटो ली थीं, इसलिए Apple मोटे तौर पर वह जगह और आपका IP पता देख सकता है। ऐप आपकी यात्राओं को डिवाइस पर ही नक्शे पर रखता है और Apple को कोई फ़ोटो, यात्रा का नाम या तारीख़ नहीं भेजता",
+    "pt": "quando você abre Viagens (Trips), o MapKit da Apple carrega o mapa da área exibida na tela. o mapa abre onde você tirou suas fotos, então a Apple consegue ver mais ou menos onde fica, além do seu endereço IP. o app coloca suas viagens no mapa no próprio aparelho e não envia à Apple fotos, nomes de viagens nem datas",
+    "ar": "عند فتح الرحلات (Trips)، يحمّل MapKit من Apple خريطة المنطقة الظاهرة على الشاشة. تُفتح الخريطة على الأماكن التي التقطت فيها صورك، لذلك يمكن لـ Apple معرفة موقعها التقريبي وعنوان IP الخاص بك. يضع التطبيق رحلاتك على الخريطة على الجهاز نفسه، ولا يرسل إلى Apple أي صور أو أسماء رحلات أو تواريخ"
+  },
+  "when you connect a camera or card reader, the app reads it to show previews and copies only the photos and videos you mark into Photos. it changes nothing on the card or camera. a short log about connected cameras and cards, such as their names, file counts, and errors, stays on the device": {
+    "en": "when you connect a camera or card reader, the app reads it to show previews and copies only the photos and videos you mark into Photos. it changes nothing on the card or camera. a short log about connected cameras and cards, such as their names, file counts, and errors, stays on the device",
+    "es": "cuando conectas una cámara o un lector de tarjetas, la app lo lee para mostrar previsualizaciones y copia a Fotos solo las fotos y los vídeos que marcas. no cambia nada en la tarjeta ni en la cámara. un breve registro sobre las cámaras y tarjetas conectadas, como sus nombres, el número de archivos y los errores, se queda en el dispositivo",
+    "zh-Hans": "连接相机或读卡器时，应用会读取内容以显示预览，并且只把您标记的照片和视频复制到“照片”。它不会更改存储卡或相机上的任何内容。关于所连接相机和存储卡的简短日志（例如名称、文件数量和错误）只保存在设备上",
+    "hi": "जब आप कैमरा या कार्ड रीडर जोड़ते हैं, तो ऐप पूर्वावलोकन दिखाने के लिए उसे पढ़ता है और सिर्फ़ आपकी चुनी हुई फ़ोटो और वीडियो Photos में कॉपी करता है। यह कार्ड या कैमरे पर कुछ नहीं बदलता। जुड़े हुए कैमरों और कार्ड का एक छोटा लॉग, जैसे उनके नाम, फ़ाइलों की संख्या और त्रुटियाँ, डिवाइस पर ही रहता है",
+    "pt": "quando você conecta uma câmera ou um leitor de cartão, o app o lê para mostrar prévias e copia para o Fotos só as fotos e os vídeos que você marca. nada muda no cartão nem na câmera. um pequeno registro sobre câmeras e cartões conectados, como nomes, número de arquivos e erros, fica no aparelho",
+    "ar": "عند توصيل كاميرا أو قارئ بطاقات، يقرأه التطبيق لعرض المعاينات وينسخ إلى تطبيق الصور ما تعلّمه فقط من صور ومقاطع فيديو. لا يغيّر أي شيء على البطاقة أو الكاميرا. ويبقى على الجهاز سجل قصير عن الكاميرات والبطاقات الموصولة، مثل أسمائها وعدد الملفات والأخطاء"
+  },
+  "the app changes your library only when you add photos or videos to an album, import, or choose to delete some. iOS asks before anything is deleted, and what you delete stays in Recently Deleted for 30 days. with iCloud Photos on, Apple syncs these changes to your other devices": {
+    "en": "the app changes your library only when you add photos or videos to an album, import, or choose to delete some. iOS asks before anything is deleted, and what you delete stays in Recently Deleted for 30 days. with iCloud Photos on, Apple syncs these changes to your other devices",
+    "es": "la app cambia tu fototeca solo cuando añades fotos o vídeos a un álbum, importas o decides eliminar algunos. iOS pregunta antes de eliminar nada, y lo que eliminas permanece 30 días entre los elementos eliminados recientemente. si usas Fotos en iCloud, Apple sincroniza estos cambios con tus otros dispositivos",
+    "zh-Hans": "只有在您将照片或视频添加到相簿、导入或选择删除时，应用才会更改您的图库。删除前 iOS 会征求您的同意，删除的内容会在“最近删除”中保留 30 天。如果开启了 iCloud 照片，Apple 会将这些更改同步到您的其他设备",
+    "hi": "ऐप आपकी लाइब्रेरी को तभी बदलता है जब आप फ़ोटो या वीडियो एल्बम में जोड़ते हैं, इंपोर्ट करते हैं या कुछ हटाना चुनते हैं। कुछ भी हटाने से पहले iOS पूछता है, और हटाई गई चीज़ें 30 दिन तक हाल ही में हटाई गई फ़ोटो में रहती हैं। iCloud फ़ोटो चालू होने पर Apple ये बदलाव आपके दूसरे डिवाइस पर सिंक करता है",
+    "pt": "o app muda sua fototeca só quando você adiciona fotos ou vídeos a um álbum, importa ou decide apagar alguns. o iOS pergunta antes de apagar qualquer coisa, e o que você apaga fica 30 dias entre os itens apagados recentemente. com o Fotos do iCloud ativado, a Apple sincroniza essas mudanças com seus outros aparelhos",
+    "ar": "لا يغيّر التطبيق مكتبتك إلا عندما تضيف صورًا أو مقاطع فيديو إلى ألبوم أو تستورد أو تختار حذف بعضها. يسألك iOS قبل حذف أي شيء، ويبقى ما تحذفه 30 يومًا ضمن المحذوفات مؤخرًا. وعند تشغيل صور iCloud، تزامن Apple هذه التغييرات مع أجهزتك الأخرى"
+  },
+  "the iPhone and iPad app asks for access to your Photos library. it finds trips from the dates and places of your photos and videos and groups similar shots, all on the device. it never edits them, and your photos, videos, and marks are never sent to Alex": {
+    "en": "the iPhone and iPad app asks for access to your Photos library. it finds trips from the dates and places of your photos and videos and groups similar shots, all on the device. it never edits them, and your photos, videos, and marks are never sent to Alex",
+    "es": "la app para iPhone y iPad pide acceso a tu fototeca. encuentra viajes por las fechas y los lugares de tus fotos y vídeos y agrupa tomas parecidas, todo en el dispositivo. nunca los edita, y tus fotos, vídeos y marcas nunca se envían a Alex",
+    "zh-Hans": "iPhone 和 iPad 应用会请求访问您的照片图库。它根据照片和视频的日期和地点找出旅行，并把相似照片归为一组，全部在设备上完成。它从不编辑照片和视频，您的照片、视频和标记也绝不会发送给 Alex",
+    "hi": "iPhone और iPad ऐप आपकी फ़ोटो लाइब्रेरी का ऐक्सेस माँगता है। यह फ़ोटो और वीडियो की तारीख़ और जगह से यात्राएँ ढूँढता है और मिलती-जुलती फ़ोटो को समूह में रखता है, सब कुछ डिवाइस पर। यह उन्हें कभी संपादित नहीं करता, और आपकी फ़ोटो, वीडियो और चिह्न Alex को कभी नहीं भेजे जाते",
+    "pt": "o app para iPhone e iPad pede acesso à sua fototeca. ele encontra viagens pelas datas e pelos lugares das fotos e dos vídeos e agrupa fotos parecidas, tudo no aparelho. nunca os edita, e suas fotos, seus vídeos e suas marcações nunca são enviados a Alex",
+    "ar": "يطلب تطبيق iPhone وiPad الوصول إلى مكتبة صورك. يجد الرحلات من تواريخ صورك ومقاطع الفيديو وأماكنها ويجمع الصور المتشابهة، وكل ذلك على الجهاز. لا يعدّلها أبدًا، ولا تُرسل صورك ومقاطعك وعلاماتك إلى Alex أبدًا"
+  },
+  "louppe | pick your best photos fast, free photo sorter for Mac": {
+    "en": "louppe | pick your best photos fast, free photo sorter for Mac",
+    "es": "Louppe | elige tus mejores fotos rápido, gratis para Mac",
+    "zh-Hans": "Louppe | 快速挑出最好的照片，免费的 Mac 照片筛选工具",
+    "hi": "Louppe | अपनी सबसे अच्छी फ़ोटो जल्दी चुनें, Mac के लिए मुफ़्त",
+    "pt": "Louppe | escolha suas melhores fotos rápido, grátis para Mac",
+    "ar": "Louppe | اختر أفضل صورك بسرعة، مجانًا على Mac"
+  },
+  "Too many photos? Open a folder, keep the good ones with one key, and copy them out. Free, open-source photo culling for Mac. JPEG, RAW, and video, no import.": {
+    "en": "Too many photos? Open a folder, keep the good ones with one key, and copy them out. Free, open-source photo culling for Mac. JPEG, RAW, and video, no import.",
+    "es": "¿Demasiadas fotos? Abre una carpeta, quédate con las buenas con una tecla y cópialas. Selección de fotos gratis y de código abierto para Mac. JPEG, RAW y vídeo, sin importar.",
+    "zh-Hans": "照片太多？打开文件夹，按一个键留下好照片，再复制出来。免费开源的 Mac 照片筛选工具，支持 JPEG、RAW 和视频，无需导入。",
+    "hi": "बहुत ज़्यादा फ़ोटो? फ़ोल्डर खोलें, एक कुंजी से अच्छी फ़ोटो रखें और उन्हें कॉपी करें। Mac के लिए मुफ़्त, ओपन सोर्स फ़ोटो छँटाई। JPEG, RAW और वीडियो, बिना आयात के।",
+    "pt": "Fotos demais? Abra uma pasta, fique com as boas com uma tecla e copie. Seleção de fotos grátis e de código aberto para Mac. JPEG, RAW e vídeo, sem importar.",
+    "ar": "صور كثيرة جدًا؟ افتح مجلدًا، واحتفظ بالجيد منها بمفتاح واحد، ثم انسخها. فرز صور مجاني ومفتوح المصدر على Mac. يدعم JPEG وRAW والفيديو دون استيراد."
+  },
+  "pick your best": {
+    "en": "pick your best",
+    "es": "elige tus mejores",
+    "zh-Hans": "快速挑出",
+    "hi": "अपनी सबसे अच्छी फ़ोटो",
+    "pt": "escolha suas melhores",
+    "ar": "اختر أفضل صورك"
+  },
+  "photos, fast": {
+    "en": "photos, fast",
+    "es": "fotos, rápido",
+    "zh-Hans": "最好的照片",
+    "hi": "जल्दी चुनें",
+    "pt": "fotos, rápido",
+    "ar": "بسرعة"
+  },
+  "hey, Alex here. I made Louppe to get from too many photos and videos to the good ones, quickly. it’s a free, open-source photo viewer and sorter for Mac": {
+    "en": "hey, Alex here. I made Louppe to get from too many photos and videos to the good ones, quickly. it’s a free, open-source photo viewer and sorter for Mac",
+    "es": "hola, soy Alex. hice Louppe para pasar rápido de demasiadas fotos y vídeos a los que valen la pena. es un visor y organizador de fotos para Mac, gratis y de código abierto",
+    "zh-Hans": "你好，我是 Alex。我做 Louppe，是为了从太多的照片和视频里快速挑出好的。它是免费开源的 Mac 照片查看与筛选工具",
+    "hi": "नमस्ते, मैं Alex हूँ। मैंने Louppe इसलिए बनाया कि बहुत सारी फ़ोटो और वीडियो में से अच्छी चीज़ें जल्दी चुनी जा सकें। यह Mac के लिए मुफ़्त, ओपन सोर्स फ़ोटो व्यूअर और छँटाई ऐप है",
+    "pt": "oi, aqui é o Alex. fiz o Louppe para ir rápido do excesso de fotos e vídeos aos que valem a pena. é um visualizador e organizador de fotos para Mac, grátis e de código aberto",
+    "ar": "مرحبًا، أنا Alex. صنعت Louppe للوصول بسرعة من كثرة الصور ومقاطع الفيديو إلى الجيد منها. إنه عارض صور وأداة فرز على Mac، مجاني ومفتوح المصدر"
+  },
+  "press one key": {
+    "en": "press one key",
+    "es": "pulsa una tecla",
+    "zh-Hans": "按一个键",
+    "hi": "एक कुंजी दबाएँ",
+    "pt": "aperte uma tecla",
+    "ar": "اضغط مفتاحًا واحدًا"
+  },
+  "F for yes, D for no, and the next photo comes up. add stars or color labels only if you want them": {
+    "en": "F for yes, D for no, and the next photo comes up. add stars or color labels only if you want them",
+    "es": "F para sí, D para no, y aparece la siguiente foto. añade estrellas o etiquetas de color solo si quieres",
+    "zh-Hans": "F 表示保留，D 表示舍弃，随后显示下一张。星级和颜色标签想用再用",
+    "hi": "हाँ के लिए F, नहीं के लिए D, और अगली फ़ोटो आ जाती है। सितारे या रंग लेबल चाहें तभी जोड़ें",
+    "pt": "F para sim, D para não, e a próxima foto aparece. adicione estrelas ou etiquetas de cor só se quiser",
+    "ar": "F لنعم، وD للا، ثم تظهر الصورة التالية. أضف النجوم أو التصنيفات اللونية إن أردت فقط"
+  },
+  "take the good ones": {
+    "en": "take the good ones",
+    "es": "llévate las buenas",
+    "zh-Hans": "带走好照片",
+    "hi": "अच्छी फ़ोटो ले जाएँ",
+    "pt": "leve as boas",
+    "ar": "خذ الجيد منها"
+  },
+  "copy them to a folder. the originals stay where they are": {
+    "en": "copy them to a folder. the originals stay where they are",
+    "es": "cópialas a una carpeta. los originales se quedan donde están",
+    "zh-Hans": "把它们复制到文件夹，原始文件留在原处",
+    "hi": "उन्हें किसी फ़ोल्डर में कॉपी करें। मूल फ़ाइलें अपनी जगह रहती हैं",
+    "pt": "copie para uma pasta. os originais ficam onde estão",
+    "ar": "انسخها إلى مجلد. تبقى الملفات الأصلية في مكانها"
+  },
+  "choose faster with": {
+    "en": "choose faster with",
+    "es": "elige más rápido con",
+    "zh-Hans": "使用键盘",
+    "hi": "ज़्यादा तेज़ी से चुनें",
+    "pt": "escolha mais rápido com",
+    "ar": "اختر أسرع باستخدام"
+  },
+  "what helps you": {
+    "en": "what helps you",
+    "es": "lo que te ayuda",
+    "zh-Hans": "这些功能帮你",
+    "hi": "तेज़ी से चुनने में",
+    "pt": "o que ajuda você",
+    "ar": "ما يساعدك"
+  },
+  "choose faster": {
+    "en": "choose faster",
+    "es": "a elegir más rápido",
+    "zh-Hans": "选得更快",
+    "hi": "क्या मदद करता है",
+    "pt": "a escolher mais rápido",
+    "ar": "على الاختيار أسرع"
+  },
+  "photos, video, and audio in one pass": {
+    "en": "photos, video, and audio in one pass",
+    "es": "fotos, vídeos y audio de una pasada",
+    "zh-Hans": "照片、视频和音频一次看完",
+    "hi": "फ़ोटो, वीडियो और ऑडियो एक ही बार में",
+    "pt": "fotos, vídeos e áudio de uma vez só",
+    "ar": "الصور والفيديو والصوت في مرة واحدة"
+  },
+  "look closely at one photo in Gallery, or pick from many at once in Grid": {
+    "en": "look closely at one photo in Gallery, or pick from many at once in Grid",
+    "es": "mira de cerca una foto en Gallery o elige entre muchas a la vez en Grid",
+    "zh-Hans": "在 Gallery 中细看一张照片，或在 Grid 中从多张里挑选",
+    "hi": "Gallery में एक फ़ोटो ध्यान से देखें, या Grid में एक साथ कई में से चुनें",
+    "pt": "olhe uma foto de perto na Gallery ou escolha entre muitas de uma vez na Grid",
+    "ar": "دقّق في صورة واحدة في Gallery، أو اختر من بين صور كثيرة معًا في Grid"
+  },
+  "choose from an Apple Photos library or album without exporting it first": {
+    "en": "choose from an Apple Photos library or album without exporting it first",
+    "es": "elige de una fototeca o un álbum de Fotos de Apple sin exportarlo antes",
+    "zh-Hans": "直接从 Apple 照片图库或相簿中挑选，无需先导出",
+    "hi": "Apple Photos की लाइब्रेरी या ऐल्बम में से सीधे चुनें, पहले निर्यात किए बिना",
+    "pt": "escolha de uma fototeca ou de um álbum do Fotos da Apple sem exportar antes",
+    "ar": "اختر من مكتبة أو ألبوم في تطبيق الصور من Apple دون تصديره أولًا"
+  },
+  "find the sharp one": {
+    "en": "find the sharp one",
+    "es": "encuentra la nítida",
+    "zh-Hans": "找到最清晰的那张",
+    "hi": "सबसे साफ़ फ़ोटो पहचानें",
+    "pt": "encontre a mais nítida",
+    "ar": "اعثر على الصورة الأوضح"
+  },
+  "find duplicates and bursts, then keep the best one. nothing changes automatically": {
+    "en": "find duplicates and bursts, then keep the best one. nothing changes automatically",
+    "es": "encuentra duplicados y ráfagas y quédate con la mejor. nada cambia automáticamente",
+    "zh-Hans": "找出重复照片和连拍，再留下最好的一张。不会自动更改任何内容",
+    "hi": "डुप्लिकेट और बर्स्ट ढूँढें, फिर सबसे अच्छी फ़ोटो रखें। अपने आप कुछ नहीं बदलता",
+    "pt": "encontre duplicatas e sequências e fique com a melhor. nada muda automaticamente",
+    "ar": "اعثر على الصور المكررة واللقطات المتتابعة، ثم احتفظ بالأفضل. لا يتغير شيء تلقائيًا"
+  },
+  "get around a big folder": {
+    "en": "get around a big folder",
+    "es": "muévete por una carpeta grande",
+    "zh-Hans": "在大文件夹中快速查找",
+    "hi": "बड़े फ़ोल्डर में आसानी से खोजें",
+    "pt": "ache o que procura em uma pasta grande",
+    "ar": "تنقّل في مجلد كبير"
+  },
+  "keep the good ones, clear out the rest": {
+    "en": "keep the good ones, clear out the rest",
+    "es": "quédate con las buenas y despeja el resto",
+    "zh-Hans": "留下好的，清走其余的",
+    "hi": "अच्छी रखें, बाकी हटाएँ",
+    "pt": "fique com as boas e limpe o resto",
+    "ar": "احتفظ بالجيد وتخلّص من الباقي"
+  },
+  "copy your keepers to a folder, or write XMP for your editor": {
+    "en": "copy your keepers to a folder, or write XMP for your editor",
+    "es": "copia tus elegidas a una carpeta o escribe XMP para tu editor",
+    "zh-Hans": "把保留的文件复制到文件夹，或为编辑软件写入 XMP",
+    "hi": "चुनी हुई फ़ाइलें किसी फ़ोल्डर में कॉपी करें या एडिटर के लिए XMP लिखें",
+    "pt": "copie as escolhidas para uma pasta ou grave XMP para seu editor",
+    "ar": "انسخ مختاراتك إلى مجلد أو اكتب XMP لبرنامج التحرير"
+  },
+  "send the rest to the Trash with Clean Up when you’re ready. marking no never deletes a file": {
+    "en": "send the rest to the Trash with Clean Up when you’re ready. marking no never deletes a file",
+    "es": "envía el resto a la papelera con Clean Up cuando quieras. marcar no nunca borra un archivo",
+    "zh-Hans": "准备好后，用 Clean Up 把其余文件移入废纸篓。标记舍弃不会删除文件",
+    "hi": "जब तैयार हों, Clean Up से बाकी फ़ाइलें ट्रैश में भेजें। न रखने का निशान लगाने से कोई फ़ाइल नहीं हटती",
+    "pt": "envie o resto à lixeira com o Clean Up quando quiser. marcar não nunca apaga um arquivo",
+    "ar": "انقل الباقي إلى سلة المهملات عبر Clean Up عندما تكون مستعدًا. وضع علامة لا لا يحذف أي ملف"
+  },
+  "free, private, and open source": {
+    "en": "free, private, and open source",
+    "es": "gratis, privado y de código abierto",
+    "zh-Hans": "免费、私密、开源",
+    "hi": "मुफ़्त, निजी और ओपन सोर्स",
+    "pt": "grátis, privado e de código aberto",
+    "ar": "مجاني وخاص ومفتوح المصدر"
+  },
+  "made by Alex": {
+    "en": "made by Alex",
+    "es": "hecho por Alex",
+    "zh-Hans": "由 Alex 制作",
+    "hi": "Alex ने बनाया",
+    "pt": "feito por Alex",
+    "ar": "من صنع Alex"
+  },
+  "I’m an artist, and I made Louppe to get through my own photos. it’s free for everyone. if it saves you time too, you can support my work": {
+    "en": "I’m an artist, and I made Louppe to get through my own photos. it’s free for everyone. if it saves you time too, you can support my work",
+    "es": "soy artista e hice Louppe para poder con mis propias fotos. es gratis para todos. si a ti también te ahorra tiempo, puedes apoyar mi trabajo",
+    "zh-Hans": "我是一名艺术家，做 Louppe 是为了整理我自己的照片。它对所有人免费。如果它也帮你省了时间，可以支持我的工作",
+    "hi": "मैं कलाकार हूँ और मैंने Louppe अपनी ही फ़ोटो छाँटने के लिए बनाया। यह सबके लिए मुफ़्त है। अगर इससे आपका भी समय बचता है, तो आप मेरे काम का समर्थन कर सकते हैं",
+    "pt": "sou artista e fiz o Louppe para dar conta das minhas próprias fotos. ele é grátis para todos. se também poupar seu tempo, você pode apoiar meu trabalho",
+    "ar": "أنا فنان، وصنعت Louppe لأفرز صوري الكثيرة. إنه مجاني للجميع. إذا وفّر وقتك أنت أيضًا، يمكنك دعم عملي"
+  },
+  "write to me": {
+    "en": "write to me",
+    "es": "escríbeme",
+    "zh-Hans": "写信给我",
+    "hi": "मुझे लिखें",
+    "pt": "escreva para mim",
+    "ar": "راسلني"
+  },
+  "see my other work": {
+    "en": "see my other work",
+    "es": "mira mis otros trabajos",
+    "zh-Hans": "看看我的其他作品",
+    "hi": "मेरा बाकी काम देखें",
+    "pt": "veja meus outros trabalhos",
+    "ar": "شاهد أعمالي الأخرى"
+  },
+  "support my work": {
+    "en": "support my work",
+    "es": "apoya mi trabajo",
+    "zh-Hans": "支持我的工作",
+    "hi": "मेरे काम का समर्थन करें",
+    "pt": "apoie meu trabalho",
+    "ar": "ادعم عملي"
+  },
+  "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together, so you can choose once for both": {
+    "en": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, and AVIF. RAW+JPEG pairs stay together, so you can choose once for both",
+    "es": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, AVIF. los pares RAW+JPEG van juntos, así que puedes elegir una sola vez para los dos",
+    "zh-Hans": "支持 RAW、JPEG、HEIC、HIF（富士、佳能、索尼）、JPEG XL、TIFF、PNG、WebP 和 AVIF。RAW+JPEG 成对显示，一次就能选好两个文件",
+    "hi": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP और AVIF। RAW+JPEG जोड़े साथ रहते हैं, इसलिए दोनों के लिए एक ही बार चुन सकते हैं",
+    "pt": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, AVIF. pares RAW+JPEG ficam juntos, então você pode escolher uma vez só para os dois",
+    "ar": "RAW وJPEG وHEIC وHIF (Fujifilm وCanon وSony) وJPEG XL وTIFF وPNG وWebP وAVIF. تبقى أزواج RAW وJPEG معًا، فيمكنك أن تختار مرة واحدة لكليهما"
+  },
+  "a memory card or a camera on a USB cable works too. start looking, there’s no import to wait for": {
+    "en": "a memory card or a camera on a USB cable works too. start looking, there’s no import to wait for",
+    "es": "también sirve una tarjeta de memoria o una cámara por cable USB. empieza a mirar, no hay que esperar a ninguna importación",
+    "zh-Hans": "存储卡或用 USB 线连接的相机也可以。直接开始看，不用等待导入",
+    "hi": "मेमोरी कार्ड या USB केबल से जुड़ा कैमरा भी चलेगा। देखना शुरू करें, आयात का इंतज़ार नहीं करना पड़ता",
+    "pt": "também serve um cartão de memória ou uma câmera por cabo USB. comece a olhar, não há importação para esperar",
+    "ar": "يمكنك أيضًا فتح بطاقة ذاكرة أو كاميرا موصولة بكابل USB. ابدأ المشاهدة، فلا استيراد تنتظره"
+  },
+  "choose straight from a camera on a USB cable, before you copy anything to your Mac. it works with cameras that offer their photos over USB": {
+    "en": "choose straight from a camera on a USB cable, before you copy anything to your Mac. it works with cameras that offer their photos over USB",
+    "es": "elige directamente en una cámara conectada por USB, antes de copiar nada al Mac. funciona con cámaras que ofrecen sus fotos por USB",
+    "zh-Hans": "直接在用 USB 线连接的相机中挑选，之后再复制到 Mac。适用于可通过 USB 提供照片的相机",
+    "hi": "USB केबल से जुड़े कैमरे में से सीधे चुनें, Mac पर कुछ भी कॉपी करने से पहले। यह उन कैमरों के साथ काम करता है जो USB पर अपनी फ़ोटो उपलब्ध कराते हैं",
+    "pt": "escolha direto de uma câmera conectada por USB, antes de copiar qualquer coisa para o Mac. funciona com câmeras que oferecem as fotos por USB",
+    "ar": "اختر مباشرة من كاميرا موصولة بكابل USB قبل نسخ أي شيء إلى Mac. يعمل ذلك مع الكاميرات التي تتيح صورها عبر USB"
+  },
+  "pick out the photos from one place on a map. it comes from Apple and loads only after you choose Show Map": {
+    "en": "pick out the photos from one place on a map. it comes from Apple and loads only after you choose Show Map",
+    "es": "encuentra las fotos de un mismo lugar en un mapa. es de Apple y solo se carga cuando eliges Show Map",
+    "zh-Hans": "在地图上挑出同一地点的照片。地图来自 Apple，仅在你选择 Show Map 后加载",
+    "hi": "नक्शे पर एक ही जगह की फ़ोटो छाँटें। नक्शा Apple का है और Show Map चुनने के बाद ही लोड होता है",
+    "pt": "encontre no mapa as fotos de um mesmo lugar. o mapa é da Apple e só carrega depois que você escolhe Show Map",
+    "ar": "اختر صور مكان واحد على الخريطة. الخريطة من Apple ولا تُحمَّل إلا بعد اختيار Show Map"
+  },
+  "see only what you need, by decision, stars, labels, date, camera, file type, or Fuji film simulation. or press ⌘K, type “jpeg only”, and press Return": {
+    "en": "see only what you need, by decision, stars, labels, date, camera, file type, or Fuji film simulation. or press ⌘K, type “jpeg only”, and press Return",
+    "es": "mira solo lo que necesitas, por decisión, estrellas, etiquetas, fecha, cámara, tipo de archivo o simulación de película Fuji. o pulsa ⌘K, escribe “jpeg only” y pulsa Return",
+    "zh-Hans": "只看需要的内容，可按决定、星级、标签、日期、相机、文件类型或富士胶片模拟筛选。也可以按 ⌘K，输入“jpeg only”，再按 Return",
+    "hi": "सिर्फ़ ज़रूरत की फ़ाइलें देखें, निर्णय, सितारों, लेबल, तारीख, कैमरे, फ़ाइल प्रकार या Fuji फ़िल्म सिमुलेशन के अनुसार। या ⌘K दबाएँ, “jpeg only” लिखें और Return दबाएँ",
+    "pt": "veja só o que precisa, por decisão, estrelas, etiquetas, data, câmera, tipo de arquivo ou simulação de filme Fuji. ou pressione ⌘K, digite “jpeg only” e pressione Return",
+    "ar": "اعرض ما تحتاج إليه فقط، حسب القرار أو النجوم أو التصنيفات أو التاريخ أو الكاميرا أو نوع الملف أو محاكاة أفلام Fuji. أو اضغط ⌘K واكتب “jpeg only” ثم اضغط Return"
+  },
+  "open any folder": {
+    "en": "open any folder",
+    "es": "abre cualquier carpeta",
+    "zh-Hans": "打开任意文件夹",
+    "hi": "कोई भी फ़ोल्डर खोलें",
+    "pt": "abra qualquer pasta",
+    "ar": "افتح أي مجلد"
   }
 }
