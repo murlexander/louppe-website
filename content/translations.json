@@ -2975,13 +2975,13 @@
     "pt": "o Louppe funciona no seu próprio aparelho. não tem conta, anúncios, análise de uso do app ou rastreamento. sua mídia, decisões de revisão e histórico de uso não são enviados a Alex",
     "ar": "يعمل Louppe على جهازك نفسه. لا يتضمن حسابات أو إعلانات أو تحليلات للتطبيق أو تتبعًا. لا تُرسل وسائطك أو قرارات المراجعة أو سجل الاستخدام إلى Alex"
   },
-  "updated 31 December 2026 · Alex Markin ·": {
-    "en": "updated 31 December 2026 · Alex Markin ·",
-    "es": "actualizado el 31 de diciembre de 2026 · Alex Markin ·",
-    "zh-Hans": "更新于 2026 年 12 月 31 日 · Alex Markin ·",
-    "hi": "31 दिसंबर 2026 को अपडेट किया गया · Alex Markin ·",
-    "pt": "atualizado em 31 de dezembro de 2026 · Alex Markin ·",
-    "ar": "حُدّث في 31 ديسمبر 2026 · Alex Markin ·"
+  "updated 1 January 2027 · Alex Markin ·": {
+    "en": "updated 1 January 2027 · Alex Markin ·",
+    "es": "actualizado el 1 de enero de 2027 · Alex Markin ·",
+    "zh-Hans": "更新于 2027 年 1 月 1 日 · Alex Markin ·",
+    "hi": "1 जनवरी 2027 को अपडेट किया गया · Alex Markin ·",
+    "pt": "atualizado em 1 de janeiro de 2027 · Alex Markin ·",
+    "ar": "حُدّث في 1 يناير 2027 · Alex Markin ·"
   },
   "Louppe on iPhone and iPad": {
     "en": "Louppe on iPhone and iPad",
@@ -3151,13 +3151,13 @@
     "pt": "cada contagem traz o evento, que ela vem do app para iPhone e iPad, e a semana em que aconteceu. uma marcação em outro dia leva a semana da sua primeira marcação. as contagens não têm ID de dispositivo, fotos, nomes de arquivos nem a versão do app. só a versão da App Store as envia, nunca uma beta do TestFlight. se você escolher Compartilhar em uma beta, a versão da App Store as envia quando for instalada por cima da beta",
     "ar": "يتضمن كل عدد الحدث، وأنه من تطبيق iPhone وiPad، والأسبوع الذي حدث فيه. وتحمل العلامة في يوم آخر أسبوع أول علامة. لا تحمل الأعداد معرّف جهاز أو صورًا أو أسماء ملفات أو إصدار التطبيق. لا ترسلها إلا نسخة App Store، ولا ترسلها نسخة TestFlight التجريبية أبدًا. إذا اخترت المشاركة في نسخة تجريبية، ترسلها نسخة App Store بعد تثبيتها فوقها"
   },
-  "nothing is sent until you choose Share, and nothing new is sent after you turn it off. change your choice anytime under Support Louppe at the end of Home. if you turn it on later, the app sends the counts for things that already happened": {
-    "en": "nothing is sent until you choose Share, and nothing new is sent after you turn it off. change your choice anytime under Support Louppe at the end of Home. if you turn it on later, the app sends the counts for things that already happened",
-    "es": "no se envía nada hasta que eliges Compartir, ni nada nuevo después de que lo desactivas. cambia tu elección cuando quieras en Support Louppe, al final de la pantalla de inicio. si lo activas más tarde, la app envía los recuentos de lo que ya ocurrió",
-    "zh-Hans": "在您选择“共享”之前不会发送任何内容，关闭之后也不会再发送新的计数。可随时在主屏幕底部的 Support Louppe 中更改选择。如果您之后开启，应用会发送已发生事件的计数",
-    "hi": "जब तक आप साझा करें नहीं चुनते, कुछ नहीं भेजा जाता, और बंद करने के बाद कुछ नया नहीं भेजा जाता। होम के अंत में Support Louppe में कभी भी अपनी पसंद बदलें। अगर आप इसे बाद में चालू करते हैं, तो ऐप उन बातों की गिनतियाँ भेजता है जो पहले हो चुकी हैं",
-    "pt": "nada é enviado até você escolher Compartilhar, e nada novo é enviado depois que você desativa. mude sua escolha quando quiser em Support Louppe, no fim da tela inicial. se você ativar depois, o app envia as contagens do que já aconteceu",
-    "ar": "لا يُرسل أي شيء حتى تختار المشاركة، ولا يُرسل أي شيء جديد بعد إيقافها. غيّر اختيارك في أي وقت من Support Louppe في نهاية الشاشة الرئيسية. إذا شغّلتها لاحقًا، يرسل التطبيق أعداد ما حدث بالفعل"
+  "nothing is sent until you choose Share, and nothing new is sent after you turn it off. change your choice anytime under About and Support at the end of Home. if you turn it on later, the app sends the counts for things that already happened": {
+    "en": "nothing is sent until you choose Share, and nothing new is sent after you turn it off. change your choice anytime under About and Support at the end of Home. if you turn it on later, the app sends the counts for things that already happened",
+    "es": "no se envía nada hasta que eliges Compartir, ni nada nuevo después de que lo desactivas. cambia tu elección cuando quieras en About and Support, al final de la pantalla de inicio. si lo activas más tarde, la app envía los recuentos de lo que ya ocurrió",
+    "zh-Hans": "在您选择“共享”之前不会发送任何内容，关闭之后也不会再发送新的计数。可随时在主屏幕底部的 About and Support 中更改选择。如果您之后开启，应用会发送已发生事件的计数",
+    "hi": "जब तक आप साझा करें नहीं चुनते, कुछ नहीं भेजा जाता, और बंद करने के बाद कुछ नया नहीं भेजा जाता। होम के अंत में About and Support में कभी भी अपनी पसंद बदलें। अगर आप इसे बाद में चालू करते हैं, तो ऐप उन बातों की गिनतियाँ भेजता है जो पहले हो चुकी हैं",
+    "pt": "nada é enviado até você escolher Compartilhar, e nada novo é enviado depois que você desativa. mude sua escolha quando quiser em About and Support, no fim da tela inicial. se você ativar depois, o app envia as contagens do que já aconteceu",
+    "ar": "لا يُرسل أي شيء حتى تختار المشاركة، ولا يُرسل أي شيء جديد بعد إيقافها. غيّر اختيارك في أي وقت من About and Support في نهاية الشاشة الرئيسية. إذا شغّلتها لاحقًا، يرسل التطبيق أعداد ما حدث بالفعل"
   },
   "louppe | pick your best photos fast, free photo sorter for Mac": {
     "en": "louppe | pick your best photos fast, free photo sorter for Mac",
