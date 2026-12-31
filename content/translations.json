@@ -1353,11 +1353,11 @@
   },
   "open a folder": {
     "en": "open a folder",
-    "es": "abre una carpeta",
+    "es": "abrir una carpeta",
     "zh-Hans": "打开文件夹",
     "hi": "फ़ोल्डर खोलें",
-    "pt": "abra uma pasta",
-    "ar": "افتح مجلدًا"
+    "pt": "abrir uma pasta",
+    "ar": "فتح مجلد"
   },
   "rescan folder": {
     "en": "rescan folder",
@@ -3398,5 +3398,13 @@
     "hi": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP और AVIF। RAW+JPEG जोड़े साथ रहते हैं, इसलिए दोनों के लिए एक ही बार चुन सकते हैं",
     "pt": "RAW, JPEG, HEIC, HIF (Fujifilm, Canon, Sony), JPEG XL, TIFF, PNG, WebP, AVIF. pares RAW+JPEG ficam juntos, então você pode escolher uma vez só para os dois",
     "ar": "RAW وJPEG وHEIC وHIF (Fujifilm وCanon وSony) وJPEG XL وTIFF وPNG وWebP وAVIF. تبقى أزواج RAW وJPEG معًا، فيمكنك أن تختار مرة واحدة لكليهما"
+  },
+  "open any folder": {
+    "en": "open any folder",
+    "es": "abre cualquier carpeta",
+    "zh-Hans": "打开任意文件夹",
+    "hi": "कोई भी फ़ोल्डर खोलें",
+    "pt": "abra qualquer pasta",
+    "ar": "افتح أي مجلد"
   }
 }
