@@ -26,7 +26,7 @@
     e: 'open export',
     r: 'clear all yes / no decisions',
     z: 'undo last action',
-    escape: 'clear selection / cancel folder scan',
+    escape: 'close result panel / clear selection / cancel folder scan',
     0: 'clear stars',
   };
   for (let stars = 1; stars <= 5; stars++) {
@@ -45,7 +45,7 @@
     z: review.z,
     '-': 'smaller thumbnails / zoom map out',
     '=': 'larger thumbnails / zoom map in',
-    backspace: 'trash selected items without a dialog',
+    backspace: 'trash selected items without a dialog. asks first for a camera or Apple Photos',
     arrowleft: 'slower / previous',
     arrowright: 'faster / next',
     arrowup: 'enclosing folder',

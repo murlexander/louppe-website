@@ -767,14 +767,6 @@
     "pt": "se um decodificador RAW da Apple precisar de recursos de modelo, o macOS poderá baixá-los da Apple. a decodificação permanece local. a Apple gerencia os downloads conforme",
     "ar": "إذا احتاج مفكك RAW المختار من Apple إلى موارد الطراز فقد ينزّلها macOS من Apple. يبقى فك الترميز محليًا. تدير Apple التنزيلات وفق"
   },
-  "when you open the map view and choose Show Map, Apple’s MapKit loads the map for the area on screen. Louppe asks once, then loads the map each time you open the map view. the map opens where your photos were taken, so Apple can see roughly where that is, along with your IP address. Louppe sends Apple no photos or file names, and you can turn the map off in Louppe’s Settings": {
-    "en": "when you open the map view and choose Show Map, Apple’s MapKit loads the map for the area on screen. Louppe asks once, then loads the map each time you open the map view. the map opens where your photos were taken, so Apple can see roughly where that is, along with your IP address. Louppe sends Apple no photos or file names, and you can turn the map off in Louppe’s Settings",
-    "es": "cuando abres la vista de mapa y eliges Mostrar mapa, MapKit de Apple carga el mapa de la zona que se ve en pantalla. Louppe pregunta una vez y después carga el mapa cada vez que abres la vista de mapa. el mapa se abre donde se hicieron tus fotos, así que Apple puede ver más o menos dónde es, junto con tu dirección IP. Louppe no envía a Apple fotos ni nombres de archivo, y puedes desactivar el mapa en los Ajustes de Louppe",
-    "zh-Hans": "当您打开地图视图并选择“显示地图”时，Apple 的 MapKit 会加载屏幕所示区域的地图。Louppe 只询问一次，此后每次打开地图视图都会加载地图。地图会在照片的拍摄地点打开，因此 Apple 能看到大致位置以及您的 IP 地址。Louppe 不会向 Apple 发送照片或文件名，您可以在 Louppe 的“设置”中关闭地图",
-    "hi": "जब आप नक्शा दृश्य खोलकर “मानचित्र दिखाएँ” चुनते हैं, तो Apple का MapKit स्क्रीन पर दिख रहे क्षेत्र का नक्शा लोड करता है। Louppe एक बार पूछता है, फिर हर बार नक्शा दृश्य खोलने पर नक्शा लोड करता है। नक्शा वहीं खुलता है जहाँ आपकी फ़ोटो ली गई थीं, इसलिए Apple मोटे तौर पर वह जगह और आपका IP पता देख सकता है। Louppe Apple को कोई फ़ोटो या फ़ाइल नाम नहीं भेजता, और आप Louppe की सेटिंग्स में नक्शा बंद कर सकते हैं",
-    "pt": "quando você abre a visualização de mapa e escolhe Mostrar mapa, o MapKit da Apple carrega o mapa da área exibida na tela. o Louppe pergunta uma vez e depois carrega o mapa sempre que você abre a visualização de mapa. o mapa abre onde suas fotos foram tiradas, então a Apple consegue ver mais ou menos onde fica, além do seu endereço IP. o Louppe não envia à Apple fotos nem nomes de arquivos, e você pode desativar o mapa nos Ajustes do Louppe",
-    "ar": "عند فتح عرض الخريطة واختيار «إظهار الخريطة»، يحمّل MapKit من Apple خريطة المنطقة الظاهرة على الشاشة. يسأل Louppe مرة واحدة، ثم يحمّل الخريطة كلما فتحت عرض الخريطة. تُفتح الخريطة على الأماكن التي التُقطت فيها صورك، لذلك يمكن لـ Apple معرفة موقعها التقريبي وعنوان IP الخاص بك. لا يرسل Louppe إلى Apple أي صور أو أسماء ملفات، ويمكنك إيقاف الخريطة من إعدادات Louppe"
-  },
   "Apple’s privacy policy": {
     "en": "Apple’s privacy policy",
     "es": "la política de privacidad de Apple",
@@ -1327,14 +1319,6 @@
     "pt": "desfazer a última ação",
     "ar": "التراجع عن الإجراء الأخير"
   },
-  "clear selection / cancel folder scan": {
-    "en": "clear selection / cancel folder scan",
-    "es": "borrar selección / cancelar escaneo de carpeta",
-    "zh-Hans": "清除选择 / 取消扫描文件夹",
-    "hi": "चयन हटाएँ / फ़ोल्डर स्कैन रद्द करें",
-    "pt": "limpar seleção / cancelar leitura da pasta",
-    "ar": "إلغاء التحديد / إلغاء فحص المجلد"
-  },
   "clear stars": {
     "en": "clear stars",
     "es": "quitar estrellas",
@@ -1758,14 +1742,6 @@
     "hi": "वैकल्पिक टिप",
     "pt": "gorjetas opcionais",
     "ar": "إكراميات اختيارية"
-  },
-  "if you choose an in-app tip in a Mac App Store build, Apple processes the purchase through StoreKit. Louppe verifies the transaction locally; tips unlock no features. Apple handles payment information under": {
-    "en": "if you choose an in-app tip in a Mac App Store build, Apple processes the purchase through StoreKit. Louppe verifies the transaction locally; tips unlock no features. Apple handles payment information under",
-    "es": "si eliges una propina dentro de una versión del Mac App Store, Apple procesa la compra mediante StoreKit. Louppe verifica la transacción localmente; las propinas no desbloquean funciones. Apple trata los datos de pago según",
-    "zh-Hans": "如果你在 Mac App Store 版本中选择应用内打赏，Apple 会通过 StoreKit 处理购买。Louppe 在本机验证交易；打赏不会解锁任何功能。Apple 根据以下政策处理支付信息：",
-    "hi": "अगर आप Mac App Store संस्करण में ऐप के भीतर टिप देना चुनते हैं, तो Apple StoreKit के ज़रिए खरीदारी प्रोसेस करता है। Louppe लेनदेन स्थानीय रूप से सत्यापित करता है; टिप से कोई सुविधा अनलॉक नहीं होती। भुगतान जानकारी पर लागू होती है",
-    "pt": "se você optar por uma gorjeta dentro de uma versão da Mac App Store, a Apple processará a compra pelo StoreKit. o Louppe verifica a transação localmente; gorjetas não desbloqueiam recursos. a Apple trata os dados de pagamento conforme",
-    "ar": "إذا اخترت إكرامية داخل نسخة Mac App Store، تعالج Apple الشراء عبر StoreKit. يتحقق Louppe من المعاملة محليًا؛ ولا تفتح الإكراميات أي ميزات. تعالج Apple معلومات الدفع وفق"
   },
   "tips from this website or the direct-download app open Revolut. Alex receives the payment and any sender details or message provided by Revolut. its processing is covered by": {
     "en": "tips from this website or the direct-download app open Revolut. Alex receives the payment and any sender details or message provided by Revolut. its processing is covered by",
@@ -2247,14 +2223,6 @@
     "pt": "Apple Photos",
     "ar": "Apple Photos"
   },
-  "File → Open Apple Photos… asks macOS for access to your Photos library. Louppe reads the library or album you choose to show previews and play media, and doesn’t change photos, edits, or Favorites": {
-    "en": "File → Open Apple Photos… asks macOS for access to your Photos library. Louppe reads the library or album you choose to show previews and play media, and doesn’t change photos, edits, or Favorites",
-    "es": "Archivo → Abrir Apple Photos… pide a macOS acceso a tu fototeca. Louppe lee la fototeca o el álbum que elijas para mostrar vistas previas y reproducir medios, y no cambia fotos, ediciones ni Favoritas",
-    "zh-Hans": "“文件 → 打开 Apple Photos…”会向 macOS 请求访问你的照片图库。Louppe 读取你选择的图库或相簿以显示预览和播放媒体，不会更改照片、编辑或个人收藏",
-    "hi": "फ़ाइल → Apple Photos खोलें… macOS से आपकी Photos लाइब्रेरी की पहुँच माँगता है। Louppe प्रीव्यू दिखाने और मीडिया चलाने के लिए आपकी चुनी लाइब्रेरी या ऐल्बम पढ़ता है, और फ़ोटो, संपादन या पसंदीदा नहीं बदलता",
-    "pt": "Arquivo → Abrir Apple Photos… pede ao macOS acesso à sua fototeca. o Louppe lê a fototeca ou o álbum que você escolher para mostrar pré-visualizações e reproduzir mídia, e não altera fotos, edições nem Favoritas",
-    "ar": "يطلب ملف ← فتح Apple Photos… من macOS الوصول إلى مكتبة الصور. يقرأ Louppe المكتبة أو الألبوم الذي تختاره لعرض المعاينات وتشغيل الوسائط، ولا يغيّر الصور أو تعديلاتها أو المفضلة"
-  },
   "Yes/No decisions, stars, and colors for Photos items are saved by Photos asset ID in Louppe’s Application Support data, not in the library. the chooser remembers your source, dates, and order": {
     "en": "Yes/No decisions, stars, and colors for Photos items are saved by Photos asset ID in Louppe’s Application Support data, not in the library. the chooser remembers your source, dates, and order",
     "es": "las decisiones Sí/No, estrellas y colores de los elementos de Photos se guardan por ID de recurso de Photos en los datos de Application Support de Louppe, no en la fototeca. el selector recuerda tu origen, fechas y orden",
@@ -2262,22 +2230,6 @@
     "hi": "Photos आइटम के हाँ/नहीं फ़ैसले, स्टार और रंग Photos ऐसेट ID के आधार पर Louppe के Application Support डेटा में सहेजे जाते हैं, लाइब्रेरी में नहीं। चयनकर्ता आपका स्रोत, तारीखें और क्रम याद रखता है",
     "pt": "decisões Sim/Não, estrelas e cores dos itens do Photos são salvas pelo ID do recurso do Photos nos dados de Application Support do Louppe, não na fototeca. o seletor lembra sua origem, datas e ordem",
     "ar": "تُحفظ قرارات نعم/لا والنجوم والألوان لعناصر Photos حسب معرّف العنصر في Photos ضمن بيانات Application Support الخاصة بـ Louppe، لا في المكتبة. يتذكر المنتقي المصدر والتواريخ والترتيب"
-  },
-  "under Settings → General, Allow iCloud Review Images lets Photos download data for previews. Allow iCloud Originals separately allows downloads to open original detail, play original video, or copy. Louppe stages up to 5 GB of originals and removes them when no longer needed. interrupted copies can keep staged originals for recovery": {
-    "en": "under Settings → General, Allow iCloud Review Images lets Photos download data for previews. Allow iCloud Originals separately allows downloads to open original detail, play original video, or copy. Louppe stages up to 5 GB of originals and removes them when no longer needed. interrupted copies can keep staged originals for recovery",
-    "es": "en Ajustes → General, Permitir imágenes de revisión de iCloud permite que Fotos descargue datos para las vistas previas. Permitir originales de iCloud activa por separado las descargas para abrir el detalle original, reproducir el vídeo original o copiar. Louppe guarda temporalmente hasta 5 GB de originales y los elimina cuando dejan de ser necesarios. las copias interrumpidas pueden conservar originales temporales para recuperarse",
-    "zh-Hans": "在设置 → 通用中，允许 iCloud 审阅图像可让照片 App 下载预览所需的数据。允许 iCloud 原件是独立选项，可在打开原件详情、播放原始视频或复制时下载原件。Louppe 最多临时保存 5 GB 原件，在不再需要时移除。复制中断后，可能会保留临时原件以便恢复",
-    "hi": "सेटिंग्स → सामान्य में iCloud समीक्षा छवियों की अनुमति देने पर Photos पूर्वावलोकन के लिए डेटा डाउनलोड कर सकता है। iCloud मूल फ़ाइलों की अलग अनुमति से मूल विवरण खोलने, मूल वीडियो चलाने या कॉपी करने के लिए डाउनलोड हो सकते हैं। Louppe 5 GB तक मूल फ़ाइलें अस्थायी रूप से रखता है और ज़रूरत पूरी होने पर उन्हें हटा देता है। रुकी हुई कॉपी की रिकवरी के लिए अस्थायी मूल फ़ाइलें रखी जा सकती हैं",
-    "pt": "em Ajustes → Geral, Permitir imagens de revisão do iCloud deixa o Fotos baixar dados para as prévias. Permitir originais do iCloud autoriza separadamente downloads para abrir o original em detalhe, reproduzir o vídeo original ou copiar. o Louppe guarda temporariamente até 5 GB de originais e os remove quando deixam de ser necessários. cópias interrompidas podem manter originais temporários para a recuperação",
-    "ar": "في الإعدادات ← عام، يتيح السماح بصور المراجعة من iCloud لتطبيق الصور تنزيل بيانات المعاينة. ويتيح السماح بالأصول من iCloud، وهو خيار مستقل، تنزيل الأصول لفتح تفاصيلها أو تشغيل الفيديو الأصلي أو النسخ. يحتفظ Louppe مؤقتًا بما يصل إلى 5 غيغابايت من الأصول ويحذفها بعد زوال الحاجة إليها. قد تبقى الأصول المؤقتة لاستعادة عمليات النسخ المتوقفة"
-  },
-  "Louppe changes your library only when you choose File → Add to Album… and confirm. it adds items to an existing or new album. existing albums and originals stay intact": {
-    "en": "Louppe changes your library only when you choose File → Add to Album… and confirm. it adds items to an existing or new album. existing albums and originals stay intact",
-    "es": "Louppe solo cambia tu fototeca cuando eliges Archivo → Añadir al álbum… y confirmas. añade elementos a un álbum existente o nuevo. los álbumes y originales existentes quedan intactos",
-    "zh-Hans": "只有在你选择“文件 → 添加到相簿…”并确认后，Louppe 才会更改你的图库。它会把项目添加到现有相簿或新相簿，现有相簿和原片保持不变",
-    "hi": "Louppe आपकी लाइब्रेरी तभी बदलता है जब आप फ़ाइल → ऐल्बम में जोड़ें… चुनकर पुष्टि करते हैं। यह आइटम मौजूदा या नए ऐल्बम में जोड़ता है। मौजूदा ऐल्बम और मूल फ़ाइलें वैसी ही रहती हैं",
-    "pt": "o Louppe só altera sua fototeca quando você escolhe Arquivo → Adicionar ao álbum… e confirma. ele adiciona itens a um álbum existente ou novo. álbuns e originais existentes ficam intactos",
-    "ar": "لا يغيّر Louppe مكتبتك إلا عندما تختار ملف ← إضافة إلى ألبوم… وتؤكد. يضيف العناصر إلى ألبوم موجود أو جديد، وتبقى الألبومات والأصول الموجودة كما هي"
   },
   "Louppe Gallery with a mountain sunset, five stars, a purple label, and a Yes mark, beside camera settings and a histogram": {
     "en": "Louppe Gallery with a mountain sunset, five stars, a purple label, and a Yes mark, beside camera settings and a histogram",
@@ -2415,14 +2367,6 @@
     "pt": "sair do louppe",
     "ar": "إنهاء louppe"
   },
-  "trash selected items without a dialog": {
-    "en": "trash selected items without a dialog",
-    "es": "enviar la selección a la papelera sin diálogo",
-    "zh-Hans": "将所选项目移入废纸篓，无需确认",
-    "hi": "चुने हुए आइटम बिना डायलॉग के ट्रैश में भेजें",
-    "pt": "enviar a seleção à lixeira sem diálogo",
-    "ar": "نقل العناصر المحدّدة إلى سلة المهملات دون نافذة تأكيد"
-  },
   "enclosing folder": {
     "en": "enclosing folder",
     "es": "carpeta superior",
@@ -2526,14 +2470,6 @@
     "hi": "केवल कुछ फ़ाइलें खोलने के लिए उन्हें Finder में चुनें, फिर इसके साथ खोलें → Louppe चुनें",
     "pt": "para abrir só alguns arquivos, selecione-os no Finder e escolha Abrir com → Louppe",
     "ar": "لفتح بعض الملفات فقط، حدّدها في Finder ثم اختر «فتح باستخدام» ← Louppe"
-  },
-  "in a 17,000-photo folder on an M2 Pro Mac, marking Yes or No in Gallery takes 27 ms, and turning a filter on or off takes 25 ms": {
-    "en": "in a 17,000-photo folder on an M2 Pro Mac, marking Yes or No in Gallery takes 27 ms, and turning a filter on or off takes 25 ms",
-    "es": "en una carpeta de 17 000 fotos, en un Mac con M2 Pro, marcar Sí o No en Galería tarda 27 ms, y activar o quitar un filtro, 25 ms",
-    "zh-Hans": "在搭载 M2 Pro 的 Mac 上打开含 17,000 张照片的文件夹，在图库中标记“是”或“否”需 27 毫秒，打开或关闭筛选条件需 25 毫秒",
-    "hi": "M2 Pro वाले Mac पर 17,000 फ़ोटो के फ़ोल्डर में, गैलरी में “हाँ” या “नहीं” चिह्नित करने में 27 ms और फ़िल्टर चालू या बंद करने में 25 ms लगते हैं",
-    "pt": "em uma pasta com 17.000 fotos, em um Mac com M2 Pro, marcar Sim ou Não na Galeria leva 27 ms, e ativar ou desativar um filtro, 25 ms",
-    "ar": "في مجلد يضم 17,000 صورة على جهاز Mac بشريحة M2 Pro، يستغرق وضع علامة نعم أو لا في المعرض 27 مللي ثانية، وتشغيل عامل تصفية أو إيقافه 25 مللي ثانية"
   },
   "rename and organize files with a preview and undo": {
     "en": "rename and organize files with a preview and undo",
@@ -3015,14 +2951,6 @@
     "pt": "Alex guarda só totais acumulados por evento, origem do app e semana. os totais são mantidos por tempo indeterminado, e nada é guardado por solicitação. a Cloudflare vê seu endereço IP durante a transmissão. o Worker não o guarda, e os registros de solicitações estão desativados. a Cloudflare trata a conexão conforme",
     "ar": "يحتفظ Alex فقط بالمجاميع التراكمية لكل حدث ومصدر تطبيق وأسبوع. تُحفظ هذه المجاميع إلى أجل غير مسمى، ولا يُحفظ أي شيء لكل طلب. ترى Cloudflare عنوان IP الخاص بك أثناء النقل. لا يحفظه Worker، وسجلات الطلبات فيه معطّلة. تعالج Cloudflare الاتصال وفق"
   },
-  "nothing is sent until you choose Share, and nothing is sent while sharing is off. turn Share anonymous stats off or on anytime in Settings. if you turn it on later, Louppe sends the counts for things that already happened, such as your first mark. a mark on another day is sent only if it came within 30 days of your first mark": {
-    "en": "nothing is sent until you choose Share, and nothing is sent while sharing is off. turn Share anonymous stats off or on anytime in Settings. if you turn it on later, Louppe sends the counts for things that already happened, such as your first mark. a mark on another day is sent only if it came within 30 days of your first mark",
-    "es": "no se envía nada hasta que eliges Compartir, ni mientras la opción esté desactivada. activa o desactiva Compartir datos anónimos cuando quieras en Ajustes. si la activas más tarde, Louppe envía los recuentos de lo que ya ocurrió, como tu primera marca. una marca en otro día solo se envía si fue dentro de los 30 días posteriores a tu primera marca",
-    "zh-Hans": "在您选择“共享”之前，以及共享关闭期间，不会发送任何内容。可随时在“设置”中关闭或开启“共享匿名统计数据”。如果您之后开启，Louppe 会发送已发生事件的计数，例如您的首次标记。另一天的再次标记只有在首次标记后 30 天内发生才会发送",
-    "hi": "जब तक आप साझा करें नहीं चुनते, और जब तक साझा करना बंद है, कुछ नहीं भेजा जाता। सेटिंग्स में कभी भी “गुमनाम आँकड़े साझा करें” बंद या चालू करें। अगर आप इसे बाद में चालू करते हैं, तो Louppe उन बातों की गिनतियाँ भेजता है जो पहले हो चुकी हैं, जैसे आपका पहला चिह्न। किसी दूसरे दिन का चिह्न तभी भेजा जाता है जब वह आपके पहले चिह्न के 30 दिनों के भीतर हुआ हो",
-    "pt": "nada é enviado até você escolher Compartilhar, nem enquanto a opção estiver desativada. ative ou desative Compartilhar dados anônimos quando quiser em Ajustes. se você ativá-la depois, o Louppe envia as contagens do que já aconteceu, como sua primeira marcação. uma marcação em outro dia só é enviada se ocorreu dentro de 30 dias da sua primeira marcação",
-    "ar": "لا يُرسل أي شيء حتى تختار المشاركة، ولا أثناء إيقاف المشاركة. أوقف «مشاركة إحصاءات مجهولة الهوية» أو شغّلها في أي وقت من الإعدادات. إذا شغّلتها لاحقًا، يرسل Louppe أعداد ما حدث بالفعل، مثل أول علامة. لا تُرسل علامة في يوم آخر إلا إذا جاءت خلال 30 يومًا من أول علامة"
-  },
   "if you choose Share when Louppe asks, the app sends six counts to Alex through a Cloudflare Worker: that you chose to share, the first time you mark a photo or video Yes or No, the first time you mark again on another day within 30 days, your first finished job, such as Copy or Clean Up, the first time you open a camera or card, and the first time you open Apple Photos in Louppe. each count is sent at most once": {
     "en": "if you choose Share when Louppe asks, the app sends six counts to Alex through a Cloudflare Worker: that you chose to share, the first time you mark a photo or video Yes or No, the first time you mark again on another day within 30 days, your first finished job, such as Copy or Clean Up, the first time you open a camera or card, and the first time you open Apple Photos in Louppe. each count is sent at most once",
     "es": "si eliges Compartir cuando Louppe te lo pregunta, la app envía seis recuentos a Alex mediante un Cloudflare Worker: que elegiste compartir, la primera vez que marcas una foto o un vídeo con Sí o No, la primera vez que vuelves a marcar otro día dentro de 30 días, tu primera tarea terminada, como Copiar o Limpiar, la primera vez que abres una cámara o tarjeta, y la primera vez que abres Fotos de Apple en Louppe. cada recuento se envía como máximo una vez",
@@ -3150,14 +3078,6 @@
     "hi": "हाँ और नहीं के चुनाव, आपकी चुनी हुई फ़ोटो और पिछले इंपोर्ट का रिकॉर्ड डिवाइस पर ऐप के अपने डेटा में सेव होते हैं। ऐप हटाने पर ये भी हट जाते हैं, और आपके डिवाइस के बैकअप में शामिल हो सकते हैं",
     "pt": "as marcações Sim e Não, suas escolhas e um registro das importações anteriores ficam nos dados do app no aparelho. eles somem quando você apaga o app e podem fazer parte do backup do aparelho",
     "ar": "تُحفظ علامات نعم ولا وما اخترته وسجل عمليات الاستيراد السابقة في بيانات التطبيق على الجهاز. تُحذف عند حذف التطبيق، وقد تكون جزءًا من النسخة الاحتياطية للجهاز"
-  },
-  "tips in the iPhone and iPad app are Apple in-app purchases and unlock no features. Apple handles the payment and tells Alex nothing about who paid": {
-    "en": "tips in the iPhone and iPad app are Apple in-app purchases and unlock no features. Apple handles the payment and tells Alex nothing about who paid",
-    "es": "las propinas en la app para iPhone y iPad son compras dentro de la app de Apple y no desbloquean funciones. Apple gestiona el pago y no le dice a Alex quién pagó",
-    "zh-Hans": "iPhone 和 iPad 应用中的打赏是 Apple 的 App 内购买，不会解锁任何功能。Apple 负责处理付款，不会告诉 Alex 付款人是谁",
-    "hi": "iPhone और iPad ऐप में टिप Apple की इन-ऐप ख़रीदारी है और इससे कोई सुविधा अनलॉक नहीं होती। भुगतान Apple संभालता है और Alex को नहीं बताता कि भुगतान किसने किया",
-    "pt": "as gorjetas no app para iPhone e iPad são compras no app da Apple e não desbloqueiam recursos. a Apple cuida do pagamento e não informa a Alex quem pagou",
-    "ar": "الإكراميات في تطبيق iPhone وiPad مشتريات داخل التطبيق من Apple ولا تفتح أي ميزات. تتولى Apple الدفع ولا تخبر Alex بمن دفع"
   },
   "what Apple tells Alex": {
     "en": "what Apple tells Alex",
@@ -3455,14 +3375,6 @@
     "pt": "feito por Alex",
     "ar": "من صنع Alex"
   },
-  "I’m an artist, and I made Louppe to get through my own photos. it’s free for everyone. if it saves you time too, you can support my work": {
-    "en": "I’m an artist, and I made Louppe to get through my own photos. it’s free for everyone. if it saves you time too, you can support my work",
-    "es": "soy artista e hice Louppe para poder con mis propias fotos. es gratis para todos. si a ti también te ahorra tiempo, puedes apoyar mi trabajo",
-    "zh-Hans": "我是一名艺术家，做 Louppe 是为了整理我自己的照片。它对所有人免费。如果它也帮你省了时间，可以支持我的工作",
-    "hi": "मैं कलाकार हूँ और मैंने Louppe अपनी ही फ़ोटो छाँटने के लिए बनाया। यह सबके लिए मुफ़्त है। अगर इससे आपका भी समय बचता है, तो आप मेरे काम का समर्थन कर सकते हैं",
-    "pt": "sou artista e fiz o Louppe para dar conta das minhas próprias fotos. ele é grátis para todos. se também poupar seu tempo, você pode apoiar meu trabalho",
-    "ar": "أنا فنان، وصنعت Louppe لأفرز صوري الكثيرة. إنه مجاني للجميع. إذا وفّر وقتك أنت أيضًا، يمكنك دعم عملي"
-  },
   "write to me": {
     "en": "write to me",
     "es": "escríbeme",
@@ -3513,19 +3425,19 @@
   },
   "pick out the photos from one place on a map. it comes from Apple and loads only after you choose Show Map": {
     "en": "pick out the photos from one place on a map. it comes from Apple and loads only after you choose Show Map",
-    "es": "encuentra las fotos de un mismo lugar en un mapa. es de Apple y solo se carga cuando eliges Show Map",
-    "zh-Hans": "在地图上挑出同一地点的照片。地图来自 Apple，仅在你选择 Show Map 后加载",
-    "hi": "नक्शे पर एक ही जगह की फ़ोटो छाँटें। नक्शा Apple का है और Show Map चुनने के बाद ही लोड होता है",
-    "pt": "encontre no mapa as fotos de um mesmo lugar. o mapa é da Apple e só carrega depois que você escolhe Show Map",
-    "ar": "اختر صور مكان واحد على الخريطة. الخريطة من Apple ولا تُحمَّل إلا بعد اختيار Show Map"
+    "es": "encuentra las fotos de un mismo lugar en un mapa. es de Apple y solo se carga cuando eliges Mostrar mapa",
+    "zh-Hans": "在地图上挑出同一地点的照片。地图来自 Apple，仅在你选择“显示地图”后加载",
+    "hi": "नक्शे पर एक ही जगह की फ़ोटो छाँटें। नक्शा Apple का है और “मानचित्र दिखाएँ” चुनने के बाद ही लोड होता है",
+    "pt": "encontre no mapa as fotos de um mesmo lugar. o mapa é da Apple e só carrega depois que você escolhe Mostrar mapa",
+    "ar": "اختر صور مكان واحد على الخريطة. الخريطة من Apple ولا تُحمَّل إلا بعد اختيار «إظهار الخريطة»"
   },
   "see only what you need, by decision, stars, labels, date, camera, file type, or Fuji film simulation. or press ⌘K, type “jpeg only”, and press Return": {
     "en": "see only what you need, by decision, stars, labels, date, camera, file type, or Fuji film simulation. or press ⌘K, type “jpeg only”, and press Return",
-    "es": "mira solo lo que necesitas, por decisión, estrellas, etiquetas, fecha, cámara, tipo de archivo o simulación de película Fuji. o pulsa ⌘K, escribe “jpeg only” y pulsa Return",
-    "zh-Hans": "只看需要的内容，可按决定、星级、标签、日期、相机、文件类型或富士胶片模拟筛选。也可以按 ⌘K，输入“jpeg only”，再按 Return",
-    "hi": "सिर्फ़ ज़रूरत की फ़ाइलें देखें, निर्णय, सितारों, लेबल, तारीख, कैमरे, फ़ाइल प्रकार या Fuji फ़िल्म सिमुलेशन के अनुसार। या ⌘K दबाएँ, “jpeg only” लिखें और Return दबाएँ",
-    "pt": "veja só o que precisa, por decisão, estrelas, etiquetas, data, câmera, tipo de arquivo ou simulação de filme Fuji. ou pressione ⌘K, digite “jpeg only” e pressione Return",
-    "ar": "اعرض ما تحتاج إليه فقط، حسب القرار أو النجوم أو التصنيفات أو التاريخ أو الكاميرا أو نوع الملف أو محاكاة أفلام Fuji. أو اضغط ⌘K واكتب “jpeg only” ثم اضغط Return"
+    "es": "mira solo lo que necesitas, por decisión, estrellas, etiquetas, fecha, cámara, tipo de archivo o simulación de película Fuji. o pulsa ⌘K, escribe “jpeg” y elige Mostrar JPEG solamente",
+    "zh-Hans": "只看需要的内容，可按决定、星级、标签、日期、相机、文件类型或富士胶片模拟筛选。也可以按 ⌘K，输入“jpeg”，再选择“只显示 JPEG”",
+    "hi": "सिर्फ़ ज़रूरत की फ़ाइलें देखें, निर्णय, सितारों, लेबल, तारीख, कैमरे, फ़ाइल प्रकार या Fuji फ़िल्म सिमुलेशन के अनुसार। या ⌘K दबाएँ, “jpeg” लिखें और “केवल JPEG दिखाएं” चुनें",
+    "pt": "veja só o que precisa, por decisão, estrelas, etiquetas, data, câmera, tipo de arquivo ou simulação de filme Fuji. ou pressione ⌘K, digite “jpeg” e escolha Mostrar apenas JPEG",
+    "ar": "اعرض ما تحتاج إليه فقط، حسب القرار أو النجوم أو التصنيفات أو التاريخ أو الكاميرا أو نوع الملف أو محاكاة أفلام Fuji. أو اضغط ⌘K واكتب “jpeg” ثم اختر «إظهار JPEG فقط»"
   },
   "open any folder": {
     "en": "open any folder",
@@ -3534,14 +3446,6 @@
     "hi": "कोई भी फ़ोल्डर खोलें",
     "pt": "abra qualquer pasta",
     "ar": "افتح أي مجلد"
-  },
-  "updated 1 January 2027 · Alex Markin ·": {
-    "en": "updated 1 January 2027 · Alex Markin ·",
-    "es": "actualizado el 1 de enero de 2027 · Alex Markin ·",
-    "zh-Hans": "更新于 2027 年 1 月 1 日 · Alex Markin ·",
-    "hi": "1 जनवरी 2027 को अपडेट किया गया · Alex Markin ·",
-    "pt": "atualizado em 1 de janeiro de 2027 · Alex Markin ·",
-    "ar": "حُدّث في 1 يناير 2027 · Alex Markin ·"
   },
   "nothing is sent until you choose Share, and nothing new is sent after you turn it off. change your choice anytime under About and Support at the end of Home. if you turn it on later, the app sends the counts for things that already happened": {
     "en": "nothing is sent until you choose Share, and nothing new is sent after you turn it off. change your choice anytime under About and Support at the end of Home. if you turn it on later, the app sends the counts for things that already happened",
@@ -3574,5 +3478,125 @@
     "hi": "आगे चलकर Linux संस्करण आ सकता है",
     "pt": "uma versão para Linux pode vir mais tarde",
     "ar": "قد تأتي نسخة Linux لاحقًا"
+  },
+  "in a 17,000-photo folder on an M2 Pro Mac, marking Yes or No in Gallery takes 15 ms, and turning a filter on or off takes 17 ms": {
+    "en": "in a 17,000-photo folder on an M2 Pro Mac, marking Yes or No in Gallery takes 15 ms, and turning a filter on or off takes 17 ms",
+    "es": "en una carpeta de 17 000 fotos, en un Mac con M2 Pro, marcar Sí o No en Galería tarda 15 ms, y activar o quitar un filtro, 17 ms",
+    "zh-Hans": "在搭载 M2 Pro 的 Mac 上打开含 17,000 张照片的文件夹，在图库中标记“是”或“否”需 15 毫秒，打开或关闭筛选条件需 17 毫秒",
+    "hi": "M2 Pro वाले Mac पर 17,000 फ़ोटो के फ़ोल्डर में, गैलरी में “हाँ” या “नहीं” चिह्नित करने में 15 ms और फ़िल्टर चालू या बंद करने में 17 ms लगते हैं",
+    "pt": "em uma pasta com 17.000 fotos, em um Mac com M2 Pro, marcar Sim ou Não na Galeria leva 15 ms, e ativar ou desativar um filtro, 17 ms",
+    "ar": "في مجلد يضم 17,000 صورة على جهاز Mac بشريحة M2 Pro، يستغرق وضع علامة نعم أو لا في المعرض 15 مللي ثانية، وتشغيل عامل تصفية أو إيقافه 17 مللي ثانية"
+  },
+  "find a video by its camera, lens, aperture, shutter speed, or ISO, as you do a photo. this works when the camera wrote them in the file": {
+    "en": "find a video by its camera, lens, aperture, shutter speed, or ISO, as you do a photo. this works when the camera wrote them in the file",
+    "es": "encuentra un vídeo por su cámara, lente, apertura, velocidad de obturación o ISO, igual que una foto. funciona cuando la cámara guardó esos datos en el archivo",
+    "zh-Hans": "可以像查找照片一样，按相机、镜头、光圈、快门速度或 ISO 查找视频。前提是相机已将这些信息写入文件",
+    "hi": "वीडियो को भी फ़ोटो की तरह कैमरे, लेंस, अपर्चर, शटर स्पीड या ISO से ढूँढें। यह तब काम करता है जब कैमरे ने यह जानकारी फ़ाइल में लिखी हो",
+    "pt": "encontre um vídeo pela câmera, lente, abertura, velocidade do obturador ou ISO, como faz com uma foto. funciona quando a câmera gravou esses dados no arquivo",
+    "ar": "اعثر على الفيديو حسب الكاميرا أو العدسة أو فتحة العدسة أو سرعة الغالق أو ISO، كما تفعل مع الصور. يعمل ذلك إذا كتبت الكاميرا هذه البيانات في الملف"
+  },
+  "in Apple Photos, Clean Up moves the ones you don’t want to Recently Deleted. Louppe asks first, then macOS asks too": {
+    "en": "in Apple Photos, Clean Up moves the ones you don’t want to Recently Deleted. Louppe asks first, then macOS asks too",
+    "es": "en Apple Photos, Limpiar mueve las que no quieres a Eliminados. primero pregunta Louppe y después también macOS",
+    "zh-Hans": "在 Apple Photos 中，“清理”会把不要的照片移到“最近删除”。Louppe 会先询问，然后 macOS 也会询问",
+    "hi": "Apple Photos में सफ़ाई अनचाही फ़ोटो को “हालिया डिलीट किए गए” में भेजती है। पहले Louppe पूछता है, फिर macOS भी पूछता है",
+    "pt": "no Apple Photos, Limpar move as que você não quer para Apagados. primeiro o Louppe pergunta, depois o macOS também",
+    "ar": "في Apple Photos، ينقل «تنظيف» الصور التي لا تريدها إلى «المحذوفة مؤخرًا». يسألك Louppe أولًا، ثم يسألك macOS أيضًا"
+  },
+  "I’m an artist, and I made Louppe to get through my own photos. it stays free for everyone, and no function is ever locked. if it saves you time too, you can support my work. a tip unlocks nothing in the Mac app": {
+    "en": "I’m an artist, and I made Louppe to get through my own photos. it stays free for everyone, and no function is ever locked. if it saves you time too, you can support my work. a tip unlocks nothing in the Mac app",
+    "es": "soy artista e hice Louppe para poder con mis propias fotos. seguirá siendo gratis para todos y ninguna función se bloqueará nunca. si a ti también te ahorra tiempo, puedes apoyar mi trabajo. una propina no desbloquea nada en la app para Mac",
+    "zh-Hans": "我是一名艺术家，做 Louppe 是为了整理我自己的照片。它对所有人始终免费，任何功能都不会被锁定。如果它也帮你省了时间，可以支持我的工作。打赏不会在 Mac 应用中解锁任何内容",
+    "hi": "मैं कलाकार हूँ और मैंने Louppe अपनी ही फ़ोटो छाँटने के लिए बनाया। यह सबके लिए मुफ़्त रहेगा और इसकी कोई सुविधा कभी लॉक नहीं होगी। अगर इससे आपका भी समय बचता है, तो आप मेरे काम का समर्थन कर सकते हैं। टिप देने से Mac ऐप में कुछ भी अनलॉक नहीं होता",
+    "pt": "sou artista e fiz o Louppe para dar conta das minhas próprias fotos. ele continua grátis para todos, e nenhuma função jamais será bloqueada. se também poupar seu tempo, você pode apoiar meu trabalho. uma gorjeta não desbloqueia nada no app para Mac",
+    "ar": "أنا فنان، وصنعت Louppe لأفرز صوري الكثيرة. سيبقى مجانيًا للجميع، ولن تُقفل أي وظيفة فيه أبدًا. إذا وفّر وقتك أنت أيضًا، يمكنك دعم عملي. لا تفتح الإكرامية أي شيء في تطبيق Mac"
+  },
+  "updated 2 January 2027 · Alex Markin ·": {
+    "en": "updated 2 January 2027 · Alex Markin ·",
+    "es": "actualizado el 2 de enero de 2027 · Alex Markin ·",
+    "zh-Hans": "更新于 2027 年 1 月 2 日 · Alex Markin ·",
+    "hi": "2 जनवरी 2027 को अपडेट किया गया · Alex Markin ·",
+    "pt": "atualizado em 2 de janeiro de 2027 · Alex Markin ·",
+    "ar": "حُدّث في 2 يناير 2027 · Alex Markin ·"
+  },
+  "File → Open Apple Photos… asks macOS for access to your Photos library. Louppe reads the library or album you choose to show previews and play media. it never edits your photos or changes Favorites": {
+    "en": "File → Open Apple Photos… asks macOS for access to your Photos library. Louppe reads the library or album you choose to show previews and play media. it never edits your photos or changes Favorites",
+    "es": "Archivo → Abrir Apple Photos… pide a macOS acceso a tu fototeca. Louppe lee la fototeca o el álbum que elijas para mostrar vistas previas y reproducir medios. nunca edita tus fotos ni cambia Favoritas",
+    "zh-Hans": "“文件 → 打开 Apple Photos…”会向 macOS 请求访问你的照片图库。Louppe 读取你选择的图库或相簿以显示预览和播放媒体。它绝不会编辑你的照片，也不会更改个人收藏",
+    "hi": "फ़ाइल → Apple Photos खोलें… macOS से आपकी Photos लाइब्रेरी की पहुँच माँगता है। Louppe प्रीव्यू दिखाने और मीडिया चलाने के लिए आपकी चुनी लाइब्रेरी या ऐल्बम पढ़ता है। यह आपकी फ़ोटो कभी संपादित नहीं करता और पसंदीदा नहीं बदलता",
+    "pt": "Arquivo → Abrir Apple Photos… pede ao macOS acesso à sua fototeca. o Louppe lê a fototeca ou o álbum que você escolher para mostrar pré-visualizações e reproduzir mídia. ele nunca edita suas fotos nem altera Favoritas",
+    "ar": "يطلب ملف ← فتح Apple Photos… من macOS الوصول إلى مكتبة الصور. يقرأ Louppe المكتبة أو الألبوم الذي تختاره لعرض المعاينات وتشغيل الوسائط. لا يعدّل صورك أبدًا ولا يغيّر المفضلة"
+  },
+  "under Settings → Permissions, Download from iCloud lets Photos download photos and videos that aren’t on this Mac when you view, zoom, play, or copy them. with it off, Louppe downloads nothing from iCloud. Louppe stages up to 5 GB of originals and removes them when no longer needed. interrupted copies can keep staged originals for recovery": {
+    "en": "under Settings → Permissions, Download from iCloud lets Photos download photos and videos that aren’t on this Mac when you view, zoom, play, or copy them. with it off, Louppe downloads nothing from iCloud. Louppe stages up to 5 GB of originals and removes them when no longer needed. interrupted copies can keep staged originals for recovery",
+    "es": "en Ajustes → Permisos, Descargar de iCloud permite que Fotos descargue las fotos y los vídeos que no están en este Mac cuando los ves, amplías, reproduces o copias. si está desactivado, Louppe no descarga nada de iCloud. Louppe guarda temporalmente hasta 5 GB de originales y los elimina cuando dejan de ser necesarios. las copias interrumpidas pueden conservar originales temporales para recuperarse",
+    "zh-Hans": "在“设置 → 权限”中，“从 iCloud 下载”可让“照片”在您查看、放大、播放或拷贝时下载不在这台 Mac 上的照片和视频。关闭后，Louppe 不会从 iCloud 下载任何内容。Louppe 最多临时保存 5 GB 原件，在不再需要时移除。复制中断后，可能会保留临时原件以便恢复",
+    "hi": "सेटिंग्स → अनुमतियाँ में “iCloud से डाउनलोड करें” चालू होने पर, जो फ़ोटो और वीडियो इस Mac पर नहीं हैं, Photos उन्हें तब डाउनलोड कर सकता है जब आप उन्हें देखते, ज़ूम करते, चलाते या कॉपी करते हैं। इसके बंद रहने पर Louppe iCloud से कुछ भी डाउनलोड नहीं करता। Louppe 5 GB तक मूल फ़ाइलें अस्थायी रूप से रखता है और ज़रूरत पूरी होने पर उन्हें हटा देता है। रुकी हुई कॉपी की रिकवरी के लिए अस्थायी मूल फ़ाइलें रखी जा सकती हैं",
+    "pt": "em Ajustes → Permissões, Baixar do iCloud deixa o Fotos baixar as fotos e os vídeos que não estão neste Mac quando você os vê, amplia, reproduz ou copia. com a opção desativada, o Louppe não baixa nada do iCloud. o Louppe guarda temporariamente até 5 GB de originais e os remove quando deixam de ser necessários. cópias interrompidas podem manter originais temporários para a recuperação",
+    "ar": "في الإعدادات ← الأذونات، يتيح «التنزيل من iCloud» لتطبيق الصور تنزيل الصور ومقاطع الفيديو غير الموجودة على هذا الـ Mac عندما تعرضها أو تكبّرها أو تشغّلها أو تنسخها. عند إيقافه، لا ينزّل Louppe أي شيء من iCloud. يحتفظ Louppe مؤقتًا بما يصل إلى 5 غيغابايت من الأصول ويحذفها بعد زوال الحاجة إليها. قد تبقى الأصول المؤقتة لاستعادة عمليات النسخ المتوقفة"
+  },
+  "Louppe changes your library only when you choose Add to Album… or Clean Up and confirm. File → Add to Album… adds items to an existing or new album. existing albums and originals stay intact": {
+    "en": "Louppe changes your library only when you choose Add to Album… or Clean Up and confirm. File → Add to Album… adds items to an existing or new album. existing albums and originals stay intact",
+    "es": "Louppe solo cambia tu fototeca cuando eliges Añadir al álbum… o Limpiar y confirmas. Archivo → Añadir al álbum… añade elementos a un álbum existente o nuevo. los álbumes y originales existentes quedan intactos",
+    "zh-Hans": "只有在你选择“添加到相簿…”或“清理”并确认后，Louppe 才会更改你的图库。“文件 → 添加到相簿…”会把项目添加到现有相簿或新相簿，现有相簿和原片保持不变",
+    "hi": "Louppe आपकी लाइब्रेरी तभी बदलता है जब आप “ऐल्बम में जोड़ें…” या सफ़ाई चुनकर पुष्टि करते हैं। फ़ाइल → ऐल्बम में जोड़ें… आइटम मौजूदा या नए ऐल्बम में जोड़ता है। मौजूदा ऐल्बम और मूल फ़ाइलें वैसी ही रहती हैं",
+    "pt": "o Louppe só altera sua fototeca quando você escolhe Adicionar ao álbum… ou Limpar e confirma. Arquivo → Adicionar ao álbum… adiciona itens a um álbum existente ou novo. álbuns e originais existentes ficam intactos",
+    "ar": "لا يغيّر Louppe مكتبتك إلا عندما تختار إضافة إلى ألبوم… أو تنظيف وتؤكد. يضيف ملف ← إضافة إلى ألبوم… العناصر إلى ألبوم موجود أو جديد، وتبقى الألبومات والأصول الموجودة كما هي"
+  },
+  "Clean Up moves the items you choose to Recently Deleted in Photos. Louppe asks first, then macOS asks too. they leave your whole library, not only the album, and with iCloud Photos they leave all your devices. you can recover them in Photos for about 30 days, but Louppe can’t undo it": {
+    "en": "Clean Up moves the items you choose to Recently Deleted in Photos. Louppe asks first, then macOS asks too. they leave your whole library, not only the album, and with iCloud Photos they leave all your devices. you can recover them in Photos for about 30 days, but Louppe can’t undo it",
+    "es": "Limpiar mueve los elementos que elijas a Eliminados en Fotos. primero pregunta Louppe y después también macOS. salen de toda tu fototeca, no solo del álbum, y con Fotos en iCloud desaparecen de todos tus dispositivos. puedes recuperarlos en Fotos durante unos 30 días, pero Louppe no puede deshacerlo",
+    "zh-Hans": "“清理”会把你选择的项目移到“照片”的“最近删除”中。Louppe 会先询问，然后 macOS 也会询问。这些项目会从整个图库中移除，而不只是从相簿中移除；如果使用 iCloud 照片，还会从你的所有设备上移除。大约 30 天内可以在“照片”中恢复，但 Louppe 无法撤销此操作",
+    "hi": "सफ़ाई आपके चुने हुए आइटम को Photos में “हालिया डिलीट किए गए” में भेजती है। पहले Louppe पूछता है, फिर macOS भी पूछता है। आइटम सिर्फ़ ऐल्बम से नहीं, पूरी लाइब्रेरी से हटते हैं, और iCloud Photos के साथ आपके सभी डिवाइस से हट जाते हैं। आप उन्हें लगभग 30 दिनों तक Photos में वापस ला सकते हैं, लेकिन Louppe इसे पूर्ववत नहीं कर सकता",
+    "pt": "Limpar move os itens que você escolhe para Apagados no Fotos. primeiro o Louppe pergunta, depois o macOS também. eles saem de toda a fototeca, não só do álbum, e com o Fotos do iCloud saem de todos os seus dispositivos. você pode recuperá-los no Fotos por cerca de 30 dias, mas o Louppe não pode desfazer isso",
+    "ar": "ينقل «تنظيف» العناصر التي تختارها إلى «المحذوفة مؤخرًا» في تطبيق الصور. يسألك Louppe أولًا، ثم يسألك macOS أيضًا. تُزال العناصر من مكتبتك كلها، لا من الألبوم فقط، ومع صور iCloud تُزال من جميع أجهزتك. يمكنك استعادتها في تطبيق الصور لمدة 30 يومًا تقريبًا، لكن لا يمكن لـ Louppe التراجع عن ذلك"
+  },
+  "when you open the map view and choose Show Map, Apple’s MapKit loads the map for the area on screen. Louppe asks once, then loads the map each time you open the map view. the map opens where your photos were taken, so Apple can see roughly where that is, along with your IP address. Louppe sends Apple no photos or file names, and you can turn off Show Apple’s map under Settings → Permissions": {
+    "en": "when you open the map view and choose Show Map, Apple’s MapKit loads the map for the area on screen. Louppe asks once, then loads the map each time you open the map view. the map opens where your photos were taken, so Apple can see roughly where that is, along with your IP address. Louppe sends Apple no photos or file names, and you can turn off Show Apple’s map under Settings → Permissions",
+    "es": "cuando abres la vista de mapa y eliges Mostrar mapa, MapKit de Apple carga el mapa de la zona que se ve en pantalla. Louppe pregunta una vez y después carga el mapa cada vez que abres la vista de mapa. el mapa se abre donde se hicieron tus fotos, así que Apple puede ver más o menos dónde es, junto con tu dirección IP. Louppe no envía a Apple fotos ni nombres de archivo, y puedes desactivar Mostrar el mapa de Apple en Ajustes → Permisos",
+    "zh-Hans": "当您打开地图视图并选择“显示地图”时，Apple 的 MapKit 会加载屏幕所示区域的地图。Louppe 只询问一次，此后每次打开地图视图都会加载地图。地图会在照片的拍摄地点打开，因此 Apple 能看到大致位置以及您的 IP 地址。Louppe 不会向 Apple 发送照片或文件名，您可以在“设置 → 权限”中关闭“显示 Apple 地图”",
+    "hi": "जब आप नक्शा दृश्य खोलकर “मानचित्र दिखाएँ” चुनते हैं, तो Apple का MapKit स्क्रीन पर दिख रहे क्षेत्र का नक्शा लोड करता है। Louppe एक बार पूछता है, फिर हर बार नक्शा दृश्य खोलने पर नक्शा लोड करता है। नक्शा वहीं खुलता है जहाँ आपकी फ़ोटो ली गई थीं, इसलिए Apple मोटे तौर पर वह जगह और आपका IP पता देख सकता है। Louppe Apple को कोई फ़ोटो या फ़ाइल नाम नहीं भेजता, और आप सेटिंग्स → अनुमतियाँ में “Apple का नक्शा दिखाएँ” बंद कर सकते हैं",
+    "pt": "quando você abre a visualização de mapa e escolhe Mostrar mapa, o MapKit da Apple carrega o mapa da área exibida na tela. o Louppe pergunta uma vez e depois carrega o mapa sempre que você abre a visualização de mapa. o mapa abre onde suas fotos foram tiradas, então a Apple consegue ver mais ou menos onde fica, além do seu endereço IP. o Louppe não envia à Apple fotos nem nomes de arquivos, e você pode desativar Mostrar o mapa da Apple em Ajustes → Permissões",
+    "ar": "عند فتح عرض الخريطة واختيار «إظهار الخريطة»، يحمّل MapKit من Apple خريطة المنطقة الظاهرة على الشاشة. يسأل Louppe مرة واحدة، ثم يحمّل الخريطة كلما فتحت عرض الخريطة. تُفتح الخريطة على الأماكن التي التُقطت فيها صورك، لذلك يمكن لـ Apple معرفة موقعها التقريبي وعنوان IP الخاص بك. لا يرسل Louppe إلى Apple أي صور أو أسماء ملفات، ويمكنك إيقاف «إظهار خريطة Apple» من الإعدادات ← الأذونات"
+  },
+  "nothing is sent until you choose Share, and nothing is sent while sharing is off. turn Share anonymous stats off or on anytime under Settings → Permissions. if you turn it on later, Louppe sends the counts for things that already happened, such as your first mark. a mark on another day is sent only if it came within 30 days of your first mark": {
+    "en": "nothing is sent until you choose Share, and nothing is sent while sharing is off. turn Share anonymous stats off or on anytime under Settings → Permissions. if you turn it on later, Louppe sends the counts for things that already happened, such as your first mark. a mark on another day is sent only if it came within 30 days of your first mark",
+    "es": "no se envía nada hasta que eliges Compartir, ni mientras la opción esté desactivada. activa o desactiva Compartir datos anónimos cuando quieras en Ajustes → Permisos. si la activas más tarde, Louppe envía los recuentos de lo que ya ocurrió, como tu primera marca. una marca en otro día solo se envía si fue dentro de los 30 días posteriores a tu primera marca",
+    "zh-Hans": "在您选择“共享”之前，以及共享关闭期间，不会发送任何内容。可随时在“设置 → 权限”中关闭或开启“共享匿名统计数据”。如果您之后开启，Louppe 会发送已发生事件的计数，例如您的首次标记。另一天的再次标记只有在首次标记后 30 天内发生才会发送",
+    "hi": "जब तक आप साझा करें नहीं चुनते, और जब तक साझा करना बंद है, कुछ नहीं भेजा जाता। सेटिंग्स → अनुमतियाँ में कभी भी “गुमनाम आँकड़े साझा करें” बंद या चालू करें। अगर आप इसे बाद में चालू करते हैं, तो Louppe उन बातों की गिनतियाँ भेजता है जो पहले हो चुकी हैं, जैसे आपका पहला चिह्न। किसी दूसरे दिन का चिह्न तभी भेजा जाता है जब वह आपके पहले चिह्न के 30 दिनों के भीतर हुआ हो",
+    "pt": "nada é enviado até você escolher Compartilhar, nem enquanto a opção estiver desativada. ative ou desative Compartilhar dados anônimos quando quiser em Ajustes → Permissões. se você ativá-la depois, o Louppe envia as contagens do que já aconteceu, como sua primeira marcação. uma marcação em outro dia só é enviada se ocorreu dentro de 30 dias da sua primeira marcação",
+    "ar": "لا يُرسل أي شيء حتى تختار المشاركة، ولا أثناء إيقاف المشاركة. أوقف «مشاركة إحصاءات مجهولة الهوية» أو شغّلها في أي وقت من الإعدادات ← الأذونات. إذا شغّلتها لاحقًا، يرسل Louppe أعداد ما حدث بالفعل، مثل أول علامة. لا تُرسل علامة في يوم آخر إلا إذا جاءت خلال 30 يومًا من أول علامة"
+  },
+  "if you choose an in-app tip in a Mac App Store build, Apple processes the purchase through StoreKit. Louppe verifies the transaction locally. Louppe stays free, no function is ever locked, and a tip unlocks nothing in the Mac app. Apple handles payment information under": {
+    "en": "if you choose an in-app tip in a Mac App Store build, Apple processes the purchase through StoreKit. Louppe verifies the transaction locally. Louppe stays free, no function is ever locked, and a tip unlocks nothing in the Mac app. Apple handles payment information under",
+    "es": "si eliges una propina dentro de una versión del Mac App Store, Apple procesa la compra mediante StoreKit. Louppe verifica la transacción localmente. Louppe seguirá siendo gratis, ninguna función se bloqueará nunca y una propina no desbloquea nada en la app para Mac. Apple trata los datos de pago según",
+    "zh-Hans": "如果你在 Mac App Store 版本中选择应用内打赏，Apple 会通过 StoreKit 处理购买。Louppe 在本机验证交易。Louppe 始终免费，任何功能都不会被锁定，打赏不会在 Mac 应用中解锁任何内容。Apple 根据以下政策处理支付信息：",
+    "hi": "अगर आप Mac App Store संस्करण में ऐप के भीतर टिप देना चुनते हैं, तो Apple StoreKit के ज़रिए खरीदारी प्रोसेस करता है। Louppe लेनदेन स्थानीय रूप से सत्यापित करता है। Louppe मुफ़्त रहेगा, कोई सुविधा कभी लॉक नहीं होगी, और टिप से Mac ऐप में कुछ भी अनलॉक नहीं होता। भुगतान जानकारी पर लागू होती है",
+    "pt": "se você optar por uma gorjeta dentro de uma versão da Mac App Store, a Apple processará a compra pelo StoreKit. o Louppe verifica a transação localmente. o Louppe continua grátis, nenhuma função jamais será bloqueada, e uma gorjeta não desbloqueia nada no app para Mac. a Apple trata os dados de pagamento conforme",
+    "ar": "إذا اخترت إكرامية داخل نسخة Mac App Store، تعالج Apple الشراء عبر StoreKit. يتحقق Louppe من المعاملة محليًا. سيبقى Louppe مجانيًا، ولن تُقفل أي وظيفة فيه أبدًا، ولا تفتح الإكرامية أي شيء في تطبيق Mac. تعالج Apple معلومات الدفع وفق"
+  },
+  "tips in the iPhone and iPad app are Apple in-app purchases. the app stays free, and no function is ever locked. a tip of any size unlocks colors for the app, for fun, and nothing else. Apple handles the payment and tells Alex nothing about who paid": {
+    "en": "tips in the iPhone and iPad app are Apple in-app purchases. the app stays free, and no function is ever locked. a tip of any size unlocks colors for the app, for fun, and nothing else. Apple handles the payment and tells Alex nothing about who paid",
+    "es": "las propinas en la app para iPhone y iPad son compras dentro de la app de Apple. la app seguirá siendo gratis y ninguna función se bloqueará nunca. una propina de cualquier importe desbloquea colores para la app, por diversión, y nada más. Apple gestiona el pago y no le dice a Alex quién pagó",
+    "zh-Hans": "iPhone 和 iPad 应用中的打赏是 Apple 的 App 内购买。应用始终免费，任何功能都不会被锁定。任意金额的打赏都会解锁应用的颜色，只是为了好玩，不会解锁其他内容。Apple 负责处理付款，不会告诉 Alex 付款人是谁",
+    "hi": "iPhone और iPad ऐप में टिप Apple की इन-ऐप ख़रीदारी है। ऐप मुफ़्त रहेगा और कोई सुविधा कभी लॉक नहीं होगी। किसी भी राशि की टिप से ऐप के रंग अनलॉक होते हैं, बस मज़े के लिए, और कुछ नहीं। भुगतान Apple संभालता है और Alex को नहीं बताता कि भुगतान किसने किया",
+    "pt": "as gorjetas no app para iPhone e iPad são compras no app da Apple. o app continua grátis, e nenhuma função jamais será bloqueada. uma gorjeta de qualquer valor desbloqueia cores para o app, por diversão, e nada mais. a Apple cuida do pagamento e não informa a Alex quem pagou",
+    "ar": "الإكراميات في تطبيق iPhone وiPad مشتريات داخل التطبيق من Apple. سيبقى التطبيق مجانيًا، ولن تُقفل أي وظيفة فيه أبدًا. تفتح إكرامية بأي مبلغ ألوانًا للتطبيق، للمتعة فقط، ولا شيء غير ذلك. تتولى Apple الدفع ولا تخبر Alex بمن دفع"
+  },
+  "close result panel / clear selection / cancel folder scan": {
+    "en": "close result panel / clear selection / cancel folder scan",
+    "es": "cerrar panel de resultado / borrar selección / cancelar escaneo de carpeta",
+    "zh-Hans": "关闭结果面板 / 清除选择 / 取消扫描文件夹",
+    "hi": "नतीजे का पैनल बंद करें / चयन हटाएँ / फ़ोल्डर स्कैन रद्द करें",
+    "pt": "fechar painel de resultado / limpar seleção / cancelar leitura da pasta",
+    "ar": "إغلاق لوحة النتيجة / إلغاء التحديد / إلغاء فحص المجلد"
+  },
+  "trash selected items without a dialog. asks first for a camera or Apple Photos": {
+    "en": "trash selected items without a dialog. asks first for a camera or Apple Photos",
+    "es": "enviar la selección a la papelera sin diálogo. con una cámara o Apple Photos pregunta antes",
+    "zh-Hans": "将所选项目移入废纸篓，无需确认。相机或 Apple Photos 中的项目会先询问",
+    "hi": "चुने हुए आइटम बिना डायलॉग के ट्रैश में भेजें। कैमरे या Apple Photos के लिए पहले पूछता है",
+    "pt": "enviar a seleção à lixeira sem diálogo. com uma câmera ou o Apple Photos, pergunta antes",
+    "ar": "نقل العناصر المحدّدة إلى سلة المهملات دون نافذة تأكيد. يسأل أولًا مع الكاميرا أو Apple Photos"
   }
 }

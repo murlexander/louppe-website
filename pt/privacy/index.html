@@ -43,7 +43,7 @@
       <header class="post-header">
         <h1>política de privacidade</h1>
         <p class="post-deck">o Louppe revisa a mídia localmente. o Google Analytics neste site é opcional</p>
-        <p class="article-author">atualizado em 1 de janeiro de 2027 · Alex Markin · <a href="mailto:alex@louppe.eu">alex@louppe.eu</a></p>
+        <p class="article-author">atualizado em 2 de janeiro de 2027 · Alex Markin · <a href="mailto:alex@louppe.eu">alex@louppe.eu</a></p>
       </header>
       <div class="article-body">
         <h2 id="app">o app Louppe</h2>
@@ -68,16 +68,17 @@
               <p>se você escolher Compartilhar quando o Louppe perguntar, o app envia seis contagens a Alex por meio de um Cloudflare Worker: que você escolheu compartilhar, a primeira vez que você marca uma foto ou vídeo com Sim ou Não, a primeira vez que marca de novo em outro dia dentro de 30 dias, sua primeira tarefa concluída, como Copiar ou Limpar, a primeira vez que você abre uma câmera ou cartão, e a primeira vez que abre o Fotos da Apple no Louppe. cada contagem é enviada no máximo uma vez</p>
               <p>cada contagem traz o evento, a origem do app (Mac App Store ou download direto) e a semana em que aconteceu. uma marcação em outro dia leva a semana da sua primeira marcação. instalações que já usavam o Louppe antes das contagens enviam “existing” em vez de uma semana. as contagens não têm ID de dispositivo, nomes ou dados de arquivos, nem a versão do app</p>
               <p>Alex guarda só totais acumulados por evento, origem do app e semana. os totais são mantidos por tempo indeterminado, e nada é guardado por solicitação. a Cloudflare vê seu endereço IP durante a transmissão. o Worker não o guarda, e os registros de solicitações estão desativados. a Cloudflare trata a conexão conforme <a href="https://www.cloudflare.com/privacypolicy/">a política de privacidade da Cloudflare</a></p>
-              <p>nada é enviado até você escolher Compartilhar, nem enquanto a opção estiver desativada. ative ou desative Compartilhar dados anônimos quando quiser em Ajustes. se você ativá-la depois, o Louppe envia as contagens do que já aconteceu, como sua primeira marcação. uma marcação em outro dia só é enviada se ocorreu dentro de 30 dias da sua primeira marcação</p>
+              <p>nada é enviado até você escolher Compartilhar, nem enquanto a opção estiver desativada. ative ou desative Compartilhar dados anônimos quando quiser em Ajustes → Permissões. se você ativá-la depois, o Louppe envia as contagens do que já aconteceu, como sua primeira marcação. uma marcação em outro dia só é enviada se ocorreu dentro de 30 dias da sua primeira marcação</p>
             </div>
           </details>
           <details>
             <summary>Apple Photos</summary>
             <div>
-              <p>Arquivo → Abrir Apple Photos… pede ao macOS acesso à sua fototeca. o Louppe lê a fototeca ou o álbum que você escolher para mostrar pré-visualizações e reproduzir mídia, e não altera fotos, edições nem Favoritas</p>
+              <p>Arquivo → Abrir Apple Photos… pede ao macOS acesso à sua fototeca. o Louppe lê a fototeca ou o álbum que você escolher para mostrar pré-visualizações e reproduzir mídia. ele nunca edita suas fotos nem altera Favoritas</p>
               <p>decisões Sim/Não, estrelas e cores dos itens do Photos são salvas pelo ID do recurso do Photos nos dados de Application Support do Louppe, não na fototeca. o seletor lembra sua origem, datas e ordem</p>
-              <p>em Ajustes → Geral, Permitir imagens de revisão do iCloud deixa o Fotos baixar dados para as prévias. Permitir originais do iCloud autoriza separadamente downloads para abrir o original em detalhe, reproduzir o vídeo original ou copiar. o Louppe guarda temporariamente até 5 GB de originais e os remove quando deixam de ser necessários. cópias interrompidas podem manter originais temporários para a recuperação</p>
-              <p>o Louppe só altera sua fototeca quando você escolhe Arquivo → Adicionar ao álbum… e confirma. ele adiciona itens a um álbum existente ou novo. álbuns e originais existentes ficam intactos</p>
+              <p>em Ajustes → Permissões, Baixar do iCloud deixa o Fotos baixar as fotos e os vídeos que não estão neste Mac quando você os vê, amplia, reproduz ou copia. com a opção desativada, o Louppe não baixa nada do iCloud. o Louppe guarda temporariamente até 5 GB de originais e os remove quando deixam de ser necessários. cópias interrompidas podem manter originais temporários para a recuperação</p>
+              <p>o Louppe só altera sua fototeca quando você escolhe Adicionar ao álbum… ou Limpar e confirma. Arquivo → Adicionar ao álbum… adiciona itens a um álbum existente ou novo. álbuns e originais existentes ficam intactos</p>
+              <p>Limpar move os itens que você escolhe para Apagados no Fotos. primeiro o Louppe pergunta, depois o macOS também. eles saem de toda a fototeca, não só do álbum, e com o Fotos do iCloud saem de todos os seus dispositivos. você pode recuperá-los no Fotos por cerca de 30 dias, mas o Louppe não pode desfazer isso</p>
             </div>
           </details>
           <details>
@@ -86,7 +87,7 @@
               <p>o download direto usa Sparkle para verificar e baixar versões do GitHub. o servidor recebe dados de conexão, incluindo seu IP. a coleta de perfil do sistema do Sparkle está desativada. desative verificações automáticas em Ajustes → Geral → Atualizações. versões da Mac App Store usam atualizações da Apple sem Sparkle</p>
               <p>nas versões da Mac App Store, após três tarefas concluídas em dois dias diferentes, o Louppe pode pedir uma avaliação com o aviso padrão da Apple, no máximo uma vez por versão e com pelo menos 14 dias de intervalo. o registro de tarefas fica no seu Mac e nunca é enviado</p>
               <p>se um decodificador RAW da Apple precisar de recursos de modelo, o macOS poderá baixá-los da Apple. a decodificação permanece local. a Apple gerencia os downloads conforme <a href="https://www.apple.com/legal/privacy/">a política de privacidade da Apple</a></p>
-              <p>quando você abre a visualização de mapa e escolhe Mostrar mapa, o MapKit da Apple carrega o mapa da área exibida na tela. o Louppe pergunta uma vez e depois carrega o mapa sempre que você abre a visualização de mapa. o mapa abre onde suas fotos foram tiradas, então a Apple consegue ver mais ou menos onde fica, além do seu endereço IP. o Louppe não envia à Apple fotos nem nomes de arquivos, e você pode desativar o mapa nos Ajustes do Louppe</p>
+              <p>quando você abre a visualização de mapa e escolhe Mostrar mapa, o MapKit da Apple carrega o mapa da área exibida na tela. o Louppe pergunta uma vez e depois carrega o mapa sempre que você abre a visualização de mapa. o mapa abre onde suas fotos foram tiradas, então a Apple consegue ver mais ou menos onde fica, além do seu endereço IP. o Louppe não envia à Apple fotos nem nomes de arquivos, e você pode desativar Mostrar o mapa da Apple em Ajustes → Permissões</p>
             </div>
           </details>
           <details id="iphone-ipad">
@@ -102,7 +103,7 @@
               <p>as marcações Sim e Não, suas escolhas e um registro das importações anteriores ficam nos dados do app no aparelho. eles somem quando você apaga o app e podem fazer parte do backup do aparelho</p>
               <p>quando você conecta uma câmera ou um leitor de cartão, o app o lê para mostrar prévias e copia para o Fotos só as fotos e os vídeos que você marca. nada muda no cartão nem na câmera. um pequeno registro sobre câmeras e cartões conectados, como nomes, número de arquivos e erros, fica no aparelho</p>
               <p>o app muda sua fototeca só quando você adiciona fotos ou vídeos a um álbum, importa ou decide apagar alguns. o iOS pergunta antes de apagar qualquer coisa, e o que você apaga fica 30 dias entre os itens apagados recentemente. com o Fotos do iCloud ativado, a Apple sincroniza essas mudanças com seus outros aparelhos</p>
-              <p>as gorjetas no app para iPhone e iPad são compras no app da Apple e não desbloqueiam recursos. a Apple cuida do pagamento e não informa a Alex quem pagou</p>
+              <p>as gorjetas no app para iPhone e iPad são compras no app da Apple. o app continua grátis, e nenhuma função jamais será bloqueada. uma gorjeta de qualquer valor desbloqueia cores para o app, por diversão, e nada mais. a Apple cuida do pagamento e não informa a Alex quem pagou</p>
             </div>
           </details>
           <details id="apple-analytics">
@@ -116,7 +117,7 @@
           <details>
             <summary>gorjetas opcionais</summary>
             <div>
-              <p>se você optar por uma gorjeta dentro de uma versão da Mac App Store, a Apple processará a compra pelo StoreKit. o Louppe verifica a transação localmente; gorjetas não desbloqueiam recursos. a Apple trata os dados de pagamento conforme <a href="https://www.apple.com/legal/privacy/">a política de privacidade da Apple</a></p>
+              <p>se você optar por uma gorjeta dentro de uma versão da Mac App Store, a Apple processará a compra pelo StoreKit. o Louppe verifica a transação localmente. o Louppe continua grátis, nenhuma função jamais será bloqueada, e uma gorjeta não desbloqueia nada no app para Mac. a Apple trata os dados de pagamento conforme <a href="https://www.apple.com/legal/privacy/">a política de privacidade da Apple</a></p>
               <p>gorjetas pelo site ou pelo app de download direto abrem o Revolut. Alex recebe o pagamento e os dados do remetente ou mensagens fornecidos pelo Revolut. o tratamento está descrito em <a href="https://www.revolut.com/legal/privacy/">a política de privacidade do Revolut</a></p>
             </div>
           </details>
