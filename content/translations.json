@@ -3175,6 +3175,14 @@
     "pt": "quando você conecta uma câmera ou um leitor de cartão, o app o lê para mostrar prévias e copia para o Fotos só as fotos e os vídeos que você marca. nada muda no cartão nem na câmera. um pequeno registro sobre câmeras e cartões conectados, como nomes, número de arquivos e erros, fica no aparelho",
     "ar": "عند توصيل كاميرا أو قارئ بطاقات، يقرأه التطبيق لعرض المعاينات وينسخ إلى تطبيق الصور ما تعلّمه فقط من صور ومقاطع فيديو. لا يغيّر أي شيء على البطاقة أو الكاميرا. ويبقى على الجهاز سجل قصير عن الكاميرات والبطاقات الموصولة، مثل أسمائها وعدد الملفات والأخطاء"
   },
+  "if you turn on Guess Location when you import, photos without a place get one from your own photos and videos taken around the same time. this happens on the device, and the files stay as the camera wrote them": {
+    "en": "if you turn on Guess Location when you import, photos without a place get one from your own photos and videos taken around the same time. this happens on the device, and the files stay as the camera wrote them",
+    "es": "si activas “Guess Location” al importar, las fotos sin ubicación reciben una a partir de tus propias fotos y vídeos tomados más o menos a la misma hora. esto ocurre en el dispositivo, y los archivos quedan como los escribió la cámara",
+    "zh-Hans": "如果您在导入时打开“Guess Location”，没有位置信息的照片会根据您自己在相近时间拍摄的照片和视频获得一个位置。这一过程在设备上完成，文件保持相机写入时的原样",
+    "hi": "अगर आप इंपोर्ट करते समय “Guess Location” चालू करते हैं, तो बिना जगह वाली फ़ोटो को लगभग उसी समय ली गई आपकी अपनी फ़ोटो और वीडियो से जगह मिलती है। यह डिवाइस पर ही होता है, और फ़ाइलें वैसी ही रहती हैं जैसी कैमरे ने लिखी थीं",
+    "pt": "se você ativar “Guess Location” ao importar, as fotos sem local recebem um a partir das suas próprias fotos e vídeos feitos mais ou menos no mesmo horário. isso acontece no aparelho, e os arquivos ficam como a câmera os gravou",
+    "ar": "إذا شغّلت “Guess Location” عند الاستيراد، تحصل الصور التي لا موقع لها على موقع من صورك ومقاطع الفيديو الخاصة بك الملتقطة في وقت قريب. يحدث ذلك على الجهاز، وتبقى الملفات كما كتبتها الكاميرا"
+  },
   "the app changes your library only when you add photos or videos to an album, import, or choose to delete some. iOS asks before anything is deleted, and what you delete stays in Recently Deleted for 30 days. with iCloud Photos on, Apple syncs these changes to your other devices": {
     "en": "the app changes your library only when you add photos or videos to an album, import, or choose to delete some. iOS asks before anything is deleted, and what you delete stays in Recently Deleted for 30 days. with iCloud Photos on, Apple syncs these changes to your other devices",
     "es": "la app cambia tu fototeca solo cuando añades fotos o vídeos a un álbum, importas o decides eliminar algunos. iOS pregunta antes de eliminar nada, y lo que eliminas permanece 30 días entre los elementos eliminados recientemente. si usas Fotos en iCloud, Apple sincroniza estos cambios con tus otros dispositivos",
