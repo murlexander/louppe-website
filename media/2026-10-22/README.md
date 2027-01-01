@@ -2,7 +2,7 @@
 
 Four distinct WebP deliveries from preserved native captures. No UI, ratings,
 photo content, or counts were generated or changed. Conversion used `cwebp -q 85`
-at native dimensions, without cropping or resizing. `manifest.json` records
+at native dimensions, without cropping or resizing. `website-manifest.json` in the private media library records
 source paths relative to the shared Louppe workspace, capture versions,
 checksums, and delivery sizes.
 

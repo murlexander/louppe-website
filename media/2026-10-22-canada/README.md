@@ -13,7 +13,7 @@ Gallery with Info, 100% detail, paired and separate thumbnail rows, a Yes
 shortlist, and a Copy preview. Captions identify the historical interface.
 The Copy illustration is a preview, not evidence of a completed export.
 
-`manifest.json` records source paths relative to the shared workspace, source
+`website-manifest.json` in the private media library records source paths relative to the shared workspace, source
 hashes, delivery hashes, and crops. Selected RAFs, embedded previews, full
 capture inputs, and editable export scripts stay outside the public repository
 in `media-library/2026-10-22-canada/`. No new Canada app screenshots were

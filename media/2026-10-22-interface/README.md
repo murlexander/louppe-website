@@ -18,7 +18,7 @@ Sharing images contain the complete artwork with padding; no UI is cropped
 from them. All interface covers have translated historical/version captions.
 No image content or interface was generated or replaced.
 
-`manifest.json` records the exact sources, versions, source and delivery
+`website-manifest.json` in the private media library records the exact sources, versions, source and delivery
 hashes, crop coordinates, and composition placements. Source copies, PNG
 masters, and production code remain outside the public repository in
 `media-library/2026-10-22-canada/interface-covers/`; reproduce with

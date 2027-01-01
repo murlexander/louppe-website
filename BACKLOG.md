@@ -15,7 +15,6 @@ Website work ships independently. Claims must match the released app.
   recorded no events. Rejection persisted with tag insertion deliberately held.
   An HTTP local preview stayed disabled after opt-in. Original consent restored.
   Resource Timing supplied network observations; no proxy interception was used.
-  [Acceptance evidence](Docs/Archive/2026-10-22/SITE_ACCEPTANCE.md).
   VM tests retain write-failure and missed-event coverage. If both storage writes
   and removal fail, refusal lasts only for the current visit.
 
@@ -65,8 +64,7 @@ Checked in headless Chromium from 320px to 1440px wide, in English and Arabic.
   ScreenCaptureKit error -3811. The own-window capture method in
   `media-library/2026-11-04-store/` now works without Screen Recording access. Canada photo covers and optimized, captioned
   historical workflow screenshots are ready. New app screenshots remain blocked;
-  retain the original media and source archive. See the
-  [acceptance evidence](Docs/Archive/2026-10-22/SITE_ACCEPTANCE.md#blog-illustrations).
+  retain the original media and source archive.
 - [x] **Gallery/Grid stills and social preview refreshed, 4 November.** Alex
   replaced the earlier decision to retain the 1.9 assets. The homepage, structured
   data, and Open Graph image use native 1.13 captures (`media/2026-11-04/`); the
@@ -140,7 +138,7 @@ Checked in headless Chromium from 320px to 1440px wide, in English and Arabic.
     behind sign-in. European Alternatives requires an account and has no culling
     category. OpenSourceAlternative.to requires self-hosting. Softpedia excludes
     apps with AI-written code. MacMenuBar covers menu bar apps.
-  - **18 November 2026.** MacUpdate (`markinmvv12@gmail.com`) is pending review, with an email reply promised within 10 days and no listing URL issued. OpenAlternative (`markinmvv12@gmail.com`) was blocked before submission and has no listing URL. Louppe has 12 stars against the 250 required for repositories under six months old.
+  - **18 November 2026.** MacUpdate is pending review, with an email reply promised within 10 days and no listing URL issued. OpenAlternative was blocked before submission and has no listing URL. Louppe has 12 stars against the 250 required for repositories under six months old.
 
   Answer maintainer review; referrals appear by origin in GA4. Community posts
   are Alex's to publish; the official Homebrew cask needs about 75 stars.

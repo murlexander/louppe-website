@@ -22,8 +22,8 @@ names its change.
 | 18 | 19, garden light | underexposed |
 
 No photo is a portrait: people appear from behind, in silhouette, or small
-in a street scene. `manifest.json` lists every frame's source
-file and kind; keep it in step with the page's descriptions.
+in a street scene. `website-manifest.json` in the private media
+library lists every frame's source and kind; keep it in step with the page's descriptions.
 
 ## Files
 
@@ -32,5 +32,5 @@ file and kind; keep it in step with the page's descriptions.
 - `thumbs-1.webp`: 168 × 112 thumbnails of frames 01 to 08 in one row, loaded with the page
 - `thumbs-2.webp`: frames 09 to 24 in two rows, loaded with the session's script
 
-`scripts/make-try-photos.sh` rebuilds the folder with ffmpeg and cwebp. It
+`make-try-photos.sh` in the private media library rebuilds the folder with ffmpeg and cwebp. It
 writes no metadata and fails if exiftool finds EXIF, XMP, or GPS in any output.

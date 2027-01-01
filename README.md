@@ -55,8 +55,7 @@ Article covers have 400, 800, 1200, and 1600px copies. On 24 December 2026 the
 1,596 KB of covers to 754 KB. The two 3024px article screenshots have 1360px
 copies, 647 KB down to 129 KB for the pair.
 
-[22 October performance checks](Docs/Archive/2026-10-22/WEBSITE_PERFORMANCE.md):
-80% fewer homepage media bytes on a phone, 73% fewer desktop blog media bytes,
+Checks on 22 October 2026 found 80% fewer homepage media bytes on a phone, 73% fewer desktop blog media bytes,
 and no repeated idle paint/raster work in the sampled Chromium trace. These
 are local measurements; total browser RAM and real-network times were not measured.
 
@@ -81,12 +80,6 @@ See [BLOG.md](BLOG.md) for drafting and publishing. Drafts stay local. The gener
 ## Readiness evidence
 
 Current feature copy follows the [Louppe 1.14.1 user guide](https://github.com/murlexander/louppe-media-culler/blob/v1.14.1/Docs/USER_GUIDE.md) and the changes shipped in [1.14.0 and 1.14.1](https://github.com/murlexander/louppe-media-culler/blob/v1.14.1/CHANGELOG.md). Gallery and Grid stills are native 1.13 captures from `media-library/2026-11-04-store/`. The Demo video, the 1.9 introduction, and its media remain historical.
-
-Dated reports stay in [Docs/Archive](Docs/Archive/); current work is in the backlog.
-
-[7 October 2026 review](Docs/Archive/2026-10-07/READINESS_2026-10-07.md): release alignment, privacy sources, tests, and browser coverage limits.
-
-[22 October 2026 acceptance](Docs/Archive/2026-10-22/SITE_ACCEPTANCE.md): expandable privacy disclosures, shared stylesheet versions, keyboard interaction, and production consent reconciliation. The full policy details remain available in all six languages.
 
 ## Languages and search
 
