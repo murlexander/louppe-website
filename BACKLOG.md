@@ -94,20 +94,14 @@ Checked in headless Chromium from 320px to 1440px wide, in English and Arabic.
   - The site has no picture of Map, a camera on the start screen, or a custom accent color
   - Article screenshots name the version they show (1.9 and 1.10) and can stay
 
-## Louppe 1.16 copy, on branch `site-1.16`
+## After publishing the 1.16 pages
 
-Publish with the 1.16 release, not before.
-
-- [ ] Compare the text with the released CHANGELOG. The camera, Map, and Share lines
-  and the 17, 25, and 27 ms figures come from its 1.16.0 section
-- [x] The privacy page lists six usage counts, as Alex approved on 26 December. The
-  app's local `main` sends them since 27 December
-- [ ] Set the privacy page's “updated” date to the publication day, in `templates/privacy.html`
-  and `content/translations.json`
-- [ ] `free-photo-culling-apps-mac` gives versions as of 23 December 2026. Change its
-  Louppe row to 1.16.0 with the release date, “Louppe 1.15” in the text, and add
-  a camera on a USB cable to its “Folder or library workflow” cell
-- [ ] Review the new es, zh, hi, pt, and ar strings with a native reader; an agent wrote them
+- [ ] If the pages go out after 2 January 2027, change the privacy page's date (`templates/privacy.html`,
+  `content/translations.json`) and, in `free-photo-culling-apps-mac`, the day the row was updated and
+  the 1.16.0 release date. Then run `npm run build`
+- [ ] Run `npm run indexnow` once the pages are live
+- [ ] Review the es, zh, hi, pt, and ar strings with a native reader; an agent wrote them
+- [ ] Add focus peaking (P) to the homepage keyboard. The app has had it since 1.15, and the key shows as unused
 
 ## Release and publicity follow-up
 

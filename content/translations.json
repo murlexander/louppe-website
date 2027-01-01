@@ -3353,11 +3353,11 @@
   },
   "send the rest to the Trash with Clean Up when you’re ready. marking no never deletes a file": {
     "en": "send the rest to the Trash with Clean Up when you’re ready. marking no never deletes a file",
-    "es": "envía el resto a la papelera con Clean Up cuando quieras. marcar no nunca borra un archivo",
-    "zh-Hans": "准备好后，用 Clean Up 把其余文件移入废纸篓。标记舍弃不会删除文件",
-    "hi": "जब तैयार हों, Clean Up से बाकी फ़ाइलें ट्रैश में भेजें। न रखने का निशान लगाने से कोई फ़ाइल नहीं हटती",
-    "pt": "envie o resto à lixeira com o Clean Up quando quiser. marcar não nunca apaga um arquivo",
-    "ar": "انقل الباقي إلى سلة المهملات عبر Clean Up عندما تكون مستعدًا. وضع علامة لا لا يحذف أي ملف"
+    "es": "envía el resto a la papelera con Limpiar cuando quieras. marcar no nunca borra un archivo",
+    "zh-Hans": "准备好后，用“清理”把其余文件移入废纸篓。标记舍弃不会删除文件",
+    "hi": "जब तैयार हों, सफ़ाई से बाकी फ़ाइलें ट्रैश में भेजें। न रखने का निशान लगाने से कोई फ़ाइल नहीं हटती",
+    "pt": "envie o resto à lixeira com o Limpar quando quiser. marcar não nunca apaga um arquivo",
+    "ar": "انقل الباقي إلى سلة المهملات عبر «تنظيف» عندما تكون مستعدًا. وضع علامة لا لا يحذف أي ملف"
   },
   "free, private, and open source": {
     "en": "free, private, and open source",
