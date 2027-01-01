@@ -14,8 +14,8 @@ const origin = 'https://louppe.eu';
 async function withCopy(check) {
   const root = await mkdtemp(resolve(tmpdir(), 'louppe-blog-'));
   try {
-    for (const name of ['scripts','templates','content','media','privacy','index.html','styles.css','try.css','prefetch.js','site.js','try.js','keyboard.js','analytics-consent.js','blog.css','favicon.ico','favicon.png']) await cp(resolve(source,name),resolve(root,name),{recursive:true});
-    await symlink(resolve(source,'node_modules'),resolve(root,'node_modules'),'dir');
+    for (const name of ['scripts','templates','content','privacy','index.html','styles.css','try.css','prefetch.js','site.js','try.js','keyboard.js','analytics-consent.js','blog.css','favicon.ico','favicon.png']) await cp(resolve(source,name),resolve(root,name),{recursive:true});
+    for (const name of ['media','node_modules']) await symlink(resolve(source,name),resolve(root,name),'dir');
     await check({
       root,
       save: (name,body) => writeFile(resolve(root,name),body),
