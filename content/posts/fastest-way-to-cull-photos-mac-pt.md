@@ -21,7 +21,7 @@ Vídeos na mesma pasta recebem as mesmas decisões que as fotos
 
 Quando é fácil reconhecer as fotos boas, a Grade também economiza toques. Pressione **G**, selecione as fotos que você quer, e pressione **F** uma vez para marcar todas como Sim. Você não precisa passar pelas outras uma a uma
 
-Em uma pasta com 17.000 fotos, em um Mac com M2 Pro e com uma tecla de seta pressionada, cada foto seguinte aparece cerca de 17 ms depois de cada repetição da tecla
+Em uma pasta com 17.000 fotos, em um Mac com M2 Pro e com uma tecla de seta pressionada, a foto seguinte aparece cerca de 10 ms depois de cada toque
 
 <!-- try-louppe -->
 
@@ -45,6 +45,7 @@ Confira isto antes de confirmar:
 - Estrelas e etiquetas de cor não protegem uma foto. Uma foto Sem marcação com cinco estrelas também vai para a Lixeira
 - Um par RAW + JPEG com decisões Misto fica na pasta até você decidir
 - Em uma pasta, nada é apagado permanentemente. Os arquivos vão para a Lixeira do macOS, que você mesmo esvazia. Uma câmera conectada por USB pode não permitir que um computador apague fotos. Se permitir, o Louppe copia cada foto para a Lixeira e depois a apaga da câmera, e **⌘Z** não consegue devolvê-la à câmera
+- No Apple Photos, Limpar move os itens para Apagados. Primeiro o Louppe pergunta, depois o macOS também. Você pode recuperá-los no Fotos por cerca de 30 dias, mas não com **⌘Z**
 
 Se preferir não mover nada, pule o Limpar. Pressione **E** para abrir Exportar: sem nada selecionado, ele começa com **Aprovadas (Sim)** do filtro atual. Escolha **Copiar** para colocar suas escolhidas em uma pasta nova e deixar a pasta de origem como estava
 

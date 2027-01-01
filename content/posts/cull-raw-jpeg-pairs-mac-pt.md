@@ -59,7 +59,7 @@ Quando você inclui um par agrupado, os dois arquivos são copiados. Uma foto na
 
 Para uma seleção com apenas uma versão, use o modo separado e primeiro selecione ou filtre os arquivos que quer. Confira Exportar novamente: uma seleção ativa começa com **Todos os selecionados**, enquanto a ausência de seleção começa com **Keepers (Yes)** do filtro atual, as fotos marcadas Sim
 
-Para enviar a alguém só o JPEG, escolha **Arquivo → Compartilhar…**. De cada par é enviado o JPEG, sem o RAW
+Para enviar a alguém só o JPEG, escolha **Arquivo → Compartilhar…** e depois **Somente JPEG…**. **RAW + JPEG…** envia os dois arquivos
 
 Experimente o fluxo de trabalho com alguns pares primeiro, depois abra o destino no Finder e confira se os nomes de arquivo e os formatos correspondem ao que você queria. Mantenha a pasta de origem e o backup até verificar o resultado
 

@@ -70,7 +70,7 @@ Louppe تطبيق مجاني ومفتوح المصدر لعرض الصور وف�
 
 جرّب Louppe إذا أردت أن تختار بنفسك، وتعمل مع مجلدات محلية، وتحتفظ بالصور التي تختارها باستخدام تطبيق مجاني ومفتوح المصدر
 
-تحقّق من المتطلبات أولًا: **Apple silicon وmacOS 14 أو أحدث**. لا يدعم Louppe أجهزة Intel Mac، أو Windows، أو iPad. ولا يحرّر الصور أو يقرّر تلقائيًا أي الصور ينبغي لك الاحتفاظ بها
+تحقّق من المتطلبات أولًا: **Apple silicon وmacOS 14 أو أحدث**. لا يدعم تطبيق Mac أجهزة Intel Mac، ولا توجد نسخة لنظام Windows. ولا يحرّر الصور أو يقرّر تلقائيًا أي الصور ينبغي لك الاحتفاظ بها
 
 هل تقارن بين تطبيقات فرز الصور؟ اطّلع على مقارنة Louppe مع [Photo Mechanic](/blog/photo-mechanic-alternative-mac/)، و[FastRawViewer](/blog/fastrawviewer-alternative-mac/)، و[Aftershoot وNarrative](/blog/aftershoot-narrative-alternative/)
 

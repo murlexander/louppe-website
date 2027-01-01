@@ -21,7 +21,7 @@ Video clips in the same folder take the same decisions as photos
 
 When the keepers are easy to spot, Grid saves key presses too. Press **G**, select the photos you want, and press **F** once to mark them all Yes. You don't have to pass the rest one by one
 
-In a 17,000-photo folder on an M2 Pro Mac, with an arrow key held down, each next photo appears about 17 ms after the key repeats
+In a 17,000-photo folder on an M2 Pro Mac, with an arrow key held down, the next photo follows about 10 ms after each press
 
 <!-- try-louppe -->
 
@@ -45,6 +45,7 @@ Check these before confirming:
 - Stars and color labels don't protect a photo. An Unmarked photo with five stars still goes to the Trash
 - A RAW + JPEG pair with Mixed decisions stays in the folder until you decide
 - In a folder, nothing is deleted permanently. Files go to the macOS Trash, which you empty yourself. A camera connected by USB may not let a computer delete photos. If it does, Louppe copies each photo to the Trash and then deletes it from the camera, and **⌘Z** can't put it back there
+- In Apple Photos, Clean Up moves items to Recently Deleted instead. Louppe asks first, then macOS asks too. You can bring them back in Photos for about 30 days, but **⌘Z** can't
 
 If you'd rather not move anything, skip Clean Up. Press **E** to open Export: with nothing selected, it starts with filtered **Keepers (Yes)**. Choose **Copy** to put your picks in a new folder and leave the source folder as it was
 

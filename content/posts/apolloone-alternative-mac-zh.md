@@ -70,7 +70,7 @@ ApolloOne 的信息来自[开发者的功能页面](https://anogeissus.com/apoll
 
 如果你想用免费、开源的应用，在本地文件夹中自己筛选并保留想要的照片，可以试试 Louppe
 
-先确认系统要求：**Apple 芯片，以及 macOS 14 或更高版本**。Louppe 不支持 Intel Mac、Windows 或 iPad。它不会编辑照片，也不会自动决定你应该保留哪些照片
+先确认系统要求：**Apple 芯片，以及 macOS 14 或更高版本**。Mac 应用不支持 Intel Mac，也没有 Windows 版本。它不会编辑照片，也不会自动决定你应该保留哪些照片
 
 在比较不同的选片应用？看看 Louppe 与 [Photo Mechanic](/blog/photo-mechanic-alternative-mac/)、[FastRawViewer](/blog/fastrawviewer-alternative-mac/) 以及 [Aftershoot 和 Narrative](/blog/aftershoot-narrative-alternative/) 的比较
 

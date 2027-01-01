@@ -70,7 +70,7 @@ Copiar solo las fotografías no transfiere las estrellas ni las etiquetas de col
 
 Prueba Louppe si quieres hacer tus propias selecciones, trabajar con carpetas locales, y conservar las fotografías que elijas mediante una aplicación gratuita y de código abierto
 
-Comprueba primero los requisitos: **Apple silicon y macOS 14 o posterior**. Louppe no es compatible con Macs Intel, Windows, ni iPad. No edita fotografías ni decide automáticamente qué imágenes debes conservar
+Comprueba primero los requisitos: **Apple silicon y macOS 14 o posterior**. La app para Mac no es compatible con Macs Intel, y no hay versión para Windows. No edita fotografías ni decide automáticamente qué imágenes debes conservar
 
 ¿Comparas apps para seleccionar fotos? Mira cómo se compara Louppe con [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), [FastRawViewer](/blog/fastrawviewer-alternative-mac/), y [Aftershoot y Narrative](/blog/aftershoot-narrative-alternative/)
 

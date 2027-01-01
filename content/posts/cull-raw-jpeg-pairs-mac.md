@@ -59,7 +59,7 @@ When you include a grouped pair, both files are copied. One photo in the review 
 
 For a selection containing only one version, use separate mode and select or filter the files you want first. Check Export again: an active selection starts with **All selected**, while no selection starts with filtered **Keepers (Yes)**
 
-To send someone just the JPEG, choose **File → Share…**. A pair sends its JPEG and leaves out the RAW
+To send someone just the JPEG, choose **File → Share…**, then **JPEG Only…**. **RAW + JPEG…** sends both files
 
 Try the workflow with a few pairs first, then open the destination in Finder and check that the filenames and formats match your intention. Keep the source folder and backup until you've verified the result
 
