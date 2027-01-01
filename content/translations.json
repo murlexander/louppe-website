@@ -3406,5 +3406,29 @@
     "hi": "कोई भी फ़ोल्डर खोलें",
     "pt": "abra qualquer pasta",
     "ar": "افتح أي مجلد"
+  },
+  "is there a Windows, Linux, or Android version?": {
+    "en": "is there a Windows, Linux, or Android version?",
+    "es": "¿hay versión para Windows, Linux o Android?",
+    "zh-Hans": "有 Windows、Linux 或 Android 版本吗？",
+    "hi": "क्या Windows, Linux या Android के लिए भी Louppe है?",
+    "pt": "há versão para Windows, Linux ou Android?",
+    "ar": "هل توجد نسخة لأنظمة Windows أو Linux أو Android؟"
+  },
+  "not for now. I’m the only tester, and I have no other system to test on. so Louppe is for Mac, iPhone, and iPad": {
+    "en": "not for now. I’m the only tester, and I have no other system to test on. so Louppe is for Mac, iPhone, and iPad",
+    "es": "por ahora no. soy la única persona que lo prueba y no tengo otro sistema donde probarlo. por eso Louppe es para Mac, iPhone y iPad",
+    "zh-Hans": "暂时没有。只有我一个人做测试，也没有其他系统可以用来测试。所以 Louppe 只支持 Mac、iPhone 和 iPad",
+    "hi": "अभी नहीं। इसे जाँचने वाला मैं अकेला हूँ और मेरे पास जाँच के लिए कोई दूसरा सिस्टम नहीं है। इसलिए Louppe Mac, iPhone और iPad के लिए है",
+    "pt": "por enquanto não. só eu testo o Louppe e não tenho outro sistema para testar. por isso ele é para Mac, iPhone e iPad",
+    "ar": "ليس الآن. أنا المختبِر الوحيد، وليس لديّ نظام آخر أختبر عليه. لذلك Louppe متاح على Mac وiPhone وiPad"
+  },
+  "a Linux version may come later": {
+    "en": "a Linux version may come later",
+    "es": "puede que más adelante haya una versión para Linux",
+    "zh-Hans": "以后可能会有 Linux 版本",
+    "hi": "आगे चलकर Linux संस्करण आ सकता है",
+    "pt": "uma versão para Linux pode vir mais tarde",
+    "ar": "قد تأتي نسخة Linux لاحقًا"
   }
 }
