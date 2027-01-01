@@ -5,15 +5,15 @@
 // ingest and the summary report it instead of treating it as zero.
 import { execFileSync } from 'node:child_process';
 import { appStoreReports, knownInstances } from './asc-reports.mjs';
-import { addDays, envelope, readRaw, utcDate, writeRaw } from './lib.mjs';
+import { addDays, envelope, keychain, readRaw, utcDate, writeRaw } from './lib.mjs';
 import { cloudflareSince } from './parsers.mjs';
 
-export const githubRepos = ['murlexander/louppe-media-culler', 'murlexander/louppe-website'];
-export const appStoreId = '6820131477';
+const githubRepos = ['murlexander/louppe-media-culler', 'murlexander/louppe-website'];
+const appStoreId = '6820131477';
 const cloudflareAccount = 'f273a35c8f99d5f15f12fc44a35f150b';
-const keychainService = 'louppe-cloudflare-analytics';
+const cloudflareKeychain = 'louppe-cloudflare-analytics';
 export const countsUrl = 'https://louppe-counts.alex-markin.com/v1/counts';
-const countsKeychainService = 'louppe-counts';
+const countsKeychain = 'louppe-counts';
 
 function gh(path, accept) {
   const args = ['api', '--paginate', '--slurp', path];
@@ -22,7 +22,7 @@ function gh(path, accept) {
   return pages.length === 1 && !Array.isArray(pages[0]) ? pages[0] : pages.flat();
 }
 
-export async function github() {
+async function github() {
   const repos = {};
   for (const repo of githubRepos) {
     const info = gh(`repos/${repo}`);
@@ -48,7 +48,7 @@ export async function github() {
   return envelope('github', { data: { repos } });
 }
 
-export async function itunes() {
+async function itunes() {
   const url = `https://itunes.apple.com/lookup?id=${appStoreId}`;
   const res = await fetch(url);
   if (!res.ok) throw new Error(`iTunes lookup HTTP ${res.status}`);
@@ -61,19 +61,10 @@ export async function itunes() {
   return envelope('itunes', { options: { url }, data: Object.fromEntries(keep.filter((k) => k in app).map((k) => [k, app[k]])) });
 }
 
-function keychain(account, service = keychainService) {
-  try {
-    return execFileSync('security', ['find-generic-password', '-s', service, '-a', account, '-w'],
-      { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim() || null;
-  } catch {
-    return null;
-  }
-}
-
 // Cloudflare Web Analytics (RUM) through the GraphQL Analytics API, last 28 complete UTC days since the
 // beacon went live. Windows longer than about a week come back 10% sampled (estimates in steps of 10 that
 // can drop whole days), so each day is queried on its own and the parser rejects sampled groups.
-export function cloudflareQuery() {
+function cloudflareQuery() {
   const group = (alias, dims, orderBy) => `
       ${alias}: rumPageloadEventsAdaptiveGroups(filter: $filter, limit: 1000, orderBy: [${orderBy}]) {
         count
@@ -103,11 +94,11 @@ export function exactCloudflareDays(envelopes) {
   return exact;
 }
 
-export async function cloudflare({ now = new Date(), days = 28, post = fetch, token = keychain('api-token'), siteTag = keychain('site-tag'), exact = new Set() } = {}) {
+export async function cloudflare({ now = new Date(), days = 28, post = fetch, token = keychain(cloudflareKeychain, 'api-token'), siteTag = keychain(cloudflareKeychain, 'site-tag'), exact = new Set() } = {}) {
   if (!token || !siteTag) {
     return envelope('cloudflare', {
       status: 'skipped',
-      error: `Keychain service "${keychainService}" lacks ${token ? '' : 'account "api-token" '}${siteTag ? '' : 'account "site-tag"'}`.trim(),
+      error: `Keychain service "${cloudflareKeychain}" lacks ${token ? '' : 'account "api-token" '}${siteTag ? '' : 'account "site-tag"'}`.trim(),
     });
   }
   const end = addDays(utcDate(now), -1);
@@ -146,8 +137,8 @@ export async function cloudflare({ now = new Date(), days = 28, post = fetch, to
 
 // The app's optional usage counts (workers/louppe-counts): running totals per event, channel, and cohort,
 // read through the Worker's token-protected GET. The Cloudflare analytics token can't read D1.
-export async function appCounts({ get = fetch, token = keychain('read-token', countsKeychainService) } = {}) {
-  if (!token) return envelope('app-counts', { status: 'skipped', error: `Keychain service "${countsKeychainService}" lacks account "read-token"` });
+export async function appCounts({ get = fetch, token = keychain(countsKeychain, 'read-token') } = {}) {
+  if (!token) return envelope('app-counts', { status: 'skipped', error: `Keychain service "${countsKeychain}" lacks account "read-token"` });
   const res = await get(countsUrl, { headers: { Authorization: `Bearer ${token}` } });
   if (!res.ok) throw new Error(`app counts HTTP ${res.status}`);
   const body = await res.json();

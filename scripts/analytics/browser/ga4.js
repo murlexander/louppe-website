@@ -6,20 +6,8 @@
 // It changes the SPA hash per range and returns the visible report text; ingest.mjs parses it.
 // Stops before ~12 s and lists unfinished ranges in `remaining`; run again with those.
 // A Google sign-in page gives status "signed_out" (saved, so the summary shows it).
+// finish() and iso() come from common.js.
 async (opts = {}) => {
-  const finish = (env) => {
-    env.louppe_stats = 1;
-    if (opts.download !== false && env.status !== 'navigating') {
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(new Blob([JSON.stringify(env)], { type: 'application/json' }));
-      a.download = `${env.name}.json`;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      return { source: env.source, name: env.name, status: env.status, error: env.error, remaining: env.remaining, downloaded: true, items: env.data?.length };
-    }
-    return env;
-  };
   const started = Date.now();
   const budget = opts.budgetMs || 12000;
   const property = opts.property || 'a352736288p555464552';
@@ -36,7 +24,6 @@ async (opts = {}) => {
   const cfg = reports[report];
   if (!cfg) return finish({ source: 'ga4', status: 'failed', error: `Unknown report ${report}` });
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-  const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
   const day = (offset) => { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + offset); return iso(d); };
   const named = { last7: [day(-7), day(-1)], prev7: [day(-14), day(-8)], last28: [day(-28), day(-1)], lifetime: ['2026-09-01', day(-1)] };
   const resolve = (r) => (typeof r === 'string' ? { label: r, start: named[r][0], end: named[r][1] } : { label: `${r.start}_${r.end}`, ...r });
@@ -53,7 +40,7 @@ async (opts = {}) => {
     return finish({ ...envelope, status: 'navigating', error: 'Opened analytics.google.com; run the snippet again.' });
   }
   // Dashboards load the custom-parameter cards last; wait for them. A range with no events never shows
-  // those cards (2–8 Dec 2026), so a zero total with "No data" also counts as loaded.
+  // those cards, so a zero total with "No data" also counts as loaded.
   const marker = cfg.dashboard ? 'CUSTOM PARAMETER\tEVENT COUNT' : 'Empty Summary Totals cell for Index column';
   const zero = cfg.dashboard && `\n${cfg.event}\nEvent count\n0\nTotal users\n0\n`;
   const loaded = (t) => t.includes(marker) || (zero && t.includes(zero) && t.includes('No data'));

@@ -15,8 +15,10 @@ if (!names.includes(name)) {
   console.error(`Usage: snippet.mjs <${names.join('|')}> ['{"option":"value"}']`);
   process.exit(2);
 }
-const source = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'browser', `${name}.js`), 'utf8');
-const body = source.split('\n').filter((line) => !line.startsWith('//')).join('\n').trim();
+const code = (file) => readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'browser', `${file}.js`), 'utf8')
+  .split('\n').filter((line) => !line.startsWith('//')).join('\n').trim();
+const head = 'async (opts = {}) => {\n';
+const body = head + code('common') + code(name).slice(head.length - 1);
 const global = `__louppe_${name.replaceAll('-', '_')}`;
 process.stdout.write(install
   ? `window.${global} = (${body}); '${global} installed'\n`

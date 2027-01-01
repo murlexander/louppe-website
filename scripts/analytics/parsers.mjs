@@ -9,18 +9,18 @@ export const columns = ['collected_at', 'source', 'granularity', 'period_start',
 const months = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
 const icons = /[-]/g;
 
-export const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
-export const snake = (s) => String(s).replace(/([a-z0-9])([A-Z])/g, '$1_$2').toLowerCase();
+const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
+const snake = (s) => String(s).replace(/([a-z0-9])([A-Z])/g, '$1_$2').toLowerCase();
 
 // "Nov 1, 2026" or "September 22, 2026" -> 2026-11-01
-export function parseLongDate(s) {
+function parseLongDate(s) {
   const m = /([A-Za-z]{3})[a-z]*\.? (\d{1,2}), (\d{4})/.exec(s);
   if (!m || !months[m[1].toLowerCase()]) return null;
   return `${m[3]}-${String(months[m[1].toLowerCase()]).padStart(2, '0')}-${m[2].padStart(2, '0')}`;
 }
 
 // "10/23/26" -> 2026-10-23
-export function parseShortDate(s) {
+function parseShortDate(s) {
   const m = /(\d{1,2})\/(\d{1,2})\/(\d{2,4})/.exec(s);
   if (!m) return null;
   const y = m[3].length === 2 ? `20${m[3]}` : m[3];
@@ -29,7 +29,7 @@ export function parseShortDate(s) {
 
 // GA/SC cell -> number: "24 (80%)" 24, "46.67%" 46.67, "1m 5s" 65, "1,234" 1234, "1.52K" 1520, "—" null.
 const scale = { K: 1e3, M: 1e6, B: 1e9 };
-export function parseNumber(cell) {
+function parseNumber(cell) {
   const s = String(cell ?? '').replace(icons, '').trim();
   if (!s || /^[—–-]$/.test(s)) return null;
   const dur = /^(?:(\d+)h\s*)?(?:(\d+)m\s*)?(?:(\d+(?:\.\d+)?)s)?$/.exec(s);
@@ -40,12 +40,29 @@ export function parseNumber(cell) {
 
 const skipHeader = (h) => /revenue|^actions$/i.test(h);
 
+// Range rows that add up day rows per metric and breakdown; windowOf(row) gives the range's { start, end }.
+function sumDays(days, windowOf) {
+  const sums = new Map();
+  for (const r of days) {
+    const key = [r.metric, r.dimension, r.dimension_value].join('\u0001');
+    const sum = sums.get(key);
+    if (sum) {
+      sum.value += r.value;
+      if (r.collected_at > sum.collected_at) sum.collected_at = r.collected_at;
+    } else {
+      const { start, end } = windowOf(r);
+      sums.set(key, { ...r, granularity: 'range', period_start: start, period_end: end, origin: `derived from ${r.source} day rows` });
+    }
+  }
+  return [...sums.values()];
+}
+
 function rowMaker(env, origin) {
   return (r) => ({ collected_at: env.collected_at, source: env.source, dimension: '', dimension_value: '', origin, ...r });
 }
 
 // GA4 explorer table text (one page) -> { dimension, metrics, totals, rows: [{ value, values }] }
-export function parseGa4Table(text) {
+function parseGa4Table(text) {
   const t = text.replace(icons, '');
   const idx = t.indexOf('\nIndex\n');
   const totalsAt = t.indexOf('Empty Summary Totals cell for Index column');
@@ -83,7 +100,7 @@ export function parseGa4Table(text) {
 }
 
 // GA4 event dashboard text -> { event, totals: {event_count, total_users}, cards: [{ dimension, rows: [[value, count, users]] }] }
-export function parseGa4EventDashboard(text) {
+function parseGa4EventDashboard(text) {
   const t = text.replace(icons, '');
   const lines = t.split('\n');
   const head = /\n([a-z0-9_]+)\nEvent count\n([\d.,]+)\nTotal users\n([\d.,]+)/.exec(t);
@@ -106,7 +123,7 @@ export function parseGa4EventDashboard(text) {
   return out;
 }
 
-export function parseGa4(env, origin) {
+function parseGa4(env, origin) {
   const make = rowMaker({ ...env, source: 'ga4' }, origin);
   const rows = [];
   const dashboard = env.options?.report === 'download';
@@ -152,7 +169,7 @@ export function parseGa4(env, origin) {
 const scDimensions = { QUERIES: 'query', PAGES: 'page', COUNTRIES: 'country', DEVICES: 'device', DAYS: 'date' };
 
 // Search Console table text -> { metrics, rows: [[value, ...numbers]] }
-export function parseSearchConsoleTable(text) {
+function parseSearchConsoleTable(text) {
   const t = text.replace(icons, '');
   const end = t.indexOf('Rows per page');
   const body = end < 0 ? t : t.slice(0, end);
@@ -170,7 +187,7 @@ export function parseSearchConsoleTable(text) {
   return { metrics, rows };
 }
 
-export function parseSearchConsole(env, origin) {
+function parseSearchConsole(env, origin) {
   const make = rowMaker({ ...env, source: 'search_console' }, origin);
   const rows = [];
   const view = env.options?.view;
@@ -235,7 +252,7 @@ export function parseSearchConsole(env, origin) {
 const usageMeasures = new Set(['installs', 'sessions', 'activeDevices', 'rollingActiveDevices', 'uninstalls', 'crashes']);
 const familyOf = (measure) => (usageMeasures.has(measure) ? 'usage' : 'store');
 
-export function lastProcessedDays(env) {
+function lastProcessedDays(env) {
   const { end } = env.options || {};
   const last = {};
   for (const resp of env.data || []) {
@@ -253,7 +270,7 @@ export function lastProcessedDays(env) {
   return last;
 }
 
-export function parseAppStoreConnect(env, origin) {
+function parseAppStoreConnect(env, origin) {
   const make = rowMaker({ ...env, source: 'app_store' }, origin);
   const rows = [];
   const { start } = env.options || {};
@@ -287,7 +304,7 @@ export function parseAppStoreConnect(env, origin) {
 }
 
 // Accepts the collector envelope ({data: {repos}}) and the older snapshot ({recorded_at, repos}).
-export function parseGithub(env, origin) {
+function parseGithub(env, origin) {
   const collected = env.collected_at || env.recorded_at;
   const repos = env.data?.repos || env.repos || {};
   const day = collected.slice(0, 10);
@@ -354,8 +371,8 @@ const cloudflareDims = [['byCountry', 'country', 'countryName'], ['byReferer', '
 // estimates, so they are ignored; the per-day collector (data.days) supersedes them. Day rows only, with
 // their breakdowns: Cloudflare later samples even single days, so each raw file holds only days not yet
 // collected exactly, and finishCloudflare derives the ranges from the merged days.
-export function parseCloudflare(env, origin) {
-  if (!['ok', 'partial'].includes(env.status) || !Array.isArray(env.data?.days)) return [];
+function parseCloudflare(env, origin) {
+  if (!Array.isArray(env.data?.days)) return [];
   const make = rowMaker({ ...env, source: 'cloudflare' }, origin);
   const start = [env.options.start, cloudflareSince].sort().at(-1);
   const { end } = env.options;
@@ -392,24 +409,13 @@ export function finishCloudflare(rows) {
   if (!end) return rows;
   let start = end;
   while (daysBetween(start, end) < 27 && addDays(start, -1) >= cloudflareSince && days.has(addDays(start, -1))) start = addDays(start, -1);
-  const sums = new Map();
-  for (const r of rows) {
-    if (r.source !== 'cloudflare' || r.granularity !== 'day' || r.period_start < start || r.period_start > end) continue;
-    const k = [r.metric, r.dimension, r.dimension_value].join('\u0001');
-    const prev = sums.get(k) || { value: 0, collected_at: '' };
-    sums.set(k, { value: prev.value + r.value, collected_at: r.collected_at > prev.collected_at ? r.collected_at : prev.collected_at });
-  }
-  const derived = [...sums].map(([k, { value, collected_at }]) => {
-    const [metric, dimension, dimension_value] = k.split('\u0001');
-    return { collected_at, source: 'cloudflare', granularity: 'range', period_start: start, period_end: end, metric, dimension, dimension_value, value, origin: 'derived from cloudflare day rows' };
-  });
-  return [...rows, ...derived];
+  const exact = rows.filter((r) => r.source === 'cloudflare' && r.granularity === 'day' && r.period_start >= start && r.period_start <= end);
+  return [...rows, ...sumDays(exact, () => ({ start, end }))];
 }
 
 // The app's optional usage counts (collect.mjs app-counts): cumulative totals at read time, one row per
 // event and "<channel> <cohort>", plus each event's total. Only people who chose Share are counted.
-export function parseAppCounts(env, origin) {
-  if (env.status !== 'ok' || !Array.isArray(env.data?.counts)) return [];
+function parseAppCounts(env, origin) {
   const make = rowMaker({ ...env, source: 'app_counts' }, origin);
   const day = (env.data.read_at || env.collected_at).slice(0, 10);
   const snap = { granularity: 'snapshot', period_start: day, period_end: day };
@@ -423,8 +429,7 @@ export function parseAppCounts(env, origin) {
   return rows;
 }
 
-export function parseItunes(env, origin) {
-  if (env.status !== 'ok' || !env.data) return [];
+function parseItunes(env, origin) {
   const make = rowMaker({ ...env, source: 'itunes' }, origin);
   const day = env.collected_at.slice(0, 10);
   const snap = { granularity: 'snapshot', period_start: day, period_end: day };
@@ -436,7 +441,7 @@ export function parseItunes(env, origin) {
 }
 
 // Hand-written discovery-review receipts (analytics/receipts/discovery-review-*.json) recorded before the collectors existed.
-export function parseDiscoveryReview(json, origin) {
+function parseDiscoveryReview(json, origin) {
   const date = json.recorded_at.slice(0, 10);
   const collected_at = `${date}T00:00:00.000Z`;
   const rows = [];
@@ -620,28 +625,14 @@ export function finishStoreReports(rows) {
 
 // Since-first-day totals over the merged day rows, per metric and breakdown. A breakdown with no rows
 // on a day counted zero, so it sums over the same window as its metric's total.
-export function deriveStoreReportRanges(rows) {
+function deriveStoreReportRanges(rows) {
   const days = rows.filter((r) => r.source === 'app_store_reports' && r.granularity === 'day');
-  const span = new Map();
-  for (const r of days.filter((x) => !x.dimension)) {
-    const s = span.get(r.metric) || { start: r.period_start, end: r.period_start, days: 0 };
-    s.start = r.period_start < s.start ? r.period_start : s.start;
-    s.end = r.period_start > s.end ? r.period_start : s.end;
-    s.days++;
-    span.set(r.metric, s);
+  const spans = new Map();
+  for (const { metric, period_start: day } of days.filter((r) => !r.dimension)) {
+    const span = spans.get(metric) || { start: day, end: day };
+    spans.set(metric, { start: day < span.start ? day : span.start, end: day > span.end ? day : span.end });
   }
-  const sums = new Map();
-  for (const r of days) {
-    if (!span.has(r.metric)) continue;
-    const k = [r.metric, r.dimension, r.dimension_value].join('\u0001');
-    const prev = sums.get(k) || { value: 0, collected_at: '' };
-    sums.set(k, { value: prev.value + r.value, collected_at: r.collected_at > prev.collected_at ? r.collected_at : prev.collected_at });
-  }
-  return [...sums].map(([k, { value, collected_at }]) => {
-    const [metric, dimension, dimension_value] = k.split('\u0001');
-    const { start, end } = span.get(metric);
-    return { collected_at, source: 'app_store_reports', granularity: 'range', period_start: start, period_end: end, metric, dimension, dimension_value, value, origin: 'derived from app_store_reports day rows' };
-  });
+  return sumDays(days, (r) => spans.get(r.metric));
 }
 
 export function parseEnvelope(env, origin) {

@@ -4,7 +4,7 @@
 // third run (about 6 days, never more than 7) and retries failures on the next run.
 // Optional sources (the App Store Connect dashboard) are listed apart: try them once, and a signed_out
 // result is expected. The API reports cover the Store funnel; only the dashboard adds web referrer, app
-// referrer, and campaign (ct) breakdowns, which aren't worth a daily sign-in (Alex, 2026-12-08).
+// referrer, and campaign (ct) breakdowns, which aren't worth asking Alex to sign in.
 // Usage: node scripts/analytics/due.mjs [--days 5]   → JSON {due:[{name,reason,run}], optional:[…], fresh:[…]}
 import { daysBetween, localDate, readRaw } from './lib.mjs';
 
@@ -13,7 +13,7 @@ const browserSources = {
   'app-store-connect': ['app-store-connect', {}],
   'ga4-traffic-last7+prev7': ['ga4', { report: 'traffic', ranges: ['last7', 'prev7'] }],
   'ga4-traffic-last28+lifetime': ['ga4', { report: 'traffic', ranges: ['last28', 'lifetime'] }],
-  // The download dashboard loads its custom-parameter cards slowly (two ranges took 20–30 s on 28–30 Nov).
+  // The download dashboard loads its custom-parameter cards slowly (two ranges take 20–30 s).
   'ga4-download-last7+prev7': ['ga4', { report: 'download', ranges: ['last7', 'prev7'], budgetMs: 45000 }],
   'ga4-download-last28+lifetime': ['ga4', { report: 'download', ranges: ['last28', 'lifetime'], budgetMs: 45000 }],
   'ga4-landing-last28': ['ga4', { report: 'landing', ranges: ['last28'] }],
@@ -29,7 +29,7 @@ const browserSources = {
   'search-console-indexing': ['search-console', { view: 'indexing' }],
 };
 
-export const optionalSources = new Set(['app-store-connect']);
+const optionalSources = new Set(['app-store-connect']);
 
 function dueSources(envelopes, today = localDate(), maxAge = 5) {
   const latest = new Map();

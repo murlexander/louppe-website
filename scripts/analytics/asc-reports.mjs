@@ -3,15 +3,14 @@
 // "louppe-asc-api": accounts "private-key" (PKCS#8 DER, base64, one line), "key-id", and "issuer-id".
 // Apple generates one daily instance per report; each run downloads only instances that no earlier
 // raw file holds, so every raw file is incremental and ingest combines them.
-import { execFileSync } from 'node:child_process';
 import { createHash, createPrivateKey, sign } from 'node:crypto';
 import { gunzipSync } from 'node:zlib';
-import { envelope } from './lib.mjs';
+import { envelope, keychain } from './lib.mjs';
 
-export const keychainService = 'louppe-asc-api';
-export const ascAppId = '6820131477';
+const keychainService = 'louppe-asc-api';
+const ascAppId = '6820131477';
 // Standard reports only: Detailed variants add dimensions Apple thresholds away for an app this size.
-export const wantedReports = [
+const wantedReports = [
   'App Downloads Standard',
   'App Store Discovery and Engagement Standard',
   'App Store Installation and Deletion Standard',
@@ -23,22 +22,13 @@ export const wantedReports = [
 const dropColumns = new Set(['App Name', 'App Apple Identifier']);
 const api = 'https://api.appstoreconnect.apple.com';
 
-function keychain(account) {
-  try {
-    return execFileSync('security', ['find-generic-password', '-s', keychainService, '-a', account, '-w'],
-      { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim() || null;
-  } catch {
-    return null;
-  }
-}
-
-export function readKey(read = keychain) {
-  const [der, keyId, issuerId] = ['private-key', 'key-id', 'issuer-id'].map(read);
+function readKey() {
+  const [der, keyId, issuerId] = ['private-key', 'key-id', 'issuer-id'].map((account) => keychain(keychainService, account));
   return der && keyId && issuerId ? { der, keyId, issuerId } : null;
 }
 
 // ES256 JWT, valid 15 minutes.
-export function makeToken({ der, keyId, issuerId }, now = Date.now()) {
+function makeToken({ der, keyId, issuerId }, now = Date.now()) {
   const key = createPrivateKey({ key: Buffer.from(der, 'base64'), format: 'der', type: 'pkcs8' });
   const b64 = (o) => Buffer.from(JSON.stringify(o)).toString('base64url');
   const iat = Math.floor(now / 1000);

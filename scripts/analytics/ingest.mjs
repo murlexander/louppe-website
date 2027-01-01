@@ -3,11 +3,12 @@
 // collection wins) and regenerates summary.md. Raw files are the record: metrics.csv is derived, so a
 // parser fix applies to all earlier collections. Usage: node scripts/analytics/ingest.mjs
 import { join } from 'node:path';
+import { isoWeek } from '../../workers/louppe-counts/src/index.js';
 import { addDays, dataDir, daysBetween, localDate, readRaw, writeAtomic } from './lib.mjs';
 import { cloudflareSince, columns, finishCloudflare, finishStoreReports, parseEnvelope } from './parsers.mjs';
 import { describeSuspect, selfcheck } from './selfcheck.mjs';
 
-export function toCsv(rows) {
+function toCsv(rows) {
   const cell = (v) => {
     const s = v == null ? '' : String(v);
     return /[",\n\r]/.test(s) ? `"${s.replaceAll('"', '""')}"` : s;
@@ -15,29 +16,9 @@ export function toCsv(rows) {
   return [columns.join(','), ...rows.map((r) => columns.map((c) => cell(r[c])).join(','))].join('\n') + '\n';
 }
 
-export function fromCsv(text) {
-  const records = [];
-  let row = [], field = '', quoted = false;
-  for (let i = 0; i < text.length; i++) {
-    const ch = text[i];
-    if (quoted) {
-      if (ch === '"' && text[i + 1] === '"') { field += '"'; i++; }
-      else if (ch === '"') quoted = false;
-      else field += ch;
-    } else if (ch === '"') quoted = true;
-    else if (ch === ',') { row.push(field); field = ''; }
-    else if (ch === '\n') { row.push(field); records.push(row); row = []; field = ''; }
-    else if (ch !== '\r') field += ch;
-  }
-  if (field || row.length) { row.push(field); records.push(row); }
-  const [head, ...body] = records;
-  if (!head) return [];
-  return body.map((r) => Object.fromEntries(head.map((h, i) => [h, h === 'value' ? Number(r[i]) : r[i] ?? ''])));
-}
+const rowKey = (r) => [r.source, r.granularity, r.period_start, /range/.test(r.granularity) ? r.period_end : '', r.metric, r.dimension, r.dimension_value].join('\u0001');
 
-export const rowKey = (r) => [r.source, r.granularity, r.period_start, /range/.test(r.granularity) ? r.period_end : '', r.metric, r.dimension, r.dimension_value].join('\u0001');
-
-export function merge(...lists) {
+function merge(...lists) {
   const best = new Map();
   for (const r of lists.flat()) {
     const k = rowKey(r);
@@ -58,14 +39,13 @@ const fmt = (v) => (v == null || Number.isNaN(v) ? '—' : Number.isInteger(v) ?
 const pct = (a, b) => (a == null || b == null ? '—' : b === 0 ? (a === 0 ? '0%' : 'new') : `${a >= b ? '+' : ''}${Math.round(((a - b) / b) * 100)}%`);
 const match = (rows, q) => rows.filter((r) => Object.entries(q).every(([k, v]) => (v instanceof RegExp ? v.test(r[k]) : r[k] === v)));
 
-// Range row whose window ends latest, preferring a length near `days`.
 // The newest range exactly `days` long; without one, the newest end and the closest length.
 // A review's one-off custom range must not displace the recurring 7- or 28-day windows.
 function bestRange(c, days) {
   const len = (r) => daysBetween(r.period_start, r.period_end) + 1;
   const exact = c.filter((r) => len(r) === days);
   // Without an exact match, keep only ranges about as close in length as the best one, so a newer
-  // 28-day report can't stand in for an older all-time one (26 Dec 2026).
+  // 28-day report can't stand in for an older all-time one.
   const diff = (r) => Math.abs(len(r) - days);
   const nearest = Math.min(...c.map(diff));
   const pool = exact.length ? exact : c.filter((r) => diff(r) <= nearest + Math.max(3, Math.ceil(len(r) / 10)));
@@ -73,7 +53,7 @@ function bestRange(c, days) {
   return pool.filter((r) => r.period_end === end).sort((a, b) => Math.abs(len(a) - days) - Math.abs(len(b) - days))[0];
 }
 
-export function pickRange(rows, q, days) {
+function pickRange(rows, q, days) {
   const c = match(rows, { granularity: 'range', dimension: '', ...q });
   return c.length ? bestRange(c, days) : null;
 }
@@ -109,29 +89,11 @@ const clip = (s, n = 60) => (s.length > n ? `${s.slice(0, n - 1)}…` : s);
 const cell = (s) => String(s).replaceAll('|', '\\|').replaceAll('\n', ' ');
 
 // ---------- app usage counts ----------
-// Sunday (last day) of an ISO week "YYYY-Www".
-export function isoWeekEnd(cohort) {
-  const [year, week] = [Number(cohort.slice(0, 4)), Number(cohort.slice(6))];
-  const jan4 = new Date(Date.UTC(year, 0, 4));
-  const monday1 = Date.UTC(year, 0, 4 - ((jan4.getUTCDay() || 7) - 1));
-  return new Date(monday1 + ((week - 1) * 7 + 6) * 86400000).toISOString().slice(0, 10);
-}
-
-// ISO week "YYYY-Www" of a UTC date "YYYY-MM-DD".
-export function isoWeekOf(iso) {
-  const d = new Date(`${iso}T00:00:00Z`);
-  d.setUTCDate(d.getUTCDate() + 4 - (d.getUTCDay() || 7));
-  const year = d.getUTCFullYear();
-  return `${year}-W${String(Math.ceil(((d - Date.UTC(year, 0, 1)) / 86400000 + 1) / 7)).padStart(2, '0')}`;
-}
-
-// The 4 most recent calendar weeks whose last day is at least 31 days before `day`, newest first. Weeks
-// without rows count as zero.
-export function poolWeeks(day) {
-  const cutoff = addDays(day, -31);
-  let end = isoWeekEnd(isoWeekOf(cutoff));
-  if (end > cutoff) end = addDays(end, -7);
-  return [0, 1, 2, 3].map((k) => isoWeekOf(addDays(end, -7 * k)));
+// The 4 most recent ISO weeks that ended at least 31 days before `day`, newest first. Weeks without rows
+// count as zero.
+function poolWeeks(day) {
+  const cutoff = new Date(`${addDays(day, -31)}T00:00:00Z`);
+  return [0, 1, 2, 3].map((k) => isoWeek(new Date(cutoff - (cutoff.getUTCDay() + 7 * k) * 86400000)));
 }
 
 const ratio = (a, b) => `${a}/${b}${b ? ` (${Math.round((a / b) * 100)}%)` : ''}`;
@@ -199,7 +161,7 @@ function runSelfcheck(envelopes) {
 }
 
 // check: what runSelfcheck returned.
-export function summarize(rows, envelopes, now = new Date(), check = { suspects: [] }) {
+function summarize(rows, envelopes, now = new Date(), check = { suspects: [] }) {
   const out = [];
   const line = (s = '') => out.push(s);
   // App Store figures come from the dashboard snippet (app_store) or the API reports (app_store_reports),
