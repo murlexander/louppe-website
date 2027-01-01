@@ -12,7 +12,7 @@ Static site, built locally and served by GitHub Pages exactly as committed. Buil
 | addresses for search engines | nothing, they follow the pages | `sitemap.xml` |
 | styles and behavior | the CSS and JavaScript files at the root | |
 | pictures | a dated folder in `media/` with a README; originals stay outside this repository | |
-| statistics | `scripts/analytics/`; the app's counts in `workers/louppe-counts/` | the private store |
+| statistics | one file per source in `scripts/analytics/sources/`, the report in `scripts/analytics/summary.mjs`, the app's counts in `workers/louppe-counts/` | the private store |
 
 After an edit, run `npm run build` and `npm test`, and commit the built files with their sources. When a CSS or JavaScript file changes, raise its `?v=YYYYMMDD-N` key wherever it is loaded, or visitors keep the old one for a while. Keep every address and media file that was ever public, because other sites and the apps link to them.
 

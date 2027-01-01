@@ -35,7 +35,7 @@ node scripts/analytics/ingest.mjs       # rebuild metrics.csv and summary.md
 node scripts/analytics/selfcheck.mjs    # the suspect check alone; writes nothing
 ```
 
-The `louppe-stats` skill runs these unattended every 48 hours, because GitHub keeps traffic for only 14 days. Browser snippets run in a signed-in agent browser tab and download their result for `save.mjs`. A failed, partial, skipped, or signed-out source is saved with its reason and reported as unknown.
+The `louppe-stats` skill runs these unattended every 48 hours, because GitHub keeps traffic for only 14 days. Each source has one file in `scripts/analytics/sources/`, which collects it and turns it into rows. Browser snippets are in `scripts/analytics/browser/` and run in a signed-in agent browser tab and download their result for `save.mjs`. A failed, partial, skipped, or signed-out source is saved with its reason and reported as unknown.
 
 A collection can report ok and still be wrong, so ingest marks a source suspect in `summary.md` when its window stopped advancing, every figure is a multiple of 10 (sampling), or its newest day is zero although zero days are rare for it. Suspect rows stay in `metrics.csv`.
 
