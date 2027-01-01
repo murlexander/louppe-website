@@ -1,4 +1,22 @@
-Read DESIGN-SYSTEM.md before UI changes.
+Read DESIGN-SYSTEM.md before UI changes, BLOG.md before writing or publishing an article, and MEASUREMENT.md before touching statistics or judging traffic.
+
+## Where things are
+
+Static site, built locally and served by GitHub Pages exactly as committed. Built pages are in the repository beside their sources, and the next build overwrites any edit made in them.
+
+| To change | Edit | Built, never edit |
+| --- | --- | --- |
+| homepage, privacy policy, consent banner | `templates/home.html`, `templates/privacy.html`, `templates/blog.html` | `index.html`, `privacy/`, and the same pages under `es/ zh/ hi/ pt/ ar/` |
+| an article | `content/posts.json`, `content/posts/*.md` | `blog/`, `*/blog/` |
+| translated text | `content/translations.json`, and `content/translation-ui-keys.json` for text that scripts show | the pages under `es/ zh/ hi/ pt/ ar/` |
+| addresses for search engines | nothing, they follow the pages | `sitemap.xml` |
+| styles and behavior | the CSS and JavaScript files at the root | |
+| pictures | a dated folder in `media/` with a README; originals stay outside this repository | |
+| statistics | `scripts/analytics/`; the app's counts in `workers/louppe-counts/` | the private store |
+
+After an edit, run `npm run build` and `npm test`, and commit the built files with their sources. When a CSS or JavaScript file changes, raise its `?v=YYYYMMDD-N` key wherever it is loaded, or visitors keep the old one for a while. Keep every address and media file that was ever public, because other sites and the apps link to them.
+
+## Rules
 
 Work on `main` unless Alex requests another branch. Commit finished, verified work locally; push only when Alex asks or a skill or schedule he authorized says so, because a push publishes louppe.eu.
 
@@ -6,7 +24,7 @@ Public copy answers one question: how does this help someone with too many photo
 
 Keep public copy and internal docs short, concrete, and free of slogans or filler. Preserve factual disclosures, technical rules, and the blog author's voice. Use Oxford commas in lists of three or more items, including captions and metadata. Louppe reviews photos **and** video: public copy leads with photos (see README.md on search wording) but never calls it photo-only, and listings and directories name both.
 
-After replacing homepage or app media, load the page at 1440 and 390 px wide and confirm the stage keeps one size across the Gallery, Grid, and Demo tabs (24:13) before committing. Start SEO or publicity work from `analytics/summary.md` in the parent workspace and the publicity section of BACKLOG.md; read MEASUREMENT.md or BLOG.md in full only when editing them.
+After replacing homepage or app media, load the page at 1440 and 390 px wide and confirm the stage keeps one size across the Gallery, Grid, and Demo tabs (24:13) before committing. Start SEO or publicity work from `analytics/summary.md` in the parent workspace and the publicity section of BACKLOG.md.
 
 Add no test by default. A test belongs here only when a break would be silent and costly, or when a real bug could come back; today's cover tracking without consent, statistics saved wrong for good, and a blog build that publishes a draft or a broken page. Don't test copy, markup details, styling, or parsers whose output is rebuilt from raw files.
 

@@ -31,6 +31,5 @@ set, except in the lower half of `red-notes.webp`, where the photo itself is cut
 | `raw-and-jpeg.webp` | the Type menu, and RAW and JPEG files shown separately |
 
 Captures are scaled and set on a gray ground. The iPad status bar is painted
-over. `website-manifest.json` in the private media library lists each picture's captures with their hashes. The
-captures and the script that arranges them stay in the private media library.
-All files are WebP quality 84, plus one JPEG for sharing, without metadata.
+over. The captures, their hashes, and the script that arranges them are in the
+private media library.
