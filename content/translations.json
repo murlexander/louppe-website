@@ -3231,22 +3231,6 @@
     "pt": "cada contagem traz o evento, que ela vem do app para iPhone e iPad, e a semana em que aconteceu. uma marcação em outro dia leva a semana da sua primeira marcação. as contagens não têm ID de dispositivo, fotos, nomes de arquivos nem a versão do app. só a versão da App Store as envia, nunca uma beta do TestFlight. se você escolher Compartilhar em uma beta, a versão da App Store as envia quando for instalada por cima da beta",
     "ar": "يتضمن كل عدد الحدث، وأنه من تطبيق iPhone وiPad، والأسبوع الذي حدث فيه. وتحمل العلامة في يوم آخر أسبوع أول علامة. لا تحمل الأعداد معرّف جهاز أو صورًا أو أسماء ملفات أو إصدار التطبيق. لا ترسلها إلا نسخة App Store، ولا ترسلها نسخة TestFlight التجريبية أبدًا. إذا اخترت المشاركة في نسخة تجريبية، ترسلها نسخة App Store بعد تثبيتها فوقها"
   },
-  "nothing is sent until you choose Share, and nothing new is sent after you turn it off. change your choice anytime under Support Louppe at the end of Home. if you turn it on later, the app sends the counts for things that already happened": {
-    "en": "nothing is sent until you choose Share, and nothing new is sent after you turn it off. change your choice anytime under Support Louppe at the end of Home. if you turn it on later, the app sends the counts for things that already happened",
-    "es": "no se envía nada hasta que eliges Compartir, ni nada nuevo después de que lo desactivas. cambia tu elección cuando quieras en Support Louppe, al final de la pantalla de inicio. si lo activas más tarde, la app envía los recuentos de lo que ya ocurrió",
-    "zh-Hans": "在您选择“共享”之前不会发送任何内容，关闭之后也不会再发送新的计数。可随时在主屏幕底部的 Support Louppe 中更改选择。如果您之后开启，应用会发送已发生事件的计数",
-    "hi": "जब तक आप साझा करें नहीं चुनते, कुछ नहीं भेजा जाता, और बंद करने के बाद कुछ नया नहीं भेजा जाता। होम के अंत में Support Louppe में कभी भी अपनी पसंद बदलें। अगर आप इसे बाद में चालू करते हैं, तो ऐप उन बातों की गिनतियाँ भेजता है जो पहले हो चुकी हैं",
-    "pt": "nada é enviado até você escolher Compartilhar, e nada novo é enviado depois que você desativa. mude sua escolha quando quiser em Support Louppe, no fim da tela inicial. se você ativar depois, o app envia as contagens do que já aconteceu",
-    "ar": "لا يُرسل أي شيء حتى تختار المشاركة، ولا يُرسل أي شيء جديد بعد إيقافها. غيّر اختيارك في أي وقت من Support Louppe في نهاية الشاشة الرئيسية. إذا شغّلتها لاحقًا، يرسل التطبيق أعداد ما حدث بالفعل"
-  },
-  "updated 31 December 2026 · Alex Markin ·": {
-    "en": "updated 31 December 2026 · Alex Markin ·",
-    "es": "actualizado el 31 de diciembre de 2026 · Alex Markin ·",
-    "zh-Hans": "更新于 2026 年 12 月 31 日 · Alex Markin ·",
-    "hi": "31 दिसंबर 2026 को अपडेट किया गया · Alex Markin ·",
-    "pt": "atualizado em 31 de dezembro de 2026 · Alex Markin ·",
-    "ar": "حُدّث في 31 ديسمبر 2026 · Alex Markin ·"
-  },
   "looking through your photos and videos downloads nothing from iCloud. when you share a photo or video whose original is only in iCloud, or tap Play on such a video, Photos first downloads it from your own iCloud library. what you share goes only where you send it in Apple’s share screen, never to Alex. the file may include the place where it was taken": {
     "en": "looking through your photos and videos downloads nothing from iCloud. when you share a photo or video whose original is only in iCloud, or tap Play on such a video, Photos first downloads it from your own iCloud library. what you share goes only where you send it in Apple’s share screen, never to Alex. the file may include the place where it was taken",
     "es": "ver tus fotos y vídeos no descarga nada de iCloud. cuando compartes una foto o un vídeo cuyo original solo está en iCloud, o pulsas Reproducir en un vídeo así, Fotos lo descarga antes de tu propia fototeca de iCloud. lo que compartes va solo adonde lo envías en la pantalla de compartir de Apple, nunca a Alex. el archivo puede incluir el lugar donde se tomó",
@@ -3550,5 +3534,45 @@
     "hi": "कोई भी फ़ोल्डर खोलें",
     "pt": "abra qualquer pasta",
     "ar": "افتح أي مجلد"
+  },
+  "updated 1 January 2027 · Alex Markin ·": {
+    "en": "updated 1 January 2027 · Alex Markin ·",
+    "es": "actualizado el 1 de enero de 2027 · Alex Markin ·",
+    "zh-Hans": "更新于 2027 年 1 月 1 日 · Alex Markin ·",
+    "hi": "1 जनवरी 2027 को अपडेट किया गया · Alex Markin ·",
+    "pt": "atualizado em 1 de janeiro de 2027 · Alex Markin ·",
+    "ar": "حُدّث في 1 يناير 2027 · Alex Markin ·"
+  },
+  "nothing is sent until you choose Share, and nothing new is sent after you turn it off. change your choice anytime under About and Support at the end of Home. if you turn it on later, the app sends the counts for things that already happened": {
+    "en": "nothing is sent until you choose Share, and nothing new is sent after you turn it off. change your choice anytime under About and Support at the end of Home. if you turn it on later, the app sends the counts for things that already happened",
+    "es": "no se envía nada hasta que eliges Compartir, ni nada nuevo después de que lo desactivas. cambia tu elección cuando quieras en About and Support, al final de la pantalla de inicio. si lo activas más tarde, la app envía los recuentos de lo que ya ocurrió",
+    "zh-Hans": "在您选择“共享”之前不会发送任何内容，关闭之后也不会再发送新的计数。可随时在主屏幕底部的 About and Support 中更改选择。如果您之后开启，应用会发送已发生事件的计数",
+    "hi": "जब तक आप साझा करें नहीं चुनते, कुछ नहीं भेजा जाता, और बंद करने के बाद कुछ नया नहीं भेजा जाता। होम के अंत में About and Support में कभी भी अपनी पसंद बदलें। अगर आप इसे बाद में चालू करते हैं, तो ऐप उन बातों की गिनतियाँ भेजता है जो पहले हो चुकी हैं",
+    "pt": "nada é enviado até você escolher Compartilhar, e nada novo é enviado depois que você desativa. mude sua escolha quando quiser em About and Support, no fim da tela inicial. se você ativar depois, o app envia as contagens do que já aconteceu",
+    "ar": "لا يُرسل أي شيء حتى تختار المشاركة، ولا يُرسل أي شيء جديد بعد إيقافها. غيّر اختيارك في أي وقت من About and Support في نهاية الشاشة الرئيسية. إذا شغّلتها لاحقًا، يرسل التطبيق أعداد ما حدث بالفعل"
+  },
+  "is there a Windows, Linux, or Android version?": {
+    "en": "is there a Windows, Linux, or Android version?",
+    "es": "¿hay versión para Windows, Linux o Android?",
+    "zh-Hans": "有 Windows、Linux 或 Android 版本吗？",
+    "hi": "क्या Windows, Linux या Android के लिए भी Louppe है?",
+    "pt": "há versão para Windows, Linux ou Android?",
+    "ar": "هل توجد نسخة لأنظمة Windows أو Linux أو Android؟"
+  },
+  "not for now. I’m the only tester, and I have no other system to test on. so Louppe is for Mac, iPhone, and iPad": {
+    "en": "not for now. I’m the only tester, and I have no other system to test on. so Louppe is for Mac, iPhone, and iPad",
+    "es": "por ahora no. soy la única persona que lo prueba y no tengo otro sistema donde probarlo. por eso Louppe es para Mac, iPhone y iPad",
+    "zh-Hans": "暂时没有。只有我一个人做测试，也没有其他系统可以用来测试。所以 Louppe 只支持 Mac、iPhone 和 iPad",
+    "hi": "अभी नहीं। इसे जाँचने वाला मैं अकेला हूँ और मेरे पास जाँच के लिए कोई दूसरा सिस्टम नहीं है। इसलिए Louppe Mac, iPhone और iPad के लिए है",
+    "pt": "por enquanto não. só eu testo o Louppe e não tenho outro sistema para testar. por isso ele é para Mac, iPhone e iPad",
+    "ar": "ليس الآن. أنا المختبِر الوحيد، وليس لديّ نظام آخر أختبر عليه. لذلك Louppe متاح على Mac وiPhone وiPad"
+  },
+  "a Linux version may come later": {
+    "en": "a Linux version may come later",
+    "es": "puede que más adelante haya una versión para Linux",
+    "zh-Hans": "以后可能会有 Linux 版本",
+    "hi": "आगे चलकर Linux संस्करण आ सकता है",
+    "pt": "uma versão para Linux pode vir mais tarde",
+    "ar": "قد تأتي نسخة Linux لاحقًا"
   }
 }

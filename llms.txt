@@ -2,7 +2,7 @@
 
 > Louppe helps you quickly choose which photos and videos to keep when you have more than you need. it is a free, open-source photo viewer and sorter for Mac, also called a manual photo culling app, made by Alex Markin. the app is named Louppe; the source project is Louppe Media Culler
 
-open a folder, press F for yes or D for no on each photo, and copy the ones you want to keep. Louppe works as an image viewer and photo browser for existing local folders, external drives, memory cards, and cameras on a USB cable. browse JPEG (.jpg and .jpeg), camera RAW, video, and other supported media without importing them into a photo library. requires Apple silicon and macOS 14 or later; Intel Macs, Windows, and iPad are unsupported
+open a folder, press F for yes or D for no on each photo, and copy the ones you want to keep. Louppe works as an image viewer and photo browser for existing local folders, external drives, memory cards, and cameras on a USB cable. browse JPEG (.jpg and .jpeg), camera RAW, video, and other supported media without importing them into a photo library. the Mac app requires Apple silicon and macOS 14 or later; Intel Macs are unsupported. the iPhone and iPad app requires iOS or iPadOS 26. Windows, Linux, and Android are unsupported. Alex is the only tester and has no other system to test on; a Linux version may come later
 
 Common workflows:
 
