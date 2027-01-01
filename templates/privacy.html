@@ -53,7 +53,7 @@
           </details>
           <details>
             <summary>optional usage stats</summary>
-            <div id="usage-counts">
+            <div id="usage-counts" style="scroll-margin-top:88px">
               <p>if you choose Share when Louppe asks, the app sends six counts to Alex through a Cloudflare Worker: that you chose to share, the first time you mark a photo or video Yes or No, the first time you mark again on another day within 30 days, your first finished job, such as Copy or Clean Up, the first time you open a camera or card, and the first time you open Apple Photos in Louppe. each count is sent at most once</p>
               <p>each count holds the event, the app source (Mac App Store or direct download), and the week it happened. a mark on another day carries the week of your first mark. installs that used Louppe before the counts existed send “existing” instead of a week. the counts carry no device ID, file names, file data, or app version</p>
               <p>Alex keeps only running totals for each event, app source, and week. the totals are kept indefinitely, and nothing is stored per request. Cloudflare sees your IP address in transit. the Worker doesn’t store it, and its request logs are off. Cloudflare handles the connection under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a></p>
@@ -79,7 +79,7 @@
               <p>when you open the map view and choose Show Map, Apple’s MapKit loads the map for the area on screen. Louppe asks once, then loads the map each time you open the map view. the map opens where your photos were taken, so Apple can see roughly where that is, along with your IP address. Louppe sends Apple no photos or file names, and you can turn off Show Apple’s map under Settings → Permissions</p>
             </div>
           </details>
-          <details id="iphone-ipad">
+          <details id="iphone-ipad" style="scroll-margin-top:24px">
             <summary>Louppe on iPhone and iPad</summary>
             <div>
               <p>the iPhone and iPad app asks for access to your Photos library. it finds trips from the dates and places of your photos and videos and groups similar shots, all on the device. it never edits them, and your photos, videos, and marks are never sent to Alex</p>
@@ -157,5 +157,17 @@
       <button type="button" data-analytics-choice="accepted">allow analytics</button>
     </div>
   </aside>
+  <script>
+    // “What’s sent” in the apps links to a closed section, so open it
+    const openLinkedSection = () => {
+      const target = location.hash && document.getElementById(location.hash.slice(1));
+      const section = target && target.closest('details');
+      if (!section) return;
+      section.open = true;
+      section.scrollIntoView();
+    };
+    addEventListener('hashchange', openLinkedSection);
+    openLinkedSection();
+  </script>
 </body>
 </html>

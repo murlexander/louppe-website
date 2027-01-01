@@ -64,7 +64,7 @@
           </details>
           <details>
             <summary>dados de uso opcionais</summary>
-            <div id="usage-counts">
+            <div id="usage-counts" style="scroll-margin-top:88px">
               <p>se você escolher Compartilhar quando o Louppe perguntar, o app envia seis contagens a Alex por meio de um Cloudflare Worker: que você escolheu compartilhar, a primeira vez que você marca uma foto ou vídeo com Sim ou Não, a primeira vez que marca de novo em outro dia dentro de 30 dias, sua primeira tarefa concluída, como Copiar ou Limpar, a primeira vez que você abre uma câmera ou cartão, e a primeira vez que abre o Fotos da Apple no Louppe. cada contagem é enviada no máximo uma vez</p>
               <p>cada contagem traz o evento, a origem do app (Mac App Store ou download direto) e a semana em que aconteceu. uma marcação em outro dia leva a semana da sua primeira marcação. instalações que já usavam o Louppe antes das contagens enviam “existing” em vez de uma semana. as contagens não têm ID de dispositivo, nomes ou dados de arquivos, nem a versão do app</p>
               <p>Alex guarda só totais acumulados por evento, origem do app e semana. os totais são mantidos por tempo indeterminado, e nada é guardado por solicitação. a Cloudflare vê seu endereço IP durante a transmissão. o Worker não o guarda, e os registros de solicitações estão desativados. a Cloudflare trata a conexão conforme <a href="https://www.cloudflare.com/privacypolicy/">a política de privacidade da Cloudflare</a></p>
@@ -90,7 +90,7 @@
               <p>quando você abre a visualização de mapa e escolhe Mostrar mapa, o MapKit da Apple carrega o mapa da área exibida na tela. o Louppe pergunta uma vez e depois carrega o mapa sempre que você abre a visualização de mapa. o mapa abre onde suas fotos foram tiradas, então a Apple consegue ver mais ou menos onde fica, além do seu endereço IP. o Louppe não envia à Apple fotos nem nomes de arquivos, e você pode desativar Mostrar o mapa da Apple em Ajustes → Permissões</p>
             </div>
           </details>
-          <details id="iphone-ipad">
+          <details id="iphone-ipad" style="scroll-margin-top:24px">
             <summary>Louppe no iPhone e no iPad</summary>
             <div>
               <p>o app para iPhone e iPad pede acesso à sua fototeca. ele encontra viagens pelas datas e pelos lugares das fotos e dos vídeos e agrupa fotos parecidas, tudo no aparelho. nunca os edita, e suas fotos, seus vídeos e suas marcações nunca são enviados a Alex</p>
@@ -168,5 +168,17 @@
       <button type="button" data-analytics-choice="accepted">permitir análise</button>
     </div>
   </aside>
+  <script>
+    // “What’s sent” in the apps links to a closed section, so open it
+    const openLinkedSection = () => {
+      const target = location.hash && document.getElementById(location.hash.slice(1));
+      const section = target && target.closest('details');
+      if (!section) return;
+      section.open = true;
+      section.scrollIntoView();
+    };
+    addEventListener('hashchange', openLinkedSection);
+    openLinkedSection();
+  </script>
 </body>
 </html>

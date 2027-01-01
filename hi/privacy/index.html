@@ -64,7 +64,7 @@
           </details>
           <details>
             <summary>वैकल्पिक उपयोग आँकड़े</summary>
-            <div id="usage-counts">
+            <div id="usage-counts" style="scroll-margin-top:88px">
               <p>अगर Louppe के पूछने पर आप साझा करें चुनते हैं, तो ऐप Cloudflare Worker के ज़रिए Alex को छह गिनतियाँ भेजता है: कि आपने साझा करना चुना, पहली बार जब आप किसी फ़ोटो या वीडियो को हाँ या नहीं चिह्नित करते हैं, पहली बार जब आप 30 दिनों के भीतर किसी दूसरे दिन फिर से चिह्नित करते हैं, आपका पहला पूरा हुआ काम, जैसे कॉपी करें या सफ़ाई, पहली बार जब आप कोई कैमरा या कार्ड खोलते हैं, और पहली बार जब आप Louppe में Apple तस्वीरें खोलते हैं। हर गिनती ज़्यादा से ज़्यादा एक बार भेजी जाती है</p>
               <p>हर गिनती में इवेंट, ऐप का स्रोत (Mac App Store या सीधा डाउनलोड) और वह सप्ताह होता है जब यह हुआ। किसी दूसरे दिन के चिह्न में आपके पहले चिह्न का सप्ताह होता है। गिनतियाँ शुरू होने से पहले से Louppe इस्तेमाल कर रहे इंस्टॉलेशन सप्ताह की जगह “existing” भेजते हैं। गिनतियों में कोई डिवाइस ID, फ़ाइल नाम, फ़ाइल डेटा या ऐप संस्करण नहीं होता</p>
               <p>Alex हर इवेंट, ऐप स्रोत और सप्ताह के लिए केवल कुल योग रखते हैं। ये योग अनिश्चित काल तक रखे जाते हैं, और किसी एक अनुरोध का कुछ भी सहेजा नहीं जाता। ट्रांसमिशन के दौरान Cloudflare आपका IP पता देखता है। Worker उसे सहेजता नहीं है और उसके अनुरोध लॉग बंद हैं। Cloudflare यह कनेक्शन संभालता है, जिस पर लागू है <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare की गोपनीयता नीति</a></p>
@@ -90,7 +90,7 @@
               <p>जब आप नक्शा दृश्य खोलकर “मानचित्र दिखाएँ” चुनते हैं, तो Apple का MapKit स्क्रीन पर दिख रहे क्षेत्र का नक्शा लोड करता है। Louppe एक बार पूछता है, फिर हर बार नक्शा दृश्य खोलने पर नक्शा लोड करता है। नक्शा वहीं खुलता है जहाँ आपकी फ़ोटो ली गई थीं, इसलिए Apple मोटे तौर पर वह जगह और आपका IP पता देख सकता है। Louppe Apple को कोई फ़ोटो या फ़ाइल नाम नहीं भेजता, और आप सेटिंग्स → अनुमतियाँ में “Apple का नक्शा दिखाएँ” बंद कर सकते हैं</p>
             </div>
           </details>
-          <details id="iphone-ipad">
+          <details id="iphone-ipad" style="scroll-margin-top:24px">
             <summary>iPhone और iPad पर Louppe</summary>
             <div>
               <p>iPhone और iPad ऐप आपकी फ़ोटो लाइब्रेरी का ऐक्सेस माँगता है। यह फ़ोटो और वीडियो की तारीख़ और जगह से यात्राएँ ढूँढता है और मिलती-जुलती फ़ोटो को समूह में रखता है, सब कुछ डिवाइस पर। यह उन्हें कभी संपादित नहीं करता, और आपकी फ़ोटो, वीडियो और चिह्न Alex को कभी नहीं भेजे जाते</p>
@@ -168,5 +168,17 @@
       <button type="button" data-analytics-choice="accepted">एनालिटिक्स की अनुमति दें</button>
     </div>
   </aside>
+  <script>
+    // “What’s sent” in the apps links to a closed section, so open it
+    const openLinkedSection = () => {
+      const target = location.hash && document.getElementById(location.hash.slice(1));
+      const section = target && target.closest('details');
+      if (!section) return;
+      section.open = true;
+      section.scrollIntoView();
+    };
+    addEventListener('hashchange', openLinkedSection);
+    openLinkedSection();
+  </script>
 </body>
 </html>

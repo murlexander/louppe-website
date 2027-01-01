@@ -64,7 +64,7 @@
           </details>
           <details>
             <summary>إحصاءات الاستخدام الاختيارية</summary>
-            <div id="usage-counts">
+            <div id="usage-counts" style="scroll-margin-top:88px">
               <p>إذا اخترت المشاركة عندما يسألك Louppe، يرسل التطبيق ستة أعداد إلى Alex عبر Cloudflare Worker: أنك اخترت المشاركة، وأول مرة تضع فيها علامة نعم أو لا على صورة أو فيديو، وأول مرة تضع فيها علامة مجددًا في يوم آخر خلال 30 يومًا، وأول مهمة أنجزتها، مثل نسخ أو تنظيف، وأول مرة تفتح فيها كاميرا أو بطاقة، وأول مرة تفتح فيها صور Apple في Louppe. يُرسل كل عدد مرة واحدة على الأكثر</p>
               <p>يتضمن كل عدد الحدث، ومصدر التطبيق (Mac App Store أو التنزيل المباشر)، والأسبوع الذي حدث فيه. وتحمل العلامة في يوم آخر أسبوع أول علامة. التثبيتات التي استخدمت Louppe قبل وجود الأعداد ترسل “existing” بدلًا من الأسبوع. لا تحمل الأعداد معرّف جهاز أو أسماء ملفات أو بيانات ملفات أو إصدار التطبيق</p>
               <p>يحتفظ Alex فقط بالمجاميع التراكمية لكل حدث ومصدر تطبيق وأسبوع. تُحفظ هذه المجاميع إلى أجل غير مسمى، ولا يُحفظ أي شيء لكل طلب. ترى Cloudflare عنوان IP الخاص بك أثناء النقل. لا يحفظه Worker، وسجلات الطلبات فيه معطّلة. تعالج Cloudflare الاتصال وفق <a href="https://www.cloudflare.com/privacypolicy/">سياسة خصوصية Cloudflare</a></p>
@@ -90,7 +90,7 @@
               <p>عند فتح عرض الخريطة واختيار «إظهار الخريطة»، يحمّل MapKit من Apple خريطة المنطقة الظاهرة على الشاشة. يسأل Louppe مرة واحدة، ثم يحمّل الخريطة كلما فتحت عرض الخريطة. تُفتح الخريطة على الأماكن التي التُقطت فيها صورك، لذلك يمكن لـ Apple معرفة موقعها التقريبي وعنوان IP الخاص بك. لا يرسل Louppe إلى Apple أي صور أو أسماء ملفات، ويمكنك إيقاف «إظهار خريطة Apple» من الإعدادات ← الأذونات</p>
             </div>
           </details>
-          <details id="iphone-ipad">
+          <details id="iphone-ipad" style="scroll-margin-top:24px">
             <summary>Louppe على iPhone وiPad</summary>
             <div>
               <p>يطلب تطبيق iPhone وiPad الوصول إلى مكتبة صورك. يجد الرحلات من تواريخ صورك ومقاطع الفيديو وأماكنها ويجمع الصور المتشابهة، وكل ذلك على الجهاز. لا يعدّلها أبدًا، ولا تُرسل صورك ومقاطعك وعلاماتك إلى Alex أبدًا</p>
@@ -168,5 +168,17 @@
       <button type="button" data-analytics-choice="accepted">السماح بالتحليلات</button>
     </div>
   </aside>
+  <script>
+    // “What’s sent” in the apps links to a closed section, so open it
+    const openLinkedSection = () => {
+      const target = location.hash && document.getElementById(location.hash.slice(1));
+      const section = target && target.closest('details');
+      if (!section) return;
+      section.open = true;
+      section.scrollIntoView();
+    };
+    addEventListener('hashchange', openLinkedSection);
+    openLinkedSection();
+  </script>
 </body>
 </html>

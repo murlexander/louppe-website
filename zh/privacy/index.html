@@ -64,7 +64,7 @@
           </details>
           <details>
             <summary>可选的使用统计</summary>
-            <div id="usage-counts">
+            <div id="usage-counts" style="scroll-margin-top:88px">
               <p>如果您在 Louppe 询问时选择“共享”，应用会通过 Cloudflare Worker 向 Alex 发送六项计数：您选择了共享；您第一次将照片或视频标记为“是”或“否”；您在 30 天内的另一天再次标记；您第一次完成一项操作，例如“复制”或“清理”；您第一次打开相机或存储卡；您第一次在 Louppe 中打开 Apple 照片。每项计数最多发送一次</p>
               <p>每项计数包含事件、应用来源（Mac App Store 或直接下载）和发生的周次。另一天的再次标记使用您首次标记的那一周。在计数推出前已使用 Louppe 的安装会发送“existing”而不是周次。计数不包含设备 ID、文件名、文件数据或应用版本</p>
               <p>Alex 只保留按事件、应用来源和周次累计的总数。这些总数会无限期保留，不保存任何单次请求。Cloudflare 在传输过程中会看到您的 IP 地址。Worker 不会保存它，请求日志也已关闭。Cloudflare 处理该连接时适用 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 隐私政策</a></p>
@@ -90,7 +90,7 @@
               <p>当您打开地图视图并选择“显示地图”时，Apple 的 MapKit 会加载屏幕所示区域的地图。Louppe 只询问一次，此后每次打开地图视图都会加载地图。地图会在照片的拍摄地点打开，因此 Apple 能看到大致位置以及您的 IP 地址。Louppe 不会向 Apple 发送照片或文件名，您可以在“设置 → 权限”中关闭“显示 Apple 地图”</p>
             </div>
           </details>
-          <details id="iphone-ipad">
+          <details id="iphone-ipad" style="scroll-margin-top:24px">
             <summary>iPhone 和 iPad 上的 Louppe</summary>
             <div>
               <p>iPhone 和 iPad 应用会请求访问您的照片图库。它根据照片和视频的日期和地点找出旅行，并把相似照片归为一组，全部在设备上完成。它从不编辑照片和视频，您的照片、视频和标记也绝不会发送给 Alex</p>
@@ -168,5 +168,17 @@
       <button type="button" data-analytics-choice="accepted">允许分析</button>
     </div>
   </aside>
+  <script>
+    // “What’s sent” in the apps links to a closed section, so open it
+    const openLinkedSection = () => {
+      const target = location.hash && document.getElementById(location.hash.slice(1));
+      const section = target && target.closest('details');
+      if (!section) return;
+      section.open = true;
+      section.scrollIntoView();
+    };
+    addEventListener('hashchange', openLinkedSection);
+    openLinkedSection();
+  </script>
 </body>
 </html>
