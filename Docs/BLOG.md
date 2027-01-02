@@ -1,13 +1,14 @@
 # Blog publishing
 
-Markdown posts live at https://louppe.eu/blog/ with permanent `/blog/<slug>/` URLs. `scripts/build-blog.mjs` turns them into HTML before publishing. RSS, comments, subscriptions, and newsletters are out of scope.
+Markdown posts live at https://louppe.eu/blog/ with permanent `/blog/<slug>/` URLs. `npm run build` turns them into HTML before publishing. RSS, comments, subscriptions, and newsletters are out of scope.
 
 ## Files
 
 - `content/posts.json`: one record per published article
 - `content/posts/<file>.md`: articles and their translations
 - `content/media-dimensions.json`: picture sizes, which reserve space on the page
-- `templates/blog.html` and `blog.css`: page shell and article styles
+- `templates/blog.html` and `blog.css`: the page around an article, and article styles
+- `scripts/posts.mjs` checks the records, and `scripts/blog-pages.mjs` writes the article and list HTML
 - `blog/` and `<language>/blog/`: built pages. Commit them, but edit their sources
 - `.drafts/`: gitignored drafts and their `posts.json`
 - `_preview/`: gitignored preview of the whole site with drafts
@@ -57,4 +58,4 @@ To withdraw an article, remove its record and build again. The build deletes its
 
 ## Shared changes
 
-Consent markup is in all three templates: `home.html`, `privacy.html`, and `blog.html`. Change them together and build. `analytics-consent.js` owns the behavior. When a CSS or JavaScript file changes, raise its `?v=` key in every template that loads it, and in `site.js` for `try.js`.
+The consent banner is `templates/consent.html`, and the footer of articles and the privacy policy is `templates/footer.html`. `analytics-consent.js` owns the banner's behavior. When a CSS or JavaScript file changes, raise its `?v=` key in every template that loads it, and in `site.js` for `try.js`.

@@ -8,14 +8,14 @@
   <meta name="description" content="Too many photos? Open a folder, keep the good ones with one key, and copy them out. Free, open-source photo culling for Mac. JPEG, RAW, and video, no import." />
   <meta name="author" content="alex markin" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <link rel="canonical" href="https://louppe.eu/" />
+
   <link rel="icon" href="/favicon.ico?v=20260909" sizes="16x16 32x32 64x64" />
   <link rel="icon" type="image/png" href="/favicon.png?v=20260909" sizes="32x32" />
 
   <meta property="og:title" content="louppe | pick your best photos fast, free photo sorter for Mac" />
   <meta property="og:description" content="Too many photos? Open a folder, keep the good ones with one key, and copy them out. Free, open-source photo culling for Mac. JPEG, RAW, and video, no import." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://louppe.eu/" />
+
   <meta property="og:image" content="https://louppe.eu/media/2026-11-04/social-preview.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -55,7 +55,8 @@
         "@id": "https://alex-markin.com/#alex-markin",
         "name": "alex markin",
         "url": "https://alex-markin.com/"
-      }
+      },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
     }
   </script>
 
@@ -140,8 +141,8 @@
         </div>
       </div>
       <figure id="image-panel" hidden inert>
-        <a class="app-image-link" id="image-link" href="media/2026-11-04/gallery.webp" aria-label="Enlarge Gallery screenshot">
-          <span class="app-image-stage"><img id="app-image" data-src="media/2026-11-04/gallery.webp" data-srcset="media/2026-11-04/gallery-small.webp 960w, media/2026-11-04/gallery.webp 1800w" sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1104px) calc(100vw - 64px), 1040px" width="1800" height="975" alt="Louppe Gallery with a mountain sunset, five stars, a purple label, and a Yes mark, beside camera settings and a histogram" decoding="async"></span>
+        <a class="app-image-link" id="image-link" href="/media/2026-11-04/gallery.webp" aria-label="Enlarge Gallery screenshot">
+          <span class="app-image-stage"><img id="app-image" data-src="/media/2026-11-04/gallery.webp" data-srcset="/media/2026-11-04/gallery-small.webp 960w, /media/2026-11-04/gallery.webp 1800w" sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1104px) calc(100vw - 64px), 1040px" width="1800" height="975" alt="Louppe Gallery with a mountain sunset, five stars, a purple label, and a Yes mark, beside camera settings and a histogram" decoding="async"></span>
         </a>
       </figure>
       <div class="demo-panel" id="review-demo" hidden inert>
@@ -162,21 +163,7 @@
           </ol></details>
       </div>
     </section>
-    <aside class="analytics-consent" id="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
-      <div class="analytics-consent-copy">
-        <h2 id="analytics-consent-title">optional website analytics</h2>
-        <p>Alex Markin uses Google Analytics (Google LLC) to count visits. with consent, Google receives page views and browser/device data via cookies. withdraw anytime</p>
-        <details class="analytics-details">
-          <summary>more details</summary>
-          <p><code>_ga</code> and <code>_ga_*</code> cookies last 30 days; your choice lasts 180 days. withdraw through “analytics” in the footer to clear cookies</p>
-          <p>GitHub Pages hosts this site and receives page requests. <a href="/privacy/#website">website privacy policy</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google privacy policy</a> · <a href="mailto:alex@louppe.eu">contact</a></p>
-        </details>
-      </div>
-      <div class="analytics-consent-actions">
-        <button type="button" data-analytics-choice="rejected">no analytics</button>
-        <button type="button" data-analytics-choice="accepted">allow analytics</button>
-      </div>
-    </aside>
+    {{> consent}}
 
     <section class="workflow reading-width" id="how-it-works" aria-label="From folder to keepers">
       <div><h2>open any folder</h2><p>a memory card or a camera on a USB cable works too. start looking, there’s no import to wait for</p></div>

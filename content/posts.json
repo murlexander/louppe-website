@@ -538,6 +538,33 @@
       "height": 1068,
       "caption": "Grid, captured in Louppe 1.9",
       "thumbnail": "/media/2026-09-26/grid-overview-400.webp"
+    },
+    "translations": {
+      "es": {
+        "title": "Louppe empieza a tomar forma: llega la versión 1.9",
+        "description": "controles más claros y un comienzo más sencillo para seleccionar fotos, vídeos y audio en Louppe 1.9",
+        "file": "louppe-1-9-es.md"
+      },
+      "zh-Hans": {
+        "title": "Louppe 逐渐成形：介绍 1.9 版",
+        "description": "Louppe 1.9 带来更清晰的控件，让照片、视频和音频筛选更易上手",
+        "file": "louppe-1-9-zh.md"
+      },
+      "hi": {
+        "title": "Louppe आकार ले रहा है: पेश है 1.9",
+        "description": "Louppe 1.9 में फ़ोटो, वीडियो और ऑडियो छाँटने के लिए स्पष्ट नियंत्रण और आसान शुरुआत",
+        "file": "louppe-1-9-hi.md"
+      },
+      "pt": {
+        "title": "Louppe tomando forma: apresentando a versão 1.9",
+        "description": "controles mais claros e um início mais simples para selecionar fotos, vídeos e áudio no Louppe 1.9",
+        "file": "louppe-1-9-pt.md"
+      },
+      "ar": {
+        "title": "Louppe يتحول إلى مشروع فعلي: تقديم الإصدار 1.9",
+        "description": "عناصر تحكم أوضح وبداية أسهل لفرز الصور والفيديو والصوت في Louppe 1.9",
+        "file": "louppe-1-9-ar.md"
+      }
     }
   }
 ]

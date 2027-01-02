@@ -6,10 +6,11 @@ Static site, built locally and served by GitHub Pages exactly as committed. Buil
 
 | To change | Edit | Built, never edit |
 | --- | --- | --- |
-| homepage, privacy policy, consent banner | `templates/home.html`, `templates/privacy.html`, `templates/blog.html` | `index.html`, `privacy/`, and the same pages under `es/ zh/ hi/ pt/ ar/` |
+| homepage, privacy policy, consent banner, footer | `templates/` | `index.html`, `privacy/`, and the same pages under `es/ zh/ hi/ pt/ ar/` |
 | an article | `content/posts.json`, `content/posts/*.md` | `blog/`, `*/blog/` |
 | translated text | `content/translations.json`, and `content/translation-ui-keys.json` for text that scripts show | the pages under `es/ zh/ hi/ pt/ ar/` |
 | addresses for search engines | nothing, they follow the pages | `sitemap.xml` |
+| how pages are built | `scripts/build.mjs` writes the files, `posts.mjs` reads the articles, `blog-pages.mjs` makes their HTML, `localize.mjs` translates and links the languages | |
 | styles and behavior | the CSS and JavaScript files at the root | |
 | pictures | a dated folder in `media/` with a README; originals stay outside this repository | |
 | statistics | one file per source in `scripts/analytics/sources/`, the report in `scripts/analytics/summary.mjs`, the app's counts in `workers/louppe-counts/` | the private store |

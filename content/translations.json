@@ -608,27 +608,6 @@
     "pt": "notas sobre o Louppe",
     "ar": "ملاحظات حول Louppe"
   },
-  "Louppe becoming a real thing: introducing 1.9": {
-    "es": "Louppe empieza a tomar forma: llega la versión 1.9",
-    "zh-Hans": "Louppe 逐渐成形：介绍 1.9 版",
-    "hi": "Louppe आकार ले रहा है: पेश है 1.9",
-    "pt": "Louppe tomando forma: apresentando a versão 1.9",
-    "ar": "Louppe يتحول إلى مشروع فعلي: تقديم الإصدار 1.9"
-  },
-  "Clearer controls and an easier start for photo, video, and audio culling in Louppe 1.9": {
-    "es": "controles más claros y un comienzo más sencillo para seleccionar fotos, vídeos y audio en Louppe 1.9",
-    "zh-Hans": "Louppe 1.9 带来更清晰的控件，让照片、视频和音频筛选更易上手",
-    "hi": "Louppe 1.9 में फ़ोटो, वीडियो और ऑडियो छाँटने के लिए स्पष्ट नियंत्रण और आसान शुरुआत",
-    "pt": "controles mais claros e um início mais simples para selecionar fotos, vídeos e áudio no Louppe 1.9",
-    "ar": "عناصر تحكم أوضح وبداية أسهل لفرز الصور والفيديو والصوت في Louppe 1.9"
-  },
-  "Louppe becoming a real thing: introducing 1.9 — Louppe": {
-    "es": "Louppe empieza a tomar forma: llega la versión 1.9 — Louppe",
-    "zh-Hans": "Louppe 逐渐成形：介绍 1.9 版 — Louppe",
-    "hi": "Louppe आकार ले रहा है: पेश है 1.9 — Louppe",
-    "pt": "Louppe tomando forma: apresentando a versão 1.9 — Louppe",
-    "ar": "Louppe يتحول إلى مشروع فعلي: تقديم الإصدار 1.9 — Louppe"
-  },
   "all notes": {
     "es": "todas las notas",
     "zh-Hans": "所有笔记",
@@ -636,159 +615,12 @@
     "pt": "todas as notas",
     "ar": "جميع الملاحظات"
   },
-  "Louppe started as a pet project for my own use. Then the download count started climbing. For 1.9, I focused on making the first session easier": {
-    "es": "Louppe empezó como un pequeño proyecto para mi propio uso. Después, las descargas empezaron a subir. Para la versión 1.9, me centré en facilitar la primera sesión",
-    "zh-Hans": "Louppe 最初只是我为自己做的小项目。后来，下载量开始增长。到了 1.9 版，我把重点放在让第一次使用更容易上",
-    "hi": "Louppe मेरी अपनी ज़रूरत का छोटा प्रोजेक्ट था। फिर डाउनलोड बढ़ने लगे। 1.9 में मैंने पहला सत्र आसान बनाने पर ध्यान दिया",
-    "pt": "O Louppe começou como um projeto pessoal para meu próprio uso. Depois, os downloads começaram a subir. Para a versão 1.9, foquei em facilitar a primeira sessão",
-    "ar": "بدأ Louppe مشروعًا شخصيًا لاستخدامي. ثم بدأت التنزيلات ترتفع. في الإصدار 1.9 ركّزت على تسهيل الجلسة الأولى"
-  },
-  "a place to make your choices": {
-    "es": "un lugar para elegir",
-    "zh-Hans": "做出选择的地方",
-    "hi": "अपनी पसंद चुनने की जगह",
-    "pt": "um lugar para fazer suas escolhas",
-    "ar": "مكان لاتخاذ اختياراتك"
-  },
-  "Louppe is a free media culler for Mac. Open a folder, decide what to keep, and export those files": {
-    "es": "Louppe es un selector multimedia gratuito para Mac. Abre una carpeta, decide qué conservar y exporta esos archivos",
-    "zh-Hans": "Louppe 是 Mac 上免费的媒体筛选工具。打开文件夹，决定保留哪些内容，再导出这些文件",
-    "hi": "Louppe Mac के लिए मुफ़्त मीडिया छँटाई ऐप है। फ़ोल्डर खोलें, तय करें क्या रखना है और वे फ़ाइलें निर्यात करें",
-    "pt": "O Louppe é um seletor de mídia gratuito para Mac. Abra uma pasta, decida o que manter e exporte esses arquivos",
-    "ar": "Louppe برنامج مجاني لفرز الوسائط على Mac. افتح مجلدًا وحدّد ما تريد الاحتفاظ به ثم صدّر تلك الملفات"
-  },
-  "Review one item at a time or use a grid (kinda a contact sheet). Mark yes or no, add stars and colour labels, and export your choices. There's no catalogue import. Your media stays on your Mac, and export makes copies by default": {
-    "es": "Revisa un elemento a la vez o usa la cuadrícula, como una hoja de contactos. Marca sí o no, añade estrellas y etiquetas de color y exporta tus elecciones. No hay importación a un catálogo. Tus medios se quedan en tu Mac y la exportación copia por defecto",
-    "zh-Hans": "逐个查看项目，或使用网格（有点像接触印相表）。标记保留或舍弃，添加星级和颜色标签，然后导出选择。无需导入目录。媒体留在您的 Mac 上，默认导出副本",
-    "hi": "एक समय में एक आइटम देखें या ग्रिड इस्तेमाल करें, कुछ कॉन्टैक्ट शीट जैसा। रखना है या नहीं तय करें, सितारे और रंग लेबल जोड़ें और पसंद निर्यात करें। कैटलॉग आयात नहीं है। मीडिया आपके Mac पर रहता है और निर्यात डिफ़ॉल्ट रूप से कॉपी करता है",
-    "pt": "Revise um item por vez ou use a grade, meio que uma folha de contatos. Marque sim ou não, adicione estrelas e etiquetas de cor e exporte suas escolhas. Não há importação para catálogo. A mídia fica no seu Mac e a exportação copia por padrão",
-    "ar": "راجع عنصرًا واحدًا في كل مرة أو استخدم الشبكة، كأنها لوحة صور مصغّرة. حدّد الاحتفاظ أو الاستبعاد وأضف النجوم والتصنيفات اللونية ثم صدّر اختياراتك. لا يوجد استيراد إلى كتالوج. تبقى الوسائط على Mac والتصدير ينسخ افتراضيًا"
-  },
-  "As an interdisciplinary artist, I wanted to review photos, video, and audio in one place. Version 1.9 adds read-only text previews. I hope to expand those so sorting through prose gets easier too": {
-    "es": "Como artista interdisciplinar, quería revisar fotos, vídeos y audio en un mismo lugar. La versión 1.9 añade vistas de texto de solo lectura. Espero ampliarlas para que también sea más fácil ordenar textos",
-    "zh-Hans": "作为跨学科艺术家，我希望在同一个地方筛选照片、视频和音频。1.9 版增加了只读文本预览。我希望继续扩展它，让整理文字也更容易",
-    "hi": "एक अंतर्विषयक कलाकार के तौर पर मैं फ़ोटो, वीडियो और ऑडियो एक जगह देखना चाहता था। संस्करण 1.9 में केवल पढ़ने के लिए टेक्स्ट पूर्वावलोकन हैं। मैं उन्हें आगे बढ़ाना चाहता हूँ ताकि गद्य छाँटना भी आसान हो",
-    "pt": "Como artista interdisciplinar, queria revisar fotos, vídeos e áudio em um só lugar. A versão 1.9 adiciona prévias de texto somente leitura. Espero expandi-las para facilitar a organização de textos também",
-    "ar": "بصفتي فنانًا متعدد التخصصات أردت مراجعة الصور والفيديو والصوت في مكان واحد. يضيف الإصدار 1.9 معاينات نصوص للقراءة فقط. آمل توسيعها لتسهيل فرز الكتابات أيضًا"
-  },
-  "I see Louppe becoming a home for media archives, sort of a media-oriented Finder. I have some crazy ideas — just look at Brian Eno's": {
-    "es": "Veo Louppe como un futuro hogar para archivos multimedia, una especie de Finder orientado a medios. Tengo algunas ideas locas: ¡mira el",
-    "zh-Hans": "我希望 Louppe 逐渐成为媒体档案的家，有点像面向媒体的 Finder。我有一些疯狂的想法——看看 Brian Eno 的",
-    "hi": "मैं Louppe को मीडिया संग्रह का घर बनते देखता हूँ, मीडिया केंद्रित Finder जैसा। कुछ अजीब विचार हैं — Brian Eno का",
-    "pt": "Vejo o Louppe se tornando uma casa para arquivos de mídia, uma espécie de Finder voltado para mídia. Tenho umas ideias malucas — veja o",
-    "ar": "أرى Louppe يتحول إلى موطن لأرشيفات الوسائط، أشبه بـ Finder مخصص لها. لدي أفكار مجنونة، انظر إلى"
-  },
-  "archive": {
-    "es": "archivo de Brian Eno",
-    "zh-Hans": "档案",
-    "hi": "संग्रह",
-    "pt": "arquivo de Brian Eno",
-    "ar": "أرشيف Brian Eno"
-  },
-  "and its random loops of material!": {
-    "es": "y sus bucles aleatorios de material!",
-    "zh-Hans": "和那些素材的随机循环！",
-    "hi": "और सामग्री के उसके बेतरतीब लूप देखें!",
-    "pt": "e seus loops aleatórios de material!",
-    "ar": "وحلقاته العشوائية من المواد!"
-  },
-  "For now, I just want cleaner archives": {
-    "es": "Por ahora, solo quiero archivos más ordenados",
-    "zh-Hans": "目前，我只想让档案更整洁",
-    "hi": "फ़िलहाल, मैं बस साफ़-सुथरे संग्रह चाहता हूँ",
-    "pt": "Por enquanto, só quero arquivos mais organizados",
-    "ar": "حاليًا أريد فقط أرشيفات أكثر ترتيبًا"
-  },
   "Try Louppe": {
     "es": "Prueba Louppe",
     "zh-Hans": "试用 Louppe",
     "hi": "Louppe आज़माएँ",
     "pt": "Experimente o Louppe",
     "ar": "جرّب Louppe"
-  },
-  "an easier first session": {
-    "es": "una primera sesión más sencilla",
-    "zh-Hans": "更容易的第一次使用",
-    "hi": "आसान पहला सत्र",
-    "pt": "uma primeira sessão mais fácil",
-    "ar": "جلسة أولى أسهل"
-  },
-  "There's a Help window, searchable keyboard shortcuts, and dismissible review tips. I've reorganised the command palette to help you find actions without knowing their names": {
-    "es": "Hay una ventana de ayuda, atajos de teclado que puedes buscar y consejos de revisión que puedes cerrar. He reorganizado la paleta de comandos para encontrar acciones sin saber sus nombres",
-    "zh-Hans": "现在有帮助窗口、可搜索的键盘快捷键和可关闭的筛选提示。我也重新整理了命令面板，让您不知道操作名称也能找到它",
-    "hi": "एक Help विंडो, खोजने योग्य कीबोर्ड शॉर्टकट और बंद किए जा सकने वाले समीक्षा सुझाव हैं। मैंने कमांड पैलेट फिर से व्यवस्थित किया है ताकि नाम जाने बिना कार्रवाइयाँ मिल सकें",
-    "pt": "Há uma janela de ajuda, atalhos pesquisáveis e dicas de revisão que podem ser dispensadas. Reorganizei a paleta de comandos para encontrar ações sem saber seus nomes",
-    "ar": "توجد نافذة مساعدة واختصارات لوحة مفاتيح قابلة للبحث ونصائح مراجعة يمكن إخفاؤها. أعدت تنظيم لوحة الأوامر لتجد الإجراءات دون معرفة أسمائها"
-  },
-  "Filters show what's active and how to return to all files. Export makes the selection and copy or move choices clearer": {
-    "es": "Los filtros muestran qué está activo y cómo volver a todos los archivos. La exportación aclara la selección y las opciones de copiar o mover",
-    "zh-Hans": "筛选器显示当前启用的条件，以及如何回到所有文件。导出功能更清楚地呈现所选内容和复制或移动的选项",
-    "hi": "फ़िल्टर दिखाते हैं कि क्या सक्रिय है और सभी फ़ाइलों पर कैसे लौटें। निर्यात में चयन और कॉपी या ले जाने के विकल्प अधिक स्पष्ट हैं",
-    "pt": "Os filtros mostram o que está ativo e como voltar a todos os arquivos. A exportação deixa mais claras a seleção e as opções de copiar ou mover",
-    "ar": "توضح المرشّحات ما هو نشط وكيف تعود إلى جميع الملفات. ويوضح التصدير التحديد وخيارات النسخ أو النقل"
-  },
-  "Other changes include a smaller start window with folder drop, quieter save feedback, a photo zoom slider, and pinch-to-zoom": {
-    "es": "Otros cambios incluyen una ventana inicial más pequeña donde soltar carpetas, avisos de guardado más discretos, un deslizador de zoom y zoom con los dedos",
-    "zh-Hans": "其他变化包括可拖入文件夹的更小启动窗口、更安静的保存提示、照片缩放滑块和双指缩放",
-    "hi": "अन्य बदलावों में फ़ोल्डर ड्रॉप वाली छोटी शुरुआत विंडो, कम ध्यान खींचने वाले सेव संकेत, फ़ोटो ज़ूम स्लाइडर और पिंच ज़ूम हैं",
-    "pt": "Outras mudanças incluem uma janela inicial menor com arrastar de pastas, avisos de salvamento mais discretos, um controle de zoom e zoom com os dedos",
-    "ar": "تشمل التغييرات الأخرى نافذة بدء أصغر لإسقاط المجلدات ومؤشرات حفظ أقل إزعاجًا وشريط تكبير الصور والتكبير بإصبعين"
-  },
-  "I want fewer moments where you have to stop and figure out what the app is asking": {
-    "es": "Quiero que haya menos momentos en los que tengas que parar para entender qué pide la app",
-    "zh-Hans": "我希望减少那些需要停下来琢磨应用在问什么的时刻",
-    "hi": "मैं चाहता हूँ कि ऐप क्या पूछ रहा है, यह समझने के लिए आपको कम रुकना पड़े",
-    "pt": "Quero menos momentos em que você precisa parar para entender o que o app está pedindo",
-    "ar": "أريد تقليل اللحظات التي تضطر فيها للتوقف لفهم ما يطلبه التطبيق"
-  },
-  "tell me where you get stuck": {
-    "es": "cuéntame dónde te atascas",
-    "zh-Hans": "告诉我您卡在哪里",
-    "hi": "बताएँ कहाँ अटकते हैं",
-    "pt": "conte onde você trava",
-    "ar": "أخبرني أين تتعثر"
-  },
-  "Louppe 1.9 is available now. Review works offline, with no account or app telemetry. The source is open, and the": {
-    "es": "Louppe 1.9 ya está disponible. La revisión funciona sin conexión, sin cuentas ni telemetría de la app. El código es abierto y la",
-    "zh-Hans": "Louppe 1.9 现已推出。筛选可离线完成，无需账号，也没有应用遥测。代码已开源，且",
-    "hi": "Louppe 1.9 अब उपलब्ध है। समीक्षा ऑफ़लाइन होती है, बिना खाते या ऐप टेलीमेट्री के। सोर्स खुला है और",
-    "pt": "O Louppe 1.9 já está disponível. A revisão funciona offline, sem conta ou telemetria do app. O código é aberto e a",
-    "ar": "Louppe 1.9 متاح الآن. تعمل المراجعة دون اتصال أو حساب أو قياس استخدام للتطبيق. الشفرة مفتوحة وتوضح"
-  },
-  "explains local data and update requests": {
-    "es": "explica los datos locales y las solicitudes de actualización",
-    "zh-Hans": "说明了本地数据和更新请求",
-    "hi": "स्थानीय डेटा और अपडेट अनुरोध समझाती है",
-    "pt": " explica os dados locais e as solicitações de atualização",
-    "ar": "البيانات المحلية وطلبات التحديث"
-  },
-  "Give it a try. What wasn't obvious? What did you expect to happen?": {
-    "es": "Pruébalo. ¿Qué no estaba claro? ¿Qué esperabas que pasara?",
-    "zh-Hans": "试试看。哪些地方不够清楚？您原本期望会发生什么？",
-    "hi": "आज़माएँ। क्या स्पष्ट नहीं था? क्या होने की उम्मीद थी?",
-    "pt": "Experimente. O que não ficou claro? O que você esperava que acontecesse?",
-    "ar": "جرّبه. ما الذي لم يكن واضحًا؟ وما الذي توقعت حدوثه؟"
-  },
-  "Send me a note": {
-    "es": "Escríbeme",
-    "zh-Hans": "给我留言",
-    "hi": "मुझे लिखें",
-    "pt": "Me mande uma mensagem",
-    "ar": "اكتب لي"
-  },
-  "— it comes straight to me": {
-    "es": ": me llega directamente",
-    "zh-Hans": "——消息会直接到我这里",
-    "hi": "— संदेश सीधे मुझे मिलता है",
-    "pt": "— chega direto a mim",
-    "ar": "— تصل رسالتك إليّ مباشرة"
-  },
-  "My other work is at": {
-    "es": "Mis otros proyectos están en",
-    "zh-Hans": "我的其他作品在",
-    "hi": "मेरा अन्य काम यहाँ है",
-    "pt": "Meu outro trabalho está em",
-    "ar": "أعمالي الأخرى على"
   },
   "languages": {
     "es": "idiomas",
@@ -1146,13 +978,6 @@
     "hi": "Mac पर स्थानीय मीडिया फ़ोल्डर की समीक्षा करता Louppe",
     "pt": "Louppe revisando uma pasta local de mídia no Mac",
     "ar": "Louppe أثناء مراجعة مجلد وسائط محلي على Mac"
-  },
-  "Photo culling guides and Louppe news — Louppe": {
-    "es": "Guías de selección de fotos y novedades de Louppe — Louppe",
-    "zh-Hans": "照片筛选指南与 Louppe 动态 — Louppe",
-    "hi": "फ़ोटो छाँटने की गाइड और Louppe की खबरें — Louppe",
-    "pt": "Guias de seleção de fotos e novidades do Louppe — Louppe",
-    "ar": "أدلة فرز الصور وأخبار Louppe — Louppe"
   },
   "download in App Store": {
     "es": "descargar en App Store",
