@@ -3,13 +3,13 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build:blog": "node scripts/build-blog.mjs",
-    "preview:blog": "node scripts/build-blog.mjs --preview",
-    "test:blog": "node --test scripts/build-blog.test.mjs",
+    "build:blog": "node scripts/build.mjs",
+    "preview:blog": "node scripts/build.mjs --preview",
+    "test:blog": "node --test scripts/build.test.mjs",
     "test": "node --test scripts/*.test.mjs workers/*/*.test.mjs",
     "test:counts": "node --test workers/louppe-counts/index.test.mjs",
     "test:consent": "node --test scripts/analytics-consent.test.mjs",
-    "build": "node scripts/build-blog.mjs",
+    "build": "node scripts/build.mjs",
     "indexnow": "node scripts/indexnow.mjs"
   },
   "engines": {

@@ -1,312 +1,79 @@
 {
-  "/media/2026-10-22-canada/maple-leaves-800.webp": {
-    "width": 800,
-    "height": 533
-  },
-  "/media/2026-10-22-canada/garden-light-1600.webp": {
-    "width": 1600,
-    "height": 1067
-  },
-  "/media/2026-10-22-canada/pairs-grouped.webp": {
-    "width": 1600,
-    "height": 190
-  },
-  "/media/2026-10-22-canada/garden-light-800.webp": {
-    "width": 800,
-    "height": 533
-  },
-  "/media/2026-10-22-canada/pairs-separate.webp": {
-    "width": 1600,
-    "height": 310
-  },
-  "/media/2026-10-22-canada/streetcar-wires-800.webp": {
-    "width": 800,
-    "height": 533
-  },
-  "/media/2026-10-22-canada/detail-focus.webp": {
-    "width": 1600,
-    "height": 1004
-  },
-  "/media/2026-10-22-canada/keepers-grid.webp": {
-    "width": 1600,
-    "height": 190
-  },
-  "/media/2026-10-22-canada/streetcar-wires-1600.webp": {
-    "width": 1600,
-    "height": 1067
-  },
-  "/media/2026-10-22-canada/morning-glory-1600.webp": {
-    "width": 1600,
-    "height": 1067
-  },
-  "/media/2026-10-22-canada/glass-light-800.webp": {
-    "width": 800,
-    "height": 1200
-  },
-  "/media/2026-10-22-canada/gallery-architecture.webp": {
-    "width": 1600,
-    "height": 949
-  },
-  "/media/2026-10-22-canada/morning-glory-800.webp": {
-    "width": 800,
-    "height": 533
-  },
-  "/media/2026-10-22-canada/maple-leaves-1600.webp": {
-    "width": 1600,
-    "height": 1067
-  },
-  "/media/2026-10-22-canada/glass-light-1600.webp": {
-    "width": 1600,
-    "height": 2400
-  },
-  "/media/2026-10-22-canada/copy-keepers.webp": {
-    "width": 1280,
-    "height": 1240
-  },
-  "/media/2026-09-26/grid-overview-small.webp": {
-    "width": 960,
-    "height": 570
-  },
-  "/media/2026-09-26/gallery-info.webp": {
-    "width": 1800,
-    "height": 1129
-  },
-  "/media/2026-09-26/gallery-info-small.webp": {
-    "width": 960,
-    "height": 602
-  },
-  "/media/2026-09-26/grid-overview.webp": {
-    "width": 1800,
-    "height": 1068
-  },
-  "/media/2026-10-22/guest-gallery.webp": {
-    "width": 3024,
-    "height": 1898
-  },
-  "/media/2026-10-22/jpeg-grid.webp": {
-    "width": 3024,
-    "height": 1898,
-    "column": "/media/2026-10-22/jpeg-grid-1360.webp"
-  },
-  "/media/2026-10-22/raw-histogram.webp": {
-    "width": 3024,
-    "height": 1794,
-    "column": "/media/2026-10-22/raw-histogram-1360.webp"
-  },
-  "/media/2026-10-22/guest-copy.webp": {
-    "width": 1280,
-    "height": 1240
-  },
-  "/media/2026-10-22-interface/paired-file-info-800.webp": {
-    "width": 800,
-    "height": 586
-  },
-  "/media/2026-10-22-interface/jpeg-grid-gallery-800.webp": {
-    "width": 800,
-    "height": 500
-  },
-  "/media/2026-10-22-interface/jpeg-grid-gallery-1600.webp": {
-    "width": 1600,
-    "height": 1000
-  },
-  "/media/2026-10-22-interface/raw-100-percent-800.webp": {
-    "width": 800,
-    "height": 502
-  },
-  "/media/2026-10-22-interface/paired-file-info-1600.webp": {
-    "width": 1600,
-    "height": 1172
-  },
-  "/media/2026-10-22-interface/raw-100-percent-1600.webp": {
-    "width": 1600,
-    "height": 1004
-  },
-  "/media/2026-10-22-interface/jpeg-grid-gallery-400.webp": {
-    "width": 400,
-    "height": 250
-  },
-  "/media/2026-10-22-interface/raw-100-percent-400.webp": {
-    "width": 400,
-    "height": 251
-  },
-  "/media/2026-10-22-canada/streetcar-wires-400.webp": {
-    "width": 400,
-    "height": 267
-  },
-  "/media/2026-10-22-canada/garden-light-400.webp": {
-    "width": 400,
-    "height": 267
-  },
-  "/media/2026-10-22-interface/paired-file-info-400.webp": {
-    "width": 400,
-    "height": 293
-  },
-  "/media/2026-09-26/grid-overview-400.webp": {
-    "width": 400,
-    "height": 238
-  },
-  "/media/2026-10-22-canada/maple-leaves-400.webp": {
-    "width": 400,
-    "height": 267
-  },
-  "/media/2026-10-22-canada/morning-glory-400.webp": {
-    "width": 400,
-    "height": 267
-  },
-  "/media/2026-11-04/grid-400.webp": {
-    "width": 400,
-    "height": 217
-  },
-  "/media/2026-11-04/grid-small.webp": {
-    "width": 960,
-    "height": 520
-  },
-  "/media/2026-10-22-canada/glass-blocks-1600.webp": {
-    "width": 1600,
-    "height": 1067
-  },
-  "/media/2026-10-22-canada/glass-blocks-800.webp": {
-    "width": 800,
-    "height": 534
-  },
-  "/media/2026-10-22-canada/glass-blocks-400.webp": {
-    "width": 400,
-    "height": 267
-  },
-  "/media/2026-11-04/gallery-small.webp": {
-    "width": 960,
-    "height": 520
-  },
-  "/media/2026-11-04/gallery-400.webp": {
-    "width": 400,
-    "height": 217
-  },
-  "/media/2026-10-22-canada/glass-blocks-1200.webp": {
-    "width": 1200,
-    "height": 801
-  },
-  "/media/2026-11-04/gallery-1200.webp": {
-    "width": 1200,
-    "height": 650
-  },
-  "/media/2026-10-22-canada/maple-leaves-1200.webp": {
-    "width": 1200,
-    "height": 801
-  },
-  "/media/2026-10-22-canada/morning-glory-1200.webp": {
-    "width": 1200,
-    "height": 801
-  },
-  "/media/2026-11-04/grid-1200.webp": {
-    "width": 1200,
-    "height": 650
-  },
-  "/media/2026-10-22-interface/jpeg-grid-gallery-1200.webp": {
-    "width": 1200,
-    "height": 750
-  },
-  "/media/2026-10-22-interface/raw-100-percent-1200.webp": {
-    "width": 1200,
-    "height": 753
-  },
-  "/media/2026-10-22-canada/streetcar-wires-1200.webp": {
-    "width": 1200,
-    "height": 801
-  },
-  "/media/2026-10-22-canada/garden-light-1200.webp": {
-    "width": 1200,
-    "height": 801
-  },
-  "/media/2026-10-22-interface/paired-file-info-1200.webp": {
-    "width": 1200,
-    "height": 879
-  },
-  "/media/2026-09-26/grid-overview-1200.webp": {
-    "width": 1200,
-    "height": 712
-  },
-  "/media/2026-10-22/raw-histogram-1360.webp": {
-    "width": 1360,
-    "height": 807
-  },
-  "/media/2026-10-22/jpeg-grid-1360.webp": {
-    "width": 1360,
-    "height": 854
-  },
-  "/media/2026-12-26-mobile/buttons-then-both.webp": {
-    "width": 1360,
-    "height": 1417
-  },
-  "/media/2026-12-26-mobile/cover-1200.webp": {
-    "width": 1200,
-    "height": 750
-  },
-  "/media/2026-12-26-mobile/cover-1600.webp": {
-    "width": 1600,
-    "height": 1000
-  },
-  "/media/2026-12-26-mobile/cover-400.webp": {
-    "width": 400,
-    "height": 250
-  },
-  "/media/2026-12-26-mobile/cover-800.webp": {
-    "width": 800,
-    "height": 500
-  },
-  "/media/2026-12-26-mobile/foldable.webp": {
-    "width": 1360,
-    "height": 970
-  },
-  "/media/2026-12-26-mobile/gray-then-black.webp": {
-    "width": 1360,
-    "height": 1417
-  },
-  "/media/2026-12-26-mobile/grid-stacks-and-plain.webp": {
-    "width": 1360,
-    "height": 1206
-  },
-  "/media/2026-12-26-mobile/hold-overlay-and-viewer.webp": {
-    "width": 1360,
-    "height": 1417
-  },
-  "/media/2026-12-26-mobile/ipad-both.webp": {
-    "width": 1360,
-    "height": 926
-  },
-  "/media/2026-12-26-mobile/ipad-buttons.webp": {
-    "width": 1360,
-    "height": 1837
-  },
-  "/media/2026-12-26-mobile/ipad-grid.webp": {
-    "width": 1360,
-    "height": 1668
-  },
-  "/media/2026-12-26-mobile/raw-and-jpeg.webp": {
-    "width": 1360,
-    "height": 1206
-  },
-  "/media/2026-12-26-mobile/red-notes.webp": {
-    "width": 1360,
-    "height": 1279
-  },
-  "/media/2026-12-26-mobile/same-spot.webp": {
-    "width": 1360,
-    "height": 1332
-  },
-  "/media/2026-12-26-mobile/three-strokes.webp": {
-    "width": 1360,
-    "height": 760
-  },
-  "/media/2026-12-26-mobile/three-trials.webp": {
-    "width": 1360,
-    "height": 959
-  },
-  "/media/2026-12-26-mobile/two-shots.webp": {
-    "width": 1360,
-    "height": 926
-  },
-  "/media/2026-12-26-mobile/where-a-push-counted.webp": {
-    "width": 1360,
-    "height": 1417
-  }
+  "/media/2026-10-22-canada/maple-leaves-800.webp": { "width": 800, "height": 533 },
+  "/media/2026-10-22-canada/garden-light-1600.webp": { "width": 1600, "height": 1067 },
+  "/media/2026-10-22-canada/pairs-grouped.webp": { "width": 1600, "height": 190 },
+  "/media/2026-10-22-canada/garden-light-800.webp": { "width": 800, "height": 533 },
+  "/media/2026-10-22-canada/pairs-separate.webp": { "width": 1600, "height": 310 },
+  "/media/2026-10-22-canada/streetcar-wires-800.webp": { "width": 800, "height": 533 },
+  "/media/2026-10-22-canada/detail-focus.webp": { "width": 1600, "height": 1004 },
+  "/media/2026-10-22-canada/keepers-grid.webp": { "width": 1600, "height": 190 },
+  "/media/2026-10-22-canada/streetcar-wires-1600.webp": { "width": 1600, "height": 1067 },
+  "/media/2026-10-22-canada/morning-glory-1600.webp": { "width": 1600, "height": 1067 },
+  "/media/2026-10-22-canada/glass-light-800.webp": { "width": 800, "height": 1200 },
+  "/media/2026-10-22-canada/gallery-architecture.webp": { "width": 1600, "height": 949 },
+  "/media/2026-10-22-canada/morning-glory-800.webp": { "width": 800, "height": 533 },
+  "/media/2026-10-22-canada/maple-leaves-1600.webp": { "width": 1600, "height": 1067 },
+  "/media/2026-10-22-canada/glass-light-1600.webp": { "width": 1600, "height": 2400 },
+  "/media/2026-10-22-canada/copy-keepers.webp": { "width": 1280, "height": 1240 },
+  "/media/2026-09-26/grid-overview-small.webp": { "width": 960, "height": 570 },
+  "/media/2026-09-26/gallery-info.webp": { "width": 1800, "height": 1129 },
+  "/media/2026-09-26/gallery-info-small.webp": { "width": 960, "height": 602 },
+  "/media/2026-09-26/grid-overview.webp": { "width": 1800, "height": 1068 },
+  "/media/2026-10-22/guest-gallery.webp": { "width": 3024, "height": 1898 },
+  "/media/2026-10-22/jpeg-grid.webp": { "width": 3024, "height": 1898, "column": "/media/2026-10-22/jpeg-grid-1360.webp" },
+  "/media/2026-10-22/raw-histogram.webp": { "width": 3024, "height": 1794, "column": "/media/2026-10-22/raw-histogram-1360.webp" },
+  "/media/2026-10-22/guest-copy.webp": { "width": 1280, "height": 1240 },
+  "/media/2026-10-22-interface/paired-file-info-800.webp": { "width": 800, "height": 586 },
+  "/media/2026-10-22-interface/jpeg-grid-gallery-800.webp": { "width": 800, "height": 500 },
+  "/media/2026-10-22-interface/jpeg-grid-gallery-1600.webp": { "width": 1600, "height": 1000 },
+  "/media/2026-10-22-interface/raw-100-percent-800.webp": { "width": 800, "height": 502 },
+  "/media/2026-10-22-interface/paired-file-info-1600.webp": { "width": 1600, "height": 1172 },
+  "/media/2026-10-22-interface/raw-100-percent-1600.webp": { "width": 1600, "height": 1004 },
+  "/media/2026-10-22-interface/jpeg-grid-gallery-400.webp": { "width": 400, "height": 250 },
+  "/media/2026-10-22-interface/raw-100-percent-400.webp": { "width": 400, "height": 251 },
+  "/media/2026-10-22-canada/streetcar-wires-400.webp": { "width": 400, "height": 267 },
+  "/media/2026-10-22-canada/garden-light-400.webp": { "width": 400, "height": 267 },
+  "/media/2026-10-22-interface/paired-file-info-400.webp": { "width": 400, "height": 293 },
+  "/media/2026-09-26/grid-overview-400.webp": { "width": 400, "height": 238 },
+  "/media/2026-10-22-canada/maple-leaves-400.webp": { "width": 400, "height": 267 },
+  "/media/2026-10-22-canada/morning-glory-400.webp": { "width": 400, "height": 267 },
+  "/media/2026-11-04/grid-400.webp": { "width": 400, "height": 217 },
+  "/media/2026-11-04/grid-small.webp": { "width": 960, "height": 520 },
+  "/media/2026-10-22-canada/glass-blocks-1600.webp": { "width": 1600, "height": 1067 },
+  "/media/2026-10-22-canada/glass-blocks-800.webp": { "width": 800, "height": 534 },
+  "/media/2026-10-22-canada/glass-blocks-400.webp": { "width": 400, "height": 267 },
+  "/media/2026-11-04/gallery-small.webp": { "width": 960, "height": 520 },
+  "/media/2026-11-04/gallery-400.webp": { "width": 400, "height": 217 },
+  "/media/2026-10-22-canada/glass-blocks-1200.webp": { "width": 1200, "height": 801 },
+  "/media/2026-11-04/gallery-1200.webp": { "width": 1200, "height": 650 },
+  "/media/2026-10-22-canada/maple-leaves-1200.webp": { "width": 1200, "height": 801 },
+  "/media/2026-10-22-canada/morning-glory-1200.webp": { "width": 1200, "height": 801 },
+  "/media/2026-11-04/grid-1200.webp": { "width": 1200, "height": 650 },
+  "/media/2026-10-22-interface/jpeg-grid-gallery-1200.webp": { "width": 1200, "height": 750 },
+  "/media/2026-10-22-interface/raw-100-percent-1200.webp": { "width": 1200, "height": 753 },
+  "/media/2026-10-22-canada/streetcar-wires-1200.webp": { "width": 1200, "height": 801 },
+  "/media/2026-10-22-canada/garden-light-1200.webp": { "width": 1200, "height": 801 },
+  "/media/2026-10-22-interface/paired-file-info-1200.webp": { "width": 1200, "height": 879 },
+  "/media/2026-09-26/grid-overview-1200.webp": { "width": 1200, "height": 712 },
+  "/media/2026-10-22/raw-histogram-1360.webp": { "width": 1360, "height": 807 },
+  "/media/2026-10-22/jpeg-grid-1360.webp": { "width": 1360, "height": 854 },
+  "/media/2026-12-26-mobile/buttons-then-both.webp": { "width": 1360, "height": 1417 },
+  "/media/2026-12-26-mobile/cover-1200.webp": { "width": 1200, "height": 750 },
+  "/media/2026-12-26-mobile/cover-1600.webp": { "width": 1600, "height": 1000 },
+  "/media/2026-12-26-mobile/cover-400.webp": { "width": 400, "height": 250 },
+  "/media/2026-12-26-mobile/cover-800.webp": { "width": 800, "height": 500 },
+  "/media/2026-12-26-mobile/foldable.webp": { "width": 1360, "height": 970 },
+  "/media/2026-12-26-mobile/gray-then-black.webp": { "width": 1360, "height": 1417 },
+  "/media/2026-12-26-mobile/grid-stacks-and-plain.webp": { "width": 1360, "height": 1206 },
+  "/media/2026-12-26-mobile/hold-overlay-and-viewer.webp": { "width": 1360, "height": 1417 },
+  "/media/2026-12-26-mobile/ipad-both.webp": { "width": 1360, "height": 926 },
+  "/media/2026-12-26-mobile/ipad-buttons.webp": { "width": 1360, "height": 1837 },
+  "/media/2026-12-26-mobile/ipad-grid.webp": { "width": 1360, "height": 1668 },
+  "/media/2026-12-26-mobile/raw-and-jpeg.webp": { "width": 1360, "height": 1206 },
+  "/media/2026-12-26-mobile/red-notes.webp": { "width": 1360, "height": 1279 },
+  "/media/2026-12-26-mobile/same-spot.webp": { "width": 1360, "height": 1332 },
+  "/media/2026-12-26-mobile/three-strokes.webp": { "width": 1360, "height": 760 },
+  "/media/2026-12-26-mobile/three-trials.webp": { "width": 1360, "height": 959 },
+  "/media/2026-12-26-mobile/two-shots.webp": { "width": 1360, "height": 926 },
+  "/media/2026-12-26-mobile/where-a-push-counted.webp": { "width": 1360, "height": 1417 }
 }

@@ -5,10 +5,6 @@
     "description": "How the photo gallery and viewer in Louppe for iPhone and iPad took shape, with pictures of the gestures, buttons, and layouts that didn't last",
     "file": "designing-photo-viewer-iphone-ipad.md",
     "status": "published",
-    "cta": {
-      "label": "Try Louppe",
-      "href": "https://apps.apple.com/app/louppe/id6820131477"
-    },
     "image": {
       "src": "/media/2026-12-26-mobile/cover-social.jpg",
       "alt": "Three Louppe test builds on iPhone: a grid of photos, an earlier viewer with a red No, and the current viewer with a green Yes button"
@@ -78,10 +74,6 @@
     "description": "Mark only the photos you want, then let Clean Up move the rest to the Trash. A picks-only Louppe workflow with shortcuts and limits",
     "file": "fastest-way-to-cull-photos-mac.md",
     "status": "published",
-    "cta": {
-      "label": "Try Louppe",
-      "href": "https://apps.apple.com/app/louppe/id6820131477"
-    },
     "date": "2026-12-23",
     "cover": {
       "src": "/media/2026-10-22-canada/glass-blocks-1600.webp",
@@ -130,10 +122,6 @@
     "description": "13 Mac photo culling apps compared by price, license, RAW and video support, XMP ratings, and requirements, with what each one is better at than Louppe",
     "file": "free-photo-culling-apps-mac.md",
     "status": "published",
-    "cta": {
-      "label": "Try Louppe",
-      "href": "https://apps.apple.com/app/louppe/id6820131477"
-    },
     "date": "2026-12-23",
     "cover": {
       "src": "/media/2026-11-04/gallery.webp",
@@ -156,10 +144,6 @@
     "description": "Compare Louppe and Photo Mechanic for culling photos on Mac: price, requirements, RAW + JPEG pairs, XMP, and what Photo Mechanic still does better",
     "file": "photo-mechanic-alternative-mac.md",
     "status": "published",
-    "cta": {
-      "label": "Try Louppe",
-      "href": "https://apps.apple.com/app/louppe/id6820131477"
-    },
     "date": "2026-12-09",
     "cover": {
       "src": "/media/2026-10-22-canada/maple-leaves-1600.webp",
@@ -208,10 +192,6 @@
     "description": "Compare Louppe and FastRawViewer for RAW culling on Mac: price, focus peaking, exposure checks, RAW + JPEG pairs, and where FastRawViewer is the better tool",
     "file": "fastrawviewer-alternative-mac.md",
     "status": "published",
-    "cta": {
-      "label": "Try Louppe",
-      "href": "https://apps.apple.com/app/louppe/id6820131477"
-    },
     "date": "2026-12-09",
     "cover": {
       "src": "/media/2026-10-22-canada/morning-glory-1600.webp",
@@ -260,10 +240,6 @@
     "description": "Compare AI culling in Aftershoot and Narrative with Louppe, a free, open-source Mac app for choosing keepers yourself: prices, platforms, and the Lightroom handoff",
     "file": "aftershoot-narrative-alternative.md",
     "status": "published",
-    "cta": {
-      "label": "Try Louppe",
-      "href": "https://apps.apple.com/app/louppe/id6820131477"
-    },
     "date": "2026-12-09",
     "cover": {
       "src": "/media/2026-11-04/grid.webp",
@@ -313,10 +289,6 @@
       "alt": "Louppe Grid and Gallery with street photographs and a yellow flower"
     },
     "status": "published",
-    "cta": {
-      "label": "Try Louppe",
-      "href": "https://apps.apple.com/app/louppe/id6820131477"
-    },
     "translations": {
       "es": {
         "title": "Cómo seleccionar fotos en Mac y quedarte solo con las mejores",
@@ -366,10 +338,6 @@
       "alt": "A RAW photo at 100% in Louppe with the histogram and camera information"
     },
     "status": "published",
-    "cta": {
-      "label": "Try Louppe",
-      "href": "https://apps.apple.com/app/louppe/id6820131477"
-    },
     "translations": {
       "es": {
         "title": "Por qué las fotos RAW cambian al ampliar en Mac",
@@ -415,10 +383,6 @@
     "description": "Compare Louppe and ApolloOne for viewing and culling photos on Mac: a free, open-source app for JPEG and RAW folders, keyboard decisions, and the differences to check before switching",
     "file": "apolloone-alternative-mac.md",
     "status": "published",
-    "cta": {
-      "label": "Try Louppe",
-      "href": "https://apps.apple.com/app/louppe/id6820131477"
-    },
     "date": "2026-10-21",
     "translations": {
       "es": {
@@ -467,10 +431,6 @@
     "description": "Cull a shoot on Mac before importing into Lightroom with free Louppe: mark keepers with one key, then copy them to a folder or write XMP ratings that Lightroom Classic can read",
     "file": "cull-photos-mac-before-lightroom.md",
     "status": "published",
-    "cta": {
-      "label": "Try Louppe",
-      "href": "https://apps.apple.com/app/louppe/id6820131477"
-    },
     "translations": {
       "es": {
         "title": "Cómo seleccionar fotos para Lightroom en Mac antes de importarlas",
@@ -519,10 +479,6 @@
     "description": "Cull RAW + JPEG pairs on Mac with Louppe. Review matching files together, keep separate decisions when needed, and copy your keepers",
     "file": "cull-raw-jpeg-pairs-mac.md",
     "status": "published",
-    "cta": {
-      "label": "Try Louppe",
-      "href": "https://apps.apple.com/app/louppe/id6820131477"
-    },
     "translations": {
       "es": {
         "title": "Cómo seleccionar pares RAW + JPEG en Mac",
@@ -572,10 +528,6 @@
     "description": "Clearer controls and an easier start for photo, video, and audio culling in Louppe 1.9",
     "file": "louppe-1-9.md",
     "status": "published",
-    "cta": {
-      "label": "Try Louppe",
-      "href": "https://apps.apple.com/app/louppe/id6820131477"
-    },
     "date": "2026-09-27",
     "cover": {
       "src": "/media/2026-09-26/grid-overview.webp",
@@ -586,6 +538,33 @@
       "height": 1068,
       "caption": "Grid, captured in Louppe 1.9",
       "thumbnail": "/media/2026-09-26/grid-overview-400.webp"
+    },
+    "translations": {
+      "es": {
+        "title": "Louppe empieza a tomar forma: llega la versión 1.9",
+        "description": "controles más claros y un comienzo más sencillo para seleccionar fotos, vídeos y audio en Louppe 1.9",
+        "file": "louppe-1-9-es.md"
+      },
+      "zh-Hans": {
+        "title": "Louppe 逐渐成形：介绍 1.9 版",
+        "description": "Louppe 1.9 带来更清晰的控件，让照片、视频和音频筛选更易上手",
+        "file": "louppe-1-9-zh.md"
+      },
+      "hi": {
+        "title": "Louppe आकार ले रहा है: पेश है 1.9",
+        "description": "Louppe 1.9 में फ़ोटो, वीडियो और ऑडियो छाँटने के लिए स्पष्ट नियंत्रण और आसान शुरुआत",
+        "file": "louppe-1-9-hi.md"
+      },
+      "pt": {
+        "title": "Louppe tomando forma: apresentando a versão 1.9",
+        "description": "controles mais claros e um início mais simples para selecionar fotos, vídeos e áudio no Louppe 1.9",
+        "file": "louppe-1-9-pt.md"
+      },
+      "ar": {
+        "title": "Louppe يتحول إلى مشروع فعلي: تقديم الإصدار 1.9",
+        "description": "عناصر تحكم أوضح وبداية أسهل لفرز الصور والفيديو والصوت في Louppe 1.9",
+        "file": "louppe-1-9-ar.md"
+      }
     }
   }
 ]

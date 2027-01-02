@@ -1,13 +1,14 @@
 # Blog publishing
 
-Markdown posts live at https://louppe.eu/blog/ with permanent `/blog/<slug>/` URLs. `scripts/build-blog.mjs` turns them into HTML before publishing. RSS, comments, subscriptions, and newsletters are out of scope.
+Markdown posts live at https://louppe.eu/blog/ with permanent `/blog/<slug>/` URLs. `npm run build` turns them into HTML before publishing. RSS, comments, subscriptions, and newsletters are out of scope.
 
 ## Files
 
 - `content/posts.json`: one record per published article
 - `content/posts/<file>.md`: articles and their translations
 - `content/media-dimensions.json`: picture sizes, which reserve space on the page
-- `templates/blog.html` and `blog.css`: page shell and article styles
+- `templates/blog.html` and `blog.css`: the page around an article, and article styles
+- `scripts/posts.mjs` checks the records, and `scripts/blog-pages.mjs` writes the article and list HTML
 - `blog/` and `<language>/blog/`: built pages. Commit them, but edit their sources
 - `.drafts/`: gitignored drafts and their `posts.json`
 - `_preview/`: gitignored preview of the whole site with drafts
@@ -32,15 +33,11 @@ A record:
   "title": "An article title",
   "description": "A short subtitle for the index and sharing previews",
   "file": "article.md",
-  "status": "draft",
-  "cta": {
-    "label": "Try Louppe",
-    "href": "https://apps.apple.com/app/louppe/id6820131477"
-  }
+  "status": "draft"
 }
 ```
 
-- **Buttons.** Put `<!-- try-louppe -->` on its own line between body sections, at least once. The build adds the button there and at the end, and adds the article's campaign to the Store link
+- **Buttons.** Put `<!-- try-louppe -->` on its own line between body sections, at least once. The build adds the button there and at the end, and adds the article's campaign to the Store link. It says “Try Louppe” and opens the Mac App Store. For another one, add `"cta": {"label": "…", "href": "…"}`, with the label in `content/translations.json`
 - **Translations.** Add `translations` with `es`, `zh-Hans`, `hi`, `pt`, and `ar`, each with its own `title`, `description`, and `file`, such as `article-es.md`. Translate the button markers and image alt text along with the article. All five must be complete, or the build stops. An article without `translations` stays English and is labeled so on the other languages' lists
 - **Cover.** Add `cover` with `src`, `small` (800px), `alt`, and the full picture's `width` and `height`. `thumbnail` (400px WebP, for the list) and `medium` (1200px WebP, for 3x phones) are optional and need an entry in `media-dimensions.json`. An optional `caption` names an old app version or an edited composition. Put translations of `alt` and `caption` in `content/translations.json`
 - **Sharing picture.** Add `"image": {"src": "/media/YYYY-MM-DD/example.jpg", "alt": "What it shows"}`. A translation can have its own `image` with a translated `alt`. Without `image`, the article uses the default picture
@@ -61,4 +58,4 @@ To withdraw an article, remove its record and build again. The build deletes its
 
 ## Shared changes
 
-Consent markup is in all three templates: `home.html`, `privacy.html`, and `blog.html`. Change them together and build. `analytics-consent.js` owns the behavior. When a CSS or JavaScript file changes, raise its `?v=` key in every template that loads it, and in `site.js` for `try.js`.
+The consent banner is `templates/consent.html`, and the footer of articles and the privacy policy is `templates/footer.html`. `analytics-consent.js` owns the banner's behavior. When a CSS or JavaScript file changes, raise its `?v=` key in every template that loads it, and in `site.js` for `try.js`.
