@@ -3487,13 +3487,13 @@
     "pt": "uma versão para Linux pode vir mais tarde",
     "ar": "قد تأتي نسخة Linux لاحقًا"
   },
-  "in a 17,000-photo folder on an M2 Pro Mac, marking Yes or No in Gallery takes 15 ms, and turning a filter on or off takes 17 ms": {
-    "en": "in a 17,000-photo folder on an M2 Pro Mac, marking Yes or No in Gallery takes 15 ms, and turning a filter on or off takes 17 ms",
-    "es": "en una carpeta de 17 000 fotos, en un Mac con M2 Pro, marcar Sí o No en Galería tarda 15 ms, y activar o quitar un filtro, 17 ms",
-    "zh-Hans": "在搭载 M2 Pro 的 Mac 上打开含 17,000 张照片的文件夹，在图库中标记“是”或“否”需 15 毫秒，打开或关闭筛选条件需 17 毫秒",
-    "hi": "M2 Pro वाले Mac पर 17,000 फ़ोटो के फ़ोल्डर में, गैलरी में “हाँ” या “नहीं” चिह्नित करने में 15 ms और फ़िल्टर चालू या बंद करने में 17 ms लगते हैं",
-    "pt": "em uma pasta com 17.000 fotos, em um Mac com M2 Pro, marcar Sim ou Não na Galeria leva 15 ms, e ativar ou desativar um filtro, 17 ms",
-    "ar": "في مجلد يضم 17,000 صورة على جهاز Mac بشريحة M2 Pro، يستغرق وضع علامة نعم أو لا في المعرض 15 مللي ثانية، وتشغيل عامل تصفية أو إيقافه 17 مللي ثانية"
+  "in a 17,000-photo folder on an M2 Pro Mac, marking Yes or No in Gallery or turning a filter on or off takes less than 35 ms": {
+    "en": "in a 17,000-photo folder on an M2 Pro Mac, marking Yes or No in Gallery or turning a filter on or off takes less than 35 ms",
+    "es": "en una carpeta de 17 000 fotos, en un Mac con M2 Pro, marcar Sí o No en Galería, o activar o quitar un filtro, tarda menos de 35 ms",
+    "zh-Hans": "在搭载 M2 Pro 的 Mac 上打开含 17,000 张照片的文件夹，在图库中标记“是”或“否”，或者打开或关闭筛选条件，都不到 35 毫秒",
+    "hi": "M2 Pro वाले Mac पर 17,000 फ़ोटो के फ़ोल्डर में, गैलरी में “हाँ” या “नहीं” चिह्नित करने या फ़िल्टर चालू या बंद करने में 35 ms से कम लगते हैं",
+    "pt": "em uma pasta com 17.000 fotos, em um Mac com M2 Pro, marcar Sim ou Não na Galeria, ou ativar ou desativar um filtro, leva menos de 35 ms",
+    "ar": "في مجلد يضم 17,000 صورة على جهاز Mac بشريحة M2 Pro، يستغرق وضع علامة نعم أو لا في المعرض، أو تشغيل عامل تصفية أو إيقافه، أقل من 35 مللي ثانية"
   },
   "find a video by its camera, lens, aperture, shutter speed, or ISO, as you do a photo. this works when the camera wrote them in the file": {
     "en": "find a video by its camera, lens, aperture, shutter speed, or ISO, as you do a photo. this works when the camera wrote them in the file",

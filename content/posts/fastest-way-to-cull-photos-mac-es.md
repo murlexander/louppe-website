@@ -21,7 +21,7 @@ Los vídeos de la misma carpeta admiten las mismas decisiones que las fotos
 
 Cuando las fotos buenas se ven a simple vista, Cuadrícula también ahorra pulsaciones. Pulsa **G**, selecciona las fotos que quieres, y pulsa **F** una vez para marcarlas todas Sí. No tienes que pasar por las demás una a una
 
-En una carpeta de 17 000 fotos, en un Mac con M2 Pro y manteniendo pulsada una tecla de flecha, la foto siguiente aparece unos 10 ms después de cada pulsación
+En una carpeta de 17 000 fotos, en un Mac con M2 Pro, marcar una foto con Sí o No tarda menos de 35 ms
 
 <!-- try-louppe -->
 
