@@ -72,14 +72,11 @@ export function blogPages({ template, sizes, translate }) {
 
   function list(posts, language) {
     const t = text => escape(translate(text, language));
-    const items = posts.length
-      ? `<ol class="post-list">${posts.map(post => listItem(post, language)).join('')}</ol>`
-      : `<section class="blog-empty"><h2>${t('no posts yet')}</h2><p>${t('notes will appear here')}</p><a href="/">${t('explore Louppe')}</a></section>`;
     return page({
       title: translate('Photo culling guides and Louppe news', language),
       description: translate('Photo culling guides for Mac, RAW + JPEG workflows, and Louppe development notes by Alex Markin.', language),
       language,
-      content: `<header class="blog-heading"><h1>${t('notes on Louppe')}</h1><p>${t('photo culling guides and development notes')}</p></header>${items}`,
+      content: `<header class="blog-heading"><h1>${t('notes on Louppe')}</h1><p>${t('photo culling guides and development notes')}</p></header><ol class="post-list">${posts.map(post => listItem(post, language)).join('')}</ol>`,
     });
   }
 

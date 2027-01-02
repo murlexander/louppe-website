@@ -58,4 +58,4 @@ To withdraw an article, remove its record and build again. The build deletes its
 
 ## Shared changes
 
-The consent banner is `templates/consent.html`, and the footer of articles and the privacy policy is `templates/footer.html`. `analytics-consent.js` owns the banner's behavior. When a CSS or JavaScript file changes, raise its `?v=` key in every template that loads it, and in `site.js` for `try.js`.
+The consent banner is `templates/consent.html`, and the footer of articles and the privacy policy is `templates/footer.html`. `analytics-consent.js` owns the banner's behavior.

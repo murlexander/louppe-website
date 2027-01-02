@@ -15,7 +15,7 @@ Static site, built locally and served by GitHub Pages exactly as committed. Buil
 | pictures | a dated folder in `media/` with a README; originals stay outside this repository | |
 | statistics | one file per source in `scripts/analytics/sources/`, the report in `scripts/analytics/summary.mjs`, the app's counts in `workers/louppe-counts/` | the private store |
 
-After an edit, run `npm run build` and `npm test`, and commit the built files with their sources. When a CSS or JavaScript file changes, raise its `?v=YYYYMMDD-N` key wherever it is loaded, or visitors keep the old one for a while. Keep `CNAME`, every page and download address, and every picture or video that a page ever showed, because other sites and the apps link to them.
+After an edit, run `npm run build` and `npm test`, and commit the built files with their sources. The build gives each stylesheet and script a `?v=` key made from its content, so build after changing one, or visitors keep the old one for a while. Keep `CNAME`, every page and download address, and every picture or video that a page ever showed, because other sites and the apps link to them.
 
 ## Rules
 

@@ -1,12 +1,14 @@
+// The build's cache key for this file, which also covers try.js.
+const version = new URL(document.currentScript.src).search;
 const siteTranslations = JSON.parse(document.getElementById('site-translations')?.textContent || '{}');
 const translateSite = value => siteTranslations[value] || value;
 const views = {
   gallery: {
-    file: 'gallery', height: 975,
+    file: 'gallery',
     alt: translateSite('Louppe Gallery with a mountain sunset, five stars, a purple label, and a Yes mark, beside camera settings and a histogram')
   },
   grid: {
-    file: 'grid', height: 975,
+    file: 'grid',
     alt: translateSite('Louppe Grid with landscape photos grouped by date, showing stars, color labels, and Yes/No marks on each photo')
   }
 };
@@ -49,7 +51,6 @@ function selectView(name) {
     appImage.srcset = `/media/2026-11-04/${view.file}-small.webp 960w, /media/2026-11-04/${view.file}.webp 1800w`;
     appImage.src = `/media/2026-11-04/${view.file}.webp`;
     appImage.alt = view.alt;
-    appImage.height = view.height;
     imageLink.href = `/media/2026-11-04/${view.file}.webp`;
     imageLink.setAttribute('aria-label', translateSite(`Enlarge ${name === 'gallery' ? 'Gallery' : 'Grid'} screenshot`));
   }
@@ -72,7 +73,6 @@ function showImage() {
   const view = views[currentView];
   dialogImage.src = `/media/2026-11-04/${view.file}.webp`;
   dialogImage.alt = view.alt;
-  dialogImage.height = view.height;
   imageDialog.showModal();
 }
 imageLink.addEventListener('click', event => {
@@ -98,54 +98,53 @@ new IntersectionObserver(entries => {
 
 // The playable session's code and its other 23 photos load on the first sign of interest.
 const trySession = document.getElementById('try-session');
-if (trySession) {
-  // What the visitor does before try.js arrives, in order. try.js empties the list.
-  const early = window.louppeTryEarly = [];
-  const tryControls = trySession.querySelector('.try-controls');
-  let requested = false;
-  const loadTry = () => {
-    if (requested || trySession.dataset.ready) return;
-    requested = true;
-    const script = document.createElement('script');
-    script.src = '/try.js?v=20261224-1';
-    // A failed load is tried again on the next sign of interest.
-    script.onerror = () => {
-      requested = false;
-      script.remove();
-    };
-    document.head.append(script);
-  };
-  for (const type of ['pointerenter', 'touchstart', 'focusin', 'dragenter']) trySession.addEventListener(type, loadTry, { passive: true });
-  trySession.addEventListener('click', event => {
-    const control = event.target.closest('button');
-    if (!control || trySession.dataset.ready) return;
-    early.push({ click: control });
-    loadTry();
-  });
-  // F and D mark the current photo from anywhere on the page while the session is on screen and focus is
-  // on nothing else: the page itself, the session, or the view tabs above it. Keys by position, as in try.js.
-  document.addEventListener('keydown', event => {
-    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || event.repeat) return;
-    const rating = { KeyF: 'yes', KeyD: 'no' }[/^Key[A-Z]$/.test(event.code) ? event.code : `Key${event.key.toUpperCase()}`];
-    if (!rating || tryPanel.hidden) return;
-    const focused = document.activeElement;
-    if (focused && focused !== document.body && focused !== document.documentElement && !trySession.contains(focused) && !focused.closest?.('.view-picker')) return;
-    const bounds = trySession.getBoundingClientRect();
-    const height = window.innerHeight;
-    // On screen: the top edge is in the upper three quarters or, in a short window, the F and D keys are fully shown.
-    const keysShown = tryControls.getBoundingClientRect().bottom <= height;
-    if ((bounds.top > height * 0.75 && !keysShown) || bounds.bottom < height * 0.25) return;
-    event.preventDefault();
-    early.push({ rating });
-    if (trySession.dataset.ready) window.LouppeTry.replay();
-    else loadTry();
-  });
-}
 
-document.querySelectorAll('dialog').forEach(dialog => {
-  dialog.addEventListener('click', event => {
-    if (event.target !== dialog) return;
-    const bounds = dialog.getBoundingClientRect();
-    if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
-  });
+// What the visitor does before try.js arrives, in order. try.js empties the list.
+const early = window.louppeTryEarly = [];
+const tryControls = trySession.querySelector('.try-controls');
+let requested = false;
+const loadTry = () => {
+  if (requested || trySession.dataset.ready) return;
+  requested = true;
+  const script = document.createElement('script');
+  script.src = `/try.js${version}`;
+  // A failed load is tried again on the next sign of interest.
+  script.onerror = () => {
+    requested = false;
+    script.remove();
+  };
+  document.head.append(script);
+};
+
+for (const type of ['pointerenter', 'touchstart', 'focusin', 'dragenter']) trySession.addEventListener(type, loadTry, { passive: true });
+trySession.addEventListener('click', event => {
+  const control = event.target.closest('button');
+  if (!control || trySession.dataset.ready) return;
+  early.push({ click: control });
+  loadTry();
+});
+
+// F and D mark the current photo from anywhere on the page while the session is on screen and focus is
+// on nothing else: the page itself, the session, or the view tabs above it. Keys by position, as in try.js.
+document.addEventListener('keydown', event => {
+  if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || event.repeat) return;
+  const rating = { KeyF: 'yes', KeyD: 'no' }[/^Key[A-Z]$/.test(event.code) ? event.code : `Key${event.key.toUpperCase()}`];
+  if (!rating || tryPanel.hidden) return;
+  const focused = document.activeElement;
+  if (focused && focused !== document.body && focused !== document.documentElement && !trySession.contains(focused) && !focused.closest?.('.view-picker')) return;
+  const bounds = trySession.getBoundingClientRect();
+  const height = window.innerHeight;
+  // On screen: the top edge is in the upper three quarters or, in a short window, the F and D keys are fully shown.
+  const keysShown = tryControls.getBoundingClientRect().bottom <= height;
+  if ((bounds.top > height * 0.75 && !keysShown) || bounds.bottom < height * 0.25) return;
+  event.preventDefault();
+  early.push({ rating });
+  if (trySession.dataset.ready) window.LouppeTry.replay();
+  else loadTry();
+});
+
+imageDialog.addEventListener('click', event => {
+  if (event.target !== imageDialog) return;
+  const bounds = imageDialog.getBoundingClientRect();
+  if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) imageDialog.close();
 });

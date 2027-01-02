@@ -155,7 +155,6 @@
   window.LouppeTry = {};
 
   const root = document.getElementById('try-session');
-  if (!root) return;
 
   const translations = JSON.parse(document.getElementById('site-translations')?.textContent || '{}');
   const t = (key, values = {}) => Object.entries(values).reduce((text, [name, value]) => text.replace(`{${name}}`, value), translations[key] || key);
@@ -248,7 +247,6 @@
     const current = state.current;
     const photo = photos[current];
     root.dataset.mode = state.view;
-    root.dataset.started = String(state.startedAt !== null);
     for (const button of root.querySelectorAll('[data-try-view]')) button.setAttribute('aria-pressed', String(button.dataset.tryView === state.view));
     for (const button of root.querySelectorAll('[data-try-filter]')) button.setAttribute('aria-pressed', String(button.dataset.tryFilter === state.filter));
     for (const button of root.querySelectorAll('[data-try-rate]')) button.setAttribute('aria-pressed', String(Boolean(photo) && state.ratings[current] === button.dataset.tryRate));
@@ -369,11 +367,11 @@
   // Review time runs only while the session is in view and no result is shown.
   const panel = root.closest('.try-panel');
   function clock() {
-    if (document.hidden || panel?.hidden || !summary.hidden) session.pause(now());
+    if (document.hidden || panel.hidden || !summary.hidden) session.pause(now());
     else session.resume(now());
   }
   document.addEventListener('visibilitychange', clock);
-  if (panel) new MutationObserver(clock).observe(panel, { attributes: true, attributeFilter: ['hidden'] });
+  new MutationObserver(clock).observe(panel, { attributes: true, attributeFilter: ['hidden'] });
 
   function restart(list, isOwn, announce = false) {
     clearTimeout(summaryTimer);

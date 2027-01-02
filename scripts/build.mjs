@@ -1,4 +1,5 @@
 // Builds every page and the sitemap in place, or with --preview the whole site and the drafts into _preview/.
+import { createHash } from 'node:crypto';
 import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -23,6 +24,17 @@ async function readTemplate(name) {
   return html;
 }
 
+/** Adds a key made from its content to each stylesheet and script, so that visitors never run an old one. site.js loads try.js with its own key. */
+async function readVersions() {
+  const versions = {};
+  for (const name of (await readdir(root)).filter(name => /\.(?:css|js)$/.test(name))) {
+    const content = await read(name) + (name === 'site.js' ? await read('try.js') : '');
+    versions[name] = createHash('sha256').update(content).digest('hex').slice(0, 8);
+  }
+  return html => html.replace(/(?<=(?:href|src)="\/)[\w-]+\.(?:css|js)(?=")/g, name => `${name}?v=${versions[name]}`);
+}
+
+const addVersions = await readVersions();
 const translate = translator(await json('content/translations.json'));
 const sizes = await json('content/media-dimensions.json');
 const published = await loadPosts(await json('content/posts.json'), { root, directory: 'content/posts', sizes });
@@ -64,7 +76,7 @@ for (const page of pages) {
     if (localizedPaths.has(page.path)) html = connectLanguages(html, { path: page.path, language, localizedPaths, translate });
     if (page.path === '/' && language.path) html = addToHead(html, scriptTranslations(language));
     if (preview) html = addToHead(html.replace(/<meta name="robots"[^>]*>/g, ''), '<meta name="robots" content="noindex, nofollow">');
-    files.set(`${localizedPath(page.path, language).slice(1)}index.html`, html.replace(/^[ \t]+$/gm, ''));
+    files.set(`${localizedPath(page.path, language).slice(1)}index.html`, addVersions(html).replace(/^[ \t]+$/gm, ''));
   }
 }
 

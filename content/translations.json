@@ -923,27 +923,6 @@
     "pt": "organização de fotos e gestão de mídia",
     "ar": "فرز الصور وإدارة الوسائط"
   },
-  "no posts yet": {
-    "es": "todavía no hay publicaciones",
-    "zh-Hans": "暂无文章",
-    "hi": "अभी कोई पोस्ट नहीं",
-    "pt": "ainda não há publicações",
-    "ar": "لا توجد مقالات بعد"
-  },
-  "notes will appear here": {
-    "es": "las notas aparecerán aquí",
-    "zh-Hans": "笔记将显示在这里",
-    "hi": "नोट्स यहाँ दिखेंगे",
-    "pt": "as notas aparecerão aqui",
-    "ar": "ستظهر الملاحظات هنا"
-  },
-  "explore Louppe": {
-    "es": "descubre Louppe",
-    "zh-Hans": "探索 Louppe",
-    "hi": "Louppe देखें",
-    "pt": "conheça o Louppe",
-    "ar": "استكشف Louppe"
-  },
   "rate {count} star": {
     "es": "puntuar con {count} estrella",
     "zh-Hans": "评为 {count} 星",
