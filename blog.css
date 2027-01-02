@@ -46,3 +46,5 @@
 .privacy-details summary{font-size:18px}
 .privacy-details details>div{font-size:16px;line-height:1.8;color:var(--ink)}
 .privacy-details details>div p:last-child{margin-bottom:0}
+.missing-links{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:36px}
+.missing-links a:not(.download-button){padding-block:11px}

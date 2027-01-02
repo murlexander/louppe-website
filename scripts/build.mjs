@@ -5,6 +5,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { blogPages } from './blog-pages.mjs';
 import { addToHead, connectLanguages, jsonScript, languages, localizedPath, origin, translateHTML, translator } from './localize.mjs';
+import { missingPage } from './missing-page.mjs';
 import { loadPosts } from './posts.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -69,7 +70,7 @@ const pages = [
 ];
 const localizedPaths = new Set(pages.filter(page => page.languages.length > 1).map(page => page.path));
 
-const files = new Map();
+const files = new Map([['404.html', addVersions(missingPage(await readTemplate('404'), { localizedPaths, translate }))]]);
 for (const page of pages) {
   for (const language of page.languages) {
     let html = page.render(language);
