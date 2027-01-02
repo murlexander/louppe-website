@@ -2975,13 +2975,13 @@
     "pt": "o Louppe funciona no seu próprio aparelho. não tem conta, anúncios, análise de uso do app ou rastreamento. sua mídia, decisões de revisão e histórico de uso não são enviados a Alex",
     "ar": "يعمل Louppe على جهازك نفسه. لا يتضمن حسابات أو إعلانات أو تحليلات للتطبيق أو تتبعًا. لا تُرسل وسائطك أو قرارات المراجعة أو سجل الاستخدام إلى Alex"
   },
-  "updated 1 January 2027 · Alex Markin ·": {
-    "en": "updated 1 January 2027 · Alex Markin ·",
-    "es": "actualizado el 1 de enero de 2027 · Alex Markin ·",
-    "zh-Hans": "更新于 2027 年 1 月 1 日 · Alex Markin ·",
-    "hi": "1 जनवरी 2027 को अपडेट किया गया · Alex Markin ·",
-    "pt": "atualizado em 1 de janeiro de 2027 · Alex Markin ·",
-    "ar": "حُدّث في 1 يناير 2027 · Alex Markin ·"
+  "updated 2 January 2027 · Alex Markin ·": {
+    "en": "updated 2 January 2027 · Alex Markin ·",
+    "es": "actualizado el 2 de enero de 2027 · Alex Markin ·",
+    "zh-Hans": "更新于 2027 年 1 月 2 日 · Alex Markin ·",
+    "hi": "2 जनवरी 2027 को अपडेट किया गया · Alex Markin ·",
+    "pt": "atualizado em 2 de janeiro de 2027 · Alex Markin ·",
+    "ar": "حُدّث في 2 يناير 2027 · Alex Markin ·"
   },
   "Louppe on iPhone and iPad": {
     "en": "Louppe on iPhone and iPad",
@@ -3039,13 +3039,13 @@
     "pt": "o app muda sua fototeca só quando você adiciona fotos ou vídeos a um álbum, importa ou decide apagar alguns. o iOS pergunta antes de apagar qualquer coisa, e o que você apaga fica 30 dias entre os itens apagados recentemente. com o Fotos do iCloud ativado, a Apple sincroniza essas mudanças com seus outros aparelhos",
     "ar": "لا يغيّر التطبيق مكتبتك إلا عندما تضيف صورًا أو مقاطع فيديو إلى ألبوم أو تستورد أو تختار حذف بعضها. يسألك iOS قبل حذف أي شيء، ويبقى ما تحذفه 30 يومًا ضمن المحذوفات مؤخرًا. وعند تشغيل صور iCloud، تزامن Apple هذه التغييرات مع أجهزتك الأخرى"
   },
-  "tips in the iPhone and iPad app are Apple in-app purchases and unlock no features. Apple handles the payment and tells Alex nothing about who paid": {
-    "en": "tips in the iPhone and iPad app are Apple in-app purchases and unlock no features. Apple handles the payment and tells Alex nothing about who paid",
-    "es": "las propinas en la app para iPhone y iPad son compras dentro de la app de Apple y no desbloquean funciones. Apple gestiona el pago y no le dice a Alex quién pagó",
-    "zh-Hans": "iPhone 和 iPad 应用中的打赏是 Apple 的 App 内购买，不会解锁任何功能。Apple 负责处理付款，不会告诉 Alex 付款人是谁",
-    "hi": "iPhone और iPad ऐप में टिप Apple की इन-ऐप ख़रीदारी है और इससे कोई सुविधा अनलॉक नहीं होती। भुगतान Apple संभालता है और Alex को नहीं बताता कि भुगतान किसने किया",
-    "pt": "as gorjetas no app para iPhone e iPad são compras no app da Apple e não desbloqueiam recursos. a Apple cuida do pagamento e não informa a Alex quem pagou",
-    "ar": "الإكراميات في تطبيق iPhone وiPad مشتريات داخل التطبيق من Apple ولا تفتح أي ميزات. تتولى Apple الدفع ولا تخبر Alex بمن دفع"
+  "tips in the iPhone and iPad app are Apple in-app purchases. the app stays free, and no function is ever locked. a tip of any size unlocks colors for the app, for fun, and nothing else. Apple handles the payment and tells Alex nothing about who paid": {
+    "en": "tips in the iPhone and iPad app are Apple in-app purchases. the app stays free, and no function is ever locked. a tip of any size unlocks colors for the app, for fun, and nothing else. Apple handles the payment and tells Alex nothing about who paid",
+    "es": "las propinas en la app para iPhone y iPad son compras dentro de la app de Apple. la app seguirá siendo gratis y ninguna función se bloqueará nunca. una propina de cualquier importe desbloquea colores para la app, por diversión, y nada más. Apple gestiona el pago y no le dice a Alex quién pagó",
+    "zh-Hans": "iPhone 和 iPad 应用中的打赏是 Apple 的 App 内购买。应用始终免费，任何功能都不会被锁定。任意金额的打赏都会解锁应用的颜色，只是为了好玩，不会解锁其他内容。Apple 负责处理付款，不会告诉 Alex 付款人是谁",
+    "hi": "iPhone और iPad ऐप में टिप Apple की इन-ऐप ख़रीदारी है। ऐप मुफ़्त रहेगा और कोई सुविधा कभी लॉक नहीं होगी। किसी भी राशि की टिप से ऐप के रंग अनलॉक होते हैं, बस मज़े के लिए, और कुछ नहीं। भुगतान Apple संभालता है और Alex को नहीं बताता कि भुगतान किसने किया",
+    "pt": "as gorjetas no app para iPhone e iPad são compras no app da Apple. o app continua grátis, e nenhuma função jamais será bloqueada. uma gorjeta de qualquer valor desbloqueia cores para o app, por diversão, e nada mais. a Apple cuida do pagamento e não informa a Alex quem pagou",
+    "ar": "الإكراميات في تطبيق iPhone وiPad مشتريات داخل التطبيق من Apple. سيبقى التطبيق مجانيًا، ولن تُقفل أي وظيفة فيه أبدًا. تفتح إكرامية بأي مبلغ ألوانًا للتطبيق، للمتعة فقط، ولا شيء غير ذلك. تتولى Apple الدفع ولا تخبر Alex بمن دفع"
   },
   "what Apple tells Alex": {
     "en": "what Apple tells Alex",
@@ -3430,5 +3430,13 @@
     "hi": "आगे चलकर Linux संस्करण आ सकता है",
     "pt": "uma versão para Linux pode vir mais tarde",
     "ar": "قد تأتي نسخة Linux لاحقًا"
+  },
+  "if you turn on Guess Location when you import, photos without a place get one from your own photos and videos taken around the same time. this happens on the device, and the files stay as the camera wrote them": {
+    "en": "if you turn on Guess Location when you import, photos without a place get one from your own photos and videos taken around the same time. this happens on the device, and the files stay as the camera wrote them",
+    "es": "si activas “Guess Location” al importar, las fotos sin ubicación reciben una a partir de tus propias fotos y vídeos tomados más o menos a la misma hora. esto ocurre en el dispositivo, y los archivos quedan como los escribió la cámara",
+    "zh-Hans": "如果您在导入时打开“Guess Location”，没有位置信息的照片会根据您自己在相近时间拍摄的照片和视频获得一个位置。这一过程在设备上完成，文件保持相机写入时的原样",
+    "hi": "अगर आप इंपोर्ट करते समय “Guess Location” चालू करते हैं, तो बिना जगह वाली फ़ोटो को लगभग उसी समय ली गई आपकी अपनी फ़ोटो और वीडियो से जगह मिलती है। यह डिवाइस पर ही होता है, और फ़ाइलें वैसी ही रहती हैं जैसी कैमरे ने लिखी थीं",
+    "pt": "se você ativar “Guess Location” ao importar, as fotos sem local recebem um a partir das suas próprias fotos e vídeos feitos mais ou menos no mesmo horário. isso acontece no aparelho, e os arquivos ficam como a câmera os gravou",
+    "ar": "إذا شغّلت “Guess Location” عند الاستيراد، تحصل الصور التي لا موقع لها على موقع من صورك ومقاطع الفيديو الخاصة بك الملتقطة في وقت قريب. يحدث ذلك على الجهاز، وتبقى الملفات كما كتبتها الكاميرا"
   }
 }
