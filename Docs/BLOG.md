@@ -32,15 +32,11 @@ A record:
   "title": "An article title",
   "description": "A short subtitle for the index and sharing previews",
   "file": "article.md",
-  "status": "draft",
-  "cta": {
-    "label": "Try Louppe",
-    "href": "https://apps.apple.com/app/louppe/id6820131477"
-  }
+  "status": "draft"
 }
 ```
 
-- **Buttons.** Put `<!-- try-louppe -->` on its own line between body sections, at least once. The build adds the button there and at the end, and adds the article's campaign to the Store link
+- **Buttons.** Put `<!-- try-louppe -->` on its own line between body sections, at least once. The build adds the button there and at the end, and adds the article's campaign to the Store link. It says “Try Louppe” and opens the Mac App Store. For another one, add `"cta": {"label": "…", "href": "…"}`, with the label in `content/translations.json`
 - **Translations.** Add `translations` with `es`, `zh-Hans`, `hi`, `pt`, and `ar`, each with its own `title`, `description`, and `file`, such as `article-es.md`. Translate the button markers and image alt text along with the article. All five must be complete, or the build stops. An article without `translations` stays English and is labeled so on the other languages' lists
 - **Cover.** Add `cover` with `src`, `small` (800px), `alt`, and the full picture's `width` and `height`. `thumbnail` (400px WebP, for the list) and `medium` (1200px WebP, for 3x phones) are optional and need an entry in `media-dimensions.json`. An optional `caption` names an old app version or an edited composition. Put translations of `alt` and `caption` in `content/translations.json`
 - **Sharing picture.** Add `"image": {"src": "/media/YYYY-MM-DD/example.jpg", "alt": "What it shows"}`. A translation can have its own `image` with a translated `alt`. Without `image`, the article uses the default picture

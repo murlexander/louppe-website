@@ -3,11 +3,12 @@ import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { marked } from 'marked';
 import { buildLocales, escape, languages, origin, translateHTML } from './build-locales.mjs';
-import { tagStoreLinks } from './store-link.mjs';
+import { storeUrl, tagStoreLinks } from './store-link.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const preview = process.argv.includes('--preview');
 const out = preview ? resolve(root, '_preview') : root;
+const defaultCta = {label:'Try Louppe',href:storeUrl};
 const defaultImage = {src:'/media/2026-11-04/social-preview.jpg',alt:'Louppe reviewing a local media folder on Mac'};
 const read = path => readFile(resolve(root, path), 'utf8');
 const json = async path => JSON.parse(await read(path));
@@ -25,7 +26,8 @@ marked.use({renderer:{image({href, title, text}) {
 
 async function loadPosts(manifest, directory, draft = false) {
   const records = await json(manifest);
-  return Promise.all(records.map(async post => {
+  return Promise.all(records.map(async record => {
+    const post = {cta:defaultCta, ...record};
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(post.slug) || ['feed','index'].includes(post.slug)) throw new Error('Invalid post slug');
     const content = await loadContent(post, directory, post.slug);
     if (post.status !== (draft ? 'draft' : 'published')) throw new Error(`Wrong publication status for ${post.slug}`);

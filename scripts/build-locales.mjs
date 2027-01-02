@@ -44,6 +44,7 @@ export async function buildLocales({ root, out, published, drafts = [], preview,
   const load = path => readFile(resolve(out, path), 'utf8');
   const dictionary = JSON.parse(await read('content/translations.json'));
   for (const [key, translations] of Object.entries(dictionary)) {
+    translations.en = key;
     for (const language of languages) {
       if (typeof translations[language.code] !== 'string' || !translations[language.code].trim()) throw new Error(`Missing ${language.code} translation: ${key}`);
     }
@@ -103,7 +104,7 @@ export async function buildLocales({ root, out, published, drafts = [], preview,
         const schema = JSON.parse(json);
         if (schema['@type'] === 'SoftwareApplication') {
           schema.description = dictionary[schema.description][language.code];
-          schema.featureList = ['photos, video, and audio in one pass','find the sharp one','get around a big folder','keep the good ones, clear out the rest','free, private, and open source'].map(key => dictionary[key][language.code]);
+          schema.featureList = schema.featureList.map(key => dictionary[key][language.code]);
           schema.offers = { '@type': 'Offer', price: '0', priceCurrency: 'USD' };
         } else if (schema['@type'] === 'BlogPosting') {
           schema.headline = dictionary[schema.headline]?.[language.code] ?? schema.headline;
