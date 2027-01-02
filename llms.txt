@@ -31,6 +31,7 @@ Louppe stays free, and no function is ever locked. tips are optional. in the Mac
 - [source](https://github.com/murlexander/louppe-media-culler): application code
 - [blog](https://louppe.eu/blog/): photo culling guides and development notes
 - [fastest way to cull photos on a Mac](https://louppe.eu/blog/fastest-way-to-cull-photos-mac/): mark only the keepers, leave the rest Unmarked, then move them to the Trash with Clean Up
+- [clean up Apple Photos on a Mac](https://louppe.eu/blog/clean-up-apple-photos-mac/): merge duplicates, clear out screenshots, then choose what to delete one month at a time, with what iCloud deletes and how to recover a photo
 - [free photo culling software for Mac, compared](https://louppe.eu/blog/free-photo-culling-apps-mac/): 13 apps by price, license, RAW and video support, XMP ratings, and requirements
 - [select multiple photos on Mac and keep the best](https://louppe.eu/blog/sort-jpeg-photos-mac/): select several photos at once in Finder or Apple Photos, mark the best ones with one key in Louppe, then copy the original files
 - [why RAW photos change when you zoom](https://louppe.eu/blog/why-raw-photos-change-when-you-zoom/): distinguish camera previews, Apple RAW rendering, histogram analysis, and the 100% transition

@@ -308,5 +308,21 @@
   "/media/2026-12-26-mobile/where-a-push-counted.webp": {
     "width": 1360,
     "height": 1417
+  },
+  "/media/2027-01-02-apple-photos/contact-sheet-400.webp": {
+    "width": 400,
+    "height": 267
+  },
+  "/media/2027-01-02-apple-photos/contact-sheet-800.webp": {
+    "width": 800,
+    "height": 533
+  },
+  "/media/2027-01-02-apple-photos/contact-sheet-1200.webp": {
+    "width": 1200,
+    "height": 800
+  },
+  "/media/2027-01-02-apple-photos/contact-sheet-1600.webp": {
+    "width": 1600,
+    "height": 1067
   }
 }

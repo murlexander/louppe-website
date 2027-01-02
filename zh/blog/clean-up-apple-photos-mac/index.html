@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>如何在 Mac 上清理 Apple 照片图库 — Louppe</title>
+  <meta name="description" content="在 Mac 上合并重复照片、清理截屏，再选出 Apple 照片中要删除的照片。还会说明删除后 iCloud 中的照片会怎样，以及如何找回已删除的照片">
+  <meta name="author" content="Alex Markin">
+  <meta name="color-scheme" content="dark">
+
+  <link rel="icon" href="/favicon.ico?v=20260909">
+  <link rel="stylesheet" href="/styles.css?v=20261224-1">
+  <link rel="stylesheet" href="/blog.css?v=20270102-1">
+  <meta property="og:title" content="如何在 Mac 上清理 Apple 照片图库">
+  <meta property="og:description" content="在 Mac 上合并重复照片、清理截屏，再选出 Apple 照片中要删除的照片。还会说明删除后 iCloud 中的照片会怎样，以及如何找回已删除的照片">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://louppe.eu/media/2027-01-02-apple-photos/contact-sheet-social.jpg">
+  <meta property="og:image:alt" content="A contact sheet of 16 photos, several of them nearly the same">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="如何在 Mac 上清理 Apple 照片图库">
+  <meta name="twitter:description" content="在 Mac 上合并重复照片、清理截屏，再选出 Apple 照片中要删除的照片。还会说明删除后 iCloud 中的照片会怎样，以及如何找回已删除的照片">
+  <meta name="twitter:image" content="https://louppe.eu/media/2027-01-02-apple-photos/contact-sheet-social.jpg">
+  <meta name="twitter:image:alt" content="A contact sheet of 16 photos, several of them nearly the same">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"如何在 Mac 上清理 Apple 照片图库","description":"在 Mac 上合并重复照片、清理截屏，再选出 Apple 照片中要删除的照片。还会说明删除后 iCloud 中的照片会怎样，以及如何找回已删除的照片","url":"https://louppe.eu/zh/blog/clean-up-apple-photos-mac/","datePublished":"2027-01-02","author":{"@type":"Person","name":"Alex Markin","url":"https://alex-markin.com/"},"image":"https://louppe.eu/media/2027-01-02-apple-photos/contact-sheet-social.jpg","mainEntityOfPage":"https://louppe.eu/zh/blog/clean-up-apple-photos-mac/","inLanguage":"zh-Hans"}</script>
+  <script src="/analytics-consent.js?v=20261223-2" defer></script>
+  <script src="/prefetch.js?v=20261008-1" defer></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f1b7eccca320482d87c3f562667caf01"}'></script>
+  <link rel="canonical" href="https://louppe.eu/zh/blog/clean-up-apple-photos-mac/">
+  <meta property="og:url" content="https://louppe.eu/zh/blog/clean-up-apple-photos-mac/">
+  <meta property="og:locale" content="zh_CN">
+  <link rel="alternate" hreflang="en" href="https://louppe.eu/blog/clean-up-apple-photos-mac/">
+  <link rel="alternate" hreflang="es" href="https://louppe.eu/es/blog/clean-up-apple-photos-mac/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://louppe.eu/zh/blog/clean-up-apple-photos-mac/">
+  <link rel="alternate" hreflang="hi" href="https://louppe.eu/hi/blog/clean-up-apple-photos-mac/">
+  <link rel="alternate" hreflang="pt" href="https://louppe.eu/pt/blog/clean-up-apple-photos-mac/">
+  <link rel="alternate" hreflang="ar" href="https://louppe.eu/ar/blog/clean-up-apple-photos-mac/">
+  <link rel="alternate" hreflang="x-default" href="https://louppe.eu/blog/clean-up-apple-photos-mac/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://louppe.eu/zh/blog/clean-up-apple-photos-mac/#webpage","url":"https://louppe.eu/zh/blog/clean-up-apple-photos-mac/","inLanguage":"zh-Hans","name":"如何在 Mac 上清理 Apple 照片图库 — Louppe"}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至正文</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="/zh/" aria-label="Louppe 首页">louppe</a>
+    <nav aria-label="主导航"><a href="/zh/blog/" aria-current="false">博客</a><a href="https://github.com/murlexander/louppe-media-culler" target="_blank" rel="noopener">开源</a><details class="language-switch"><summary><svg class="language-globe" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>语言</span></summary><ul><li><a href="/blog/clean-up-apple-photos-mac/" hreflang="en" lang="en" dir="ltr">English</a></li><li><a href="/es/blog/clean-up-apple-photos-mac/" hreflang="es" lang="es" dir="ltr">Español</a></li><li><a href="/zh/blog/clean-up-apple-photos-mac/" hreflang="zh-Hans" lang="zh-Hans" dir="ltr" aria-current="page">简体中文</a></li><li><a href="/hi/blog/clean-up-apple-photos-mac/" hreflang="hi" lang="hi" dir="ltr">हिन्दी</a></li><li><a href="/pt/blog/clean-up-apple-photos-mac/" hreflang="pt" lang="pt" dir="ltr">Português</a></li><li><a href="/ar/blog/clean-up-apple-photos-mac/" hreflang="ar" lang="ar" dir="rtl">العربية</a></li></ul></details></nav>
+  </header>
+  <main id="main" class="blog-main"><a class="article-back" href="/zh/blog/">所有笔记</a><article><header class="post-header"><h1>如何在 Mac 上清理 Apple 照片图库</h1><p class="post-deck">在 Mac 上合并重复照片、清理截屏，再选出 Apple 照片中要删除的照片。还会说明删除后 iCloud 中的照片会怎样，以及如何找回已删除的照片</p><div class="article-author"><div class="post-meta"><a href="https://alex-markin.com/" rel="author">Alex Markin</a></div></div></header><figure class="article-cover"><a href="/media/2027-01-02-apple-photos/contact-sheet-1600.webp"><img src="/media/2027-01-02-apple-photos/contact-sheet-1600.webp" srcset="/media/2027-01-02-apple-photos/contact-sheet-400.webp 400w, /media/2027-01-02-apple-photos/contact-sheet-800.webp 800w, /media/2027-01-02-apple-photos/contact-sheet-1200.webp 1200w, /media/2027-01-02-apple-photos/contact-sheet-1600.webp 1600w" sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1104px) calc(100vw - 64px), 1040px" alt="16 张照片的缩略图总览，其中几张几乎一样" width="1600" height="1067" fetchpriority="high" decoding="async"></a></figure><div class="article-body"><p>想在 Mac 上清理 Apple 照片，先处理“照片” App 自动找出的重复照片：在边栏的“更多项目”下打开<strong>重复项目</strong>，把它们合并。然后清掉截屏，再按月份或相簿，把剩下的照片一批一批看完。删除的照片通常会在<strong>最近删除</strong>中保留 30 天，所以删错了还能找回来</p>
+<p>你好，我是 Alex。合并重复照片很容易，费时间的是从几百张大同小异的照片里做选择。我做了 Louppe，一款免费的 Mac 照片查看和整理工具，就是为了让这一步更快。从 1.16 版开始，它也能删除 Apple 照片中的照片</p>
+<h2>删除之前先了解这些</h2>
+<ul>
+<li><strong>iCloud 照片会在所有设备上同步删除</strong>。如果开启了 iCloud 照片，你在 Mac 上删除的照片也会从你的 iPhone、iPad 和 iCloud 中消失</li>
+<li><strong>通常有 30 天时间找回</strong>。过了 30 天，照片会从“最近删除”中永久删除。如果你的 iCloud 储存空间已超出限制，你删除的照片会立即被移除，而且无法找回</li>
+<li><strong>共享图库</strong>。在 iCloud 共享照片图库中，你删除的照片会从所有成员那里消失，而且只有当初添加它的人才能恢复</li>
+<li><strong>相簿</strong>。在“照片”的普通相簿里删除照片，只会把它移出相簿。在智能相簿、“个人收藏”或“视频”中删除，照片就会从图库中删除。在共享相簿中删除，照片会立即被删除，所以请先存一份到自己的图库</li>
+<li><strong>空间</strong>。“最近删除”中的照片不占用 iCloud 储存空间。如果只是 Mac 的空间满了，你可能什么都不用删：在 照片 → 设置 → iCloud 中选择<strong>优化 Mac 储存空间</strong>，空间不足时，Mac 上会保留较小的版本，原片则保存在 iCloud 中</li>
+<li><strong>另外保留一份备份</strong>。iCloud 照片不是备份，因为删除操作也会同步过去</li>
+</ul>
+<h2>先合并重复照片</h2>
+<ol>
+<li>打开“照片”，点按边栏中“更多项目”下的<strong>重复项目</strong>。如果没看到，把指针放在“更多项目”上，再点按箭头</li>
+<li>选中想要合并的重复照片，或按 <strong>⌘A</strong> 全选</li>
+<li>点按<strong>合并 N 个项目</strong>，然后确认。按钮上的 N 就是要合并的数量</li>
+</ol>
+<p>每组重复照片，“照片”会保留一张，其余的移到“最近删除”。如果图库很大，可能要等一段时间，重复照片才会全部显示出来</p>
+<h2>在“照片”中清理截屏</h2>
+<ol>
+<li>点按边栏中“媒体类型”下的<strong>截屏</strong>。如果没看到，把指针放在“媒体类型”上，再点按箭头</li>
+<li>选中不需要的截屏，按 <strong>Delete</strong> 键</li>
+<li>点按<strong>删除</strong>确认</li>
+</ol>
+<p>图库中的其他照片也可以用同样的方法删除</p>
+<h2>在 Louppe 中选出要删除的照片，一次看一个月</h2>
+<p>一口气看完整个图库太难了，先选一部分能看完的</p>
+<ol>
+<li>打开 Louppe，选择<strong>文件 → 打开 Apple Photos…</strong>，并允许访问“照片”</li>
+<li>在<strong>来源</strong>下，选择“所有照片和视频”或某个相簿。在<strong>日期</strong>下，选择<strong>所选日期</strong>，再设定第一天和最后一天，比如某一个月</li>
+<li>点按<strong>打开</strong>。照片和视频会在 Louppe 的“图库”视图中逐个显示</li>
+<li>遇到不想要的，按 <strong>D</strong> 标记为“否”，Louppe 会跳到下一个。其他的按 <strong>→</strong> 跳过。确定要留下的，也可以按 <strong>F</strong> 标记为“是”</li>
+<li>视频载入后，→ 用于快进，所以请按 <strong>L</strong> 跳到下一个项目</li>
+</ol>
+<p>这个过程中不会删除任何内容。Louppe 会记住你的标记，所以你可以随时停下，改天再继续</p>
+<p>如果有些照片只在 iCloud 中，打开时请让<strong>从 iCloud 下载</strong>保持开启。这样你看到哪张，Louppe 就会下载哪张。如果你有多个照片图库，Louppe 打开的是系统照片图库</p>
+<aside class="article-cta" aria-label="试用 Louppe"><a class="download-button" href="https://github.com/murlexander/louppe-media-culler/releases/latest/download/Louppe.zip">试用 Louppe</a></aside><h2>检查你的选择</h2>
+<p>按 <strong>⌘F</strong>，在“决定”下选择<strong>否</strong>，再按 <strong>Esc</strong>。然后按 <strong>G</strong> 切换到网格。现在，所有标记为“否”的项目会并排显示。如果发现有想留下的，选中它并按 <strong>F</strong>。它会变成“是”，并从当前视图中消失</p>
+<p>Louppe 显示的是原片，不包含你在“照片”中做的编辑，所以删除编辑过的照片之前，请先在“照片”中检查一下</p>
+<h2>一次全部删除</h2>
+<ol>
+<li>打开<strong>文件 → 清理</strong>，检查它的范围：你打开的<strong>所有媒体</strong>、<strong>筛选结果</strong>，还是<strong>已选中</strong>的项目</li>
+<li>选择<strong>将“否”移到废纸篓…</strong>。它不会动你没有标记的照片</li>
+<li>Louppe 会显示将删除多少个项目。先确认一次，macOS 询问时再确认一次</li>
+</ol>
+<p>这些照片和视频会移到“照片”的“最近删除”中。即使你只打开了一个相簿，它们也会从整个图库中删除。在 Louppe 中按 <strong>⌘Z</strong> 无法恢复它们。只要它们还在“最近删除”中，你就可以在“照片”中打开“最近删除”，选中它们，再点按<strong>恢复</strong></p>
+<h2>只留下少数几张，其余全部删除</h2>
+<p>如果只想留下少数几张，你可以只标记这几张，让 Louppe 删除其余的全部照片。其中包括你跳过的和根本没看过的照片，星级和颜色标签也保护不了它们，所以请一步一步来</p>
+<ol>
+<li>按 <strong>⌘F</strong>，点按<strong>重设</strong>清除筛选，再按 <strong>Esc</strong></li>
+<li>在每张想留下的照片上按 <strong>F</strong>。每张只按一次：再按一次 F 会取消“是”，这张照片就会被删除</li>
+<li>按 <strong>⌘F</strong>，在“决定”下选择<strong>是</strong>，检查想留下的照片是不是都在。然后再次点按<strong>重设</strong>，并按 <strong>Esc</strong></li>
+<li>在<strong>文件 → 清理</strong>中，选择<strong>所有媒体</strong>，再选择<strong>将“否”和“未标记”移到废纸篓…</strong>。确认前请看清数量</li>
+</ol>
+<h2>或者把最好的放进相簿，什么都不删</h2>
+<p>把想要的照片标记为“是”，筛选出“是”，再选择<strong>文件 → 添加到相簿…</strong>。请把<strong>范围</strong>设为<strong>筛选结果</strong>，否则只会添加当前这一张照片。你可以把它们添加到已有的相簿，也可以新建一个。你的图库会保持原样</p>
+<h2>在 Louppe 中使用 Apple 照片时要知道的事</h2>
+<ul>
+<li><strong>实况照片和 RAW+JPEG 配对</strong>。Louppe 把实况照片显示为静态照片，把一对 RAW+JPEG 显示为一个项目。删除时，两个部分会一起删除</li>
+<li><strong>连拍快照</strong>。Louppe 通常无法删除连拍中的照片，因为“照片”可能会把同一组连拍的其余照片也一起删掉。请在“照片”中双击这组连拍，点按<strong>进行选择</strong>，选出要保留的照片，点按<strong>完成</strong>，再点按<strong>只保留所选</strong>。如果删除连拍快照本身，其中的每一张都会被删除</li>
+<li><strong>共享和同步的照片</strong>。其中有些连“照片” App 也无法删除，所以 Louppe 会跳过它们，并告诉你有多少</li>
+<li><strong>已隐藏的照片</strong>不会出现在 Louppe 中</li>
+<li><strong>重复照片和相似照片</strong>。Louppe 可以在文件夹中找出它们，但在 Apple 照片中不行</li>
+</ul>
+<h2>你需要哪个版本</h2>
+<p>要删除 Apple 照片中的照片，需要 Louppe 1.16 或更高版本。本页的按钮会从 GitHub 下载这个版本。App Store 中的版本仍是 1.15，不能删除 Apple 照片中的照片</p>
+<p>Louppe 免费、开源，适用于运行 macOS 14 或更高版本的 Apple 芯片 Mac</p>
+<p>如果你的照片在文件夹里，请从<a href="/zh/blog/fastest-way-to-cull-photos-mac/">筛选照片最快的方法</a>开始。如果只想选中并复制几张照片，又不想用其他 App，请看<a href="/zh/blog/sort-jpeg-photos-mac/">如何在 Mac 上选中多张照片</a></p>
+</div><aside class="article-cta" aria-label="试用 Louppe"><a class="download-button" href="https://github.com/murlexander/louppe-media-culler/releases/latest/download/Louppe.zip">试用 Louppe</a></aside></article></main>
+  <footer class="site-footer reading-width"><a class="footer-brand" href="/zh/">louppe</a><nav aria-label="页脚导航"><a href="/zh/blog/">博客</a><a href="/zh/privacy/">隐私</a><a href="https://kirill-markin.com/samo-danni-eood/" target="_blank" rel="noopener">法律</a><button class="text-button" data-analytics-settings type="button">分析</button></nav></footer>
+  <aside class="analytics-consent" id="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
+    <div class="analytics-consent-copy">
+      <h2 id="analytics-consent-title">可选的网站访问分析</h2>
+      <p>Alex Markin 使用 Google Analytics（Google LLC）统计访问量。经您同意，Google 会通过 Cookie 接收页面浏览记录及浏览器和设备数据。您可随时撤回同意</p>
+      <details class="analytics-details">
+        <summary>更多详情</summary>
+        <p><code>_ga</code> 和 <code>_ga_*</code> Cookie 保留 30 天；您的选择保留 180 天。在页脚的“分析”撤回同意即可清除 Cookie</p>
+        <p>本网站由 GitHub Pages 托管，该服务会接收页面请求。 <a href="/zh/privacy/#website">网站隐私政策</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私政策</a> · <a href="mailto:alex@louppe.eu">联系 Alex</a></p>
+      </details>
+    </div>
+    <div class="analytics-consent-actions">
+      <button type="button" data-analytics-choice="rejected">不允许分析</button>
+      <button type="button" data-analytics-choice="accepted">允许分析</button>
+    </div>
+  </aside>
+</body>
+</html>

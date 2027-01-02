@@ -3606,5 +3606,13 @@
     "hi": "चुने हुए आइटम बिना डायलॉग के ट्रैश में भेजें। कैमरे या Apple Photos के लिए पहले पूछता है",
     "pt": "enviar a seleção à lixeira sem diálogo. com uma câmera ou o Apple Photos, pergunta antes",
     "ar": "نقل العناصر المحدّدة إلى سلة المهملات دون نافذة تأكيد. يسأل أولًا مع الكاميرا أو Apple Photos"
+  },
+  "A contact sheet of 16 photos, several of them nearly the same": {
+    "en": "A contact sheet of 16 photos, several of them nearly the same",
+    "es": "Una hoja de contactos de 16 fotos, varias de ellas casi iguales",
+    "zh-Hans": "16 张照片的缩略图总览，其中几张几乎一样",
+    "hi": "16 फ़ोटो की कॉन्टैक्ट शीट, जिनमें से कई लगभग एक जैसी हैं",
+    "pt": "Uma folha de contatos com 16 fotos, várias delas quase iguais",
+    "ar": "صفحة مصغّرات تضم 16 صورة، عدد منها شبه متطابق"
   }
 }

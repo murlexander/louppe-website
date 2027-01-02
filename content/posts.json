@@ -1,5 +1,57 @@
 [
   {
+    "slug": "clean-up-apple-photos-mac",
+    "title": "How to clean up your Apple Photos library on Mac",
+    "description": "Merge duplicates, clear out screenshots, and choose what to delete from Apple Photos on a Mac. Plus what iCloud does, and how to get a deleted photo back",
+    "file": "clean-up-apple-photos-mac.md",
+    "image": {
+      "src": "/media/2027-01-02-apple-photos/contact-sheet-social.jpg",
+      "alt": "A contact sheet of 16 photos, several of them nearly the same"
+    },
+    "status": "published",
+    "cta": {
+      "label": "Try Louppe",
+      "href": "https://github.com/murlexander/louppe-media-culler/releases/latest/download/Louppe.zip"
+    },
+    "translations": {
+      "es": {
+        "title": "Cómo limpiar tu fototeca de Apple Fotos en Mac",
+        "description": "Fusiona los duplicados, quita las capturas de pantalla, y elige qué fotos eliminar en el Mac. Además, qué pasa con iCloud y cómo recuperar una foto eliminada",
+        "file": "clean-up-apple-photos-mac-es.md"
+      },
+      "zh-Hans": {
+        "title": "如何在 Mac 上清理 Apple 照片图库",
+        "description": "在 Mac 上合并重复照片、清理截屏，再选出 Apple 照片中要删除的照片。还会说明删除后 iCloud 中的照片会怎样，以及如何找回已删除的照片",
+        "file": "clean-up-apple-photos-mac-zh.md"
+      },
+      "hi": {
+        "title": "Mac पर Apple Photos लाइब्रेरी की सफ़ाई कैसे करें",
+        "description": "Mac पर Apple Photos में डुप्लिकेट मिलाएँ, स्क्रीनशॉट हटाएँ, और तय करें कि क्या डिलीट करना है। जानें कि iCloud क्या करता है और डिलीट की गई फ़ोटो कैसे वापस लाएँ",
+        "file": "clean-up-apple-photos-mac-hi.md"
+      },
+      "pt": {
+        "title": "Como limpar a fototeca do Apple Fotos no Mac",
+        "description": "Combine duplicatas, apague capturas de tela, e escolha quais fotos apagar no Mac. Veja também o que o iCloud apaga e como recuperar uma foto",
+        "file": "clean-up-apple-photos-mac-pt.md"
+      },
+      "ar": {
+        "title": "كيف تنظّف مكتبة Apple Photos على Mac",
+        "description": "ادمج النسخ المكررة، وتخلّص من لقطات الشاشة، واختر ما تحذفه من Apple Photos على Mac. واعرف أثر الحذف في iCloud، وكيف تستعيد صورة محذوفة",
+        "file": "clean-up-apple-photos-mac-ar.md"
+      }
+    },
+    "date": "2027-01-02",
+    "cover": {
+      "src": "/media/2027-01-02-apple-photos/contact-sheet-1600.webp",
+      "small": "/media/2027-01-02-apple-photos/contact-sheet-800.webp",
+      "medium": "/media/2027-01-02-apple-photos/contact-sheet-1200.webp",
+      "alt": "A contact sheet of 16 photos, several of them nearly the same",
+      "width": 1600,
+      "height": 1067,
+      "thumbnail": "/media/2027-01-02-apple-photos/contact-sheet-400.webp"
+    }
+  },
+  {
     "slug": "designing-photo-viewer-iphone-ipad",
     "title": "Designing a photo viewer for iPhone and iPad: what I tried and dropped",
     "description": "How the photo gallery and viewer in Louppe for iPhone and iPad took shape, with pictures of the gestures, buttons, and layouts that didn't last",

@@ -294,3 +294,14 @@ already answers.
 Hypothesis: a page that answers the search first gets more clicks. Compare clicks and
 impressions per language for the 28 days after the push with the 28 days before. The
 8 December title test for these three versions ends on the day of the push.
+
+## 2 January 2027 Apple Photos cleanup article
+
+`/blog/clean-up-apple-photos-mac/` in six languages, the first article about a whole
+workflow. Steps were checked against the Louppe 1.16.0 source and Apple's help pages,
+not run on a real library. Its button downloads from GitHub, because the App Store
+still has 1.15, so count downloads there as GitHub downloads.
+
+Hypothesis: people searching for how to clean up or delete photos in Apple Photos on
+a Mac have no other Louppe page that answers them. Evaluate it 14 and 28 days after
+publication (16 and 30 January 2027) with the rules above.

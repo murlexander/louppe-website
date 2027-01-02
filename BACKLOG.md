@@ -110,10 +110,15 @@ Checked in headless Chromium from 320px to 1440px wide, in English and Arabic.
   Already covered: culling before Lightroom, RAW + JPEG pairs, picks only, and
   selecting photos. The camera-to-iPhone guides wait on the `camera-guides` branch.
   Not written yet, in the suggested order:
-  1. Clean up Apple Photos on a Mac: open an album or a date range, mark what to
-     keep, check it, then Clean Up to Recently Deleted
+  1. Done, 2 January 2027: `/blog/clean-up-apple-photos-mac/` in six languages
   2. From a camera or card to a folder of picks, before copying everything
   3. After a trip: find photos by place, choose the best, then share them
+
+- [ ] **Apple Photos article button.** `/blog/clean-up-apple-photos-mac/` downloads
+  Louppe from GitHub, because the App Store still has 1.15, which can't delete from
+  Apple Photos. When 1.16 or later is on the App Store, point its button there in
+  `content/posts.json` and remove the App Store note from “Which version you need”
+  in all six languages
 
 - [ ] **MacNative badge.** Louppe was submitted to
   [MacNative](https://macnative.io/) on 23 December 2026 on the free plan
