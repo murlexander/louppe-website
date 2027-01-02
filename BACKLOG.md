@@ -83,6 +83,24 @@ Checked in headless Chromium from 320px to 1440px wide, in English and Arabic.
   recapturing because a macOS screen-sharing indicator covers the traffic lights.
   Foreground capture needs Alex to hand over the unlocked Mac.
 
+- [ ] **Media outdated by Louppe 1.16.** No new captures yet; keep the 24:13 frame.
+  - `media/2026-11-04/gallery*.webp` and `grid*.webp` (1.13): the toolbar has no
+    Map view, and the Browser button isn't beside Info
+  - `media/2026-11-04/social-preview.jpg` (1.13): its toolbar has no Map view
+  - `media/2026-11-05/showcase.mp4` and its poster (1.9 interface): same toolbar,
+    already listed above for a new recording
+  - The site has no picture of Map, a camera on the start screen, or a custom accent color
+  - Article screenshots name the version they show (1.9 and 1.10) and can stay
+
+## After publishing the 1.16 pages
+
+- [ ] If the pages go out after 2 January 2027, change the privacy page's date (`templates/privacy.html`,
+  `content/translations.json`) and, in `free-photo-culling-apps-mac`, the day the row was updated and
+  the 1.16.0 release date. Then run `npm run build`
+- [ ] Run `npm run indexnow` once the pages are live
+- [ ] Review the es, zh, hi, pt, and ar strings with a native reader; an agent wrote them
+- [ ] Add focus peaking (P) to the homepage keyboard. The app has had it since 1.15, and the key shows as unused
+
 ## Release and publicity follow-up
 
 - [ ] **MacNative badge.** Louppe was submitted to

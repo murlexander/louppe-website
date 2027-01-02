@@ -1,6 +1,6 @@
 O Louppe é um visualizador e organizador de fotos gratuito e de código aberto para Mac. Se você usa o Photo Mechanic principalmente para revisar um ensaio e escolher quais fotos manter, o Louppe faz essa parte sem custo de licença. Se você descarrega cartões, escreve legendas, e envia fotos com prazo de fechamento, o Photo Mechanic ainda faz mais desse trabalho
 
-Eu faço o Louppe, então esta comparação vem de um dos lados. Os dados do Photo Mechanic vêm da [loja](https://home.camerabits.com/get-photomechanic/), do [tour de recursos](https://home.camerabits.com/tour-photo-mechanic/), e dos [requisitos de sistema](https://docs.camerabits.com/support/solutions/articles/48001080502-system-recommendations-compatibility) da Camera Bits, consultados em 8 de dezembro de 2026. Os dados do Louppe correspondem à versão 1.15
+Eu faço o Louppe, então esta comparação vem de um dos lados. Os dados do Photo Mechanic vêm da [loja](https://home.camerabits.com/get-photomechanic/), do [tour de recursos](https://home.camerabits.com/tour-photo-mechanic/), e dos [requisitos de sistema](https://docs.camerabits.com/support/solutions/articles/48001080502-system-recommendations-compatibility) da Camera Bits, consultados em 8 de dezembro de 2026. Os dados do Louppe correspondem à versão 1.16
 
 ## Louppe e Photo Mechanic lado a lado
 
@@ -11,7 +11,7 @@ Eu faço o Louppe, então esta comparação vem de um dos lados. Os dados do Pho
 | Windows | Não | Windows 10 ou posterior, 64 bits |
 | Licença e conta | Sem conta nem verificação de licença | Precisa de internet de tempos em tempos para validar a licença |
 | Marcar as fotos escolhidas | Decisões Sim/Não, estrelas, e etiquetas de cor | Classificações e marcações |
-| Cartões de memória | Abra um cartão diretamente e copie as escolhidas com Exportar | Descarrega vários cartões ao mesmo tempo e adiciona metadados durante a cópia |
+| Cartões de memória | Abra diretamente um cartão ou uma câmera conectada por USB e copie as escolhidas com Exportar | Descarrega vários cartões ao mesmo tempo e adiciona metadados durante a cópia |
 | Legendas e palavras-chave | Não disponível | Legendas, palavras-chave, e copyright, uma a uma ou em lote, com substituição de códigos |
 
 A Camera Bits também oferece um teste de 30 dias. Podem incidir impostos, e a licença cobre um usuário em até dois computadores
@@ -36,7 +36,7 @@ Para uma segunda passada, **Ordenar → Grupos de revisão → Analisar pasta lo
 
 ## Selecione um ensaio no Louppe
 
-1. Copie o cartão para uma pasta e mantenha um backup, ou abra o cartão na tela inicial do Louppe
+1. Copie o cartão para uma pasta e mantenha um backup, ou abra o cartão ou uma câmera conectada na tela inicial do Louppe
 2. Pressione **F** para Sim e **D** para Não. Deixe uma foto Sem marcação se não tiver certeza; Sem marcação é um estado normal, não trabalho pendente
 3. Pressione **G** para ver a Grade e comparar fotos vizinhas, depois **S** na Galeria para ver em 100%
 4. Pressione **P** para o realce de foco e ver onde o foco caiu sem ampliar, e **X** para o aviso de recorte tonal

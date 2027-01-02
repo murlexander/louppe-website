@@ -10,7 +10,7 @@
 
   <link rel="icon" href="/favicon.ico?v=20260909">
   <link rel="stylesheet" href="/styles.css?v=20261224-1">
-  <link rel="stylesheet" href="/blog.css?v=20261224-1">
+  <link rel="stylesheet" href="/blog.css?v=20270102-1">
   <meta property="og:title" content="The fastest way to cull photos on a Mac: picks only">
   <meta property="og:description" content="Mark only the photos you want, then let Clean Up move the rest to the Trash. A picks-only Louppe workflow with shortcuts and limits">
   <meta property="og:type" content="article">
@@ -44,7 +44,7 @@
     <nav aria-label="Main navigation"><a href="/blog/" aria-current="false">blog</a><a href="https://github.com/murlexander/louppe-media-culler" target="_blank" rel="noopener">open source</a><details class="language-switch"><summary><svg class="language-globe" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>languages</span></summary><ul><li><a href="/blog/fastest-way-to-cull-photos-mac/" hreflang="en" lang="en" dir="ltr" aria-current="page">English</a></li><li><a href="/es/blog/fastest-way-to-cull-photos-mac/" hreflang="es" lang="es" dir="ltr">Español</a></li><li><a href="/zh/blog/fastest-way-to-cull-photos-mac/" hreflang="zh-Hans" lang="zh-Hans" dir="ltr">简体中文</a></li><li><a href="/hi/blog/fastest-way-to-cull-photos-mac/" hreflang="hi" lang="hi" dir="ltr">हिन्दी</a></li><li><a href="/pt/blog/fastest-way-to-cull-photos-mac/" hreflang="pt" lang="pt" dir="ltr">Português</a></li><li><a href="/ar/blog/fastest-way-to-cull-photos-mac/" hreflang="ar" lang="ar" dir="rtl">العربية</a></li></ul></details></nav>
   </header>
   <main id="main" class="blog-main"><a class="article-back" href="/blog/">all notes</a><article><header class="post-header"><h1>The fastest way to cull photos on a Mac: picks only</h1><p class="post-deck">Mark only the photos you want, then let Clean Up move the rest to the Trash. A picks-only Louppe workflow with shortcuts and limits</p><div class="article-author"><div class="post-meta"><a href="https://alex-markin.com/" rel="author">Alex Markin</a></div></div></header><figure class="article-cover"><a href="/media/2026-10-22-canada/glass-blocks-1600.webp"><img src="/media/2026-10-22-canada/glass-blocks-1600.webp" srcset="/media/2026-10-22-canada/glass-blocks-400.webp 400w, /media/2026-10-22-canada/glass-blocks-800.webp 800w, /media/2026-10-22-canada/glass-blocks-1200.webp 1200w, /media/2026-10-22-canada/glass-blocks-1600.webp 1600w" sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1104px) calc(100vw - 64px), 1040px" alt="Colors and light distorted by glass blocks" width="1600" height="1067" fetchpriority="high" decoding="async"></a></figure><div class="article-body"><p>The fastest photo-culling workflow in Louppe is to mark only the photos you want: press <strong>F</strong> on each keeper, pass everything else, then let Clean Up move the rest to the Trash. You decide on each keeper and never stop to reject a photo</p>
-<p>Louppe is a free, open-source photo viewer and sorter for Apple silicon Macs running macOS 14 or later. It reviews photos and video in local folders, offline, without an account or a catalog import. These steps use Louppe 1.15 and its default shortcuts</p>
+<p>Louppe is a free, open-source photo viewer and sorter for Apple silicon Macs running macOS 14 or later. It reviews photos and video in local folders, offline, without an account or a catalog import. These steps use Louppe 1.16 and its default shortcuts</p>
 <h2>What does “picks only” mean?</h2>
 <p>Picks only means you mark Yes on the photos you want and leave the rest Unmarked. Passing a photo takes one key, the same as marking it No, so you don&#39;t save key presses that way. You save a decision: you never have to ask whether a photo is bad enough to reject</p>
 <p>Unmarked is a normal state, not unfinished work. The toolbar counts your picks, as in <strong>Item 12 of 340 · 18 Yes</strong>, and adds a No count only when something is marked No. No is still there when you want it, for example to flag a frame you&#39;re sure about while you keep looking at similar ones</p>
@@ -59,6 +59,7 @@
 <li>Keep going to the end of the folder. Louppe stops on the last item rather than wrapping back to the start</li>
 </ol>
 <p>When the keepers are easy to spot, Grid saves key presses too. Press <strong>G</strong>, select the photos you want, and press <strong>F</strong> once to mark them all Yes. You don&#39;t have to pass the rest one by one</p>
+<p>In a 17,000-photo folder on an M2 Pro Mac, marking a photo Yes or No takes less than 35 ms</p>
 <aside class="article-cta" aria-label="Try Louppe"><a class="download-button" href="https://apps.apple.com/app/louppe/id6820131477?pt=128797295&amp;ct=blog-fastest-way-to-cull-photos-mac&amp;mt=12">Try Louppe</a></aside><h2>How do you check your picks before cleaning up?</h2>
 <p>Filter to Unmarked and look through what you passed: together with anything marked No, that&#39;s what Clean Up will move to the Trash. Press <strong>⌘F</strong> and choose <strong>Unmarked</strong> under Decision, then press <strong>G</strong> for Grid to see them side by side</p>
 <p>If you spot a keeper, press <strong>F</strong>. Then filter to Yes and check whether you kept several near-identical frames. Press <strong>S</strong> in Gallery to check focus at true 100%</p>
@@ -74,7 +75,8 @@
 <ul>
 <li>Stars and color labels don&#39;t protect a photo. An Unmarked photo with five stars still goes to the Trash</li>
 <li>A RAW + JPEG pair with Mixed decisions stays in the folder until you decide</li>
-<li>Nothing is deleted permanently. Files go to the macOS Trash, which you empty yourself</li>
+<li>In a folder, nothing is deleted permanently. Files go to the macOS Trash, which you empty yourself. A camera connected by USB may not let a computer delete photos. If it does, Louppe copies each photo to the Trash and then deletes it from the camera, and <strong>⌘Z</strong> can&#39;t put it back there</li>
+<li>In Apple Photos, Clean Up moves items to Recently Deleted instead. Louppe asks first, then macOS asks too. You can bring them back in Photos for about 30 days, but <strong>⌘Z</strong> can&#39;t</li>
 </ul>
 <p>If you&#39;d rather not move anything, skip Clean Up. Press <strong>E</strong> to open Export: with nothing selected, it starts with filtered <strong>Keepers (Yes)</strong>. Choose <strong>Copy</strong> to put your picks in a new folder and leave the source folder as it was</p>
 <h2>Where do stars and color labels fit in?</h2>

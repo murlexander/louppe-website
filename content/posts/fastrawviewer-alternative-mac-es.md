@@ -1,6 +1,6 @@
 Louppe es un visor y organizador de fotos gratuito y de código abierto para Mac. Puede sustituir a FastRawViewer cuando quieres elegir qué fotos conservar de carpetas RAW, JPEG, o RAW + JPEG, y juzgas cada foto por lo que ves en pantalla. Si juzgas la exposición a partir de los datos RAW, FastRawViewer está hecho para eso y Louppe no
 
-Creo Louppe, así que esta comparación viene de una de las partes. Los datos de FastRawViewer proceden de la [página principal](https://www.fastrawviewer.com/), la [página de compra](https://www.fastrawviewer.com/purchase), y la [página de descarga](https://www.fastrawviewer.com/download) de LibRaw, consultadas el 8 de diciembre de 2026. Los datos de Louppe corresponden a la versión 1.15
+Creo Louppe, así que esta comparación viene de una de las partes. Los datos de FastRawViewer proceden de la [página principal](https://www.fastrawviewer.com/), la [página de compra](https://www.fastrawviewer.com/purchase), y la [página de descarga](https://www.fastrawviewer.com/download) de LibRaw, consultadas el 8 de diciembre de 2026. Los datos de Louppe corresponden a la versión 1.16
 
 ## Louppe frente a FastRawViewer de un vistazo
 

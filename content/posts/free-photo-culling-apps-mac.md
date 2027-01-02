@@ -6,11 +6,11 @@ Culling means choosing which files to keep. I make Louppe for a manual first pas
 
 Several apps have an ongoing free option. Palomino limits free exports, RawCull.com charges to unlock exports after its trial, and Keeper's free access is a trial
 
-Prices are in US dollars where shown. Versions and requirements are based on the public releases and developer pages available on 23 December 2026, except Adobe Bridge, which I last checked on 18 November
+Prices are in US dollars where shown. Versions and requirements are based on the public releases and developer pages available on 23 December 2026, except Louppe, which I updated on 2 January 2027, and Adobe Bridge, which I last checked on 18 November 2026
 
 | App | Price and license | Mac requirement | Latest public update |
 | --- | --- | --- | --- |
-| Louppe | Free, MIT | Apple silicon, macOS 14+ | 1.15.0, 8 Dec |
+| Louppe | Free, MIT | Apple silicon, macOS 14+ | 1.16.0, 2 Jan 2027 |
 | Flipic Lens | Free, MIT. Pro adds features for $12.99 once | Apple silicon or Intel, macOS 12+ for the direct download | 1.1.3, 23 Dec on GitHub |
 | Sift | Free, GPL-3.0 | Apple silicon or Intel | 0.20.1, 23 Dec |
 | RawCull (rsyncOSX) | Free, MIT | Apple silicon, macOS 27+ | 3.5.4, 20 Dec |
@@ -32,7 +32,7 @@ Louppe, OpenCull, digiKam, Apple Photos, Imagin Raw, and Bridge handle both phot
 
 | App | RAW and video | XMP | Folder or library workflow |
 | --- | --- | --- | --- |
-| Louppe | Common RAW formats, Mac-supported video playback | Separate ratings export for folders | Open a folder or card directly. Review Apple Photos in place with permission |
+| Louppe | Common RAW formats, Mac-supported video playback | Separate ratings export for folders | Open a folder, a card, or a camera on a USB cable directly. Review Apple Photos in place with permission |
 | Flipic Lens | RAW previews. Plays Live Photo clips, other video unverified | Writes ratings to RAW sidecars and into JPEG, HEIC, and TIFF files | Opens a photo and pages through its folder |
 | Sift | RAW previews and Live Photos, other video unverified | Writes ratings to the photo, including some RAW files, or to a sidecar | Opens folders directly |
 | RawCull (rsyncOSX) | Focused on Sony ARW. Video unverified | Unverified | Open a RAW folder as a catalog |
@@ -48,12 +48,12 @@ Louppe, OpenCull, digiKam, Apple Photos, Imagin Raw, and Bridge handle both phot
 
 ## When should you use something other than Louppe?
 
-Use another app if you need Intel support, automatic suggestions about which photos to keep, a searchable catalog, or RAW editing. Louppe 1.15 runs on Apple silicon and leaves the keeper decisions to you
+Use another app if you need Intel support, automatic suggestions about which photos to keep, a searchable catalog, or RAW editing. Louppe 1.16 runs on Apple silicon and leaves the keeper decisions to you
 
 - **Intel Mac or two-destination card ingest.** Flipic Lens and Sift also run on Intel. Imagin Raw runs on Intel with macOS 14.6 or later and can copy a card to two destinations in one pass
 - **Burst or portrait comparison.** Try Flipic Lens for two or four photos side by side and closed-eye checks, RawCull for ranked Sony bursts, OpenCull for face sharpness and blink checks, or Palomino for side-by-side comparison and a suggested frame from a burst. Keeper offers side-by-side groups and closed-eye checks during its trial
 - **Catalog or edit an archive.** Choose digiKam for searches across collections and tags, or darktable when you want to go from rating in lighttable to developing RAW files in darkroom. Bridge is a folder-based option if you need keyword and metadata tools
-- **An existing Apple Photos library.** Use Photos if you want your selections to appear as native Favorites. Louppe can add reviewed items to an album, and its own ratings stay local without changing Favorites
+- **An existing Apple Photos library.** Use Photos if you want your selections to appear as native Favorites. Louppe can add reviewed items to an album or move the ones you don't want to Recently Deleted, and its own ratings stay local without changing Favorites
 
 ## How do you choose a culler for your next shoot?
 

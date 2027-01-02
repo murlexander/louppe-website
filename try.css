@@ -47,7 +47,7 @@ button.try-thumb[aria-current=true],.try-tile[aria-current=true]{outline:2px sol
 .try-empty{grid-column:1/-1;align-self:center;text-align:center;font-size:14px;color:var(--muted)}
 
 /* Above the photo, so the keys are on screen before any scrolling. They stay in physical order in every language, like the keyboard below. */
-.try-controls{position:absolute;inset-block-start:44px;inset-inline:var(--try-strip) 0;height:var(--try-controls);display:flex;align-items:center;justify-content:center;gap:6px;direction:ltr}
+.try-controls{position:absolute;z-index:1;inset-block-start:44px;inset-inline:var(--try-strip) 0;height:var(--try-controls);display:flex;align-items:center;justify-content:center;gap:6px;direction:ltr}
 .try[data-mode=grid] .try-controls{inset-inline-start:0}
 .try-key{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 6px;border:0;border-radius:6px;background:none;color:var(--muted);font-size:14px;line-height:1}
 .try-key kbd{display:grid;place-items:center;min-width:28px;height:28px;padding:0 6px;border:1px solid #4a4a4a;border-radius:5px;color:var(--ink);font-family:inherit;font-size:14px;font-weight:500;line-height:1;transition:border-color .12s,color .12s,background-color .12s}

@@ -10,7 +10,7 @@
 
   <link rel="icon" href="/favicon.ico?v=20260909">
   <link rel="stylesheet" href="/styles.css?v=20261224-1">
-  <link rel="stylesheet" href="/blog.css?v=20261224-1">
+  <link rel="stylesheet" href="/blog.css?v=20270102-1">
   <meta property="og:title" content="privacy policy">
   <meta property="og:description" content="Local app data and website analytics in Louppe.">
   <meta property="og:type" content="website">
@@ -43,7 +43,7 @@
       <header class="post-header">
         <h1>privacy policy</h1>
         <p class="post-deck">Louppe reviews media locally. Google Analytics on this website is optional</p>
-        <p class="article-author">updated 1 January 2027 · Alex Markin · <a href="mailto:alex@louppe.eu">alex@louppe.eu</a></p>
+        <p class="article-author">updated 2 January 2027 · Alex Markin · <a href="mailto:alex@louppe.eu">alex@louppe.eu</a></p>
       </header>
       <div class="article-body">
         <h2 id="app">the Louppe app</h2>
@@ -53,8 +53,9 @@
           <details>
             <summary>your files and review data</summary>
             <div>
-              <p>Louppe reads chosen folders for previews, playback, metadata, and review. duplicate and similarity analysis runs on your Mac. no media is uploaded to Alex or a cloud analysis service</p>
+              <p>Louppe reads the folders and cameras you open for previews, playback, metadata, and review. duplicate and similarity analysis runs on your Mac. no media is uploaded to Alex or a cloud analysis service</p>
               <p>decisions, star ratings, color labels, filenames, and file identities are saved in <code>.louppe_session.json</code> in the opened folder. a local backup in Louppe’s Application Support data ties saved decisions to verified file content. XMP sidecars and exports go to chosen locations</p>
+              <p>if a camera on a cable doesn’t appear as a drive, its decisions are saved in Louppe’s Application Support data on your Mac, not on the camera. Clean Up copies each photo to this Mac’s Trash before deleting it from the camera. Share… passes originals to the app or person you choose</p>
               <p>preferences and recent folder paths stay local. sandboxed builds retain macOS access bookmarks for chosen folders. thumbnail caches speed up review. local operation journals record paths and progress for recovery; destination access is retained while interrupted work may need it</p>
 
               <p>session sidecars, backups, preferences, and cached previews may survive closing or uninstalling Louppe. sidecars and exports remain until you remove them. deleting local app data through macOS may erase review decisions or recovery information. Louppe prunes thumbnails and removes completed operation journals</p>
@@ -62,23 +63,34 @@
             </div>
           </details>
           <details>
+            <summary>optional usage stats</summary>
+            <div id="usage-counts" style="scroll-margin-top:88px">
+              <p>if you choose Share when Louppe asks, the app sends six counts to Alex through a Cloudflare Worker: that you chose to share, the first time you mark a photo or video Yes or No, the first time you mark again on another day within 30 days, your first finished job, such as Copy or Clean Up, the first time you open a camera or card, and the first time you open Apple Photos in Louppe. each count is sent at most once</p>
+              <p>each count holds the event, the app source (Mac App Store or direct download), and the week it happened. a mark on another day carries the week of your first mark. installs that used Louppe before the counts existed send “existing” instead of a week. the counts carry no device ID, file names, file data, or app version</p>
+              <p>Alex keeps only running totals for each event, app source, and week. the totals are kept indefinitely, and nothing is stored per request. Cloudflare sees your IP address in transit. the Worker doesn’t store it, and its request logs are off. Cloudflare handles the connection under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a></p>
+              <p>nothing is sent until you choose Share, and nothing is sent while sharing is off. turn Share anonymous stats off or on anytime under Settings → Permissions. if you turn it on later, Louppe sends the counts for things that already happened, such as your first mark. a mark on another day is sent only if it came within 30 days of your first mark</p>
+            </div>
+          </details>
+          <details>
             <summary>Apple Photos</summary>
             <div>
-              <p>File → Open Apple Photos… asks macOS for access to your Photos library. Louppe reads the library or album you choose to show previews and play media, and doesn’t change photos, edits, or Favorites</p>
+              <p>File → Open Apple Photos… asks macOS for access to your Photos library. Louppe reads the library or album you choose to show previews and play media. it never edits your photos or changes Favorites</p>
               <p>Yes/No decisions, stars, and colors for Photos items are saved by Photos asset ID in Louppe’s Application Support data, not in the library. the chooser remembers your source, dates, and order</p>
-              <p>under Settings → General, Allow iCloud Review Images lets Photos download data for previews. Allow iCloud Originals separately allows downloads to open original detail, play original video, or copy. Louppe stages up to 5 GB of originals and removes them when no longer needed. interrupted copies can keep staged originals for recovery</p>
-              <p>Louppe changes your library only when you choose File → Add to Album… and confirm. it adds items to an existing or new album. existing albums and originals stay intact</p>
+              <p>under Settings → Permissions, Download from iCloud lets Photos download photos and videos that aren’t on this Mac when you view, zoom, play, or copy them. with it off, Louppe downloads nothing from iCloud. Louppe stages up to 5 GB of originals and removes them when no longer needed. interrupted copies can keep staged originals for recovery</p>
+              <p>Louppe changes your library only when you choose Add to Album… or Clean Up and confirm. File → Add to Album… adds items to an existing or new album. existing albums and originals stay intact</p>
+              <p>Clean Up moves the items you choose to Recently Deleted in Photos. Louppe asks first, then macOS asks too. they leave your whole library, not only the album, and with iCloud Photos they leave all your devices. you can recover them in Photos for about 30 days, but Louppe can’t undo it</p>
             </div>
           </details>
           <details>
             <summary>updates and Apple resources</summary>
             <div>
               <p>the direct-download app uses Sparkle to check for and download GitHub releases. the host receives connection information, including your IP address. Sparkle system profiling is disabled. turn off automatic checks in Settings → General → Updates. Mac App Store builds use Apple updates without Sparkle</p>
-              <p>in Mac App Store builds, after three successful Copies on two different days, Louppe may ask once per version for a rating with Apple’s standard prompt. the counts stay on your Mac</p>
+              <p>in Mac App Store builds, after three finished jobs on two different days, Louppe may ask for a rating with Apple’s standard prompt, at most once per version and at least 14 days apart. the job tally stays on your Mac and is never sent</p>
               <p>if a selected Apple RAW decoder needs model resources, macOS may download them from Apple. decoding stays local. Apple manages downloads under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a></p>
+              <p>when you open the map view and choose Show Map, Apple’s MapKit loads the map for the area on screen. Louppe asks once, then loads the map each time you open the map view. the map opens where your photos were taken, so Apple can see roughly where that is, along with your IP address. Louppe sends Apple no photos or file names, and you can turn off Show Apple’s map under Settings → Permissions</p>
             </div>
           </details>
-          <details id="iphone-ipad">
+          <details id="iphone-ipad" style="scroll-margin-top:24px">
             <summary>Louppe on iPhone and iPad</summary>
             <div>
               <p>the iPhone and iPad app asks for access to your Photos library. it finds trips from the dates and places of your photos and videos and groups similar shots, all on the device. it never edits them, and your photos, videos, and marks are never sent to Alex</p>
@@ -90,8 +102,9 @@
               <p>when you open Trips, Apple’s MapKit loads the map for the area on screen. the map opens where you took your photos, so Apple can see roughly where that is, along with your IP address. the app places your trips on the map on the device and sends Apple no photos, trip names, or dates</p>
               <p>Yes and No marks, your picks, and a record of past imports are saved in the app’s own data on the device. they go when you delete the app, and may be part of your device backup</p>
               <p>when you connect a camera or card reader, the app reads it to show previews and copies only the photos and videos you mark into Photos. it changes nothing on the card or camera. a short log about connected cameras and cards, such as their names, file counts, and errors, stays on the device</p>
+              <p>if you turn on Guess Location when you import, photos without a place get one from your own photos and videos taken around the same time. this happens on the device, and the files stay as the camera wrote them</p>
               <p>the app changes your library only when you add photos or videos to an album, import, or choose to delete some. iOS asks before anything is deleted, and what you delete stays in Recently Deleted for 30 days. with iCloud Photos on, Apple syncs these changes to your other devices</p>
-              <p>tips in the iPhone and iPad app are Apple in-app purchases and unlock no features. Apple handles the payment and tells Alex nothing about who paid</p>
+              <p>tips in the iPhone and iPad app are Apple in-app purchases. the app stays free, and no function is ever locked. a tip of any size unlocks colors for the app, for fun, and nothing else. Apple handles the payment and tells Alex nothing about who paid</p>
             </div>
           </details>
           <details id="apple-analytics">
@@ -105,7 +118,7 @@
           <details>
             <summary>optional tips</summary>
             <div>
-              <p>if you choose an in-app tip in a Mac App Store build, Apple processes the purchase through StoreKit. Louppe verifies the transaction locally; tips unlock no features. Apple handles payment information under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a></p>
+              <p>if you choose an in-app tip in a Mac App Store build, Apple processes the purchase through StoreKit. Louppe verifies the transaction locally. Louppe stays free, no function is ever locked, and a tip unlocks nothing in the Mac app. Apple handles payment information under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a></p>
               <p>tips from this website or the direct-download app open Revolut. Alex receives the payment and any sender details or message provided by Revolut. its processing is covered by <a href="https://www.revolut.com/legal/privacy/">Revolut’s privacy policy</a></p>
             </div>
           </details>
@@ -156,5 +169,17 @@
       <button type="button" data-analytics-choice="accepted">allow analytics</button>
     </div>
   </aside>
+  <script>
+    // “What’s sent” in the apps links to a closed section, so open it
+    const openLinkedSection = () => {
+      const target = location.hash && document.getElementById(location.hash.slice(1));
+      const section = target && target.closest('details');
+      if (!section) return;
+      section.open = true;
+      section.scrollIntoView();
+    };
+    addEventListener('hashchange', openLinkedSection);
+    openLinkedSection();
+  </script>
 </body>
 </html>

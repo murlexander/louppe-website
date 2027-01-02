@@ -8,7 +8,7 @@ Aqui está uma primeira revisão que você pode usar no seu próximo ensaio
 
 ## Comece com uma pasta de fotos
 
-Copie o ensaio do cartão de memória para uma pasta no Mac e mantenha um backup antes de esvaziar o cartão. Você pode abrir um cartão diretamente no Louppe, mas uma decisão de revisão não é um backup
+Copie o ensaio do cartão de memória para uma pasta no Mac e mantenha um backup antes de esvaziar o cartão. Você pode abrir diretamente um cartão, ou uma câmera conectada por USB, no Louppe, mas uma decisão de revisão não é um backup
 
 [Obtenha o Louppe na Mac App Store](https://apps.apple.com/app/louppe/id6820131477). [Também está disponível no GitHub e no Homebrew](/#download). Abra uma pasta no Louppe ou arraste-a para o ícone no Dock ou para a janela de revisão. Você pode trocar de pasta durante a revisão; o Louppe salva suas decisões e mantém o tamanho da janela
 

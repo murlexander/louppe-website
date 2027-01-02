@@ -18,7 +18,7 @@ Os dois aplicativos permitem explorar pastas existentes sem importar para um cat
 
 Os detalhes do ApolloOne vêm da [página de recursos do desenvolvedor](https://anogeissus.com/apolloone.html), consultada em 21 de outubro de 2026. Os recursos variam por edição. Esta é uma comparação de fluxos de trabalho documentados; não medi a velocidade dos dois aplicativos um contra o outro
 
-Se você depende dos mapas, da exibição dos pontos de foco automático, ou das ferramentas de edição do ApolloOne, confira essas necessidades antes de trocar. A Galeria e a Grade do Louppe não substituem todas as partes desse fluxo de trabalho
+Se você depende da exibição dos pontos de foco automático ou das ferramentas de edição do ApolloOne, confira essas necessidades antes de trocar. A Galeria e a Grade do Louppe não substituem todas as partes desse fluxo de trabalho
 
 ## Experimente o Louppe com uma pasta
 
@@ -70,7 +70,7 @@ Copiar apenas as fotografias não transfere as estrelas nem as etiquetas de cor.
 
 Experimente o Louppe se quiser fazer suas próprias seleções, trabalhar com pastas locais, e manter as fotografias que escolher usando um aplicativo gratuito e de código aberto
 
-Confira primeiro os requisitos: **Apple silicon e macOS 14 ou posterior**. O Louppe não oferece suporte a Macs Intel, Windows, nem iPad. Ele não edita fotografias nem decide automaticamente quais imagens você deve manter
+Confira primeiro os requisitos: **Apple silicon e macOS 14 ou posterior**. O app para Mac não oferece suporte a Macs Intel, e não há versão para Windows. Ele não edita fotografias nem decide automaticamente quais imagens você deve manter
 
 Comparando apps para selecionar fotos? Veja como o Louppe se compara com o [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), o [FastRawViewer](/blog/fastrawviewer-alternative-mac/), e o [Aftershoot e o Narrative](/blog/aftershoot-narrative-alternative/)
 

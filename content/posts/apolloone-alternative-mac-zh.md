@@ -18,7 +18,7 @@ Louppe 是一款免费、开源的 Mac 照片查看与筛选工具。如果你�
 
 ApolloOne 的信息来自[开发者的功能页面](https://anogeissus.com/apolloone.html)，核对日期为 2026 年 10 月 21 日。不同版本的功能有所区别。这里比较的是公开文档中的工作流程；我没有测试过两个应用之间的速度差异
 
-如果你依赖 ApolloOne 的地图、自动对焦点显示或编辑工具，切换前请先核对这些需求。Louppe 的图库和网格无法替代这套流程中的每一个环节
+如果你依赖 ApolloOne 的自动对焦点显示或编辑工具，切换前请先核对这些需求。Louppe 的图库和网格无法替代这套流程中的每一个环节
 
 ## 先用一个文件夹试试 Louppe
 
@@ -70,7 +70,7 @@ ApolloOne 的信息来自[开发者的功能页面](https://anogeissus.com/apoll
 
 如果你想用免费、开源的应用，在本地文件夹中自己筛选并保留想要的照片，可以试试 Louppe
 
-先确认系统要求：**Apple 芯片，以及 macOS 14 或更高版本**。Louppe 不支持 Intel Mac、Windows 或 iPad。它不会编辑照片，也不会自动决定你应该保留哪些照片
+先确认系统要求：**Apple 芯片，以及 macOS 14 或更高版本**。Mac 应用不支持 Intel Mac，也没有 Windows 版本。它不会编辑照片，也不会自动决定你应该保留哪些照片
 
 在比较不同的选片应用？看看 Louppe 与 [Photo Mechanic](/blog/photo-mechanic-alternative-mac/)、[FastRawViewer](/blog/fastrawviewer-alternative-mac/) 以及 [Aftershoot 和 Narrative](/blog/aftershoot-narrative-alternative/) 的比较
 

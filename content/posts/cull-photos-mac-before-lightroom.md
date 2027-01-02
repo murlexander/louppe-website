@@ -8,7 +8,7 @@ Here's a first pass you can use on your next shoot
 
 ## Start with a folder of photos
 
-Copy the shoot from your memory card to a folder on your Mac, and keep a backup before clearing the card. You can open a card directly in Louppe, but a review decision isn't a backup
+Copy the shoot from your memory card to a folder on your Mac, and keep a backup before clearing the card. You can open a card, or a camera on a USB cable, directly in Louppe, but a review decision isn't a backup
 
 [Get Louppe on the Mac App Store](https://apps.apple.com/app/louppe/id6820131477). [GitHub and Homebrew are also available](/#download). Open a folder in Louppe, or drop one onto its Dock icon or review window. You can switch folders while reviewing; Louppe saves your decisions and keeps the window size
 

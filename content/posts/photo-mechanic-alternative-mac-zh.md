@@ -1,6 +1,6 @@
 Louppe 是一款免费、开源的 Mac 照片查看与筛选工具。如果你用 Photo Mechanic（PM）主要是为了浏览一次拍摄、挑出要保留的照片，Louppe 可以免费完成这部分工作。如果你需要从存储卡导入、给照片写图片说明，并赶在截稿前发出，Photo Mechanic 在这方面仍然做得更多
 
-Louppe 是我开发的，所以这篇比较站在其中一方。Photo Mechanic 的信息来自 Camera Bits 官方的[购买页面](https://home.camerabits.com/get-photomechanic/)、[功能介绍](https://home.camerabits.com/tour-photo-mechanic/)和[系统要求](https://docs.camerabits.com/support/solutions/articles/48001080502-system-recommendations-compatibility)，核对日期为 2026 年 12 月 8 日。Louppe 的信息对应 1.15 版
+Louppe 是我开发的，所以这篇比较站在其中一方。Photo Mechanic 的信息来自 Camera Bits 官方的[购买页面](https://home.camerabits.com/get-photomechanic/)、[功能介绍](https://home.camerabits.com/tour-photo-mechanic/)和[系统要求](https://docs.camerabits.com/support/solutions/articles/48001080502-system-recommendations-compatibility)，核对日期为 2026 年 12 月 8 日。Louppe 的信息对应 1.16 版
 
 ## Louppe 与 Photo Mechanic 对比一览
 
@@ -11,7 +11,7 @@ Louppe 是我开发的，所以这篇比较站在其中一方。Photo Mechanic �
 | Windows | 不支持 | Windows 10 或更高版本，64 位 |
 | 许可证与账户 | 无需账户，也不验证许可证 | 需要定期联网验证许可证 |
 | 标记入选照片 | “是／否”决定、星级和颜色标签 | 评级和标记 |
-| 存储卡 | 直接打开存储卡，再用导出复制入选照片 | 可同时从多张存储卡导入，并在复制时添加元数据 |
+| 存储卡 | 直接打开存储卡或用 USB 线连接的相机，再用导出复制入选照片 | 可同时从多张存储卡导入，并在复制时添加元数据 |
 | 图片说明与关键词 | 不支持 | 可逐张或批量添加图片说明、关键词和版权信息，并支持代码替换 |
 
 Camera Bits 还提供 30 天试用。可能另收销售税或增值税，一个许可证供一名用户在最多两台电脑上使用
@@ -36,7 +36,7 @@ Louppe 可以从 [Mac App Store](https://apps.apple.com/app/louppe/id6820131477)
 
 ## 用 Louppe 筛选一次拍摄
 
-1. 把存储卡复制到一个文件夹并保留备份，或从 Louppe 的开始界面直接打开存储卡
+1. 把存储卡复制到一个文件夹并保留备份，或从 Louppe 的起始屏幕直接打开存储卡或已连接的相机
 2. 按 **F** 标记为“是”，按 **D** 标记为“否”。拿不准的照片保持“未标记”；未标记是正常状态，不代表工作没做完
 3. 按 **G** 切换到网格比较相邻照片，再在图库中按 **S** 查看 100%
 4. 按 **P** 开启峰值对焦，无需放大就能看到焦点落在哪里；按 **X** 打开剪切叠层，查看高光和阴影剪切

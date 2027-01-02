@@ -1,6 +1,6 @@
 Aftershoot y Narrative (antes Narrative Select) seleccionan fotos con IA. Detectan parpadeos y fotos desenfocadas, agrupan tomas parecidas, y eligen o clasifican las fotos por ti, con un plan mensual o anual. Louppe es una app gratuita y de código abierto para Mac que sigue el otro camino. Miras cada foto y decides tú, con realce de enfoque, grupos de duplicados y ráfagas, y avance automático a la foto siguiente después de cada decisión
 
-Creo Louppe, así que esta comparación viene de una de las partes. Los datos de Aftershoot proceden de su [página principal](https://aftershoot.com/), su [página de selección](https://aftershoot.com/selects/), su [página de edición](https://aftershoot.com/edit/), y su [página de descargas](https://aftershoot.com/downloads/). Los de Narrative proceden de su [página de selección](https://narrative.so/select), su [página de precios](https://narrative.so/pricing), y sus [requisitos del sistema](https://help.narrative.so/en/articles/7337411-what-are-the-minimum-system-requirements-for-narrative). Todos se consultaron el 8 de diciembre de 2026. Los datos de Louppe corresponden a la versión 1.15
+Creo Louppe, así que esta comparación viene de una de las partes. Los datos de Aftershoot proceden de su [página principal](https://aftershoot.com/), su [página de selección](https://aftershoot.com/selects/), su [página de edición](https://aftershoot.com/edit/), y su [página de descargas](https://aftershoot.com/downloads/). Los de Narrative proceden de su [página de selección](https://narrative.so/select), su [página de precios](https://narrative.so/pricing), y sus [requisitos del sistema](https://help.narrative.so/en/articles/7337411-what-are-the-minimum-system-requirements-for-narrative). Todos se consultaron el 8 de diciembre de 2026. Los datos de Louppe corresponden a la versión 1.16
 
 ## Louppe frente a Aftershoot y Narrative de un vistazo
 
@@ -33,7 +33,7 @@ Louppe se descarga gratis desde la [Mac App Store](https://apps.apple.com/app/lo
 
 ## Una pasada manual rápida en Louppe
 
-1. Abre una carpeta o una tarjeta de memoria. Las carpetas grandes se abren mientras se cargan los detalles
+1. Abre una carpeta, una tarjeta de memoria o una cámara conectada por USB. Las carpetas grandes se abren mientras se cargan los detalles
 2. Pulsa **F** para Sí y **D** para No. De forma predeterminada, Louppe pasa a la foto siguiente después de cada decisión. Deja Sin marcar las fotos dudosas
 3. Pulsa **P** para el realce de enfoque y ver dónde cayó el foco sin ampliar, y **S** para ver el 100% real
 4. En sesiones con muchas ráfagas, elige **Ordenar → Grupos de revisión → Analizar carpeta localmente** para revisar juntos los duplicados exactos, las fotos probablemente parecidas, y las ráfagas

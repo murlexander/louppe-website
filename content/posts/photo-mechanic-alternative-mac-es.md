@@ -1,6 +1,6 @@
 Louppe es un visor y organizador de fotos gratuito y de código abierto para Mac. Si usas Photo Mechanic sobre todo para revisar una sesión y elegir qué fotos conservar, Louppe puede hacer esa parte sin pagar licencia. Si descargas tarjetas, escribes pies de foto, y envías imágenes con hora de cierre, Photo Mechanic sigue haciendo más de ese trabajo
 
-Creo Louppe, así que esta comparación viene de una de las partes. Los datos de Photo Mechanic proceden de la [tienda](https://home.camerabits.com/get-photomechanic/), el [recorrido de funciones](https://home.camerabits.com/tour-photo-mechanic/), y los [requisitos del sistema](https://docs.camerabits.com/support/solutions/articles/48001080502-system-recommendations-compatibility) de Camera Bits, consultados el 8 de diciembre de 2026. Los datos de Louppe corresponden a la versión 1.15
+Creo Louppe, así que esta comparación viene de una de las partes. Los datos de Photo Mechanic proceden de la [tienda](https://home.camerabits.com/get-photomechanic/), el [recorrido de funciones](https://home.camerabits.com/tour-photo-mechanic/), y los [requisitos del sistema](https://docs.camerabits.com/support/solutions/articles/48001080502-system-recommendations-compatibility) de Camera Bits, consultados el 8 de diciembre de 2026. Los datos de Louppe corresponden a la versión 1.16
 
 ## Louppe frente a Photo Mechanic de un vistazo
 
@@ -11,7 +11,7 @@ Creo Louppe, así que esta comparación viene de una de las partes. Los datos de
 | Windows | No | Windows 10 o posterior, 64 bits |
 | Licencia y cuenta | Sin cuenta ni comprobación de licencia | Necesita conexión a internet de vez en cuando para validar la licencia |
 | Marcar las fotos elegidas | Decisiones Sí/No, estrellas, y etiquetas de color | Valoraciones y marcas |
-| Tarjetas de memoria | Abre una tarjeta directamente y copia las elegidas con Exportar | Descarga varias tarjetas a la vez y añade metadatos durante la copia |
+| Tarjetas de memoria | Abre directamente una tarjeta o una cámara conectada por USB y copia las elegidas con Exportar | Descarga varias tarjetas a la vez y añade metadatos durante la copia |
 | Pies de foto y palabras clave | No disponible | Pies de foto, palabras clave, y copyright, de uno en uno o por lotes, con sustitución de códigos |
 
 Camera Bits también ofrece una prueba de 30 días. Pueden aplicarse impuestos o IVA, y la licencia cubre a un usuario en hasta dos ordenadores
@@ -36,7 +36,7 @@ Para una segunda pasada, **Ordenar → Grupos de revisión → Analizar carpeta 
 
 ## Selecciona una sesión en Louppe
 
-1. Copia la tarjeta a una carpeta y guarda una copia de seguridad, o abre la tarjeta desde la pantalla de inicio de Louppe
+1. Copia la tarjeta a una carpeta y guarda una copia de seguridad, o abre la tarjeta o una cámara conectada desde la pantalla de inicio de Louppe
 2. Pulsa **F** para Sí y **D** para No. Deja una foto Sin marcar si no estás seguro; Sin marcar es un estado normal, no trabajo pendiente
 3. Pulsa **G** para ver la Cuadrícula y comparar fotos vecinas, y después **S** en la Galería para ver al 100%
 4. Pulsa **P** para el realce de enfoque y ver dónde cayó el foco sin ampliar, y **X** para el aviso de recorte tonal

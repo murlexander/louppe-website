@@ -18,7 +18,7 @@ Both apps can browse existing folders without importing them into a catalogue. T
 
 ApolloOne details come from [its developer's feature page](https://anogeissus.com/apolloone.html), checked on 21 October 2026. Features vary by edition. This is a comparison of documented workflows; I haven't measured the two apps' speed against each other
 
-If you depend on ApolloOne's maps, autofocus-point display, or editing tools, check those needs before switching. Louppe's Gallery and Grid won't replace every part of that workflow
+If you depend on ApolloOne's autofocus-point display or editing tools, check those needs before switching. Louppe's Gallery and Grid won't replace every part of that workflow
 
 ## Try Louppe on one folder
 
@@ -70,7 +70,7 @@ Copying photographs alone doesn't transfer stars or colour labels. XMP metadata 
 
 Try Louppe if you want to make your own selections, work with local folders, and keep the photographs you choose using a free, open-source app
 
-Check the requirements first: **Apple silicon and macOS 14 or later**. Louppe doesn't support Intel Macs, Windows, or iPad. It doesn't edit photographs or automatically decide which pictures you should keep
+Check the requirements first: **Apple silicon and macOS 14 or later**. The Mac app doesn't support Intel Macs, and there's no Windows version. It doesn't edit photographs or automatically decide which pictures you should keep
 
 Comparing culling apps? Read how Louppe compares with [Photo Mechanic](/blog/photo-mechanic-alternative-mac/), [FastRawViewer](/blog/fastrawviewer-alternative-mac/), and [Aftershoot and Narrative](/blog/aftershoot-narrative-alternative/)
 

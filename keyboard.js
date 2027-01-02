@@ -5,6 +5,7 @@
     f: 'mark yes',
     d: 'mark no',
     g: 'gallery / grid',
+    m: 'show / hide map',
     tab: 'switch Gallery / Grid. with macOS Keyboard Navigation on, move focus',
     space: 'play / pause video or audio. otherwise next item',
     k: 'play / pause',
@@ -25,7 +26,7 @@
     e: 'open export',
     r: 'clear all yes / no decisions',
     z: 'undo last action',
-    escape: 'clear selection / cancel folder scan',
+    escape: 'close result panel / clear selection / cancel folder scan',
     0: 'clear stars',
   };
   for (let stars = 1; stars <= 5; stars++) {
@@ -42,9 +43,9 @@
     a: 'select all visible',
     e: review.e,
     z: review.z,
-    '-': 'smaller thumbnails',
-    '=': 'larger thumbnails',
-    backspace: 'trash selected items without a dialog',
+    '-': 'smaller thumbnails / zoom map out',
+    '=': 'larger thumbnails / zoom map in',
+    backspace: 'trash selected items without a dialog. asks first for a camera or Apple Photos',
     arrowleft: 'slower / previous',
     arrowright: 'faster / next',
     arrowup: 'enclosing folder',
@@ -113,7 +114,7 @@
   });
   const compactQuery = window.matchMedia('(max-width: 600px)');
   const pad = explorer.querySelector('.shortcut-pad');
-  const compactOrder = ['f', 'd', 'g', 'space', 's', 'a', 'x', 'z', 'j', 'k', 'l', 'q', 't', 'w', 'e', 'r', '[', ']', 'tab', 'escape', 'o', ',', '0', '1', '2', '3', '4', '5', 'arrowleft', 'arrowup', 'arrowdown', 'arrowright', '-', '=', 'backspace'];
+  const compactOrder = ['f', 'd', 'g', 'm', 'space', 's', 'a', 'x', 'z', 'j', 'k', 'l', 'q', 't', 'w', 'e', 'r', '[', ']', 'tab', 'escape', 'o', ',', '0', '1', '2', '3', '4', '5', 'arrowleft', 'arrowup', 'arrowdown', 'arrowright', '-', '=', 'backspace'];
   const compactButtons = [
     modifiers.find(button => button.dataset.modifier === 'command'),
     modifiers.find(button => button.dataset.modifier === 'shift'),

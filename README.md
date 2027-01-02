@@ -79,7 +79,7 @@ See [BLOG.md](BLOG.md) for drafting and publishing. Drafts stay local. The gener
 
 ## Readiness evidence
 
-Current feature copy follows the [Louppe 1.14.1 user guide](https://github.com/murlexander/louppe-media-culler/blob/v1.14.1/Docs/USER_GUIDE.md) and the changes shipped in [1.14.0 and 1.14.1](https://github.com/murlexander/louppe-media-culler/blob/v1.14.1/CHANGELOG.md). Gallery and Grid stills are native 1.13 captures from `media-library/2026-11-04-store/`. The Demo video, the 1.9 introduction, and its media remain historical.
+Current feature copy follows the 1.16.0 section of the app’s [version history](https://github.com/murlexander/louppe-media-culler/blob/main/mac/CHANGELOG.md) and its [user guide](https://github.com/murlexander/louppe-media-culler/blob/main/mac/Docs/USER_GUIDE.md). Gallery and Grid stills are native 1.13 captures from `media-library/2026-11-04-store/`. The Demo video, the 1.9 introduction, and its media remain historical.
 
 ## Languages and search
 

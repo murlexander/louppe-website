@@ -1,6 +1,6 @@
 O Aftershoot e o Narrative (antes Narrative Select) selecionam fotos com IA. Eles apontam piscadas e fotos sem nitidez, agrupam fotos parecidas, e escolhem ou classificam as fotos por você, em um plano mensal ou anual. O Louppe é um app gratuito e de código aberto para Mac que segue o outro caminho. Você olha cada foto e decide por conta própria, com realce de foco, grupos de duplicatas e sequências de disparos, e avanço automático para a próxima foto depois de cada decisão
 
-Eu faço o Louppe, então esta comparação vem de um dos lados. Os dados do Aftershoot vêm da [página inicial](https://aftershoot.com/), da [página de seleção](https://aftershoot.com/selects/), da [página de edição](https://aftershoot.com/edit/), e da [página de downloads](https://aftershoot.com/downloads/). Os dados do Narrative vêm da [página de seleção](https://narrative.so/select), da [página de preços](https://narrative.so/pricing), e dos [requisitos de sistema](https://help.narrative.so/en/articles/7337411-what-are-the-minimum-system-requirements-for-narrative). Todos foram consultados em 8 de dezembro de 2026. Os dados do Louppe correspondem à versão 1.15
+Eu faço o Louppe, então esta comparação vem de um dos lados. Os dados do Aftershoot vêm da [página inicial](https://aftershoot.com/), da [página de seleção](https://aftershoot.com/selects/), da [página de edição](https://aftershoot.com/edit/), e da [página de downloads](https://aftershoot.com/downloads/). Os dados do Narrative vêm da [página de seleção](https://narrative.so/select), da [página de preços](https://narrative.so/pricing), e dos [requisitos de sistema](https://help.narrative.so/en/articles/7337411-what-are-the-minimum-system-requirements-for-narrative). Todos foram consultados em 8 de dezembro de 2026. Os dados do Louppe correspondem à versão 1.16
 
 ## Louppe, Aftershoot, e Narrative lado a lado
 
@@ -33,7 +33,7 @@ O Louppe pode ser baixado grátis na [Mac App Store](https://apps.apple.com/app/
 
 ## Uma passada manual rápida no Louppe
 
-1. Abra uma pasta ou um cartão de memória. Pastas grandes abrem enquanto os detalhes carregam
+1. Abra uma pasta, um cartão de memória ou uma câmera conectada por USB. Pastas grandes abrem enquanto os detalhes carregam
 2. Pressione **F** para Sim e **D** para Não. Por padrão, o Louppe passa para a próxima foto depois de cada decisão. Deixe as fotos duvidosas Sem marcação
 3. Pressione **P** para o realce de foco e ver onde o foco caiu sem ampliar, e **S** para ver o 100% real
 4. Em ensaios com muitas sequências de disparos, escolha **Ordenar → Grupos de revisão → Analisar pasta localmente** para revisar juntas as duplicatas exatas, as fotos provavelmente parecidas, e as sequências
