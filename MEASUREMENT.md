@@ -276,3 +276,21 @@ have no other Louppe page that answers them, and assistants can quote the tables
 Evaluate each URL 14 and 28 days after publication (6 and 20 January 2027) with
 the rules above. Recheck the comparison's versions and prices before any edit, and
 translate it only if the English page earns relevant non-brand impressions.
+
+## 2 January 2027 rewrite of the photo selection guide
+
+`/blog/sort-jpeg-photos-mac/` in English, Spanish, and Portuguese. The 8 December
+title aimed at people searching for how to select photos, but the page opened with
+Louppe and explained selection four sections down. In three months the three
+versions had 797 Google impressions and 2 clicks. The visible queries ask how to
+select several photos (“como seleccionar varias fotos en mac”).
+
+Changed: the title, description, and opening now answer that question for Finder and
+Apple Photos first, with steps checked against Apple's help pages. Choosing the best
+photos in Louppe follows. The URL is unchanged. The Chinese, Hindi, and Arabic
+versions are unchanged: Chinese searches ask how to choose photos, which that version
+already answers.
+
+Hypothesis: a page that answers the search first gets more clicks. Compare clicks and
+impressions per language for the 28 days after the push with the 28 days before. The
+8 December title test for these three versions ends on the day of the push.

@@ -305,8 +305,8 @@
   },
   {
     "slug": "sort-jpeg-photos-mac",
-    "title": "How to select photos on Mac and keep only the best ones",
-    "description": "Select several JPEG photos at once on Mac, mark keepers with one key in Louppe, check the shortlist, and copy the original files to a new folder without importing or editing",
+    "title": "How to select multiple photos on Mac and keep the best",
+    "description": "Hold Command and click each photo to select several in Finder or Apple Photos. In a big folder, mark the best ones with one key and copy them to a new folder",
     "file": "sort-jpeg-photos-mac.md",
     "image": {
       "src": "/media/2026-10-22-interface/jpeg-grid-gallery-social.jpg",
@@ -319,8 +319,8 @@
     },
     "translations": {
       "es": {
-        "title": "Cómo seleccionar fotos en Mac y quedarte solo con las mejores",
-        "description": "Selecciona varias fotos a la vez en Mac, marca con una tecla las que quieres conservar en Louppe, revisa tu selección, y copia los JPEG originales a otra carpeta sin importarlos",
+        "title": "Cómo seleccionar varias fotos en Mac y elegir las mejores",
+        "description": "Mantén pulsada Comando y haz clic en cada foto para seleccionar varias en el Finder o en Apple Fotos. En una carpeta grande, marca las mejores con una tecla y cópialas a otra carpeta",
         "file": "sort-jpeg-photos-mac-es.md"
       },
       "zh-Hans": {
@@ -334,8 +334,8 @@
         "file": "sort-jpeg-photos-mac-hi.md"
       },
       "pt": {
-        "title": "Como selecionar fotos no Mac e ficar só com as melhores",
-        "description": "Selecione várias fotos de uma vez no Mac, marque com uma tecla as que quer manter no Louppe, confira sua seleção, e copie os JPEG originais para outra pasta sem importar",
+        "title": "Como selecionar várias fotos no Mac e escolher as melhores",
+        "description": "Mantenha Command pressionada e clique em cada foto para selecionar várias no Finder ou no Apple Fotos. Em uma pasta grande, marque as melhores com uma tecla e copie para outra pasta",
         "file": "sort-jpeg-photos-mac-pt.md"
       },
       "ar": {

@@ -1,59 +1,68 @@
-Às vezes quero escolher as melhores fotos de um passeio e colocá-las em uma pasta. Sem precisar de uma sessão de edição, processamento RAW, ou importação para uma biblioteca de fotos
+Para selecionar várias fotos no Mac, mantenha a tecla **Command** pressionada e clique em cada uma. Se elas estiverem lado a lado, clique na primeira, mantenha **Shift** pressionada, e clique na última. Pressione **⌘A** para selecionar todas. Funciona no Finder e no Apple Fotos, em qualquer MacBook ou Mac de mesa
 
-No Louppe, você pode abrir uma pasta de JPEGs, marcar as fotos que quer, e copiar esses arquivos para uma pasta separada. Os JPEGs mantêm a aparência que já têm; a cópia não os recodifica
+Oi, aqui é o Alex. Selecionar é a parte rápida. Encontrar as fotos boas em uma pasta cheia leva mais tempo, então este guia também mostra como fazer isso com o Louppe, meu visualizador e organizador de fotos gratuito para Mac
 
-O Louppe é meu visualizador e organizador de fotos gratuito e de código aberto para Macs com Apple silicon e macOS 14 ou posterior
+## Selecione várias fotos no Finder ou no Apple Fotos
 
-## Comece com uma pasta de fotos JPEG
+| Para selecionar | Faça isto |
+| --- | --- |
+| Fotos que não estão juntas | Mantenha **Command** pressionada e clique em cada uma |
+| Fotos lado a lado | Clique na primeira, mantenha **Shift** pressionada, e clique na última |
+| Um grupo que cabe em um retângulo | Comece em um espaço vazio e arraste sobre as fotos |
+| Todas as fotos | Pressione **⌘A** |
+| Todas menos algumas | Pressione **⌘A**, mantenha **Command** pressionada, e clique nas que quer deixar de fora |
 
-Copie o ensaio do cartão da câmera para uma pasta no Mac ou em uma unidade externa e mantenha um backup separado. Abra essa pasta no Louppe
+Um clique sem Command nem Shift desfaz a seleção, então não solte a tecla. No Finder, pressione a **barra de espaço** para ver uma foto selecionada em tamanho maior
 
-Este guia começa com arquivos `.jpg` ou `.jpeg` comuns no Finder. Para fotos no Fotos da Apple, escolha **Arquivo → Abrir Apple Photos…** e revise a biblioteca onde ela está. Não mexa nos arquivos internos da biblioteca
+Para copiar os arquivos selecionados no Finder, mantenha **Option** pressionada enquanto os arrasta para outra pasta. Sem Option, o Finder move os arquivos se a pasta estiver no mesmo disco
 
-Para revisar só algumas fotos, selecione-as no Finder e escolha **Abrir com → Louppe**. Se a pasta também tiver outros tipos de arquivo, pressione **⌘K**, digite “jpeg” e escolha **Mostrar apenas JPEG**
+## Escolha as melhores fotos quando há muitas
+
+Selecionar funciona bem quando você já sabe quais fotos quer. Em um ensaio completo, primeiro é preciso olhar uma por uma, e um clique errado desfaz tudo o que você selecionou
+
+O Louppe, por sua vez, guarda sua decisão em cada foto. Olhe uma foto por vez e pressione uma tecla nas que quiser. As marcas continuam lá mesmo que você clique em outro lugar ou feche a pasta
+
+1. Copie o ensaio do cartão da câmera para uma pasta no Mac ou em uma unidade externa e mantenha um backup separado
+2. Abra essa pasta no Louppe. Para fotos no Apple Fotos, escolha **Arquivo → Abrir Apple Photos…**
+3. Na Galeria, pressione **F** para marcar uma foto como Sim. Com os ajustes padrão, o Louppe passa então para a próxima
+4. Pressione **D** para Não, ou **→** para passar uma foto sem decidir. Ela fica Sem marcação, e você pode voltar a ela depois
+
+Vídeos na mesma pasta recebem as mesmas marcas. O Louppe é gratuito e de código aberto, e funciona em Macs com Apple silicon e macOS 14 ou posterior
+
+**Marcar Não nunca envia um arquivo para a Lixeira.** A marca registra uma decisão. Limpar é um comando separado que move arquivos para a Lixeira do macOS
+
+<!-- try-louppe -->
+
+## Marque várias fotos de uma vez
+
+Quando é fácil reconhecer as fotos boas, pressione **G** para abrir a Grade. Lá também funcionam o clique com Command, o clique com Shift, e **⌘A**. Depois pressione **F** uma vez para marcar toda a seleção como Sim. Se todas já forem Sim, F as deixa sem marcação
+
+Você também pode arrastar a seleção da Grade para uma pasta do Finder para copiar esses arquivos
 
 ![Uma pasta com 16 JPEGs da câmera na Grade do Louppe, incluindo cenas de rua, prédios, e uma flor amarela](/media/2026-10-22/jpeg-grid.webp)
 
 *Uma pasta só de JPEGs na Grade, capturada no Louppe 1.10. O contorno roxo identifica a foto atual; ele não marca uma foto como aprovada*
 
-Aqui, “selecionar fotos” significa escolher quais imagens manter. Mudar a ordem por nome de arquivo ou data é uma escolha separada em Ordenar. A ordem muda assim que você escolhe uma opção. Pressione Esc ou clique fora para fechar o menu
+Se a pasta também tiver outros tipos de arquivo, pressione **⌘K**, digite “jpeg”, e escolha **Mostrar apenas JPEG**
 
-## Escolha as fotos que quer manter com Sim e Não
+## Confira sua escolha antes de copiar
 
-Abra uma foto na Galeria e revise o ensaio uma imagem por vez. Com os atalhos padrão, pressione **F** para Sim e **D** para Não. Use as teclas de seta para voltar a uma imagem
+Em Filtrar, escolha Sim para ver só as fotos que você quer. Pressione Esc ou clique fora e confira na Grade se há fotos quase idênticas ou alguma foto que ficou de fora
 
-Deixe sem marcação as fotos que gerarem dúvida e volte a elas em uma segunda revisão. Estrelas e etiquetas de cor são opcionais; você pode terminar um ensaio inteiro usando apenas Sim e Não
+Volte à Galeria para olhar de perto. Com as teclas padrão, **S** alterna o zoom real de 100%, o que ajuda a conferir o foco
 
-**Marcar Não nunca envia um arquivo para a Lixeira.** A marca registra uma decisão. Limpar é um comando separado que move arquivos para a Lixeira do macOS
+## Copie as melhores fotos para uma nova pasta
 
-O Louppe salva as decisões em `.louppe_session.json` na pasta aberta. Espere a confirmação de salvamento antes de desconectar uma unidade e mantenha esse arquivo se quiser retomar a revisão
+Abra Exportar e escolha **Copiar**. Confira o escopo e a contagem de correspondências: com uma seleção ativa, Exportar começa com **Todos os selecionados**; sem ela, começa com **Aprovadas (Sim)** do filtro atual
 
-## Selecione várias fotos de uma vez
+Escolha um novo destino, como `Passeio de outubro`, espere a conclusão, e abra algumas das fotos copiadas antes de compartilhá-las
 
-Na Grade, clique com Command nas fotos para adicioná-las à seleção, ou clique com Shift para selecionar todas as fotos entre duas. **⌘A** seleciona todas as fotos exibidas. O Finder e o Apple Fotos também usam o clique com Command para adicionar fotos a uma seleção
+Copiar preserva os arquivos, incluindo a resolução e os metadados incorporados. Não redimensiona as imagens nem remove informações de localização. Se precisar de arquivos menores ou sem metadados, prepare cópias para compartilhar em uma ferramenta que ofereça essas opções. A pasta de origem fica como estava
 
-Com várias fotos selecionadas, pressione **F** para marcar todas como Sim. Se todas já forem Sim, F as deixa sem marcação. Você também pode arrastar a seleção da Grade para uma pasta do Finder para copiar esses arquivos
+O Louppe salva as marcas em `.louppe_session.json` na pasta aberta. Espere a confirmação de salvamento antes de desconectar uma unidade e mantenha esse arquivo se quiser continuar depois
 
-<!-- try-louppe -->
+## O que fazer depois
 
-## Confira a seleção antes de copiar
+Agora você tem uma pasta comum com suas melhores fotos. Abra-a em outro app ou envie fotos com **Arquivo → Compartilhar…** no Louppe
 
-Em Filtrar, escolha Sim para ver as fotos escolhidas na hora. Pressione Esc ou clique fora e confira na Grade se há fotos quase idênticas ou alguma foto que ficou de fora
-
-Volte à Galeria para olhar de perto. Com as teclas padrão, **S** alterna o zoom real de 100%, o que ajuda a conferir o foco. Atalhos personalizados podem ser diferentes
-
-## Copie os JPEGs escolhidos para uma nova pasta
-
-Abra Exportar e escolha **Copiar**. Confira o escopo e a contagem de correspondências: com uma seleção ativa, Exportar começa com **Todos os selecionados**; sem ela, começa com **Aprovadas (Sim)** do filtro atual. Se é isso que você quer, escolha explicitamente o escopo das fotos marcadas Sim
-
-Escolha um novo destino, como `October walk keepers`, espere a conclusão, e abra o destino no Finder. Confira os arquivos e abra alguns dos JPEGs copiados antes de compartilhá-los
-
-Copiar preserva os arquivos, incluindo a resolução e os metadados incorporados. Não redimensiona as imagens nem remove informações de localização. Se precisar de arquivos menores ou sem metadados, prepare cópias para compartilhar em uma ferramenta que ofereça essas opções
-
-A pasta de origem continua disponível para outra revisão. Mover, Renomear, Organizar, e Limpar alteram os locais ou os nomes dos arquivos por comandos separados; nenhum deles é necessário neste fluxo de trabalho
-
-## Termine sem um editor RAW
-
-Agora você tem uma pasta comum com os JPEGs escolhidos. Abra-a em outro visualizador, envie fotos com **Arquivo → Compartilhar…** no Louppe ou guarde-a como sua seleção. Selecionar arquivos não altera a exposição nem a cor das fotos
-
-Se você também fotografa em RAW, use o [guia de agrupamento de RAW + JPEG](/blog/cull-raw-jpeg-pairs-mac/). Se o próximo passo é editar, siga o [fluxo de trabalho antes do Lightroom](/blog/cull-photos-mac-before-lightroom/)
+Se você também fotografa em RAW, use o [guia de agrupamento de RAW + JPEG](/blog/cull-raw-jpeg-pairs-mac/). Se o próximo passo é editar, siga o [fluxo de trabalho antes do Lightroom](/blog/cull-photos-mac-before-lightroom/). Para revisar um ensaio grande com duas teclas, leia [a forma mais rápida de selecionar fotos](/blog/fastest-way-to-cull-photos-mac/)
