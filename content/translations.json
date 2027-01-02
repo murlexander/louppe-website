@@ -3445,7 +3445,7 @@
     "zh-Hans": "只看需要的内容，可按决定、星级、标签、日期、相机、文件类型或富士胶片模拟筛选。也可以按 ⌘K，输入“jpeg”，再选择“只显示 JPEG”",
     "hi": "सिर्फ़ ज़रूरत की फ़ाइलें देखें, निर्णय, सितारों, लेबल, तारीख, कैमरे, फ़ाइल प्रकार या Fuji फ़िल्म सिमुलेशन के अनुसार। या ⌘K दबाएँ, “jpeg” लिखें और “केवल JPEG दिखाएं” चुनें",
     "pt": "veja só o que precisa, por decisão, estrelas, etiquetas, data, câmera, tipo de arquivo ou simulação de filme Fuji. ou pressione ⌘K, digite “jpeg” e escolha Mostrar apenas JPEG",
-    "ar": "اعرض ما تحتاج إليه فقط، حسب القرار أو النجوم أو التصنيفات أو التاريخ أو الكاميرا أو نوع الملف أو محاكاة أفلام Fuji. أو اضغط ⌘K واكتب “jpeg” ثم اختر «إظهار JPEG فقط»"
+    "ar": "اعرض ما تحتاج إليه فقط، حسب القرار أو النجوم أو التصنيفات أو التاريخ أو الكاميرا أو نوع الملف أو محاكاة أفلام Fuji. أو اضغط \u200e⌘K واكتب “jpeg” ثم اختر «إظهار JPEG فقط»"
   },
   "open any folder": {
     "en": "open any folder",
