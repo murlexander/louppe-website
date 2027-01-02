@@ -105,6 +105,16 @@ Checked in headless Chromium from 320px to 1440px wide, in English and Arabic.
 
 ## Release and publicity follow-up
 
+- [ ] **Articles about whole workflows.** Alex's idea, 2 January 2027: each article
+  follows one job from start to finish, such as from a full card to a folder of picks.
+  Already covered: culling before Lightroom, RAW + JPEG pairs, picks only, and
+  selecting photos. The camera-to-iPhone guides wait on the `camera-guides` branch.
+  Not written yet, in the suggested order:
+  1. Clean up Apple Photos on a Mac: open an album or a date range, mark what to
+     keep, check it, then Clean Up to Recently Deleted
+  2. From a camera or card to a folder of picks, before copying everything
+  3. After a trip: find photos by place, choose the best, then share them
+
 - [ ] **MacNative badge.** Louppe was submitted to
   [MacNative](https://macnative.io/) on 23 December 2026 on the free plan
   (listing 10042). The badge code unlocks at
