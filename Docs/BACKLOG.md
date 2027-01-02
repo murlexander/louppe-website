@@ -1,12 +1,20 @@
 # Website backlog
 
-Open work only. Git keeps finished work. Claims must match the released app, and nothing here authorizes publishing. [App backlog](https://github.com/murlexander/louppe-media-culler/blob/main/mac/BACKLOG.md)
+Open work only. Git keeps finished work. Claims must match the released app, and nothing here authorizes publishing. [App backlog](https://github.com/murlexander/louppe-media-culler/blob/main/BACKLOG.md)
 
 ## After publishing the 1.16 pages
 
 - [ ] Run `npm run indexnow` once the pages are live
 - [ ] Review the es, zh, hi, pt, and ar strings, including the playable session's, with a native reader; an agent wrote them
 - [ ] Add focus peaking (P) to the homepage keyboard. The app has had it since 1.15, and the key shows as unused
+
+## On the day the iPhone and iPad app is public
+
+Each step needs Alex's yes.
+
+- [ ] Put the App Store link in place of the TestFlight links: in `designing-photo-viewer-iphone-ipad` and `fastest-way-to-cull-photos-mac`, with their translations, and on the privacy page
+- [ ] Publish the nine English camera guides from the branch `camera-guides`, then translate them
+- [ ] Check that the privacy page fits the released app, above all tips and Guess Location
 
 ## Playable session
 
@@ -52,3 +60,5 @@ Keep the 24:13 frame. Article screenshots name the version they show and can sta
 - [ ] **Listings waiting for maintainers.** Answer their reviews: [open-source-mac-os-apps #1938](https://github.com/serhii-londar/open-source-mac-os-apps/pull/1938), [AndrewSB/awesome-macOS #80](https://github.com/AndrewSB/awesome-macOS/pull/80), [awesome-native-macosx-apps #285](https://github.com/open-saas-directory/awesome-native-macosx-apps/pull/285), [Does It ARM #1151](https://github.com/ThatGuySam/doesitarm/pull/1151), [xyNNN/awesome-mac #95](https://github.com/xyNNN/awesome-mac/pull/95), [sraodev/awesome-macOS #25](https://github.com/sraodev/awesome-macOS/pull/25), [Awesome Photography #8](https://github.com/rogersilvasouza/awesome-photography/pull/8), [mikeqle/awesome-macos-apps #9](https://github.com/mikeqle/awesome-macos-apps/pull/9), [awesome-native-macos-apps #7](https://github.com/native-macos-apps/awesome-native-macos-apps/pull/7), [xlvisuals/awesome-macos #6](https://github.com/xlvisuals/awesome-macos/pull/6), and MacUpdate
 - Already listed: awesome-swift-macos-apps, awesome-swiftui, Awesome Mac, abordage/awesome-mac, and LibHunt
 - Don't submit before Louppe has enough stars: matteocrippa/awesome-swift needs 15, the official Homebrew cask about 75, onmyway133/awesome-open-source-mac-apps 100, and OpenAlternative 250. Don't submit at all: Softpedia excludes apps with AI-written code, iCHAIT/awesome-macOS takes changes from collaborators only, and European Alternatives, OpenSourceAlternative.to, and MacMenuBar don't fit
+- [ ] **Counts Worker, with its next deploy.** Limit IPv6 callers by /64 prefix, not by single address (`workers/louppe-counts/src/index.js`)
+- [ ] **Dependency review** with the next website release (AUD-20)

@@ -47,6 +47,15 @@ export function translateHTML(html, language, translate) {
   });
 }
 
+export const languageAttributes = language => `lang="${language.code}"${language.code === 'ar' ? ' dir="rtl"' : ''}`;
+
+/** Points links at the same language, and adds the language picker to the navigation. */
+export function keepLanguage(html, { path, language, localizedPaths, translate }) {
+  return html
+    .replace(/href="(\/[^"#]*)(#[^"]*)?"/g, (link, target, hash = '') => localizedPaths.has(target) ? `href="${localizedPath(target, language)}${hash}"` : link)
+    .replace('</nav>\n  </header>', `${languagePicker(path, language, translate)}</nav>\n  </header>`);
+}
+
 /** Adds what a page in six languages needs: its language, links that stay in it, its addresses for search engines, and the language picker. */
 export function connectLanguages(html, { path, language, localizedPaths, translate }) {
   const url = origin + localizedPath(path, language);
@@ -63,11 +72,8 @@ export function connectLanguages(html, { path, language, localizedPaths, transla
     name: decode(html.match(/<title>(.*?)<\/title>/s)[1]),
     ...(path === '/' && { mainEntity: { '@id': `${origin}/#app` } }),
   };
-  html = html
-    .replace('<html lang="en">', `<html lang="${language.code}"${language.code === 'ar' ? ' dir="rtl"' : ''}>`)
-    .replace(/href="(\/[^"#]*)(#[^"]*)?"/g, (link, target, hash = '') => localizedPaths.has(target) ? `href="${localizedPath(target, language)}${hash}"` : link)
-    .replace('</nav>\n  </header>', `${languagePicker(path, language, translate)}</nav>\n  </header>`);
-  return addToHead(html, `  ${discovery.join('\n  ')}\n${jsonScript(webPage)}`);
+  html = html.replace('<html lang="en">', `<html ${languageAttributes(language)}>`);
+  return addToHead(keepLanguage(html, { path, language, localizedPaths, translate }), `  ${discovery.join('\n  ')}\n${jsonScript(webPage)}`);
 }
 
 function languagePicker(path, current, translate) {

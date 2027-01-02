@@ -923,27 +923,6 @@
     "pt": "organização de fotos e gestão de mídia",
     "ar": "فرز الصور وإدارة الوسائط"
   },
-  "no posts yet": {
-    "es": "todavía no hay publicaciones",
-    "zh-Hans": "暂无文章",
-    "hi": "अभी कोई पोस्ट नहीं",
-    "pt": "ainda não há publicações",
-    "ar": "لا توجد مقالات بعد"
-  },
-  "notes will appear here": {
-    "es": "las notas aparecerán aquí",
-    "zh-Hans": "笔记将显示在这里",
-    "hi": "नोट्स यहाँ दिखेंगे",
-    "pt": "as notas aparecerão aqui",
-    "ar": "ستظهر الملاحظات هنا"
-  },
-  "explore Louppe": {
-    "es": "descubre Louppe",
-    "zh-Hans": "探索 Louppe",
-    "hi": "Louppe देखें",
-    "pt": "conheça o Louppe",
-    "ar": "استكشف Louppe"
-  },
   "rate {count} star": {
     "es": "puntuar con {count} estrella",
     "zh-Hans": "评为 {count} 星",
@@ -2336,5 +2315,33 @@
     "hi": "चुने हुए आइटम बिना डायलॉग के ट्रैश में भेजें। कैमरे या Apple Photos के लिए पहले पूछता है",
     "pt": "enviar a seleção à lixeira sem diálogo. com uma câmera ou o Apple Photos, pergunta antes",
     "ar": "نقل العناصر المحدّدة إلى سلة المهملات دون نافذة تأكيد. يسأل أولًا مع الكاميرا أو Apple Photos"
+  },
+  "page not found": {
+    "es": "página no encontrada",
+    "zh-Hans": "找不到这个页面",
+    "hi": "पेज नहीं मिला",
+    "pt": "página não encontrada",
+    "ar": "الصفحة غير موجودة"
+  },
+  "the address may have a typo, or I took the page down": {
+    "es": "puede que la dirección tenga un error, o que yo haya quitado la página",
+    "zh-Hans": "地址可能有误，也可能是我撤下了这个页面",
+    "hi": "हो सकता है पते में कोई ग़लती हो, या मैंने यह पेज हटा दिया हो",
+    "pt": "o endereço pode ter um erro, ou eu tirei a página do ar",
+    "ar": "قد يكون في العنوان خطأ، أو أنني أزلت الصفحة"
+  },
+  "go to the homepage": {
+    "es": "ir a la página de inicio",
+    "zh-Hans": "前往首页",
+    "hi": "होमपेज पर जाएँ",
+    "pt": "ir para a página inicial",
+    "ar": "الانتقال إلى الصفحة الرئيسية"
+  },
+  "read the articles": {
+    "es": "leer los artículos",
+    "zh-Hans": "阅读文章",
+    "hi": "लेख पढ़ें",
+    "pt": "ler os artigos",
+    "ar": "قراءة المقالات"
   }
 }
