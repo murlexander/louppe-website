@@ -6,22 +6,9 @@
 // Downloads the timeseries responses (points compacted to [date, value]) and returns a short status;
 // import with: node scripts/analytics/save.mjs --downloads. A sign-in page or HTTP 401/403 gives
 // status "signed_out" (saved, so the summary shows it); it never records zeros.
+// finish() and iso() come from common.js.
 async (opts = {}) => {
-  const finish = (env) => {
-    env.louppe_stats = 1;
-    if (opts.download !== false && env.status !== 'navigating') {
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(new Blob([JSON.stringify(env)], { type: 'application/json' }));
-      a.download = `${env.name}.json`;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      return { source: env.source, name: env.name, status: env.status, error: env.error, remaining: env.remaining, downloaded: true, items: env.data?.length };
-    }
-    return env;
-  };
   const adamId = opts.adamId || '6820131477';
-  const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
   const today = new Date();
   today.setHours(12, 0, 0, 0);
   const start = opts.start || '2026-10-13';

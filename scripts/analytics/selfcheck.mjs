@@ -6,7 +6,7 @@
 // It only reports: no row is dropped or changed. ingest.mjs adds the result to summary.md.
 // Usage: node scripts/analytics/selfcheck.mjs   → one line per source; reads the raw files, writes nothing.
 import { daysBetween, readRaw } from './lib.mjs';
-import { parseEnvelope } from './parsers.mjs';
+import { parseEnvelope } from './sources.mjs';
 
 // Most days a healthy window may end before its collection date. Collections from November and December
 // 2026 reached 1 (GA4, Cloudflare), 2 (App Store), and 3 (GitHub, Search Console); each has a day to spare,

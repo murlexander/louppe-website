@@ -4,20 +4,8 @@
 // Views: performance (tabs QUERIES, PAGES, COUNTRIES, DEVICES, DAYS; months 3 or days 7/28), sitemaps, indexing.
 // If the tab is on another page, it navigates and returns status "navigating"; run it again.
 // Stops before ~12 s and lists unfinished tabs in `remaining`. A sign-in page gives status "signed_out".
+// finish() and iso() come from common.js.
 async (opts = {}) => {
-  const finish = (env) => {
-    env.louppe_stats = 1;
-    if (opts.download !== false && env.status !== 'navigating') {
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(new Blob([JSON.stringify(env)], { type: 'application/json' }));
-      a.download = `${env.name}.json`;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      return { source: env.source, name: env.name, status: env.status, error: env.error, remaining: env.remaining, downloaded: true, items: env.data?.length };
-    }
-    return env;
-  };
   const started = Date.now();
   const budget = opts.budgetMs || 12000;
   const resource = opts.resource || 'sc-domain:louppe.eu';

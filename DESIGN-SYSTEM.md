@@ -1,7 +1,5 @@
 # Louppe website design system: quiet darkroom
 
-Static HTML, CSS, and JavaScript; Markdown-generated blog. Approved 26 September 2026.
-
 ## Voice
 
 - One task: getting from too many photos and videos to the good ones, quickly. Each heading and line says how a feature helps with that, before it names the feature
@@ -54,12 +52,6 @@ Static HTML, CSS, and JavaScript; Markdown-generated blog. Approved 26 September
 - Translate page copy, accessible labels, and interactive descriptions. Arabic pages use right-to-left flow; the physical Mac keyboard stays left-to-right
 - Language pages have distinct URLs, self-canonicals, and reciprocal language links. App screenshots and English video captions stay as captured
 - Analytics require consent; the footer control reopens it. On the homepage the banner never covers the session: from 1280px it is a card beside the headline, and below that it sits in the flow under the session
-
-## Assets and publishing
-
-Use optimized public derivatives in dated `media/` folders. Preserve capture notes. Keep original shoot files outside the public repo.
-
-GitHub Pages publishes `main` at louppe.eu. Change dated `?v=YYYYMMDD-N` keys for changed CSS/JavaScript. Preserve CNAME, crawler metadata, and download URLs.
 
 ## Blog
 

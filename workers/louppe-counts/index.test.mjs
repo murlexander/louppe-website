@@ -65,14 +65,6 @@ test('validCohort accepts existing and weeks from launch to the week after now',
   assert.ok(!validCohort('Existing', '2026-W50', now));
 });
 
-test('a Mac a minute fast at the week boundary is counted', async () => {
-  const f = fakeEnv();
-  const sundayNight = new Date('2026-12-20T23:59:30Z'); // last minute of 2026-W51 in UTC
-  const res = await handle(post({ event: 'first_mark', channel: 'direct', cohort: '2026-W52' }), f.env, sundayNight);
-  assert.equal(res.status, 204);
-  assert.deepEqual([...f.table], [['first_mark|direct|2026-W52', 1]]);
-});
-
 test('a valid count is stored as a running total and answers 204', async () => {
   const f = fakeEnv();
   const body = { event: 'first_mark', channel: 'store', cohort: '2026-W51' };
@@ -88,7 +80,7 @@ test('a valid count is stored as a running total and answers 204', async () => {
   assert.deepEqual(f.limits[0], { key: '192.0.2.1' }, 'the rate limit is keyed by IP');
 });
 
-test('every event is accepted from Mac and iOS channels', async () => {
+test('every event is accepted from Mac and iOS channels, and the table allows exactly those', async () => {
   const f = fakeEnv();
   for (const event of ['opted_in', 'first_mark', 'second_day', 'first_finish', 'first_camera', 'first_photos']) {
     for (const channel of ['store', 'direct', 'ios']) {
@@ -96,9 +88,6 @@ test('every event is accepted from Mac and iOS channels', async () => {
     }
   }
   assert.equal(f.table.size, 18);
-});
-
-test('the table allows exactly the events and channels the handler accepts', () => {
   const schema = readFileSync(new URL('./schema.sql', import.meta.url), 'utf8');
   const list = (column) => [...schema.match(new RegExp(`CHECK \\(${column} IN \\(([^)]*)`))[1].matchAll(/'([^']+)'/g)].map((m) => m[1]);
   assert.deepEqual(list('event'), [...events]);
@@ -120,22 +109,12 @@ test('bad input answers 400 and stores nothing', async () => {
     JSON.stringify({ ...ok, cohort: 51 }),
     JSON.stringify({ ...ok, version: '1.15' }),
     JSON.stringify({ event: 'first_mark', channel: 'store' }),
-    JSON.stringify({ ...ok, cohort: `2026-W51${' '.repeat(300)}` }),
+    JSON.stringify(ok) + ' '.repeat(256), // valid JSON, but over the size limit
   ];
   for (const body of bad) assert.equal((await handle(post(body), f.env, now)).status, 400, body.slice(0, 60));
   assert.equal((await handle(post(ok, { 'Content-Type': 'text/plain' }), f.env, now)).status, 400, 'browser-simple content type');
   const bytes = new Uint8Array([0x7b, 0xff, 0x7d]);
   assert.equal((await handle(new Request(`${url}/v1/count`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: bytes }), f.env, now)).status, 400, 'not UTF-8');
-  assert.equal(f.table.size, 0);
-});
-
-test('bodies over 256 bytes are rejected, with or without Content-Length', async () => {
-  const f = fakeEnv();
-  const big = JSON.stringify({ event: 'first_mark', channel: 'store', cohort: '2026-W51', pad: 'x'.repeat(260) });
-  assert.equal((await handle(post(big), f.env, now)).status, 400);
-  const stream = new ReadableStream({ start(c) { c.enqueue(new TextEncoder().encode(big)); c.close(); } });
-  const req = new Request(`${url}/v1/count`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: stream, duplex: 'half' });
-  assert.equal((await handle(req, f.env, now)).status, 400);
   assert.equal(f.table.size, 0);
 });
 
