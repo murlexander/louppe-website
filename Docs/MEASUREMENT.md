@@ -4,7 +4,7 @@ What the site and the app count, where the figures go, and how to judge an artic
 
 ## Website
 
-GA4 **Louppe Media Culler**, property `555464552`, measurement ID `G-9P9KKLZ5BN`, loads only after consent on HTTPS `louppe.eu`, so previews can't collect. Enhanced measurement keeps page loads only. Google signals and ad personalization are off in the property and in the tag config.
+GA4 **Louppe Media Culler**, property `555464552`, measurement ID `G-9P9KKLZ5BN`, loads only after consent on HTTPS `louppe.eu`, so previews can't collect. Enhanced measurement keeps page loads only. Google signals and ad personalization are off in the property and in the tag config. Older visits are in the property `alex-markin-personal`, under the saved comparison `louppe.eu historical traffic`. Visitors may be in both, so never add up their user counts.
 
 | Measurement | Fields |
 | --- | --- |
@@ -48,7 +48,7 @@ What the figures mean:
 
 ## App usage counts
 
-The app sends six optional counts, and only after the user chooses Share. The [Worker's README](workers/louppe-counts/README.md) lists the events, what is stored, and how to deploy.
+The app sends six optional counts, and only after the user chooses Share. The [Worker's README](../workers/louppe-counts/README.md) lists the events, what is stored, and how to deploy.
 
 People agree to the counts the question names. A new count needs a new question, so never add one without asking again.
 
